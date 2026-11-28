@@ -2,58 +2,65 @@
 const LIVE = {
  "news": [
   {
-   "id": "R95g3eTPYsk",
-   "t": "INDIA Bloc Meeting On Parliament Special Session: indiya gathbandhan ki baithak men nahin ",
-   "since": "2026-11-28T08:13:14Z",
+   "id": "NXgdgXYrqN4",
+   "t": "Halla Bol Live With Anjana Om Kashyap: Delimitation Bill 2026 | PM Modi | Rahul Gandhi | M",
+   "since": "2026-11-28T12:30:31Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "tBIlC2x5TZE",
-   "t": "India Bloc on Delimitation Bill LIVE: achanak indiya blok ki pres kophrens men khulasa! | ",
-   "since": "2026-11-28T08:18:45Z",
+   "id": "bZL2fNEynvk",
+   "t": "Rahul Gandhi LIVE: rahul gandhi LIVE | Special Press Conference | Indira Bhawan| New Delhi",
+   "since": "2026-11-28T12:13:56Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "yzuVGtu2BUg",
-   "t": "NDTV Creators Manch 2026 LIVE : CM Yogi Adityanath Exclusive | Varanasi | Kashi | Banaras",
-   "since": "2026-11-28T09:15:31Z",
+   "id": "xsEFRa1YLd0",
+   "t": "NCP-DMK ka modi ko samarthan? LIVE | Delimitation Bill Parliament Session News | Rahul Gan",
+   "since": "2026-11-28T08:50:37Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "GaQi1dhnNO4",
-   "t": "Kahani Kursi Ki Live: rahul ko zor ka jhatka..pavar ne kaise diya? PM Modi | Delimitation ",
-   "since": "2026-11-28T07:36:19Z",
+   "id": "IGRxCACZF2A",
+   "t": "Delimitation Bill 2026 Update LIVE : parisiman bil par modi sarkar ko mili khushkhabri! | ",
+   "since": "2026-11-28T11:14:30Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "FtL6F_fU90w",
-   "t": "America On High Alert LIVE: amerika men aisi tabahi nahin dekhi hogi! LIVE |Nor'wester | T",
-   "since": "2026-11-28T10:22:19Z",
+   "id": "jAOtPX4kYxo",
+   "t": "PM Modi On Delimitation Bill LIVE: parisiman bil...PM modi ka ailan..palta vipaksh! dekhti",
+   "since": "2026-11-28T12:06:09Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "tV9DzEgEwxs",
-   "t": "LIVE : Madurai Deepam Controversy | Supreme Court's Big Order | Tirupparankundram Temple R",
-   "since": "2026-11-28T08:15:55Z",
+   "id": "NhpV0EBO0IE",
+   "t": "Goonj With Arpita Aarya Live: Rahul Gandhi | Akhilesh Yadav | India Bloc | UP Election | P",
+   "since": "2026-11-28T11:07:12Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "gncUOJ7HO9Q",
-   "t": "LIVE: NDTV Creators’ Manch 2026 Day 1: Celebrating India's Art, Music & Culture | NDTV Eve",
-   "since": "2026-11-28T07:53:28Z",
+   "id": "Soy_80hfBFc",
+   "t": "LIVE : 57th International Film Festival of India | Closing Ceremony | IFFI 2026 | Goa",
+   "since": "2026-11-28T11:15:11Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "l6_dRXNIc_M",
+   "t": "DEEPAM LIVE: Traditional Lamp Lit At Deepathoon Atop Thiruparankundram Hill | Tamil Nadu |",
+   "since": "2026-11-28T11:35:15Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "bQenaTqrKNU",
-   "t": "Karthigai Deepam LIVE: Lamp To Be Lit At Deepathoon, Tirupparankundram Deepam | India Toda",
-   "since": "2026-11-28T05:52:40Z",
+   "id": "719Id2ioEq4",
+   "t": "Deepam LIVE: Deepam Lighting At Deepathoon After Supreme Court Order | Tamil Nadu | Vijay ",
+   "since": "2026-11-28T11:27:49Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,18 +79,18 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "kMn4f2GKrcM",
-   "t": "LIVE | Trump Ordered Probe, Kash Patel Listed Charges: Judge Dismisses Floris, Benavides C",
-   "since": "2026-11-28T06:37:21Z",
+   "id": "j9i_K07ysWo",
+   "t": "Albania Protest LIVE: Tear Gas, Police Clashes and Street Unrest in Tirana | Edi Rama | N1",
+   "since": "2026-11-28T12:31:32Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "Ei6p8utLQ2k",
-   "t": "Ashok Choudhary Resignation Live : ashok chaudhri ne asistent prophesar pad se diya istiph",
-   "since": "2026-11-28T04:55:54Z",
+   "id": "_PyBYJOpK2o",
+   "t": "Anant Singh's Daughter Shivangi's Emotional Bidaai | Grand Wedding in Bihar | Ladma Villag",
+   "since": "2026-11-28T12:10:31Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
@@ -97,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "GmcDx0kB5FQ",
-   "t": "LIVE | Iran Sends Chilling Warning: Two Tankers Explode Near Strait | Can the US Counter T",
-   "since": "2026-11-28T08:49:57Z",
+   "id": "npKXuuceki0",
+   "t": "‘Cannot Accept’: Meloni Warns Zelensky Over Ukraine's Strike In Mediterranean | Russia Ukr",
+   "since": "2026-11-28T12:15:24Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -111,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "5ubQxe1EXSc",
-   "t": "LIVE: Putin's Big Military Move! Russia Unveils NUCLEAR Submarine With Hypersonic Missile ",
-   "since": "2026-11-28T08:08:56Z",
+   "id": "Jytg-gAzRBA",
+   "t": "WATCH LIVE: Lai Ching-te Casts Ballot as Taiwan Elections Test Ruling DPP",
+   "since": "2026-11-28T11:33:43Z",
    "src": "Mint",
    "lang": "en"
   },
