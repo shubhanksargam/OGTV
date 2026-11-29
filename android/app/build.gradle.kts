@@ -21,8 +21,8 @@ android {
         applicationId = "si.thebharat.ogtv"
         minSdk = 22 // Fire OS 5 (Fire TV Stick 1st gen) and up
         targetSdk = 36
-        versionCode = 7
-        versionName = "1.6"
+        versionCode = 8
+        versionName = "1.7"
     }
 
     signingConfigs {

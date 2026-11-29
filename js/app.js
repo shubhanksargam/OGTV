@@ -287,6 +287,15 @@ function nzBuild(){if(nzBuilt) return; nzBuilt=true; const box=document.createEl
   for(let i=0;i<8;i++){const c=document.createElement("canvas"); c.width=noise.width; c.height=noise.height;
     c.getContext("2d").putImageData(noiseFrame(),0,0); c.style.animationDelay=-i*20+"ms"; box.appendChild(c)} // 20 ms each, one at a time
   noise.style.display="none"; noise.after(box)}
+// TV app 1.7's opening ends on the static (by request, 29 Nov 2026: "the circular exposition will expose the glitch first
+// ... the glitch will then switch over to actual glitch and video will emerge from that once it is ready"). As its iris
+// starts to open the app asks for the page's own static under the clip (ogtv.introGlitch), so the hand-over at the
+// clip's end is static to static. The static is held there until a moment after the hand-over (glitchHold: a picture
+// that came up meanwhile waits, glitchHide), so the channel always comes up out of the static; at most 6 s if the app
+// never hands over.
+let glitchHold=false, glitchHide=false, glitchCap=0, glitchPainted=false;
+function glitchGo(){clearTimeout(glitchCap); if(!glitchHold) return; glitchHold=false;
+  if(glitchHide||(MODE==="yt"&&player&&player.getPlayerState&&player.getPlayerState()===1)){glitchHide=false; hideStatic()}} // the picture is playing: up it comes
 function showStatic(){staticSince=Date.now(); updateStaticInfo(); if(staticOn)return; staticOn=true; $("static").hidden=false; if(TV_APP) $("screen").classList.add("glitch-fx"); staticSound.start();
   const id=$("ident"); id.style.animation="none"; void id.offsetWidth; id.style.animation=""; if(NZ) nzBuild(); else drawNoise()}
 // The channel panel, over the static while tuning in: retro's own green VFD readout, or in the plain look the same
@@ -302,7 +311,7 @@ function updateStaticInfo(){const ch=CHANNELS[cur], s=onNow(), nx=upNext(), flip
     <span class="bn-title">${flip?"Tuning in…":(s.live?LIVEDOT:"")+esc(onAir(s))}</span>
     <span class="bn-meta">${flip?"":(s.live?"Live now":fmt(s.start)+" – "+fmt(s.end))+(nx&&!nx.pending?" · "+nextWord()+": "+esc(nx.v.t):"")}</span></div>`;
     if(el._h!==h){el._h=h; el.innerHTML=h}}} // rewritten only when it changes
-function hideStatic(){ // keep it up at least 1.2s so the logo finishes resolving
+function hideStatic(){if(glitchHold){glitchHide=true; return} // keep it up at least 1.2s so the logo finishes resolving
   const wait=Math.max(0,1200-(Date.now()-staticSince));
   setTimeout(()=>{if(!staticOn||Date.now()-staticSince<1200)return; staticOn=false; cancelAnimationFrame(staticRAF); $("static").hidden=true; $("screen").classList.remove("glitch-fx"); staticSound.stop();
     if(panelDue) waitSteady()},wait)} // the panel under the TV and the record, once the picture has settled
@@ -606,6 +615,7 @@ function unlock(){if(started||!identAc)return; primed=true; identAc.resume().cat
 // muted, and a reloaded page has had no click; the first tap or key brings the sound as usual), the TV app as its sound was
 if(RESUME){$("start").hidden=true; if(!RESUME.sound) primed=false; setTimeout(()=>start(true),0)}
 else if(!NATIVE_INTRO) runIdent();
+if(TV_APP) (window.requestIdleCallback||setTimeout)(()=>{tvHiss.make(); if(NZ) nzBuild()},{timeout:3000}); // and the snow's frames, made before the static first shows // the static's hiss, ready for the first static (the app's own opening never calls prepareChime)
 if(TV_APP&&!NATIVE_INTRO&&!RESUME) setTimeout(prepareChime,0); // ready long before the hand-over
 function identOut(ac,vol){ // a limiter so nothing clips, a level, and a hall send
   const sr=ac.sampleRate, lim=ac.createDynamicsCompressor(); lim.threshold.value=-10; lim.ratio.value=12; lim.attack.value=0.002; lim.release.value=0.2; lim.connect(ac.destination);
@@ -1402,7 +1412,11 @@ window.ogtv={
   pause(){if(MODE==="yt"&&player) player.pauseVideo(); pausedAt=Date.now(); keepAwake(false)}, // the app went to the background
   resume(){playingKey=null; tick()}, // back in front: rejoin the programme at this moment
   ready(){return videoUp}, // the app's intro waits for the picture (it has its own time limit)
-  introDone(){if(!started) start(true)}, // the app's iris is open: the channel's sound rises
+  introDone(){const g=glitchHold; if(!started) start(true); // the app's iris is open: the channel's sound rises
+    if(g){if(staticOn) staticSound.start(); nowInfo(); clearTimeout(glitchCap); glitchCap=setTimeout(glitchGo,800)}}, // app 1.7: on the static, its hiss and the channel's banner, then the picture
+  introGlitch(){if(started) return true; glitchHold=true; clearTimeout(glitchCap); glitchCap=setTimeout(glitchGo,6000); showStatic();
+    requestAnimationFrame(()=>requestAnimationFrame(()=>glitchPainted=true)); return true}, // app 1.7: its clip's iris is opening onto the static
+  glitchUp(){return glitchPainted||started}, // app 1.7: the static has been painted, so the clip can give way to it (a second of black otherwise, on a Fire Stick)
 };
 if(TV_APP) track("app-tv-start","TV app opened");
 // The programme guide is built once the intro has handed over (or after 12 s if no one presses play)

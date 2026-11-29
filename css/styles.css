@@ -464,6 +464,7 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(
    time while YouTube holds the page's thread. A little larger than the picture, so the moves never show an edge. */
 .static .nz{position:absolute;inset:-3%;animation:nz-jit .37s steps(1,end) infinite}
 .static .nz canvas{opacity:0;animation:nz .16s steps(1,end) infinite;will-change:opacity}
+.static .nz canvas:first-child{opacity:1} /* until the animations start (a busy TV can take a moment): snow, never the flat grey under it */
 @keyframes nz{0%{opacity:1}12.5%,100%{opacity:0}}
 @keyframes nz-jit{0%{transform:translate(0,0)}25%{transform:translate(-2%,1.5%)}50%{transform:translate(1.5%,-2%)}75%{transform:translate(-1.2%,-1%)}}
 .static::after{content:"";position:absolute;inset:0;background:radial-gradient(90% 80% at 50% 50%,transparent 55%,rgba(0,0,0,.35))}

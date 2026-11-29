@@ -77,14 +77,14 @@ class MainActivity : Activity() {
             visibility = View.GONE
         }
         // The opening plays natively over the page while it loads (see IntroView)
-        intro = IntroView(this) { introDone() }
+        intro = IntroView(this, onIris = { js("window.ogtv&&ogtv.introGlitch&&ogtv.introGlitch()") }) { introDone() }
         setContentView(FrameLayout(this).apply {
             setBackgroundColor(Color.BLACK)
             addView(web)
             addView(intro)
             addView(offline)
         })
-        introTick.postDelayed(pollPicture, 1000)
+        introTick.postDelayed(pollPage, 1000)
         // YouTube shows its touch-screen overlay (title, centre pause, More videos) to a TV's browser, which reports no
         // hover, and that overlay waits for a tap a remote never gives: a style inside YouTube's frame keeps it hidden
         if (WebViewFeature.isFeatureSupported(WebViewFeature.DOCUMENT_START_SCRIPT)) {
@@ -100,23 +100,35 @@ class MainActivity : Activity() {
 
     // ---------- The opening ----------
 
-    // Asks the page whether its picture is up; the intro holds at its play mark until then
-    private val pollPicture = object : Runnable {
+    // Asks the page whether it has loaded (its static can come up under the opening's iris); the opening holds OGTV
+    // formed until then. The channel's picture needn't be up: it comes up out of the static after the opening. Then,
+    // from the iris on, whether its static has been painted, which the opening waits for at its end
+    private val pollPage = object : Runnable {
         override fun run() {
             val i = intro ?: return
-            web.evaluateJavascript("window.ogtv&&ogtv.ready?ogtv.ready():false") { up -> if (up == "true") i.pictureReady() }
-            introTick.postDelayed(this, 250)
+            web.evaluateJavascript("window.ogtv&&ogtv.introGlitch?(ogtv.glitchUp&&ogtv.glitchUp()?2:1):0") { s ->
+                if (s == "1" || s == "2") i.pageReady()
+                if (s == "2") i.pagePainted() // its static is on screen under the clip
+            }
+            introTick.postDelayed(this, 100)
         }
     }
 
-    // The iris is open: the page starts the channel's sound
+    // The opening is over: the page starts the channel's sound. Said until the page answers: an opening cut short (the
+    // screensaver came on, or Home) can end before the page has loaded, and a page never told stayed on its static, silent
     private fun introDone() {
         val i = intro ?: return
         intro = null
         introTick.removeCallbacksAndMessages(null)
         (i.parent as? FrameLayout)?.removeView(i)
         web.requestFocus()
-        js("window.ogtv&&ogtv.introDone&&ogtv.introDone()")
+        introTick.post(tellPage)
+    }
+
+    private val tellPage = object : Runnable {
+        override fun run() {
+            web.evaluateJavascript("window.ogtv&&ogtv.introDone?(ogtv.introDone(),true):false") { ok -> if (ok != "true") introTick.postDelayed(this, 300) }
+        }
     }
 
     // ---------- The remote ----------

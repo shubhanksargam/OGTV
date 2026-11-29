@@ -1,17 +1,15 @@
 // Renders the TV app's intro clip and chime from the website's own intro (index.html markup, css/styles.css, the
 // chime code in js/app.js), so the Android TV app can play them natively: smooth at 60 fps whatever the page is doing.
 //   android/app/src/main/res/raw/ogtv_intro.mp4   OGTV forms out of blur and colour fringes, holds formed (a 20 s still:
-//                                                  the app jumps on from it as soon as the channel's picture is up), then
-//                                                  the play mark appears in the O and the press flash and pulse play
-//                                                  (1920x1080, 60 fps, no audio). The app pauses nothing and draws
-//                                                  nothing over it, so it is smooth however busy the page loading keeps
-//                                                  the processor, and the play mark shows once.
-//   android/app/src/main/res/drawable-nodpi/ogtv_intro_end.jpg
-//                                                  the clip's last frame, taken from the clip itself so it matches: the
-//                                                  app shows it as the clip ends and it grows and dissolves into the
-//                                                  channel (one full-screen layer over the video, easy for a TV).
+//                                                  the app jumps on from it as soon as the page has loaded), then the play
+//                                                  mark appears in the O, the press flashes and pulses, and the website's
+//                                                  iris opens onto the static: the TV's own static (its snow, the Steady
+//                                                  filter's scanlines and dark edges, the OGTV mark), made from the page's
+//                                                  markup, styles and snow code, so the app can hand over to the page's
+//                                                  live static without a seam and the channel comes up out of it
+//                                                  (by request, 29 Nov 2026). 1920x1080, 60 fps, no audio.
 //   android/app/src/main/res/raw/ogtv_chime.ogg   the intro chime, played by the app as its iris opens
-// IntroView jumps from the still to STILL_TO_MS once the channel's picture is up; keep its constants (and the logo's place)
+// IntroView jumps from the still to STILL_TO_MS once the page has loaded and tells the page at IRIS_MS; keep its constants
 // in step with what is printed at the end.
 // Needs Chrome and ffmpeg. Usage: node scripts/render-tv-intro.mjs
 import {createServer} from "node:http";
@@ -25,21 +23,28 @@ const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const OUT = join(ROOT, "android/app/src/main/res/raw");
 const FPS = 60;
 const T_ASK = 2360;          // OGTV has formed (the V's animation ends): the play mark starts to appear (class .ask)
-const T_GO = T_ASK + 1000;   // the play mark has settled: the press (class .go), where the app holds until the picture is up
-const T_IRIS = T_GO + 350;   // the website opens its iris 350 ms after the press
-const T_END = T_GO + 900;    // the press's flash and pulse are over: the app hands over to the channel from here
-const T_STILL = 20000;       // the hold: OGTV formed, still, at most this long (the app jumps on as soon as the picture is up)
+const T_GO = T_ASK + 1000;   // the play mark has settled: the press (class .go)
+const T_IRIS = T_GO + 350;   // the website opens its iris 350 ms after the press (class .open)
+const T_END = T_IRIS + 1750; // the iris (0.1 s late, 1.5 s long) is open and the static has filled the screen a moment
+const T_STILL = 20000;       // the hold: OGTV formed, still, at most this long (the app jumps on as soon as the page has loaded)
 const CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe";
 const FFMPEG = process.env.FFMPEG || "ffmpeg";
 
-// The intro alone: its SVG defs and markup from index.html, the site's stylesheet and fonts. No line of direction
-// ("Press play to tune in"): the TV app needs no press.
-const html = readFileSync(join(ROOT, "index.html"), "utf8");
+const app = readFileSync(join(ROOT, "js/app.js"), "utf8").replace(/\r\n/g, "\n");
+const fn = name => { const a = app.indexOf(`function ${name}(`); let d = 0, i = app.indexOf("{", a); for (; i < app.length; i++) { if (app[i] === "{") d++; else if (app[i] === "}" && --d === 0) break; } return app.slice(a, i + 1); };
+
+// The intro alone, over the TV's static as the page shows it in full screen (the TV app's normal look): their SVG defs
+// and markup from index.html, the site's stylesheet and fonts. No line of direction ("Press play to tune in"): the TV
+// app needs no press. The intro stays the website's (its iris), so only the static's screen is marked as the TV's.
+const html = readFileSync(join(ROOT, "index.html"), "utf8").replace(/\r\n/g, "\n");
 const defs = html.match(/<svg width="0" height="0"[\s\S]*?<\/svg>/)[0];
-const start = html.split("\n").find(l => l.startsWith('<div class="start" id="start">'));
+const line = start => { const l = html.split("\n").find(l => l.trim().startsWith(start)); if (!l) throw new Error("index.html: " + start); return l.trim(); };
+const start = line('<div class="start" id="start">');
+const vhs = line('<div class="vhs"'), stat = line('<div class="static" id="static"').replace(" hidden>", ">");
 const fonts = (html.match(/<link rel="stylesheet" href="https:\/\/fonts\.googleapis\.com[^>]*>/) || [""])[0]; // the site's fonts are its own now, in css/styles.css
 const page = `<!doctype html><html><head><meta charset="utf-8">${fonts}<link rel="stylesheet" href="/css/styles.css">
-<style>html,body{margin:0;background:#000;overflow:hidden}.ask-line{display:none!important}</style></head><body>${defs}${start}</body></html>`;
+<style>html,body{margin:0;background:#000;overflow:hidden}.ask-line{display:none!important}</style></head><body>${defs}
+<div class="tv-app"><div class="screen pseudo-fs glitch-fx">${vhs}${stat}</div></div>${start}</body></html>`;
 
 const types = {".css": "text/css", ".js": "text/javascript", ".svg": "image/svg+xml", ".png": "image/png", ".woff2": "font/woff2"};
 const server = createServer((req, res) => {
@@ -63,20 +68,23 @@ ws.onmessage = e => { const m = JSON.parse(e.data); const p = m.id && pending.ge
 const evaluate = async expression => { const r = await send("Runtime.evaluate", {expression, awaitPromise: true, returnByValue: true});
   if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description || r.exceptionDetails.text); return r.result.value; };
 
-// The TV page's layout: 960x540 CSS pixels at 2x, so OGTV has the size it has on the TV
+// The TV page's layout: 960x540 CSS pixels at 2x, so OGTV and the static have the size they have on the TV
 await send("Emulation.setDeviceMetricsOverride", {width: 960, height: 540, deviceScaleFactor: 2, mobile: false});
 await send("Page.enable");
 await send("Page.navigate", {url: `http://127.0.0.1:${port}/`});
 await sleep(1500);
 await evaluate("document.fonts.ready.then(()=>true)");
+// The static's snow, made by the page's own code (noiseFrame, nzBuild): eight frames shown in turn
+await evaluate(`(()=>{const noise=document.getElementById("noise"), nctx=noise.getContext("2d"), nimg={width:noise.width,height:noise.height};
+  let noiseSeed=0x9e3779b9, nzBuilt=false; ${fn("noiseFrame")} ${fn("nzBuild")} nzBuild(); return document.querySelectorAll(".nz canvas").length})()`);
 
 // Every animation is paused and set to the exact time of each frame. Animations started by a class (.ask, .go, .open)
-// count from the moment that class goes on, as they do on the website.
+// count from the moment that class goes on, as they do on the website; the snow's run from the start.
 await evaluate(`window.__seek=t=>{const s=document.getElementById("start");
-  if(t>=${T_ASK}) s.classList.add("ask"); if(t>=${T_GO}) s.classList.add("go"); // no .open: the app hands over to the channel itself (its iris was the website's, onto black)
+  if(t>=${T_ASK}) s.classList.add("ask"); if(t>=${T_GO}) s.classList.add("go"); if(t>=${T_IRIS}) s.classList.add("open");
   const go=new Set(["pb-pulse","pb-flash","pb-out"]), ask=new Set(["pb-tri","pb-screen","standby","ask-text"]), open=new Set(["iris-open","iris-edge","hud-out"]);
   for(const a of document.getAnimations()){const n=a.animationName||""; const t0=open.has(n)?${T_IRIS}:go.has(n)?${T_GO}:ask.has(n)?${T_ASK}:0;
-    a.pause(); a.currentTime=Math.max(0,t-t0)}
+    a.pause(); a.currentTime=n==="nz"?Math.floor(t/20)*20+10:Math.max(0,t-t0)} // the snow at the middle of one of its 20 ms frames (at a frame's very edge none showed)
   return document.getAnimations().length}`);
 
 const frames = join(tmpdir(), "ogtv-intro-frames"); rmSync(frames, {recursive: true, force: true}); mkdirSync(frames);
@@ -90,8 +98,6 @@ for (let f = 0; f <= total; f++) {
 }
 
 // The chime: the website's own bloom (identOut and bloomNotes from js/app.js) at the TV app's level, rendered offline
-const app = readFileSync(join(ROOT, "js/app.js"), "utf8");
-const fn = name => { const a = app.indexOf(`function ${name}(`); let d = 0, i = app.indexOf("{", a); for (; i < app.length; i++) { if (app[i] === "{") d++; else if (app[i] === "}" && --d === 0) break; } return app.slice(a, i + 1); };
 const wav = await evaluate(`(async()=>{const TV_APP=true; ${fn("identOut")} ${fn("bloomNotes")}
   const sr=48000, off=new OfflineAudioContext(2,Math.round(sr*3.4),sr); bloomNotes(off,0.02); const b=await off.startRendering();
   const n=b.length, l=b.getChannelData(0), r=b.getChannelData(1), out=new Int16Array(n*2);
@@ -103,19 +109,23 @@ ws.close(); chrome.kill(); server.close();
 mkdirSync(OUT, {recursive: true});
 const ff = args => { const r = spawnSync(FFMPEG, ["-v", "error", "-y", ...args], {stdio: "inherit"}); if (r.status) throw new Error("ffmpeg failed"); };
 // The clip: the frames up to OGTV formed, that frame held T_STILL, then the rest (a key frame where the rest begins, so
-// the app's jump lands on it exactly, even on old TVs that can only seek to key frames)
-const kAsk = Math.round(T_ASK * FPS / 1000), dt = 1 / FPS, list = [];
+// the app's jump lands on it exactly, even on old TVs that can only seek to key frames). The snow is noise, which no
+// encoder can shrink much: from the iris on, the frames are kept at a lower quality (it is a moving blur of grey dots
+// either way), so the clip stays small and within what a TV's decoder takes easily.
+const kAsk = Math.round(T_ASK * FPS / 1000), kIris = Math.round(T_IRIS * FPS / 1000), dt = 1 / FPS, list = [];
 for (let k = 0; k <= total; k++) list.push(`file '${join(frames, `f${String(k).padStart(4, "0")}.png`).replace(/\\/g, "/")}'`, `duration ${k === kAsk ? T_STILL / 1000 + dt : dt}`);
 list.push(list[list.length - 2]); // the concat reader needs the last file named again
 const listFile = join(tmpdir(), "ogtv-intro-list.txt"); writeFileSync(listFile, list.join("\n") + "\n");
-const stillFrom = Math.round(kAsk * 1000 / FPS), stillTo = Math.round((kAsk + 1) * 1000 / FPS + T_STILL), clipEnd = Math.round(total * 1000 / FPS + T_STILL);
+const at = k => Math.round(k * 1000 / FPS + (k > kAsk ? T_STILL : 0)); // a frame's time in the clip
+const stillFrom = at(kAsk), stillTo = at(kAsk + 1), irisAt = at(kIris), clipEnd = at(total);
+const outFrame = Math.round(irisAt * FPS / 1000); // the iris's first frame, counted in the clip's own frames
 ff(["-f", "concat", "-safe", "0", "-i", listFile, "-vf", `fps=${FPS},format=yuv420p`, "-c:v", "libx264", "-preset", "slow", "-crf", "16",
+  "-x264-params", `zones=${outFrame},${Math.round(clipEnd * FPS / 1000) + 5},crf=${process.env.SNOW_CRF || 30}`,
   "-profile:v", "high", "-level", "4.2", "-force_key_frames", String(stillTo / 1000), "-movflags", "+faststart", join(OUT, "ogtv_intro.mp4")]);
-// The hand-over picture: the clip's last frame, from the clip
-const DRAW = join(ROOT, "android/app/src/main/res/drawable-nodpi"); mkdirSync(DRAW, {recursive: true});
-for (const old of ["ogtv_intro_bg.jpg", "ogtv_intro_logo.png"]) rmSync(join(DRAW, old), {force: true});
-ff(["-sseof", "-0.05", "-i", join(OUT, "ogtv_intro.mp4"), "-frames:v", "1", "-q:v", "2", join(DRAW, "ogtv_intro_end.jpg")]);
+ff(["-f", "s16le", "-ar", "48000", "-ac", "2", "-i", pcm, "-c:a", "libvorbis", "-q:a", "6", join(OUT, "ogtv_chime.ogg")]);
+// The old hand-over picture (the clip now ends on the static, which the page takes over)
+rmSync(join(ROOT, "android/app/src/main/res/drawable-nodpi/ogtv_intro_end.jpg"), {force: true});
 
-console.log(`\nwrote ogtv_intro.mp4 (${(clipEnd / 1000).toFixed(2)} s with its still), ogtv_chime.ogg and ogtv_intro_end.jpg`);
-console.log(`IntroView: STILL_FROM_MS = ${stillFrom}, STILL_TO_MS = ${stillTo}; the clip ends at ${clipEnd} ms`);
+console.log(`\nwrote ogtv_intro.mp4 (${(clipEnd / 1000).toFixed(2)} s with its still) and ogtv_chime.ogg`);
+console.log(`IntroView: STILL_FROM_MS = ${stillFrom}, STILL_TO_MS = ${stillTo}, IRIS_MS = ${irisAt}; the clip ends at ${clipEnd} ms`);
 process.exit(0);
