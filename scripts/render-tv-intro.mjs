@@ -1,10 +1,18 @@
 // Renders the TV app's intro clip and chime from the website's own intro (index.html markup, css/styles.css, the
 // chime code in js/app.js), so the Android TV app can play them natively: smooth at 60 fps whatever the page is doing.
-//   android/app/src/main/res/raw/ogtv_intro.mp4   OGTV forms out of blur and colour fringes, the play mark appears in
-//                                                  the O, then the press flash and pulse (1920x1080, 60 fps, no audio)
+//   android/app/src/main/res/raw/ogtv_intro.mp4   OGTV forms out of blur and colour fringes, holds formed (a 20 s still:
+//                                                  the app jumps on from it as soon as the channel's picture is up), then
+//                                                  the play mark appears in the O and the press flash and pulse play
+//                                                  (1920x1080, 60 fps, no audio). The app pauses nothing and draws
+//                                                  nothing over it, so it is smooth however busy the page loading keeps
+//                                                  the processor, and the play mark shows once.
+//   android/app/src/main/res/drawable-nodpi/ogtv_intro_end.jpg
+//                                                  the clip's last frame, taken from the clip itself so it matches: the
+//                                                  app shows it as the clip ends and it grows and dissolves into the
+//                                                  channel (one full-screen layer over the video, easy for a TV).
 //   android/app/src/main/res/raw/ogtv_chime.ogg   the intro chime, played by the app as its iris opens
-// The app pauses the clip at INTRO_HOLD_MS (play mark showing) until the channel's picture is up, and opens its iris
-// INTRO_IRIS_MS into the clip; keep those in MainActivity in step with the times printed at the end.
+// IntroView jumps from the still to STILL_TO_MS once the channel's picture is up; keep its constants (and the logo's place)
+// in step with what is printed at the end.
 // Needs Chrome and ffmpeg. Usage: node scripts/render-tv-intro.mjs
 import {createServer} from "node:http";
 import {spawn, spawnSync} from "node:child_process";
@@ -19,7 +27,8 @@ const FPS = 60;
 const T_ASK = 2360;          // OGTV has formed (the V's animation ends): the play mark starts to appear (class .ask)
 const T_GO = T_ASK + 1000;   // the play mark has settled: the press (class .go), where the app holds until the picture is up
 const T_IRIS = T_GO + 350;   // the website opens its iris 350 ms after the press
-const T_END = T_GO + 900;    // the flash and pulse are over
+const T_END = T_GO + 900;    // the press's flash and pulse are over: the app hands over to the channel from here
+const T_STILL = 20000;       // the hold: OGTV formed, still, at most this long (the app jumps on as soon as the picture is up)
 const CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe";
 const FFMPEG = process.env.FFMPEG || "ffmpeg";
 
@@ -28,11 +37,11 @@ const FFMPEG = process.env.FFMPEG || "ffmpeg";
 const html = readFileSync(join(ROOT, "index.html"), "utf8");
 const defs = html.match(/<svg width="0" height="0"[\s\S]*?<\/svg>/)[0];
 const start = html.split("\n").find(l => l.startsWith('<div class="start" id="start">'));
-const fonts = html.match(/<link rel="stylesheet" href="https:\/\/fonts\.googleapis\.com[^>]*>/)[0];
+const fonts = (html.match(/<link rel="stylesheet" href="https:\/\/fonts\.googleapis\.com[^>]*>/) || [""])[0]; // the site's fonts are its own now, in css/styles.css
 const page = `<!doctype html><html><head><meta charset="utf-8">${fonts}<link rel="stylesheet" href="/css/styles.css">
 <style>html,body{margin:0;background:#000;overflow:hidden}.ask-line{display:none!important}</style></head><body>${defs}${start}</body></html>`;
 
-const types = {".css": "text/css", ".js": "text/javascript", ".svg": "image/svg+xml", ".png": "image/png"};
+const types = {".css": "text/css", ".js": "text/javascript", ".svg": "image/svg+xml", ".png": "image/png", ".woff2": "font/woff2"};
 const server = createServer((req, res) => {
   const path = decodeURIComponent(req.url.split("?")[0]);
   if (path === "/") { res.writeHead(200, {"content-type": "text/html"}); return res.end(page); }
@@ -61,12 +70,12 @@ await send("Page.navigate", {url: `http://127.0.0.1:${port}/`});
 await sleep(1500);
 await evaluate("document.fonts.ready.then(()=>true)");
 
-// Every animation is paused and set to the exact time of each frame. Animations started by a class (.ask, .go)
+// Every animation is paused and set to the exact time of each frame. Animations started by a class (.ask, .go, .open)
 // count from the moment that class goes on, as they do on the website.
 await evaluate(`window.__seek=t=>{const s=document.getElementById("start");
-  if(t>=${T_ASK}) s.classList.add("ask"); if(t>=${T_GO}) s.classList.add("go");
-  const go=new Set(["pb-pulse","pb-flash","pb-out"]), ask=new Set(["pb-tri","pb-screen","standby","ask-text"]);
-  for(const a of document.getAnimations()){const n=a.animationName||""; const t0=go.has(n)?${T_GO}:ask.has(n)?${T_ASK}:0;
+  if(t>=${T_ASK}) s.classList.add("ask"); if(t>=${T_GO}) s.classList.add("go"); // no .open: the app hands over to the channel itself (its iris was the website's, onto black)
+  const go=new Set(["pb-pulse","pb-flash","pb-out"]), ask=new Set(["pb-tri","pb-screen","standby","ask-text"]), open=new Set(["iris-open","iris-edge","hud-out"]);
+  for(const a of document.getAnimations()){const n=a.animationName||""; const t0=open.has(n)?${T_IRIS}:go.has(n)?${T_GO}:ask.has(n)?${T_ASK}:0;
     a.pause(); a.currentTime=Math.max(0,t-t0)}
   return document.getAnimations().length}`);
 
@@ -93,9 +102,20 @@ ws.close(); chrome.kill(); server.close();
 
 mkdirSync(OUT, {recursive: true});
 const ff = args => { const r = spawnSync(FFMPEG, ["-v", "error", "-y", ...args], {stdio: "inherit"}); if (r.status) throw new Error("ffmpeg failed"); };
-ff(["-framerate", String(FPS), "-i", join(frames, "f%04d.png"), "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-pix_fmt", "yuv420p",
-  "-profile:v", "high", "-level", "4.2", "-movflags", "+faststart", join(OUT, "ogtv_intro.mp4")]);
-ff(["-f", "s16le", "-ar", "48000", "-ac", "2", "-i", pcm, "-c:a", "libvorbis", "-q:a", "6", join(OUT, "ogtv_chime.ogg")]);
-console.log(`\nwrote ogtv_intro.mp4 (${total + 1} frames, ${(T_END / 1000).toFixed(2)} s) and ogtv_chime.ogg`);
-console.log(`INTRO_HOLD_MS = ${T_GO}, INTRO_IRIS_MS = ${T_IRIS}, clip ends at ${T_END} ms`);
+// The clip: the frames up to OGTV formed, that frame held T_STILL, then the rest (a key frame where the rest begins, so
+// the app's jump lands on it exactly, even on old TVs that can only seek to key frames)
+const kAsk = Math.round(T_ASK * FPS / 1000), dt = 1 / FPS, list = [];
+for (let k = 0; k <= total; k++) list.push(`file '${join(frames, `f${String(k).padStart(4, "0")}.png`).replace(/\\/g, "/")}'`, `duration ${k === kAsk ? T_STILL / 1000 + dt : dt}`);
+list.push(list[list.length - 2]); // the concat reader needs the last file named again
+const listFile = join(tmpdir(), "ogtv-intro-list.txt"); writeFileSync(listFile, list.join("\n") + "\n");
+const stillFrom = Math.round(kAsk * 1000 / FPS), stillTo = Math.round((kAsk + 1) * 1000 / FPS + T_STILL), clipEnd = Math.round(total * 1000 / FPS + T_STILL);
+ff(["-f", "concat", "-safe", "0", "-i", listFile, "-vf", `fps=${FPS},format=yuv420p`, "-c:v", "libx264", "-preset", "slow", "-crf", "16",
+  "-profile:v", "high", "-level", "4.2", "-force_key_frames", String(stillTo / 1000), "-movflags", "+faststart", join(OUT, "ogtv_intro.mp4")]);
+// The hand-over picture: the clip's last frame, from the clip
+const DRAW = join(ROOT, "android/app/src/main/res/drawable-nodpi"); mkdirSync(DRAW, {recursive: true});
+for (const old of ["ogtv_intro_bg.jpg", "ogtv_intro_logo.png"]) rmSync(join(DRAW, old), {force: true});
+ff(["-sseof", "-0.05", "-i", join(OUT, "ogtv_intro.mp4"), "-frames:v", "1", "-q:v", "2", join(DRAW, "ogtv_intro_end.jpg")]);
+
+console.log(`\nwrote ogtv_intro.mp4 (${(clipEnd / 1000).toFixed(2)} s with its still), ogtv_chime.ogg and ogtv_intro_end.jpg`);
+console.log(`IntroView: STILL_FROM_MS = ${stillFrom}, STILL_TO_MS = ${stillTo}; the clip ends at ${clipEnd} ms`);
 process.exit(0);

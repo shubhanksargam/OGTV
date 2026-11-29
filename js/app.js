@@ -1335,7 +1335,7 @@ window.ogtv={
     if(k==="back"){if(stripOn()){closeStrip(); return true} if(mixOpen()){hideMix(true); return true} return false}
     if(!started) return true; // the ident plays through
     if(/^[0-9]$/.test(k)){press(k); return true}
-    if(inMix()&&["left","right","up","down","ok"].includes(k)){if(k==="ok") document.activeElement.click(); else mixMove(k); return true} // in Latest Mix's carousel
+    if(inMix()&&["left","right","up","down","ok","ff","rew"].includes(k)){if(k==="ok") document.activeElement.click(); else mixMove({ff:"down",rew:"up"}[k]||k); return true} // in Latest Mix's carousel (⏩ ⏪: the next or last category)
     if(stripOn()&&k==="ok"&&browse===cur&&CHANNELS[cur].menu){closeStrip(); openMix(); return true} // OK on Latest Mix itself in the channel list: its videos to pick from
     if(stripOn()&&(k==="left"||k==="right"||k==="ok")){press({left:"ArrowLeft",right:"ArrowRight",ok:"Enter"}[k]); if(k==="ok") closeStrip(); return true} // browsing the channel list; OK tunes and closes it
     switch(k){
@@ -1358,6 +1358,14 @@ window.ogtv={
     }
     return true;
   },
+  // The D-pad's up and down (app 1.6 asks here first, and sets the volume when this returns false). On Latest Mix, with
+  // its videos and the channel list both up, they move between the two (by request, 29 Nov 2026: the mix's videos
+  // couldn't be reached): up from the channel list into the videos (left/right browse them, OK plays one), down back
+  // to the channel list. Anywhere else they stay the volume.
+  nav(k){if(!started||!CHANNELS[cur].menu) return false;
+    if(inMix()){if(k==="down"){document.activeElement.blur(); if(!stripOn()) channelList()} return true} // up in the videos: already at the top
+    if(k==="up"&&stripOn()){openMix(); return true}
+    return false},
   pause(){if(MODE==="yt"&&player) player.pauseVideo(); pausedAt=Date.now(); keepAwake(false)}, // the app went to the background
   resume(){playingKey=null; tick()}, // back in front: rejoin the programme at this moment
   ready(){return videoUp}, // the app's intro waits for the picture (it has its own time limit)

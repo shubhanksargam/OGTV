@@ -135,12 +135,16 @@ class MainActivity : Activity() {
             return true
         }
         if (event.repeatCount > 0 && name !in REPEATS) return true // holding a key surfs, but doesn't toggle
-        if (name == "volup" || name == "voldown") volume(name == "volup")
-        else js("window.ogtv&&ogtv.remote('$name')")
+        if (name == "volup" || name == "voldown") {
+            // Up and down are the volume, unless the page uses them (on Latest Mix, to move between its videos and the
+            // channel list): it is asked first, and says false where it doesn't
+            val up = name == "volup"
+            web.evaluateJavascript("window.ogtv&&ogtv.nav?ogtv.nav('${if (up) "up" else "down"}'):false") { used -> if (used != "true") volume(up) }
+        } else js("window.ogtv&&ogtv.remote('$name')")
         return true
     }
 
-    // Up and down on the D-pad set the volume. Where the TV lets apps move its own volume (most smart TVs), that
+    // Up and down on the D-pad set the volume (where the page doesn't use them, see dispatchKeyEvent). Where the TV lets apps move its own volume (most smart TVs), that
     // volume moves, with the TV's own volume bar, and turning it up also brings OGTV's sound back if it was off.
     // Where the volume is fixed (a stick whose TV or soundbar sets the level over HDMI), OGTV's own volume moves.
     private fun volume(up: Boolean) {
