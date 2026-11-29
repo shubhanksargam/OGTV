@@ -277,8 +277,18 @@ const NOISE=[]; let noiseI=0, noiseSeed=0x9e3779b9;
 function noiseFrame(){const img=nctx.createImageData(nimg.width,nimg.height), px=new Uint32Array(img.data.buffer); let x=noiseSeed;
   for(let i=0;i<px.length;i++){x^=x<<13; x^=x>>>17; x^=x<<5; const v=50+(x>>>0)%200; px[i]=(0xff000000|v<<16|v<<8|v)>>>0} // grey 50-249, opaque
   noiseSeed=x; return img}
+// On the TV the snow is never drawn from here. The app's WebView runs YouTube's player on this page's own thread, and on a
+// Fire Stick a channel change held that thread for about 3.5 s, so the snow fell to 12-17 frames a second right when it
+// shows ("the glitch in fire tv is not smooth like website", 29 Nov 2026). Instead, eight frames are drawn once, and the
+// compositor shows them in turn (opacity in steps, see .nz in styles.css). It keeps its own time however busy the page is.
+// Under Reduce Motion the drawn snow stays, at its slow pace.
+const NZ=TV_APP&&!stillNoise; let nzBuilt=false;
+function nzBuild(){if(nzBuilt) return; nzBuilt=true; const box=document.createElement("div"); box.className="nz";
+  for(let i=0;i<8;i++){const c=document.createElement("canvas"); c.width=noise.width; c.height=noise.height;
+    c.getContext("2d").putImageData(noiseFrame(),0,0); c.style.animationDelay=-i*20+"ms"; box.appendChild(c)} // 20 ms each, one at a time
+  noise.style.display="none"; noise.after(box)}
 function showStatic(){staticSince=Date.now(); updateStaticInfo(); if(staticOn)return; staticOn=true; $("static").hidden=false; staticSound.start();
-  const id=$("ident"); id.style.animation="none"; void id.offsetWidth; id.style.animation=""; drawNoise()}
+  const id=$("ident"); id.style.animation="none"; void id.offsetWidth; id.style.animation=""; if(NZ) nzBuild(); else drawNoise()}
 // The channel panel, over the static while tuning in: retro's own green VFD readout, or in the plain look the same
 // panel full screen already shows (minimized plain has none otherwise). Full screen plain gets it from the real
 // banner on every tune() already, so this element only needs to cover minimized plain. Kept current on every call
