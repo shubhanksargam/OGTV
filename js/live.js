@@ -2,88 +2,95 @@
 const LIVE = {
  "news": [
   {
-   "id": "9f9ymbw8tEY",
-   "t": "Aaj Tak LIVE TV: Delimitation | Parliament | Rahul Gandhi | INDIA Aliiance | PM Modi | Hin",
-   "since": "2026-11-29T01:03:30Z",
+   "id": "PK5HrLJUhiU",
+   "t": "Delimitation Bill News LIVE: Stalin aur Sharad Pawar ko manane ki koshish kamyab hogi? | I",
+   "since": "2026-11-29T08:12:06Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "F_fqcc3gRu0",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 29 November",
-   "since": "2026-11-28T23:33:49Z",
+   "id": "A5fWqe9TtZE",
+   "t": "Akhilesh Yadav News LIVE: parisiman bil par badal gaya pura khel? | India Bloc on Delimita",
+   "since": "2026-11-29T07:23:56Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "LihtNhbY_qI",
-   "t": "Anant sinh ki beti ki shadi ke bad jo huaa use dekh... LIVE | Anant Singh Daughter Wedding",
-   "since": "2026-11-29T00:55:37Z",
+   "id": "87SS_ScFnd4",
+   "t": "NDTV Creators Manch 2026 LIVE : kala se adhyatm tak, har aavaz ko avsar | Varanasi | Kashi",
+   "since": "2026-11-29T05:32:12Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "2_EZokuyFos",
-   "t": "Aaj ki Badi Khabrein LIVE: Delimitation Bill 2026 |PM Modi Mann Ki Baat | CM Yogi | UP Ele",
-   "since": "2026-11-29T01:38:56Z",
+   "id": "CX6B6O3Cuk0",
+   "t": "Kahani Kursi Ki LIVE | Saurav Sharma: stalin-pavar ko mana paenge, rahul-soniya-kharge? | ",
+   "since": "2026-11-29T07:30:02Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "46awmhFnKTQ",
-   "t": "Massive Tragedy Hits US LIVE : sabse bari tabahi! dub gaya amerika ! maut ka tandav ! | Tr",
-   "since": "2026-11-28T18:31:21Z",
+   "id": "JTlYY5nrNaI",
+   "t": "Congress On Delimitation Bill LIVE parisiman bil par is vakt ki sabse bari khabar ! LIVE",
+   "since": "2026-11-29T08:30:26Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "LhvBKIC1Rdc",
-   "t": "Aaj Ki Badi Khabar With Sushant Sinha LIVE: Parliament Session | UP Elections 2027 | PM Mo",
-   "since": "2026-11-29T01:02:10Z",
+   "id": "pIFrFr7320Y",
+   "t": "LIVE: Delimitation Bill | Women Reservation Bill | Sonia Gandhi | Parliament Session | NCP",
+   "since": "2026-11-29T08:00:03Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "DgDCC8dU14E",
-   "t": "NDTV LIVE: Delimitation Bill | UP Elections 2027 | SP | Congress | BJP | Gyanesh Kumar | T",
-   "since": "2026-11-29T01:26:51Z",
+   "id": "9cqBS3S92ec",
+   "t": "News Punch LIVE : bil par NDA ekjut indi gathbandhan men phut | DD News",
+   "since": "2026-11-29T08:28:50Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "ElJLp-ZLpIM",
+   "t": "LIVE: NDTV Creators’ Manch 2026 | Day 2: Varanasi Edition | Music, Art, Poetry & Culture",
+   "since": "2026-11-29T05:32:35Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "j4t1-74UUVY",
-   "t": "LIVE: Deepam Finally Lit At Deepathoon | Madurai Celebrates After Supreme Court Verdict | ",
-   "since": "2026-11-28T18:24:53Z",
+   "id": "v-zMRRYQkpQ",
+   "t": "INDIA Bloc Delegation Lands In Chennai: Kharge, Sonia & Rahul To Meet Stalin | India Today",
+   "since": "2026-11-29T08:24:15Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "qBtDu2trFsI",
-   "t": "Saudi Under Attack LIVE: Riyadh Targeted Again as Air Defences Intercept Cruise Missile | ",
-   "since": "2026-11-29T01:40:49Z",
+   "id": "st-Amvh8kOM",
+   "t": "Russia-Ukraine War LIVE: Putin Unleashes Hypersonic Missiles, Explosions Rock Kyiv | WION",
+   "since": "2026-11-29T01:52:21Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "2Tw1WZMupac",
-   "t": "BREAKING NEWS LIVE: Trump Announcement Sparks Nationwide Lockdown Alert in America",
-   "since": "2026-11-29T01:33:21Z",
+   "id": "jZ9ApZ_QtkU",
+   "t": "LIVE | Trump Declares EMERGENCY From Whitehouse; Drops NUCLEAR Bombshell On Iran, Russia, ",
+   "since": "2026-11-29T05:02:08Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "tkRVbKus6T4",
-   "t": "U.S. Fireworks LIVE: Trump Jr.'s Investment Firm Under Fire | Jamie Raskin Expands Probe |",
-   "since": "2026-11-29T01:23:06Z",
+   "id": "Brr2Vc6Qi6A",
+   "t": "LIVE: Kash Patel Under Fire! Grassley Probes FBI Director's Spending as Senate Hearing Tur",
+   "since": "2026-11-29T07:26:52Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "K69jww5qlQA",
-   "t": "Anant Singh Daughter Wedding: From America to England, Wedding Goes International | Shivan",
-   "since": "2026-11-29T01:21:16Z",
+   "id": "tyV0HDK02jQ",
+   "t": "Ramgarh Road Accident: bhishan sarak hadse men ek hi parivar ke 13 logon ki maut Rajrappa ",
+   "since": "2026-11-29T05:21:35Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
@@ -97,23 +104,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "TNZHBNr_Xkc",
-   "t": "US IRAN WAR LIVE: Iran's Hormuz Ultimatum: Army Chief Says Strait Closure Will Continue",
-   "since": "2026-11-28T17:32:27Z",
+   "id": "ZmNb7EncG0s",
+   "t": "LIVE: Iran Defies US Pressure! Army Chief Says Hormuz Closure Is Here To Stay | WAR UPDATE",
+   "since": "2026-11-29T05:38:20Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "qBtDu2trFsI",
-   "t": "Saudi Under Attack LIVE: Riyadh Targeted Again as Air Defences Intercept Cruise Missile | ",
-   "since": "2026-11-29T01:40:49Z",
+   "id": "st-Amvh8kOM",
+   "t": "Russia-Ukraine War LIVE: Putin Unleashes Hypersonic Missiles, Explosions Rock Kyiv | WION",
+   "since": "2026-11-29T01:52:21Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "ag_MXfjopqc",
-   "t": "LIVE: Trump Drops BIG Nvidia Bombshell, Makes Stunning Claim About Jensen Huang's New Chip",
-   "since": "2026-11-29T01:15:08Z",
+   "id": "gj_dJmxTG4o",
+   "t": "LIVE: Karthigai Deepam Celebrations Illuminate Madurai! Thousands Throng Subramaniya Swamy",
+   "since": "2026-11-29T07:57:37Z",
    "src": "Mint",
    "lang": "en"
   },
