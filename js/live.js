@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "vX1VtJYW4bc",
-   "t": "Delimitation Bill, PoK Big News LIVE: parisiman bil.. PoK par bharat ka bara phaisla! paki",
-   "since": "2026-11-29T15:02:39Z",
+   "id": "TK0rHgaxZ0Q",
+   "t": "Today Big Breaking News LIVE : abhi ki sabse bari khabren | Delimitation Bill | Rahul Gand",
+   "since": "2026-11-29T18:02:57Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "adMN5jWsreg",
-   "t": "Delimitation Bill | Stalin Rahul Gandhi | Rahul Gandhi Today | MK Stalin Delimitation | LI",
-   "since": "2026-11-29T17:51:11Z",
+   "id": "0q20eaJtCOc",
+   "t": "Delimitation Bill | MK Stalin Delimitation | MK Stalin Latest News | NDTV LIVE | Delimitat",
+   "since": "2026-11-29T18:10:12Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "5oHxx8-tAis",
-   "t": "Trump LIVE: “Total Control” — Massive New Iran Decision | Trump Iran News | US News LIVE",
-   "since": "2026-11-29T09:52:36Z",
+   "id": "jYBuGtpuNkY",
+   "t": "Trump Speech LIVE | TRUMP ANNOUNCES THANKSGIVING SUPER BIG DEAL | Christmas | New Year 202",
+   "since": "2026-11-29T17:58:51Z",
    "src": "Times Now",
    "lang": "en"
   },
