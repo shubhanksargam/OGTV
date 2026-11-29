@@ -567,9 +567,7 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(
 .dk-disc img{position:absolute;inset:5px;width:calc(100% - 10px);height:calc(100% - 10px);border-radius:50%;object-fit:cover;background:#191520;pointer-events:none;
   filter:grayscale(1) contrast(1.15) brightness(1.04);opacity:0;transition:opacity .45s ease} /* every disc's picture in black and white (by request, 23 Nov 2026) */
 .dk-disc img.in{opacity:1} /* the programme's picture fades in over the channel's own cover once it has loaded (js/dial.js) */
-.dk-art{position:absolute;inset:5px;border-radius:50%;overflow:hidden;pointer-events:none;background:#2a2630} /* each channel's own cover, drawn: there from the first paint */
-.dk-art svg{display:block;width:100%;height:100%}
-.dk-defs{position:absolute;width:0;height:0;overflow:hidden}
+.dk-art{position:absolute;inset:5px;border-radius:50%;overflow:hidden;pointer-events:none;background:#ebe8e2 center/cover no-repeat} /* each channel's own cover, a black-and-white photo (js/dial.js), on a light ground while it comes */
 .dk-gloss{position:absolute;inset:5px;border-radius:50%;pointer-events:none;
   background:radial-gradient(circle,transparent 0 31%,rgba(0,0,0,.35) 32%,transparent 34% 63%,rgba(0,0,0,.2) 64%,transparent 67%),
     conic-gradient(from 300deg,transparent,rgba(255,255,255,.3) 40deg,transparent 80deg 190deg,rgba(255,255,255,.14) 225deg,transparent 260deg);
@@ -883,20 +881,29 @@ html:has(.pseudo-fs){overflow:hidden} /* filling the window: no page scrollbar o
 .ios-tip b{color:var(--marigold)}
 .room:is(:fullscreen,.pseudo-fs) .set.on .set-panel{justify-content:space-evenly} /* no speaker grille: the controls spread down the panel */
 /* Radio (renderRadio in app.js): the screen is a radio's face in the interlude's style, and YouTube's picture keeps playing
-   in a 200 x 200 window on it (the smallest YouTube allows), above everything else on the screen so nothing ever covers
-   it, and moved up out of the way of the full-screen strip and banner. Wide screens: the words on the left, the window
-   on the right. Narrow ones: the window under the words, and the page's screen grows to hold both. */
+   in a 200 x 200 window on it (the smallest YouTube allows), above everything else on the screen so nothing ever covers it.
+   The window keeps one place (by request, 29 Nov 2026: the full-screen strip and banner used to lift it): in full screen
+   that place is clear of the channel strip, and the window sits above the banner. The place follows the screen's own shape,
+   not the phone's (the screen is a size container: in full screen on an upright phone the set lies on its side, so the
+   screen is wide though the phone is narrow, and the phone-width layout had put the window over the words). A wide screen:
+   the words on the left, their middle level with the window's on the right. A screen taller than wide: the window on top,
+   centred, the words under it, like a music player; in the page that screen grows to hold both. */
 .radio-screen{display:none}
-.screen.radio .radio-screen{position:absolute;inset:0;z-index:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
-  gap:clamp(8px,1.6vh,16px);padding:clamp(18px,5%,56px) calc(200px + clamp(36px,8%,110px)) clamp(18px,5%,56px) clamp(20px,6%,72px);
+#screen.radio{container-type:size;--rd-top:max(16px,calc(50cqh - 100px))} /* by id, over the page's own inline-size container rule */
+.room:is(:fullscreen,.pseudo-fs) #screen.radio,#screen.radio:is(.pseudo-fs,:fullscreen){--rd-top:max(16px,min(calc(50cqh - 100px),calc(100cqh - 5vh - 336px)))} /* full screen: the window's foot stays above the strip's cards (5vh + 126 px up) */
+.screen.radio .radio-screen{position:absolute;inset:0;z-index:0;display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;
+  --rd-h:min(calc(var(--rd-top) + 84px),calc(100cqh - var(--rd-top) - 116px)); /* half the room round the window's middle, as far as it reaches both ways (16 px from the edges) */
+  gap:clamp(8px,1.6vh,16px);padding:max(16px,calc(var(--rd-top) + 100px - var(--rd-h))) calc(200px + clamp(36px,8%,110px)) max(16px,calc(100cqh - var(--rd-top) - 100px - var(--rd-h))) clamp(20px,6%,72px); /* the words centred on the window's middle */
   background:#000;color:#f4f1ec;overflow:hidden}
-.screen.radio #yt{inset:auto;right:clamp(16px,4%,56px);top:max(16px,calc(50% - 120px));width:200px;height:200px;z-index:4;
+.screen.radio .radio-screen>*{flex-shrink:0} /* never squeezed: a long title was cut through its letters (29 Nov 2026) */
+.screen.radio .radio-screen>:first-child{margin-top:auto}
+.screen.radio .radio-screen>:last-child{margin-bottom:auto} /* centred while they fit; taller, they start at the top and run down rather than being cut */
+.screen.radio #yt{inset:auto;right:clamp(16px,4%,56px);top:var(--rd-top);width:200px;height:200px;z-index:6; /* above the strip and the banner (5) */
   box-shadow:0 0 0 6px #000,0 18px 40px rgba(0,0,0,.7)}
-.screen.radio:is(.strip-on,.banner-on) #yt{top:16px}
 #screen.radio #yt{filter:grayscale(1) sepia(.35) contrast(1.1) brightness(1.03)} /* Radio's picture: black and white, tinted warm like an old film (by request); by id, so it holds on the retro TV too */
 .screen.radio:has(.static:not([hidden])) #yt,.screen.radio:has(.card:not([hidden])) #yt{z-index:0} /* the static's glitch while a channel tunes in, and the interlude between programmes, cover the window too, as they cover the picture outside Radio (by request) */
 .screen.radio .bug{display:none} /* the kicker names the channel */
-.screen.radio .pause-screen{z-index:4} /* paused: the dark wash goes over the picture's window too (after it in the page, so above it; the buttons stay above) */
+.screen.radio .pause-screen{z-index:6} /* paused: the dark wash goes over the picture's window too (after it in the page, so above it; the buttons stay above) */
 .rd-kicker{font:400 clamp(.6rem,1.05vw,.74rem)/1 "Unbounded",var(--body);letter-spacing:.42em;text-transform:uppercase;color:var(--marigold)}
 .rd-kicker::after{content:"";display:block;width:2.4em;height:1px;margin-top:1.3em;background:currentColor;opacity:.55}
 .rd-title{margin:0;max-width:26ch;font:300 clamp(1.05rem,2.6vw,2rem)/1.3 "Unbounded",var(--body);text-transform:uppercase;letter-spacing:.06em;
@@ -917,13 +924,15 @@ html:has(.pseudo-fs){overflow:hidden} /* filling the window: no page scrollbar o
 .rd-bar i{display:block;height:100%;background:var(--marigold)}
 .rd-next{margin:0;max-width:40ch;font-size:clamp(.78rem,1.2vw,.95rem);color:rgba(244,241,236,.6);overflow-wrap:anywhere}
 @media (prefers-reduced-motion:reduce){.rd-disc .vinyl-sweep{animation:none}}
-@media (max-width:600px){
-  .screen.radio .radio-screen{justify-content:flex-start;align-items:center;text-align:center;padding:22px 18px 0}
+@container (orientation:portrait){ /* a screen taller than wide (see Radio above): the window on top, centred, the words under it */
+  .screen.radio .radio-screen{justify-content:flex-start;align-items:center;text-align:center;padding:232px 18px 0}
+  .screen.radio .radio-screen>:first-child{margin-top:0} /* the words straight under the window */
   .screen.radio .rd-kicker::after{margin-inline:auto}
   .screen.radio .rd-title{-webkit-line-clamp:2}
-  .screen.radio #yt{left:50%;right:auto;top:auto;bottom:74px;margin-left:-100px}
-  .screen.radio:is(.strip-on,.banner-on) #yt{top:auto}
-  .room:not(:fullscreen):not(.pseudo-fs) .screen.radio:not(.pseudo-fs):not(:fullscreen){aspect-ratio:auto;height:520px}}
+  .screen.radio #yt{left:50%;right:auto;top:16px;margin-left:-100px}
+  .screen.radio.pseudo-fs #yt{top:max(16px,env(safe-area-inset-top))} /* full screen on a phone, upright: clear of the status bar */
+  .screen.radio.pseudo-fs .radio-screen{padding-top:calc(max(16px,env(safe-area-inset-top)) + 216px)}}
+@media (max-width:600px){.room:not(:fullscreen):not(.pseudo-fs) .screen.radio:not(.pseudo-fs):not(:fullscreen){aspect-ratio:auto;height:520px}} /* in the page, the screen grows to hold both */
 /* The gold hover touches above apply only where there is a mouse or trackpad (hover:hover): on a phone a tapped button
    stays "hovered" until the next tap elsewhere, which left it framed in gold (by request) */
 /* The top bar's buttons are icons only, ultra minimal (by request): one round size, warm white lines, gold when on */

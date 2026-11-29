@@ -1,0 +1,381 @@
+{
+ "about": "The record's default disc covers (js/dial.js): one free-to-use photo per channel, all CC0 or public domain (no credit required), found through Openverse, cropped square, 192 px, black and white.",
+ "covers": {
+  "latest-mix": {
+   "channel": "1 Latest Mix",
+   "title": "Vintage television",
+   "by": null,
+   "licence": "CC0 1.0",
+   "from": "rawpixel",
+   "page": "https://www.rawpixel.com/image/5904973/vintage-television-free-public-domain-cc0-photo"
+  },
+  "just-news": {
+   "channel": "2 Just News",
+   "title": "Microphone Equipment",
+   "by": "donterase",
+   "licence": "CC0 1.0",
+   "from": "stocksnap",
+   "page": "https://stocksnap.io/photo/microphone-equipment-UOVOJOP3UK"
+  },
+  "khabar": {
+   "channel": "3 Khabar",
+   "title": "Newspaper Magazine",
+   "by": "Patryk Dziejma",
+   "licence": "CC0 1.0",
+   "from": "stocksnap",
+   "page": "https://stocksnap.io/photo/newspaper-magazine-FT18I6U09O"
+  },
+  "magadh-times": {
+   "channel": "4 Magadh Times",
+   "title": "Free Mahabodhi temple, Bodh Gaya",
+   "by": null,
+   "licence": "CC0 1.0",
+   "from": "rawpixel",
+   "page": "https://www.rawpixel.com/image/5910236/image-public-domain-free-travel"
+  },
+  "newsroom": {
+   "channel": "5 Newsroom",
+   "title": "cream colored globe Earth sits",
+   "by": null,
+   "licence": "CC0 1.0",
+   "from": "rawpixel",
+   "page": "https://www.rawpixel.com/image/3301954/free-photo-image-globe-astronomy-cc0"
+  },
+  "gyaan": {
+   "channel": "6 Gyaan",
+   "title": "Free old open book isolated",
+   "by": null,
+   "licence": "CC0 1.0",
+   "from": "rawpixel",
+   "page": "https://www.rawpixel.com/image/5913492/image-background-book-public-domain"
+  },
+  "discover": {
+   "channel": "7 Discover",
+   "title": "Shark Sea",
+   "by": "George Desipris",
+   "licence": "CC0 1.0",
+   "from": "stocksnap",
+   "page": "https://stocksnap.io/photo/shark-sea-UKZCDUVYZS"
+  },
+  "curious": {
+   "channel": "8 Curious",
+   "title": "Free light bulb isolated image",
+   "by": null,
+   "licence": "CC0 1.0",
+   "from": "rawpixel",
+   "page": "https://www.rawpixel.com/image/5923905/photo-image-white-background-light-public-domain"
+  },
+  "india-in-data": {
+   "channel": "9 India in Data",
+   "title": "Map of India, 1788",
+   "by": null,
+   "licence": "CC0 1.0",
+   "from": "rawpixel",
+   "page": "https://www.rawpixel.com/image/7666226/map-india-1788"
+  },
+  "classroom": {
+   "channel": "10 Classroom",
+   "title": "Close wooden-framed chalkboard white background",
+   "by": null,
+   "licence": "CC0 1.0",
+   "from": "rawpixel",
+   "page": "https://www.rawpixel.com/image/5917669/photo-image-public-domain-free-blackboard"
+  },
+  "digital-system-design": {
+   "channel": "11 Digital System Design",
+   "title": "Free circuit board image",
+   "by": null,
+   "licence": "CC0 1.0",
+   "from": "rawpixel",
+   "page": "https://www.rawpixel.com/image/5910545/image-public-domain-technology-computer"
+  },
+  "tech": {
+   "channel": "12 Tech",
+   "title": "Car engine close photo",
+   "by": null,
+   "licence": "CC0 1.0",
+   "from": "rawpixel",
+   "page": "https://www.rawpixel.com/image/5922437/photo-image-public-domain-ocean-technology"
+  },
+  "paisa": {
+   "channel": "13 Paisa",
+   "title": "piggy bank white surface",
+   "by": null,
+   "licence": "CC0 1.0",
+   "from": "rawpixel",
+   "page": "https://www.rawpixel.com/image/3298668/free-photo-image-bank-cc0-creative-commons"
+  },
+  "baatcheet": {
+   "channel": "14 Baatcheet",
+   "title": "Microphone Condenser",
+   "by": "Kelly Sikkema",
+   "licence": "CC0 1.0",
+   "from": "stocksnap",
+   "page": "https://stocksnap.io/photo/microphone-condenser-4C9TCUEARS"
+  },
+  "niche": {
+   "channel": "15 Niche",
+   "title": "Magnifying glass",
+   "by": null,
+   "licence": "CC0 1.0",
+   "from": "rawpixel",
+   "page": "https://www.rawpixel.com/image/6035475/magnifying-glass-free-public-domain-cc0-image"
+  },
+  "cricket": {
+   "channel": "16 Cricket",
+   "title": "Free hand holding cricket ball",
+   "by": null,
+   "licence": "CC0 1.0",
+   "from": "rawpixel",
+   "page": "https://www.rawpixel.com/image/5927134/photo-image-public-domain-hand-person"
+  },
+  "khel": {
+   "channel": "17 Khel",
+   "title": "Kabaddi Tournament, Ramakrishna Mission, Coimbatore (2)",
+   "by": "Belur Math, Howrah",
+   "licence": "Public Domain Mark",
+   "from": "flickr",
+   "page": "https://www.flickr.com/photos/112254964@N05/24581506517"
+  },
+  "cricket-classics": {
+   "channel": "18 Cricket Classics",
+   "title": "WBJS-Cricket-13A-SACS (143)",
+   "by": "wynbergmedia",
+   "licence": "Public Domain Mark",
+   "from": "flickr",
+   "page": "https://www.flickr.com/photos/156338908@N08/51544523077"
+  },
+  "football": {
+   "channel": "19 Football",
+   "title": "Soccer Ball",
+   "by": "Michal Jarmoluk",
+   "licence": "CC0 1.0",
+   "from": "stocksnap",
+   "page": "https://stocksnap.io/photo/soccer-ball-1Q2U0J72YG"
+  },
+  "international-sports": {
+   "channel": "20 International Sports",
+   "title": "Horsed Heegan basketball players challange",
+   "by": "The African Union Mission in Somalia",
+   "licence": "CC0 1.0",
+   "from": "rawpixel",
+   "page": "https://www.rawpixel.com/image/3373635/free-photo-image-apparel-basketball-court"
+  },
+  "sehat": {
+   "channel": "21 Sehat",
+   "title": "Taichee Yoga",
+   "by": "Patrick Hendry",
+   "licence": "CC0 1.0",
+   "from": "stocksnap",
+   "page": "https://stocksnap.io/photo/taichee-yoga-D8SW90PLFX"
+  },
+  "rasoi": {
+   "channel": "22 Rasoi",
+   "title": "Herbs Spices",
+   "by": "Patrycja Tomaszczyk",
+   "licence": "CC0 1.0",
+   "from": "stocksnap",
+   "page": "https://stocksnap.io/photo/herbs-spices-6ASMNGB3YI"
+  },
+  "safar": {
+   "channel": "23 Safar",
+   "title": "Pilatus PC-6 Turbo Porter",
+   "by": "ValskiYanko",
+   "licence": "Public Domain Mark",
+   "from": "flickr",
+   "page": "https://www.flickr.com/photos/44339530@N08/50286937037"
+  },
+  "bachche": {
+   "channel": "24 Bachche",
+   "title": "Teddy Bear Isolated On White Background",
+   "by": "personalgraphic.official",
+   "licence": "CC0 1.0",
+   "from": "flickr",
+   "page": "https://www.flickr.com/photos/198895458@N04/53097229211"
+  },
+  "aangan": {
+   "channel": "25 Aangan",
+   "title": "Saheliyon-ki-Bari, Udaipur, India",
+   "by": "Mustang Joe",
+   "licence": "CC0 1.0",
+   "from": "flickr",
+   "page": "https://www.flickr.com/photos/63234672@N04/54345395621"
+  },
+  "comedy": {
+   "channel": "26 Comedy",
+   "title": "Richard Cumberland Frontispiece",
+   "by": null,
+   "licence": "CC0 1.0",
+   "from": "rawpixel",
+   "page": "https://www.rawpixel.com/image/9172244/richard-cumberland-frontispiece"
+  },
+  "purvaiya": {
+   "channel": "27 Purvaiya",
+   "title": "River Ganga, Varanasi, India",
+   "by": "Rahul D Sarker",
+   "licence": "CC0 1.0",
+   "from": "wordpress",
+   "page": "https://wordpress.org/photos/photo/84629287df/"
+  },
+  "fiction": {
+   "channel": "28 Fiction",
+   "title": "Movie set clapperboard clipart, illustration",
+   "by": null,
+   "licence": "CC0 1.0",
+   "from": "rawpixel",
+   "page": "https://www.rawpixel.com/image/6290181/vector-sticker-public-domain-black"
+  },
+  "retro-movies": {
+   "channel": "29 Retro Movies",
+   "title": "Film Reel- Lily Brennan",
+   "by": "jwuxzjnf21",
+   "licence": "Public Domain Mark",
+   "from": "flickr",
+   "page": "https://www.flickr.com/photos/194967838@N02/52033134724"
+  },
+  "classics": {
+   "channel": "30 Classics",
+   "title": "Antique Movie Projector",
+   "by": "Thad Zajdowicz",
+   "licence": "CC0 1.0",
+   "from": "flickr",
+   "page": "https://www.flickr.com/photos/40632439@N00/54412962459"
+  },
+  "south-gems": {
+   "channel": "31 South Gems",
+   "title": "Kanchi Temple",
+   "by": "sushumnarao",
+   "licence": "CC0 1.0",
+   "from": "flickr",
+   "page": "https://www.flickr.com/photos/190406900@N02/51504273660"
+  },
+  "select": {
+   "channel": "32 Select",
+   "title": "Turntable Vinyl",
+   "by": "Kai%20Oberh%E4user",
+   "licence": "CC0 1.0",
+   "from": "stocksnap",
+   "page": "https://stocksnap.io/photo/turntable-vinyl-NAGEIGCCTD"
+  },
+  "desi-pop": {
+   "channel": "33 Desi Pop",
+   "title": "Wireless Headphones",
+   "by": "Burst",
+   "licence": "CC0 1.0",
+   "from": "stocksnap",
+   "page": "https://stocksnap.io/photo/wireless-headphones-EXCBJA3FFQ"
+  },
+  "drive": {
+   "channel": "34 Drive",
+   "title": "Vintage car steering wheel. Location",
+   "by": null,
+   "licence": "CC0 1.0",
+   "from": "rawpixel",
+   "page": "https://www.rawpixel.com/image/6112880/photo-image-public-domain-vintage-headphones"
+  },
+  "vibe": {
+   "channel": "35 Vibe",
+   "title": "People Crowd",
+   "by": "Maxime Bhm",
+   "licence": "CC0 1.0",
+   "from": "stocksnap",
+   "page": "https://stocksnap.io/photo/people-crowd-GQ3TV02RS6"
+  },
+  "2010s-hits": {
+   "channel": "36 2010s Hits",
+   "title": "Music Earphones",
+   "by": null,
+   "licence": "CC0 1.0",
+   "from": "rawpixel",
+   "page": "https://www.rawpixel.com/image/5969105/music-earphones"
+  },
+  "2000s-hits": {
+   "channel": "37 2000s Hits",
+   "title": "Free compact disc retro background",
+   "by": null,
+   "licence": "CC0 1.0",
+   "from": "rawpixel",
+   "page": "https://www.rawpixel.com/image/5919533/photo-image-background-public-domain-green"
+  },
+  "90s-hits": {
+   "channel": "38 90s Hits",
+   "title": "Cassette Tape",
+   "by": "Markus Spiske",
+   "licence": "CC0 1.0",
+   "from": "stocksnap",
+   "page": "https://stocksnap.io/photo/cassette-tape-DSDR544OYZ"
+  },
+  "deccan-chargers": {
+   "channel": "39 Deccan Chargers",
+   "title": "Free sunglasses isolated white background",
+   "by": null,
+   "licence": "CC0 1.0",
+   "from": "rawpixel",
+   "page": "https://www.rawpixel.com/image/5914424/photo-image-white-background-public-domain-free"
+  },
+  "anthems": {
+   "channel": "40 Anthems",
+   "title": "Stadium Light",
+   "by": "Matt Moloney",
+   "licence": "CC0 1.0",
+   "from": "stocksnap",
+   "page": "https://stocksnap.io/photo/stadium-light-EADOIVXJIL"
+  },
+  "global-hits": {
+   "channel": "41 Global Hits",
+   "title": "Electric Guitar",
+   "by": "Markus Spiske",
+   "licence": "CC0 1.0",
+   "from": "stocksnap",
+   "page": "https://stocksnap.io/photo/electric-guitar-UIT62UUU5X"
+  },
+  "gym": {
+   "channel": "42 Gym",
+   "title": "Dumbbell png sticker, fitness illustration",
+   "by": null,
+   "licence": "CC0 1.0",
+   "from": "rawpixel",
+   "page": "https://www.rawpixel.com/image/6525321/png-sticker-public-domain"
+  },
+  "punjabi": {
+   "channel": "43 Punjabi",
+   "title": "A stunning image captures a vast mustard field in full bloom.",
+   "by": "Satyam Vishwakarma (Satya)",
+   "licence": "CC0 1.0",
+   "from": "wordpress",
+   "page": "https://wordpress.org/photos/photo/68265b3f54/"
+  },
+  "raag": {
+   "channel": "44 Raag",
+   "title": "Sitar 1800s",
+   "by": "museado",
+   "licence": "CC0 1.0",
+   "from": "flickr",
+   "page": "https://www.flickr.com/photos/200781279@N05/53862419299"
+  },
+  "sadabahar": {
+   "channel": "45 Sadabahar",
+   "title": "Gramophone",
+   "by": "pasukaru76",
+   "licence": "CC0 1.0",
+   "from": "flickr",
+   "page": "https://www.flickr.com/photos/38451115@N04/8363062182"
+  },
+  "bhakti": {
+   "channel": "46 Bhakti",
+   "title": "Oil Lamp (samai) Rooster Finial",
+   "by": "lacma",
+   "licence": "CC0 1.0",
+   "from": "rawpixel",
+   "page": "https://www.rawpixel.com/image/9312122/oil-lamp-samai-with-rooster-finial"
+  },
+  "sargam": {
+   "channel": "47 Sargam",
+   "title": "Piano keys",
+   "by": "Jennifer Bourn",
+   "licence": "CC0 1.0",
+   "from": "wordpress",
+   "page": "https://wordpress.org/photos/photo/488623ab1d/"
+  }
+ }
+}

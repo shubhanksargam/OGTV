@@ -543,6 +543,11 @@ const CATALOG = [
   {id:"hfAwT2ZqrE0",t:"Chalre Chalre Waal (Tu Sanwal Phul Kasturi) · Sufi Irfan",cat:"select",tag:"soul",lang:"hi",min:5,src:"Sufi Irfan",pub:"2026-10-30"},
   {id:"Q4ryZfcMg3A",t:"Chalre Chalre Waal (Female Version) · Sufi Irfan",cat:"select",tag:"soul",lang:"hi",min:5,src:"ISAR Music",pub:"2026-10-04"},
   {id:"8367ETnagHo",t:"Tera Woh Pyar · Momina Mustehsan, Asim Azhar · Coke Studio Pakistan",cat:"select",tag:"soul",lang:"hi",min:8,src:"Coke Studio Pakistan",pub:"2016-09-16"},
+  // Asked for by name (29 Nov 2026), each as its official audio track: Sahiba ("Sahiba, aaye ghar kaahe na"), Chaand Baaliyan, Sheesha ("Dekh dekh sheesha"), Kalyani (Remix)
+  {id:"tNc2coVC2aw",t:"Sahiba · Aditya Rikhari",cat:"select",tag:"soul",lang:"hi",min:4,src:"Aditya Rikhari - Topic",pub:"2023-12-18"},
+  {id:"HhSkylpSvmQ",t:"Chaand Baaliyan · Aditya A",cat:"select",tag:"soul",lang:"hi",min:2,src:"Aditya A - Topic",pub:"2022-02-21"},
+  {id:"JPfoLgd3uKg",t:"Sheesha · Mitta Ror, Swara Verma",cat:"select",tag:"soul",lang:"hi",min:4,src:"Mitta Ror - Topic",pub:"2026-01-09"},
+  {id:"zAiIgYOH4Ys",t:"Kalyani (Remix) · ARJN, KDS, FIFTY4, Shreya Ghoshal",cat:"select",tag:"soul",lang:"hi",min:5,src:"ARJN - Topic",pub:"2026-06-30"},
   // KK on 2000s and 2010s Hits (by request, 23 Nov 2026), as official audio-only tracks ("all new songs in audio"): YouTube
   // Music's tracks on the Topic channels of KK and the songs' composers, each checked to play embedded. No official track was
   // found for Sach Keh Raha Hai, Awarapan Banjarapan, Aankhon Mein Teri (only a remix) or Chaahoon Bhi

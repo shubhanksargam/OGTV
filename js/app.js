@@ -225,7 +225,7 @@ let lastCh=null; // the channel before this one, for the TV app remote's last-ch
 function tune(i){tuneFlip=false; const to=(i+CHANNELS.length)%CHANNELS.length;
   if(startOver&&to!==cur){if(startOver.ch===cur&&soOn()) startOver.leftAt=Date.now(); // leaving its From start: kept 2 minutes
     else if(startOver.ch===to){if(soFor(to)){delete startOver.leftAt; startOver.at=Date.now()} else startOver=null}} // back in time: it carries on
-  if(TV_APP&&to!==cur) lastCh=cur; cur=to;
+  if(TV_APP&&to!==cur) lastCh=cur; cur=to; radioFor(cur);
   countChannel(); browse=cur; clearDigits(); markGuide();
   showAddress(); aboutChannel();
   playingKey=null; tick(); showBanner(); if($("screen").classList.contains("strip-on")) renderStrip(); knobs(); vfd();
@@ -638,7 +638,7 @@ function bloomNotes(ac,t){
     o.connect(g); g.connect(out); g.connect(verb); o.start(t); o.stop(t+2.2)});
 }
 /* ---------- Interlude: the OGTV jingle between programmes ----------
-   While "Coming up next" is up, a 45 s piece grown from the intro bloom plays (the score below). It fades in, fades
+   While "Coming up next" is up, the 90 s OGTV Interlude plays (below). It fades in, fades
    out when the next programme starts, keeps quiet when muted, follows the volume, comes round again after a short
    breath if the gap is long, and plays only where the browser allows sound. */
 const interlude=(()=>{
@@ -650,11 +650,15 @@ const interlude=(()=>{
      speakers' play/pause buttons (and the lock screen) from the video. */
   const SRC="/audio/interlude.mp3?v=1", LOOP=90;
   let ctx=null, out=null, buf=null, loading=null, srcs=[], timer=0, run=0;
-  function warm(){if(!AC)return; try{if(!ctx){ctx=new AC(); out=ctx.createGain(); out.gain.value=0; out.connect(ctx.destination)}
+  // A gap's sound paused by the browser or the phone (a phone can suspend or interrupt a page's sound on its own: by report,
+  // 29 Nov 2026, long gaps went quiet partway) is taken up again at once, or when the page is seen again; ?debug logs it all
+  function warm(){if(!AC)return; try{if(!ctx){ctx=new AC(); out=ctx.createGain(); out.gain.value=0; out.connect(ctx.destination)
+        ctx.addEventListener("statechange",()=>{dbg("interlude sound: "+ctx.state); if(srcs.length&&ctx.state!=="running"&&!document.hidden) ctx.resume().catch(()=>{})})}
       if(ctx.state==="running"&&!srcs.length) ctx.suspend().catch(()=>{}); // nothing playing yet
       if(!buf&&!loading) loading=fetch(SRC).then(x=>x.arrayBuffer()).then(d=>new Promise((ok,no)=>ctx.decodeAudioData(d,ok,no))).then(b=>{buf=b}).catch(()=>{}).then(()=>{loading=null})}catch(e){ctx=null}}
-  function start(sec){stop(true); if(!AC||muted||sec<6)return; warm(); if(!ctx)return; const me=++run;
-    Promise.all([ctx.resume(),loading]).then(()=>{if(me!==run||ctx.state!=="running"||!buf)return;
+  function start(sec){stop(true); if(!AC||muted||sec<6)return; warm(); if(!ctx)return; const me=++run; dbg("interlude: a "+Math.round(sec)+" s gap");
+    Promise.all([ctx.resume(),loading]).then(()=>{if(me!==run||ctx.state!=="running"||!buf){if(me===run) dbg("interlude not played: "+(!buf?"no recording":"sound "+ctx.state)); return}
+      dbg("interlude playing: the "+Math.round(buf.duration)+" s recording");
       const now=ctx.currentTime+0.05, level=Math.max(0.05,vol/100), fade=Math.min(4,sec/3), g=out.gain;
       g.cancelScheduledValues(now); g.setValueAtTime(0,now); g.linearRampToValueAtTime(level,now+0.8); // in with the bloom
       g.setValueAtTime(level,now+Math.max(0.8,sec-fade)); g.linearRampToValueAtTime(0,now+sec); // out as the next programme arrives
@@ -665,7 +669,8 @@ const interlude=(()=>{
     if(!quiet){g.cancelScheduledValues(now); g.setValueAtTime(g.value,now); g.linearRampToValueAtTime(0,now+1.2)} // cut short: a quick fade
     old.forEach(x=>{try{x.stop(now+(quiet?0:1.3))}catch(e){}})
     const me=run; setTimeout(()=>{if(me===run&&ctx.state==="running") ctx.suspend().catch(()=>{})},quiet?50:1500)} // silent between gaps, so the phone's play/pause goes to the video
-  return {start,stop:()=>stop(false),warm};
+  document.addEventListener("visibilitychange",()=>{if(!document.hidden&&ctx&&srcs.length&&ctx.state!=="running") ctx.resume().catch(()=>{})}); // back in view mid-gap
+  return {start,stop:()=>{if(srcs.length) dbg("interlude stopped"); stop(false)},warm};
 })();
 /* The static's sound, in retro mode only: a soft, high "no signal". A steady hiss with a faint steady whistle under it, constant for as
    long as the static stays up; it fades out quickly as the picture returns. Quiet, silent when muted, follows the
@@ -963,12 +968,12 @@ $("home").addEventListener("click",()=>{if(!roomFull()) toggleFullscreen()}); //
    (no static hiss on channel changes), Radio (Quiet, with the radio screen: see Radio below), Normal (retro off;
    in full screen that swaps to the plain full-screen look). Every visit and reload starts at Tinted. */
 const FX_NAMES=["Full","Steady","Tinted","Clean","Quiet","Radio","Normal"], FX_DEG=[-90,-60,-30,0,30,60,90], FX_OFF=6, FX_RADIO=5;
-let radio=false; // Radio mode (below), declared before the knob reads it
+let radio=false, radioAuto=false, radioChoice={}, fxBefore=null; // Radio mode (below), declared before the knob reads it; the rest: Radio on music channels by default (radioFor)
 const FX_START=TV_APP?3:2; // Tinted on the website, Clean in the TV app (no effects on the picture, which a TV redraws slowly)
 let fxLevel=FX_START;
 function showFx(n){$("knobMode").title="Mode: "+FX_NAMES[n]; $("knobMode").style.setProperty("--rot",FX_DEG[n]+"deg")}
 function setFx(n,osdToo){n=Math.max(0,Math.min(FX_OFF,n)); if(osdToo) tvOsd(`<b>MODE</b> ${FX_NAMES[n].toUpperCase()}`);
-  if(n===FX_OFF){fxLevel=FX_START; showFx(FX_START); if(radio) applyRadio(false); setRetro(false); return} // back at the start setting next time; past Radio, so Radio ends
+  if(n===FX_OFF){fxLevel=FX_START; showFx(FX_START); setRetro(false); return} // back at the start setting next time; Radio stays as it was (by request, 29 Nov 2026: a music channel stays a radio in the normal look too)
   fxLevel=n;
   const sc=$("screen"); sc.classList.toggle("fx-steady",n>=1); sc.classList.toggle("fx-nolines",n>=2); sc.classList.toggle("fx-clean",n>=3);
   if(n>=4) staticSound.stop(); showFx(n);
@@ -997,8 +1002,17 @@ function renderRadio(){if(!radio) return; const ch=CHANNELS[cur], now=chNow(), s
   if(el._h!==h){el._h=h; el.innerHTML=h} // rewritten only when it changes
   const b=$("rdBar"); if(b) b.style.width=s.live?"100%":s.pending||s.menu?"0%":Math.max(0,Math.min(100,(now-s.start)/(s.end-s.start)*100)).toFixed(1)+"%"}
 function applyRadio(on){radio=on; $("screen").classList.toggle("radio",on); ["radio","radioFs"].forEach(id=>$(id).setAttribute("aria-pressed",on));
+  if(!radioAuto) radioChoice[radioKind(cur)]=on; // turned on or off by hand: that holds for this kind of channel for the rest of the visit
   if(on){renderRadio(); track("radio-on","Radio on")}}
 function setRadio(on){if(retro) setFx(on?FX_RADIO:FX_START,true); else applyRadio(on)} // on the retro TV the Mode knob turns: to Radio, or back to where it starts, Tinted (by request)
+// Radio is the default on music channels (by request, 29 Nov 2026): tuning to one (or opening OGTV on one) turns it on, and
+// tuning to any other channel turns it off again, the retro TV's Mode knob going back to where it was. Turning Radio on or off
+// by hand holds for that kind of channel (music, or the rest) for the rest of the visit.
+const radioKind=i=>CHANNELS[i]&&CHANNELS[i].group==="Music"?"music":"tv";
+function radioFor(i){const k=radioKind(i), want=k in radioChoice?radioChoice[k]:k==="music"; if(want===radio) return;
+  radioAuto=true;
+  try{if(retro){if(want){fxBefore=fxLevel; setFx(FX_RADIO)} else setFx(fxBefore!==null&&fxBefore!==FX_RADIO?fxBefore:FX_START)} else applyRadio(want)}
+  finally{radioAuto=false}}
 $("radio").addEventListener("click",()=>setRadio(!radio));
 // From start, and back live (see startOver at the top)
 function fromStart(){const s=slotAt(CHANNELS[cur],tvNow()); if(MODE!=="yt"||!s||s.live||s.pending||s.menu) return; // a live broadcast is never seeked
@@ -1018,8 +1032,9 @@ $("keyStart").addEventListener("click",toggleStart);
 $("radioFs").addEventListener("click",()=>{setRadio(!radio); wakeUI(false)});
 $("keyMute").addEventListener("click",()=>{if(!started) start(); if(MODE==="yt"&&player){toggleSound(); osdVolume()}});
 setRetro(retro); vfd();
-try{localStorage.removeItem("ogtv-radio")}catch(e){} // Radio starts off on every visit, phones as computers (by request); this was once remembered
-if(document.querySelector('meta[name="ogtv-mode"][content="radio"]')) setRadio(true); // except the radio page (/for/indian-radio/), which opens as a radio
+try{localStorage.removeItem("ogtv-radio")}catch(e){} // nothing about Radio is remembered between visits (this once was)
+if(document.querySelector('meta[name="ogtv-mode"][content="radio"]')) setRadio(true); // the radio page (/for/indian-radio/) opens as a radio
+else radioFor(cur); // otherwise Radio if OGTV opens on a music channel (radioFor above)
 // The site opens straight into full screen (the plain look, or the TV set if retro is on for this tab): it fills
 // the window at once, and the first tap or key makes it true full screen (browsers only allow that after the
 // visitor does something). Exit full screen leaves it.
