@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "N8yxai1oPqY",
-   "t": "Sandeep Chaudhary LIVE: parisiman par ghamasan...loktantr ka imtihan? | Delimitation Bill|",
-   "since": "2026-11-28T13:28:39Z",
+   "id": "F_fqcc3gRu0",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 29 November",
+   "since": "2026-11-28T23:33:49Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -23,9 +23,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "1-DcGg-NKEA",
-   "t": "BJP Press Conference LIVE : rahul gandhi ke savalon par ki pres konphrens LIVE",
-   "since": "2026-11-28T13:50:41Z",
+   "id": "GaQi1dhnNO4",
+   "t": "Kahani Kursi Ki Live: rahul ko zor ka jhatka..pavar ne kaise diya? PM Modi | Delimitation ",
+   "since": "2026-11-28T07:36:19Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "47Ll_HnRFAA",
-   "t": "LIVE: CM Yogi Adityanath Exclusive Interview With NDTV | UP Election 2027 | Delimitation B",
-   "since": "2026-11-28T12:00:04Z",
+   "id": "UeDSLx0DQ0g",
+   "t": "Delimitation Bill News LIVE: NDA Confident Of Numbers, Opposition Unity Crumbles",
+   "since": "2026-11-28T13:59:24Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -65,16 +65,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "he6BlkTxQEE",
-   "t": "BREAKING NEWS LIVE: Trump Announcement Sparks Nationwide Lockdown Alert in America",
-   "since": "2026-11-28T07:01:22Z",
+   "id": "Rd0I1k2UOfU",
+   "t": "Trump LIVE: 'WW3 on the Line?' Trump Shocks the World | Trump Speech LIVE | Breaking News ",
+   "since": "2026-11-28T18:07:41Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "d0cKUQ9lEjM",
-   "t": "Macy's Parade 2026 LIVE: 100th Annual Macy's Parade 2026 In New York LIVE | Thanksgiving D",
-   "since": "2026-11-28T14:32:26Z",
+   "id": "Q1eI6tH8Dkc",
+   "t": "LIVE | KASH PATEL PRESSED ON TRUMP'S NAME IN EPSTEIN FILES | FIERY HEARING | DEMS GRILLED ",
+   "since": "2026-11-28T18:48:51Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -111,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "3-qEWme3dsw",
-   "t": "WATCH LIVE: France Sees March for Women's Rights Amid Cost-of-Living Concerns",
-   "since": "2026-11-28T17:16:15Z",
+   "id": "2hRuNyTfCFU",
+   "t": "WATCH LIVE: Rajnath Singh Addresses Future Military Officers at NDA Khadakwasla",
+   "since": "2026-11-28T18:10:51Z",
    "src": "Mint",
    "lang": "en"
   },
