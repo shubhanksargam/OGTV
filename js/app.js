@@ -337,7 +337,7 @@ const playerEvents={
     if(e.data===S.PLAYING){if(ended&&!handing&&atRealEnd()===false){ended=false; gapHushed=false; interlude.stop(); $("card").hidden=true} hidePauseScreen(); rejoin();remote.playing();$("set").classList.remove("idle");hideStatic(); if(subsFor!==playingId){subsFor=playingId; applySubs()} videoUp=true; restWhenSteady(); openIris(); tvGo(); fadeCard(); keepAwake(true); skips=0; retries=0} // captions once per video, not on every resume
     else if(e.data===S.BUFFERING){if(started&&!handing&&Date.now()-resumedAt>6e3&&!(TV_APP&&Date.now()-startedAt<8e3)) bufTimer=setTimeout(showStatic,800); // TV app: no static (with its own OGTV) for a stall just after the intro // no static while a resume catches up // a brief stall shows no static; the ident covers loading
       stallAfter(25e3)} // stuck loading (a weak or dropped connection): try again -- but not while the video is still coming in
-    else if(e.data===S.UNSTARTED||e.data===S.CUED) stallAfter(12e3,()=>!needTap) // ready but never started (YouTube sometimes ignores the play): try the programme again -- unless the browser blocked autoplay and the picture is waiting for the viewer's tap
+    else if(e.data===S.UNSTARTED||e.data===S.CUED) stallAfter(12e3,()=>!needTap,"unstarted") // ready but never started (YouTube sometimes ignores the play): try the programme again -- unless the browser blocked autoplay and the picture is waiting for the viewer's tap
     else if(e.data===S.PAUSED){keepAwake(false); pausedAt=Date.now(); remote.paused(); $("set").classList.add("idle"); if(!ended&&!staticOn&&!onNow().menu) showPauseScreen()} // a backstop for pauses that don't go through pauseNow() (media keys, Bluetooth); never while static is covering a tune-in, so the two overlays can't clash
     else if(e.data===S.ENDED){if(!atRealEnd()) return; if(pickOn()){nextInMix(); return} if(soOn()){goLive(); return} if(slotAt(CHANNELS[cur],tvNow()).live) skip(); else if(tvNow()>=playingEnd-1000){playingKey=null; tick()} else {ended=true;hideStatic();showCard();keepAwake(false);try{player.mute()}catch(e){}}}},
   onError:e=>skip(e.data), onAutoplayBlocked:()=>soundRefused()};
@@ -472,25 +472,25 @@ let retries=0, retryTimer=0, stallTimer=0;
 // A stall is only a stall if nothing is arriving: on a slow connection the video keeps loading (its loaded share grows), so
 // the wait starts over rather than throwing away what has come and starting the programme again (the static stays meanwhile)
 const loadedNow=()=>{try{return player.getVideoLoadedFraction()||0}catch(e){return 0}};
-function stallAfter(ms,still){clearTimeout(stallTimer); let was=loadedNow();
-  const look=()=>{const f=loadedNow(); if(f>was){was=f; stallTimer=setTimeout(look,ms); return} if(!still||still()) skip("stall")};
+function stallAfter(ms,still,code="stall"){clearTimeout(stallTimer); let was=loadedNow();
+  const look=()=>{const f=loadedNow(); if(f>was){was=f; stallTimer=setTimeout(look,ms); return} if(!still||still()) skip(code)};
   stallTimer=setTimeout(look,ms)}
 const replay=()=>{clearTimeout(retryTimer); playingKey=null; tick()};
 function skip(code){
   clearTimeout(retryTimer); clearTimeout(stallTimer);
   if(!navigator.onLine){showStatic(); return} // the "online" listener below takes over
   track("play-error-"+(code||"ended"),"Video failed to play"+(code?" ("+code+")":""));
-  if(code&&!GONE.includes(code)&&retries<RETRY.length){showStatic(); retryTimer=setTimeout(replay,RETRY[retries++]); return}
-  if(code==="stall"&&document.hidden){retries=0; replayOnReturn=true; return} // the page can't be seen: no song is dropped for it
+  if(code&&!GONE.includes(code)&&retries<(code==="unstarted"?1:RETRY.length)){showStatic(); retryTimer=setTimeout(replay,RETRY[retries++]); return} // one that never starts gets one more try, not three (a members-only video gives no error, it just never starts: 29 Nov 2026)
+  if((code==="stall"||code==="unstarted")&&document.hidden){retries=0; replayOnReturn=true; return} // the page can't be seen: no song is dropped for it
   retries=0; if(soOn()){startOver=null; startBtns()} // refused for good: the channel as it is now
-  if(pickOn()){if(playingId){markBad(playingId); if(GONE.includes(code)){rememberRefused(playingId); track("refused-"+playingId,"Refused by YouTube ("+code+")")}}
+  if(pickOn()){if(playingId){markBad(playingId); if(GONE.includes(code)||code==="unstarted"){rememberRefused(playingId); track("refused-"+playingId,"Refused by YouTube ("+code+")")}}
     nextInMix(); return} // one in Latest Mix that won't play: the next, and this one is left out
   // Many failures in a row: something bigger is wrong (a blocker, the network). Say so, and keep trying every minute
   if(++skips>15){track("blocked","Videos not playing at all");ended=true;hideStatic();showCard("Videos aren't playing here"+(code?" (YouTube error "+code+")":"")+". An ad blocker or privacy setting may be stopping YouTube. Trying again every minute.");
     skips=12; retryTimer=setTimeout(replay,60e3); return}
   const wasLive=!!playingId&&Object.values(LIVE).some(l=>l.some(x=>x.id===playingId));
   if(playingId){markBad(playingId); // refused for good: remembered here, and reported so the nightly fetch leaves it out for everyone
-    if(GONE.includes(code)){rememberRefused(playingId); track("refused-"+playingId,"Refused by YouTube ("+code+")")}}
+    if(GONE.includes(code)||code==="unstarted"){rememberRefused(playingId); track("refused-"+playingId,"Refused by YouTube ("+code+")")}}
   if(panelDue) tuneFlip=true; // still tuning in: the static stops naming songs until one plays
   playingKey=null; tick(); renderGuide();
   if(wasLive) refreshLive(); // a broadcast ended or failed: the next live channel plays now, and the list is re-read for the channel's new stream
@@ -1009,7 +1009,7 @@ function setRadio(on){if(retro) setFx(on?FX_RADIO:FX_START,true); else applyRadi
 // tuning to any other channel turns it off again, the retro TV's Mode knob going back to where it was. Turning Radio on or off
 // by hand holds for that kind of channel (music, or the rest) for the rest of the visit.
 const radioKind=i=>CHANNELS[i]&&CHANNELS[i].group==="Music"?"music":"tv";
-function radioFor(i){const k=radioKind(i), want=k in radioChoice?radioChoice[k]:k==="music"; if(want===radio) return;
+function radioFor(i){const k=radioKind(i), want=k in radioChoice?radioChoice[k]:k==="music"&&!TV_APP; if(want===radio) return; // the TV app shows every channel's picture unless Radio is chosen (by request, 29 Nov 2026)
   radioAuto=true;
   try{if(retro){if(want){fxBefore=fxLevel; setFx(FX_RADIO)} else setFx(fxBefore!==null&&fxBefore!==FX_RADIO?fxBefore:FX_START)} else applyRadio(want)}
   finally{radioAuto=false}}
@@ -1252,7 +1252,7 @@ $("lxStrip").addEventListener("keydown",e=>{const d={ArrowLeft:"left",ArrowRight
 $("lxStrip").addEventListener("pointermove",()=>showMix(),{passive:true});
 $("screen").addEventListener("mouseleave",()=>{mixQuiet=false}); // after wakeSmall's own mouseleave, so leaving doesn't bring it up
 // Enter (OK) opens it, at the one playing, when nothing else has the focus
-function latestKey(e){if(!CHANNELS[cur].menu||e.key!=="Enter"||inMix()) return false;
+function latestKey(e){if(!CHANNELS[cur].menu||e.key!=="Enter"||inMix()||stripOn()) return false; // the channel list open: Enter tunes to the channel it shows (it opened the mix, so no channel could be chosen from Latest Mix)
   const a=document.activeElement; if(a&&a!==document.body&&a.matches("button,a,input,[tabindex]")) return false;
   e.preventDefault(); openMix(); return true}
 // Latest Mix with nothing playing yet: the top video straight away (or the one after the last played); until the list
@@ -1319,7 +1319,8 @@ syncClock(); setInterval(syncClock,HOUR);
    keys and ⏩/⏪ change channel (right is the next number); up/down set the volume (the app moves the TV's own
    volume and sends "unmute"; where the TV's volume is fixed, as on a stick, it sends volup/voldown and OGTV's own
    volume moves). OK opens the channel list in the plain look (left/right browse it, OK tunes) and shows the channel
-   in the retro set; Info shows what's on; the last-channel key goes back to the channel before; play and pause do
+   in the retro set, on every channel (on Latest Mix too, by request, 29 Nov 2026: OK again on Latest Mix itself opens the
+   mix's videos to pick from); Info shows what's on; the last-channel key goes back to the channel before; play and pause do
    that; Menu turns the Mode knob one setting per press (from Normal: Clean, Quiet, Full, Steady, Tinted, Normal) and the red
    key swaps retro and plain; digits tune as on the keyboard. "up"/"down" are channel keys from app 1.0.
    remote("back") returns false when there is nothing to close, and the app then offers to exit. */
@@ -1335,7 +1336,7 @@ window.ogtv={
     if(!started) return true; // the ident plays through
     if(/^[0-9]$/.test(k)){press(k); return true}
     if(inMix()&&["left","right","up","down","ok"].includes(k)){if(k==="ok") document.activeElement.click(); else mixMove(k); return true} // in Latest Mix's carousel
-    if(k==="ok"&&CHANNELS[cur].menu){openMix(); return true} // OK opens it
+    if(stripOn()&&k==="ok"&&browse===cur&&CHANNELS[cur].menu){closeStrip(); openMix(); return true} // OK on Latest Mix itself in the channel list: its videos to pick from
     if(stripOn()&&(k==="left"||k==="right"||k==="ok")){press({left:"ArrowLeft",right:"ArrowRight",ok:"Enter"}[k]); if(k==="ok") closeStrip(); return true} // browsing the channel list; OK tunes and closes it
     switch(k){
       case "right": case "chup": case "ff": case "up": step(1); break;

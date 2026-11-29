@@ -901,6 +901,7 @@ html:has(.pseudo-fs){overflow:hidden} /* filling the window: no page scrollbar o
 .screen.radio #yt{inset:auto;right:clamp(16px,4%,56px);top:var(--rd-top);width:200px;height:200px;z-index:6; /* above the strip and the banner (5) */
   box-shadow:0 0 0 6px #000,0 18px 40px rgba(0,0,0,.7)}
 #screen.radio #yt{filter:grayscale(1) sepia(.35) contrast(1.1) brightness(1.03)} /* Radio's picture: black and white, tinted warm like an old film (by request); by id, so it holds on the retro TV too */
+.tv-app #screen.radio #yt{filter:none} /* the TV app: no filter, as a TV's web view doesn't draw a filtered video at all (the Fire Stick showed an empty window, 29 Nov 2026) */
 .screen.radio:has(.static:not([hidden])) #yt,.screen.radio:has(.card:not([hidden])) #yt{z-index:0} /* the static's glitch while a channel tunes in, and the interlude between programmes, cover the window too, as they cover the picture outside Radio (by request) */
 .screen.radio .bug{display:none} /* the kicker names the channel */
 .screen.radio .pause-screen{z-index:6} /* paused: the dark wash goes over the picture's window too (after it in the page, so above it; the buttons stay above) */
