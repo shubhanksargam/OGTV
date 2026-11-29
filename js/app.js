@@ -852,6 +852,7 @@ function renderStrip(smooth=true){
   const f=stripCard(copy,browse); stripMoving=true;
   if(f) f.scrollIntoView({inline:"center",block:"nearest",behavior:smooth?"smooth":"auto"});
   clearTimeout(settleTimer); settleTimer=setTimeout(()=>{stripMoving=false; settleStrip()},smooth?700:30);
+  if(TV_APP&&started) schedSync(); // the next 3 hours follow the list
 }
 function settleStrip(){ // keep the middle of the view inside the middle copy, without any visible change
   const strip=$("strip"), w=copyWidth(), mid=stripMid(); if(!w)return;
@@ -1384,6 +1385,53 @@ function step(d){tune(cur+d); if(retro) osdChannel(cur)}
 const MENU_FX=[3,4,FX_RADIO,0,1,2,FX_OFF]; // Menu from Normal: Clean, Quiet, Radio, Full, Steady, Tinted, then Normal again
 function nowInfo(){if(retro) osdChannel(cur); else {showBanner(); wakeUI(false)}}
 const channelList=()=>isFull()?wakeUI(true):nowInfo(); // the retro set has no channel list
+/* ---------- The TV app's next 3 hours (by request, 30 Nov 2026: "just like amazon prime's trivia appearing on the left
+   side of screen, the programme status for the next 3 hrs should appear in ogtv as well") ----------
+   Down the left of the picture in the plain look: while the channel list is up, of the channel the list is on (it follows
+   the list), and while paused, of the channel playing. Not in the retro set (it has no list) nor in Radio (its own screen
+   says what's on and next). What's on, its times and how far in; then each programme from its start, as many as fit;
+   the rest as one line (its blocks, how many, till when). A live stream is one line; in From start, what is live after
+   it; on Latest Mix, the videos coming up in the mix. Drawn again as the list moves (a moment after it rests), when a
+   channel's videos arrive, and every 30 s while it is up. */
+var SCHED_SPAN=3*HOUR, schedFor=-1, schedTimer=0, schedDraw=0, schedRoom=""; // vars: renderStrip asks for it, and can run before this part of the script has
+function schedItems(i){const ch=CHANNELS[i], now=tvNow(), end=now+SCHED_SPAN;
+  if(ch.menu){const list=latestItems(); if(!list.length) return {empty:LATEST?"Nothing in the mix right now.":"Loading the mix…"};
+    const dur=v=>Math.max(60,v.sec||(v.min||1)*60)*1e3, on=pickOn(i); let at, t;
+    if(on){at=list.findIndex(v=>v.id===lxPick.v.id); t=lxPick.start}
+    else {const j=list.findIndex(v=>v.id===lastPick); at=j<0?list.findIndex(v=>v.g==="Sports"):(j+1)%list.length; t=now} // as it would start (menuIn)
+    if(at<0) at=0; const items=[];
+    for(let k=0;k<list.length&&t<end;k++){const v=list[(at+k)%list.length], d=dur(v);
+      items.push({start:t,end:t+d,title:v.t,by:v.src,group:v.g,pct:k===0&&on?Math.max(0,Math.min(100,(now-t)/d*100)):null}); t+=d}
+    return {items,first:on?"Now":"First"}}
+  const s=onNow(i); if(s.pending){if(DATA) DATA.need(i); return {empty:"Loading the schedule…"}}
+  const so=soFor(i), t=chNow(i), live=x=>({start:x.start,end:x.end,title:onAir(x),live:true,id:x.v.id,group:"Live"});
+  const first=s.live?live(s):{start:s.start,end:s.end,title:s.v.t,by:ytChannel(s),group:s.part&&s.part.label,from:!!so,pct:Math.max(0,Math.min(100,(t-s.start)/(s.end-s.start)*100))};
+  const t0=so?now+(s.end-t):s.end, items=[first]; // after it: the channel's next programme, or in From start what is live then
+  for(const x of slotsBetween(ch,t0,end)){if(x.end<=t0||x.pending) continue; const last=items[items.length-1];
+    if(x.live&&last.live&&last.id===x.v.id){last.end=x.end; continue} // a live stream's hours, one line
+    items.push(x.live?live(x):{start:x.start,end:x.end,title:x.v.t,group:x.part&&x.part.label})}
+  return {items,first:"Now",then:so?t0:0}}
+function renderSched(i){const el=$("sched"); if(!el) return; schedFor=i; const ch=CHANNELS[i], r=schedItems(i), now=tvNow();
+  const head=`<p class="sd-head"><span class="sd-k">Next 3 hours</span><span class="sd-ch"><b>${ch.n}</b>${esc(ch.name)}</span></p>`;
+  if(r.empty){el.innerHTML=head+`<p class="sd-empty">${esc(r.empty)}</p>`; return}
+  const [a,...rest]=r.items, end=now+SCHED_SPAN;
+  const meta=a.live?"Live"+(a.end<end?" till "+fmt(a.end):""):fmt(a.start)+" – "+fmt(a.end)+(a.from?" · From the start":"")+(a.by?" · "+esc(a.by):"");
+  const nowRow=`<li class="sd-now"><time>${r.first}</time><div><span class="sd-t">${a.live?LIVEDOT:""}${esc(a.title)}</span><span class="sd-m">${meta}</span>${a.pct!=null?`<span class="sd-bar"><i style="width:${a.pct.toFixed(1)}%"></i></span>`:""}</div></li>`;
+  const row=(x,k)=>`<li><time>${fmt(k===0&&r.then?r.then:x.start)}</time><div><span class="sd-t">${x.live?LIVEDOT:""}${esc(x.title)}</span>${k===0&&r.then?`<span class="sd-m">${nextWord()}</span>`:x.live&&x.end<end?`<span class="sd-m">till ${fmt(x.end)}</span>`:""}</div></li>`;
+  const more=xs=>{const g=[...new Set(xs.map(x=>x.group).filter(Boolean))], n=xs.length;
+    return `<li class="sd-more"><time>${fmt(xs[0].start)}</time><div><span class="sd-t">${g.length?"Then: "+esc(g.slice(0,2).join(", "))+(g.length>2?"…":""):"Then"}</span><span class="sd-m">${n} more · till ${fmt(xs[n-1].end)}</span></div></li>`};
+  const draw=k=>{el.innerHTML=head+`<ol class="sd-list">${nowRow}${rest.slice(0,k).map(row).join("")}${k<rest.length?more(rest.slice(k)):""}</ol>`};
+  let k=Math.min(rest.length,7); draw(k); while(k>0&&el.scrollHeight>el.clientHeight+1) draw(--k)} // as many as fit above the buttons
+// Whether it is up, and of which channel: called on every change of the screen's look, the pause and the list's place
+function schedSync(){if(!TV_APP) return; const sc=$("screen"), list=stripOn(), on=sc.classList.contains("sched-on");
+  const want=started&&isFull()&&!radio&&!retro&&(list||!$("pauseScreen").hidden), i=list?browse:cur;
+  if(!want){if(on) sc.classList.remove("sched-on"); clearInterval(schedTimer); schedTimer=0; clearTimeout(schedDraw); return} // (classList.add or remove re-sets the attribute even unchanged, and the watcher below would run again)
+  const room=list+"|"+sc.classList.contains("lxs-on")+"|"+sc.style.getPropertyValue("--lxs-h"); // the room it has, above the buttons: drawn again when it changes (it counts the rows that fit)
+  clearTimeout(schedDraw); if(!on||schedFor<0||room!==schedRoom){schedRoom=room; renderSched(i)} else if(schedFor!==i) schedDraw=setTimeout(()=>renderSched(i),140); // moving along the list: drawn once it rests
+  if(!on) sc.classList.add("sched-on");
+  if(!schedTimer) schedTimer=setInterval(()=>{if(sc.classList.contains("sched-on")) renderSched(schedFor)},30e3)}
+if(TV_APP){const w=new MutationObserver(schedSync); w.observe($("screen"),{attributes:true,attributeFilter:["class","style"]}); w.observe($("pauseScreen"),{attributes:true,attributeFilter:["hidden"]});
+  addEventListener("ogtv-data",()=>{if($("screen").classList.contains("sched-on")) renderSched(schedFor)})}
 // The full-screen buttons' row, left to right (Pause at the far right), and the remote's place in it. Functions and
 // vars, not consts: wakeUI asks inRow() and can run before this part of the script has
 var rowLast="", ROW_IDS=["retroFs","helpFs","radioFs","startFs","pauseFs"];
