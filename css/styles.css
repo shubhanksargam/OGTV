@@ -320,6 +320,11 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(
    1080p), so Normal is the plain picture and the retro tint goes without its blur, the costliest part */
 .tv-app .screen #yt{filter:none}
 .tv-app .screen.retro:not(.fx-clean) #yt{filter:saturate(1.45) contrast(1.12) brightness(1.04) sepia(.2) hue-rotate(-8deg)}
+/* TV app, the normal look: the static under the retro set's Steady filter, by request (29 Nov 2026): the scanlines and the
+   dark edges, without the tracking band or the tape's readout. Only while the static shows (.glitch-fx). Not the grain:
+   on a Fire Stick it took the snow from about 58 frames a second to 43, and over the snow it hardly shows. */
+.tv-app .screen.glitch-fx:not(.retro) .vhs{display:block;z-index:3}
+.tv-app .screen.glitch-fx:not(.retro) .vhs::after,.tv-app .screen.glitch-fx:not(.retro) .vhs :is(.osd,.grain){display:none}
 .vhs::before{content:"";position:absolute;inset:0;z-index:1;background:
   repeating-linear-gradient(0deg,rgba(0,0,0,.28) 0 1px,transparent 1px 3px),
   radial-gradient(110% 90% at 50% 50%,transparent 55%,rgba(0,0,0,.55))}

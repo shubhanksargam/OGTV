@@ -287,7 +287,7 @@ function nzBuild(){if(nzBuilt) return; nzBuilt=true; const box=document.createEl
   for(let i=0;i<8;i++){const c=document.createElement("canvas"); c.width=noise.width; c.height=noise.height;
     c.getContext("2d").putImageData(noiseFrame(),0,0); c.style.animationDelay=-i*20+"ms"; box.appendChild(c)} // 20 ms each, one at a time
   noise.style.display="none"; noise.after(box)}
-function showStatic(){staticSince=Date.now(); updateStaticInfo(); if(staticOn)return; staticOn=true; $("static").hidden=false; staticSound.start();
+function showStatic(){staticSince=Date.now(); updateStaticInfo(); if(staticOn)return; staticOn=true; $("static").hidden=false; if(TV_APP) $("screen").classList.add("glitch-fx"); staticSound.start();
   const id=$("ident"); id.style.animation="none"; void id.offsetWidth; id.style.animation=""; if(NZ) nzBuild(); else drawNoise()}
 // The channel panel, over the static while tuning in: retro's own green VFD readout, or in the plain look the same
 // panel full screen already shows (minimized plain has none otherwise). Full screen plain gets it from the real
@@ -304,7 +304,7 @@ function updateStaticInfo(){const ch=CHANNELS[cur], s=onNow(), nx=upNext(), flip
     if(el._h!==h){el._h=h; el.innerHTML=h}}} // rewritten only when it changes
 function hideStatic(){ // keep it up at least 1.2s so the logo finishes resolving
   const wait=Math.max(0,1200-(Date.now()-staticSince));
-  setTimeout(()=>{if(!staticOn||Date.now()-staticSince<1200)return; staticOn=false; cancelAnimationFrame(staticRAF); $("static").hidden=true; staticSound.stop();
+  setTimeout(()=>{if(!staticOn||Date.now()-staticSince<1200)return; staticOn=false; cancelAnimationFrame(staticRAF); $("static").hidden=true; $("screen").classList.remove("glitch-fx"); staticSound.stop();
     if(panelDue) waitSteady()},wait)} // the panel under the TV and the record, once the picture has settled
 
 // The sound button on the picture is an icon (by request): a speaker with waves while the sound is on (press to mute), crossed
@@ -625,7 +625,7 @@ function bloom(delay=0){ // delay: seconds on the audio clock
    BRAVIA: silent, while the video's sound plays), so the chime is rendered once, offline, while the intro shows, and
    played as an ordinary audio clip, the way the video's sound plays */
 let tvChime=null;
-function prepareChime(){if(!TV_APP||tvChime||!window.OfflineAudioContext)return;
+function prepareChime(){if(!TV_APP||tvChime||!window.OfflineAudioContext)return; tvHiss.make(); // the static's hiss too, ready for the first channel change
   try{const sr=48000, off=new OfflineAudioContext(2,Math.round(sr*3.3),sr); bloomNotes(off,0.03);
     off.startRendering().then(buf=>{tvChime=new Audio(URL.createObjectURL(wavBlob(buf))); tvChime.preload="auto"}).catch(()=>{})}catch(e){}}
 function wavBlob(buf){ // 16-bit stereo PCM
@@ -687,7 +687,9 @@ const interlude=(()=>{
    volume, and plays only where the browser allows sound. */
 const staticSound=(()=>{
   let ac=null, out=null;
-  function start(){stop(); if(!AC||muted||!started||!retro||fxLevel>=4||document.hidden)return; // only the retro TV hisses, and not in its Quiet mode, nor unseen
+  function start(){stop(); if(muted||!started||document.hidden)return;
+    if(TV_APP){if(retro?fxLevel<4:!radio) tvHiss.start(); return} // the TV hisses in the normal look too (by request, 29 Nov 2026), not in Quiet or Radio
+    if(!AC||!retro||fxLevel>=4)return; // on the website only the retro TV hisses, and not in its Quiet mode, nor unseen
     try{const a=ac=new AC(); a.resume().then(()=>{if(a!==ac)return; if(a.state!=="running"){a.close(); ac=null; return}
       const sr=a.sampleRate, t=a.currentTime+0.02, noise=a.createBuffer(1,sr*2,sr), d=noise.getChannelData(0);
       for(let i=0;i<d.length;i++) d[i]=Math.random()*2-1;
@@ -700,12 +702,33 @@ const staticSound=(()=>{
       const w=a.createOscillator(), wg=a.createGain(); w.frequency.value=2600; // the whistle, steady under the hiss
       wg.gain.setValueAtTime(0.0001,t); wg.gain.exponentialRampToValueAtTime(0.008,t+0.04);
       w.connect(wg); wg.connect(o); w.start(t)}).catch(()=>{})}catch(e){}}
-  function stop(){const a=ac, o=out; ac=out=null; if(!a)return;
+  function stop(){if(TV_APP) tvHiss.stop(); const a=ac, o=out; ac=out=null; if(!a)return;
     try{if(o){o.gain.cancelScheduledValues(a.currentTime); o.gain.setValueAtTime(o.gain.value,a.currentTime); o.gain.setTargetAtTime(0,a.currentTime,0.12)}}catch(e){}
     setTimeout(()=>a.close().catch(()=>{}),800)}
   return {start,stop};
 })();
 document.addEventListener("visibilitychange",()=>{if(document.hidden) staticSound.stop(); else if(staticOn) staticSound.start()}); // the static is heard only while it can be seen
+/* The TV app's hiss: the same sound (the hiss through its filters, the whistle under it), rendered once offline into a
+   2 s loop and played as an ordinary audio clip, because a TV's browser can send live Web Audio to an output that never
+   reaches the speakers (see the chime). Twice the website's level, for a TV's speakers, and it follows the volume. A 10 s
+   clip, at 24 kHz (the hiss stops at 7 kHz): a Fire Stick paused about 0.3 s each time a loop came round, and a channel
+   change there takes 6-7 s, so the loop's end is seldom reached. */
+const tvHiss=(()=>{
+  let el=null, making=false, want=false, fade=0;
+  function make(){if(el||making||!window.OfflineAudioContext)return; making=true;
+    try{const sr=24000, off=new OfflineAudioContext(2,sr*10,sr), noise=off.createBuffer(1,sr*10,sr), d=noise.getChannelData(0);
+      for(let i=0;i<d.length;i++) d[i]=Math.random()*2-1;
+      const o=off.createGain(); o.gain.value=0.6*(100/70)*2; o.connect(off.destination); // the loudest volume, made softer on the clip
+      const hiss=off.createBufferSource(), hp=off.createBiquadFilter(), lp=off.createBiquadFilter(), g=off.createGain();
+      hiss.buffer=noise; hp.type="highpass"; hp.frequency.value=1200; lp.type="lowpass"; lp.frequency.value=7000; g.gain.value=0.06;
+      hiss.connect(hp); hp.connect(lp); lp.connect(g); g.connect(o); hiss.start(0);
+      const w=off.createOscillator(), wg=off.createGain(); w.frequency.value=2600; wg.gain.value=0.008; w.connect(wg); wg.connect(o); w.start(0); // 26,000 whole turns in 10 s: it loops without a click
+      off.startRendering().then(buf=>{el=new Audio(URL.createObjectURL(wavBlob(buf))); el.loop=true; el.preload="auto"; making=false; if(want) start()}).catch(()=>{making=false})}catch(e){making=false}}
+  function start(){want=true; clearInterval(fade); if(!el) return make(); el.volume=Math.min(1,Math.max(0.05,vol/70)*0.7); el.currentTime=0; el.play().catch(()=>{})}
+  function stop(){want=false; if(!el||el.paused) return; clearInterval(fade); // out over about 150 ms, as the picture returns
+    fade=setInterval(()=>{if(!el) return; el.volume=Math.max(0,el.volume-0.25*el.volume-0.01); if(el.volume<=0.01){clearInterval(fade); el.pause()}},25)}
+  return {make,start,stop};
+})();
 function setSound(on,force){if(on&&needTap&&!force){tapHint(); return} muted=!on; soundBtn(muted); knobs(); if(MODE!=="yt"||!player)return;
   if(muted){player.mute(); interlude.stop(); staticSound.stop(); return} player.unMute(); player.playVideo(); checkSound()}
 function checkSound(tries=0,asks=0,p=player){ // refused (muted again or paused by the browser): carry on muted, picture first
