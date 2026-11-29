@@ -2,65 +2,58 @@
 const LIVE = {
  "news": [
   {
-   "id": "PK5HrLJUhiU",
-   "t": "Delimitation Bill News LIVE: Stalin aur Sharad Pawar ko manane ki koshish kamyab hogi? | I",
-   "since": "2026-11-29T08:12:06Z",
+   "id": "IYNZrf1W0HM",
+   "t": "Black and White With Anjana Om Kashyap LIVE: Rahul Gandhi | Sharad Pawar | Stalin |Delimit",
+   "since": "2026-11-29T15:23:37Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "6eJVoGzqGnI",
-   "t": "Rahul Gandhi Meets MK Stalin LIVE: rahul-stalin ki mulakat | Chennai | Congress Meeting | ",
-   "since": "2026-11-29T08:56:40Z",
+   "id": "-KlwTnwG6_o",
+   "t": "Rahul Gandhi Meets Sharad Pawar LIVE Updates: sharad pavar se mile rahul gandhi | Delimita",
+   "since": "2026-11-29T17:30:35Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "87SS_ScFnd4",
-   "t": "NDTV Creators Manch 2026 LIVE : kala se adhyatm tak, har aavaz ko avsar | Varanasi | Kashi",
-   "since": "2026-11-29T05:32:12Z",
+   "id": "LiH4Y40JWRk",
+   "t": "Bengal Encounter News|bangal men bara LIVE enkauntar | Asansol | West Bengal | Pratap Das",
+   "since": "2026-11-29T14:53:10Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "CX6B6O3Cuk0",
-   "t": "Kahani Kursi Ki LIVE | Saurav Sharma: stalin-pavar ko mana paenge, rahul-soniya-kharge? | ",
-   "since": "2026-11-29T07:30:02Z",
+   "id": "evoS4J9hRNk",
+   "t": "Delimitation Bill 2026 Update LIVE : stalin se nahin bani bat, indi ko laga bara jhatka!",
+   "since": "2026-11-29T13:59:01Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "JTlYY5nrNaI",
-   "t": "Congress On Delimitation Bill LIVE parisiman bil par is vakt ki sabse bari khabar ! LIVE",
-   "since": "2026-11-29T08:30:26Z",
+   "id": "vX1VtJYW4bc",
+   "t": "Delimitation Bill, PoK Big News LIVE: parisiman bil.. PoK par bharat ka bara phaisla! paki",
+   "since": "2026-11-29T15:02:39Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "PljvfpKwF2Q",
-   "t": "LIVE: parisiman par vipaksh men ghamasan! | Women Reservation | Congress | DMK | Delimitat",
-   "since": "2026-11-29T07:31:46Z",
+   "id": "zJS0CZssnUo",
+   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode 164 | Delimitation ",
+   "since": "2026-11-29T15:20:45Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "Npp0IQpA-ms",
-   "t": "LIVE Nation 2 Nation : 1971 vali galti phir tutega pakistan! | India | Pakistan | Banglade",
-   "since": "2026-11-29T09:29:22Z",
-   "src": "DD News",
-   "lang": "hi"
-  },
-  {
-   "id": "ElJLp-ZLpIM",
-   "t": "LIVE: NDTV Creators’ Manch 2026 | Day 2: Varanasi Edition | Music, Art, Poetry & Culture",
-   "since": "2026-11-29T05:32:35Z",
+   "id": "adMN5jWsreg",
+   "t": "Delimitation Bill | Stalin Rahul Gandhi | Rahul Gandhi Today | MK Stalin Delimitation | LI",
+   "since": "2026-11-29T17:51:11Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "v-zMRRYQkpQ",
-   "t": "INDIA Bloc Delegation Lands In Chennai: Kharge, Sonia & Rahul To Meet Stalin | India Today",
-   "since": "2026-11-29T08:24:15Z",
+   "id": "W8xAcWPJ298",
+   "t": "LIVE: Rahul, Sonia, Kharge Meet Sharad Pawar In Mumbai To Seek Support On Delimitation Bil",
+   "since": "2026-11-29T15:42:05Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,25 +65,25 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "T-jaLKOZPG0",
-   "t": "TRUMP LIVE: Trump’s Last-Minute Move Shocks The Entire Nation | US News LIVE | IRAN NEWS",
-   "since": "2026-11-29T06:52:13Z",
+   "id": "5oHxx8-tAis",
+   "t": "Trump LIVE: “Total Control” — Massive New Iran Decision | Trump Iran News | US News LIVE",
+   "since": "2026-11-29T09:52:36Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "UsB5D3Hc0lY",
-   "t": "LIVE: California Earthquake Scare | 80+ Aftershocks | Rattle Los Angeles After Offshore Qu",
-   "since": "2026-11-29T07:14:42Z",
+   "id": "qB96M2Dg_q0",
+   "t": "US-IRAN WAR LIVE: Trump's Big Announcement On Military Action Against Iran | Hormuz War | ",
+   "since": "2026-11-29T16:39:19Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "JA04bZilEio",
-   "t": "Iran America War LIVE: eeran amerika yuddh ka bara apdet!| Netanyahu | Trump | Houthis Sau",
-   "since": "2026-11-29T06:53:37Z",
+   "id": "yR467KvIeqY",
+   "t": "Stone Pelting at Patna BJP Office : patna men bara baval! BJP daphtar par pathrav, macha h",
+   "since": "2026-11-29T12:55:02Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
@@ -104,9 +97,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ZmNb7EncG0s",
-   "t": "LIVE: Iran Defies US Pressure! Army Chief Says Hormuz Closure Is Here To Stay | WAR UPDATE",
-   "since": "2026-11-29T05:38:20Z",
+   "id": "OmeoJZ-dYHk",
+   "t": "On Cam LIVE: EARTHQUAKE AT LAX! 5.2-Magnitude Tremor Caught LIVE On Airport Cameras",
+   "since": "2026-11-29T07:41:51Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -118,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "gj_dJmxTG4o",
-   "t": "LIVE: Karthigai Deepam Celebrations Illuminate Madurai! Thousands Throng Subramaniya Swamy",
-   "since": "2026-11-29T07:57:37Z",
+   "id": "7XUk3YN6YJg",
+   "t": "WATCH LIVE: DMK Chief Stalin's Delimitation Stand Puts Rahul Gandhi, INDIA Bloc in Focus",
+   "since": "2026-11-29T16:54:55Z",
    "src": "Mint",
    "lang": "en"
   },
