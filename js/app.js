@@ -772,7 +772,7 @@ function wakeUI(strip){mixWake();
   if(!isFull())return; const sc=$("screen");
   sc.classList.remove("fs-idle"); if(strip&&!sc.classList.contains("strip-on")){sc.classList.add("strip-on"); renderStrip(false)}
   clearTimeout(uiTimer);
-  uiTimer=setTimeout(()=>{sc.classList.remove("strip-on"); if(isFull()) sc.classList.add("fs-idle"); browse=cur},sc.classList.contains("strip-on")?7000:3000);
+  uiTimer=setTimeout(function idle(){if(inMix()){uiTimer=setTimeout(idle,2000); return} sc.classList.remove("strip-on"); if(isFull()) sc.classList.add("fs-idle"); browse=cur},sc.classList.contains("strip-on")?7000:3000); // held while the remote is in Latest Mix's videos
 }
 // The small TV's Mute and Full screen buttons fade away when the mouse rests on the picture or leaves it, and after a tap,
 // as they do in full screen (by request); a move or a tap on the picture, or the keyboard's focus, brings them back. On a
@@ -1231,7 +1231,7 @@ const mixCards=()=>[...$("lxStrip").querySelectorAll(".lxs-c")];
 function mixTo(b,focus){if(!b) return; if(focus) b.focus({preventScroll:true}); const el=$("lxStrip"); el.scrollTo({left:b.offsetLeft-(el.clientWidth-b.offsetWidth)/2,behavior:focus?smooth():"auto"})}
 // Up for a while (6 s, or as long as the keyboard or the pointer is in it); on Latest Mix only
 function showMix(ms=6000){if(!CHANNELS[cur].menu) return; const sc=$("screen"), was=mixOpen(); sc.classList.add("lxs-on");
-  if(!was){renderMix(true); mixTo($("lxStrip").querySelector(".lxs-c.on"))} startBtns();
+  if(!was&&!inMix()){renderMix(true); mixTo($("lxStrip").querySelector(".lxs-c.on"))} startBtns(); // never rebuilt under the remote (it lost its place on a Fire Stick)
   clearTimeout(mixTimer); mixTimer=setTimeout(function idle(){if(mixPinned||inMix()||$("lxStrip").matches(":hover")){mixTimer=setTimeout(idle,2000); return} hideMix()},ms)}
 function hideMix(byHand){clearTimeout(mixTimer); mixPinned=false; if(byHand) mixQuiet=true; if(inMix()) document.activeElement.blur(); $("screen").classList.remove("lxs-on"); startBtns()}
 function openMix(){mixQuiet=false; showMix(); mixTo($("lxStrip").querySelector(".lxs-c.on")||mixCards()[0],true)}
@@ -1239,7 +1239,7 @@ function openMix(){mixQuiet=false; showMix(); mixTo($("lxStrip").querySelector("
 // the click goes by the pin, not by whether it is up: one up by itself is pinned, a pinned one put away
 const toggleMix=()=>{if(mixPinned) return hideMix(true); mixQuiet=false; mixPinned=true; openMix(); startBtns()};
 // ← → the next one; ↑ ↓ the first of the category before or after
-function mixMove(dir){const cards=mixCards(), at=cards.indexOf(document.activeElement); if(!cards.length) return; showMix();
+function mixMove(dir){const a=document.activeElement, was=a&&a.dataset&&a.dataset.id; showMix(); const cards=mixCards(); let at=cards.indexOf(a); if(at<0&&was) at=cards.findIndex(c=>c.dataset.id===was); if(!cards.length) return; // the cards are read after showMix, and the one in hand found by its video, so a rebuild never loses the place
   if(at<0) return mixTo(cards[0],true);
   if(dir==="left"||dir==="right") return mixTo(cards[Math.max(0,Math.min(cards.length-1,at+(dir==="right"?1:-1)))],true);
   const g=cards[at].dataset.g, firsts=cards.filter((c,i)=>!i||c.dataset.g!==cards[i-1].dataset.g), here=firsts.findIndex(c=>c.dataset.g===g);
@@ -1335,7 +1335,7 @@ window.ogtv={
     if(k==="back"){if(stripOn()){closeStrip(); return true} if(mixOpen()){hideMix(true); return true} return false}
     if(!started) return true; // the ident plays through
     if(/^[0-9]$/.test(k)){press(k); return true}
-    if(inMix()&&["left","right","up","down","ok","ff","rew"].includes(k)){if(k==="ok") document.activeElement.click(); else mixMove({ff:"down",rew:"up"}[k]||k); return true} // in Latest Mix's carousel (⏩ ⏪: the next or last category)
+    if(inMix()&&["left","right","up","down","ok","ff","rew"].includes(k)){wakeUI(stripOn()); if(k==="ok") document.activeElement.click(); else mixMove({ff:"down",rew:"up"}[k]||k); return true} // in Latest Mix's carousel (⏩ ⏪: the next or last category)
     if(stripOn()&&k==="ok"&&browse===cur&&CHANNELS[cur].menu){closeStrip(); openMix(); return true} // OK on Latest Mix itself in the channel list: its videos to pick from
     if(stripOn()&&(k==="left"||k==="right"||k==="ok")){press({left:"ArrowLeft",right:"ArrowRight",ok:"Enter"}[k]); if(k==="ok") closeStrip(); return true} // browsing the channel list; OK tunes and closes it
     switch(k){
@@ -1364,7 +1364,7 @@ window.ogtv={
   // to the channel list. Anywhere else they stay the volume.
   nav(k){if(!started||!CHANNELS[cur].menu) return false;
     if(inMix()){if(k==="down"){document.activeElement.blur(); if(!stripOn()) channelList()} return true} // up in the videos: already at the top
-    if(k==="up"&&stripOn()){openMix(); return true}
+    if(k==="up"&&stripOn()){wakeUI(true); openMix(); return true}
     return false},
   pause(){if(MODE==="yt"&&player) player.pauseVideo(); pausedAt=Date.now(); keepAwake(false)}, // the app went to the background
   resume(){playingKey=null; tick()}, // back in front: rejoin the programme at this moment
