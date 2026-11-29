@@ -41,7 +41,7 @@
 <link rel="preload" href="js/catalog.js?v=322" as="script">
 <link rel="preload" href="js/live.js?v=202611290943" as="script">
 <link rel="preload" href="js/festivals.js?v=237" as="script">
-<link rel="preload" href="js/app.js?v=360" as="script">
+<link rel="preload" href="js/app.js?v=361" as="script">
 <link rel="preload" href="js/scheduler.js?v=322" as="script">
 <link rel="preload" href="js/channels.js?v=343" as="script">
 <link rel="preload" href="js/data.js?v=4" as="script">
@@ -50,7 +50,7 @@
 <link rel="preload" href="js/c/khabar.js?v=df7bbfab36" as="script" fetchpriority="high">
 <link rel="preload" href="js/c/news.js?v=d62d44e44b" as="script" fetchpriority="high">
 <!-- data:end -->
-<link rel="stylesheet" href="css/styles.css?v=364">
+<link rel="stylesheet" href="css/styles.css?v=365">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><mask id="ogcut" maskUnits="userSpaceOnUse" x="0" y="0" width="150" height="120"><rect width="150" height="120" fill="#fff"/><circle cx="129" cy="21" r="23" fill="#000"/></mask><symbol id="ogmark" viewBox="0 0 150 120"><rect x="9" y="9" width="132" height="102" rx="38" fill="none" stroke="currentColor" stroke-width="18" mask="url(#ogcut)"/><circle cx="129" cy="21" r="14" fill="var(--live-dot,#e5483a)"/></symbol></defs></svg>
@@ -259,6 +259,21 @@
 <dialog class="help" id="help" aria-labelledby="help-h">
   <div class="help-top"><h2 id="help-h">How to use OGTV</h2><button class="help-x" id="helpClose">Close</button></div>
   <nav class="help-toc" aria-label="Help topics"><a href="#h-start">Getting started</a><a href="#h-latest">Latest Mix</a><a href="#h-uses">What you can use it for</a><a href="#h-fromstart">Watch from the beginning</a><a href="#h-surf">Changing channel</a><a href="#h-guide">Programme guide</a><a href="#h-sound">Sound &amp; pause</a><a href="#h-full">Full screen</a><a href="#h-retro">Retro</a><a href="#h-app">Install as an app</a><a href="#h-keys">Keyboard</a><a href="#h-trouble">If something goes wrong</a></nav>
+  <section class="h-tv" id="h-tv"><h3>With the TV remote</h3>
+    <p>Every channel is always on, so you join each programme where it is, like real TV.</p>
+    <ul>
+      <li><b>Change channel:</b> <kbd>←</kbd> <kbd>→</kbd>, or a channel's number on a remote with digits.</li>
+      <li><b>Volume:</b> <kbd>↑</kbd> <kbd>↓</kbd>, or the TV's own volume keys.</li>
+      <li><b>Channel list:</b> <kbd>OK</kbd>. <kbd>←</kbd> <kbd>→</kbd> move along it, and <kbd>OK</kbd> tunes to the channel shown.</li>
+      <li><b>The buttons:</b> with the channel list up, <kbd>↑</kbd> moves onto Retro, Help, Radio, From start and Pause. <kbd>←</kbd> <kbd>→</kbd> choose, <kbd>OK</kbd> presses, and <kbd>↓</kbd> goes back to the list.</li>
+      <li><b>From the start:</b> <kbd>Rewind</kbd> plays the programme on now from its beginning, in every look. <kbd>Fast forward</kbd> goes back to live. Live broadcasts (<i class="livedot">LIVE</i>) always play at the live moment.</li>
+      <li><b>Latest Mix:</b> <kbd>Rewind</kbd> plays the video from its start, and <kbd>Fast forward</kbd> the next one. To pick a video, go <kbd>↑</kbd> from the buttons: <kbd>←</kbd> <kbd>→</kbd> move, <kbd>Rewind</kbd> <kbd>Fast forward</kbd> jump a category, <kbd>OK</kbd> plays one, and <kbd>↓</kbd> comes back.</li>
+      <li><b>Pause:</b> <kbd>Play/Pause</kbd>. Play carries on from where you stopped.</li>
+      <li><b>Radio:</b> the Radio button plays the sound, with what's on and a small picture.</li>
+      <li><b>Retro TV and its Mode knob:</b> <kbd>≡</kbd> (Menu) turns the knob one setting per press: Clean, Quiet (the static between programmes is silent), Radio, Full (tape colour, lines, grain and the rolling band), Steady (without the rolling band), Tinted (the colour only), then back to the normal picture. The Retro button opens the retro TV at Clean, and so does the red key on a remote that has one.</li>
+      <li><b>Back:</b> closes the list, the buttons or the mix's videos. With nothing open, it asks whether to leave OGTV.</li>
+    </ul>
+    <p>In Help, <kbd>↑</kbd> <kbd>↓</kbd> read on, and <kbd>Back</kbd> or <kbd>OK</kbd> closes it.</p></section>
   <section id="h-start"><h3>Getting started</h3>
     <p>OGTV is free TV made from YouTube: channels that are always on, from news and cricket to bhajans, films and music, in Hindi and English. There is nothing to sign up for. It opens on <a href="#h-latest">Latest Mix</a>, the last two days' trending videos.</p>
     <ul>
@@ -397,7 +412,7 @@
 <script src="js/c/khabar.js?v=df7bbfab36"></script>
 <script src="js/c/news.js?v=d62d44e44b"></script>
 <!-- data-run:end -->
-<script src="js/app.js?v=360"></script>
+<script src="js/app.js?v=361"></script>
 <script src="js/dial.js?v=351"></script>
 </body>
 </html>

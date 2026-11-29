@@ -815,7 +815,7 @@ function wakeUI(strip){mixWake();
   if(!isFull())return; const sc=$("screen");
   sc.classList.remove("fs-idle"); if(strip&&!sc.classList.contains("strip-on")){sc.classList.add("strip-on"); renderStrip(false)}
   clearTimeout(uiTimer);
-  uiTimer=setTimeout(function idle(){if(inMix()){uiTimer=setTimeout(idle,2000); return} sc.classList.remove("strip-on"); if(isFull()) sc.classList.add("fs-idle"); browse=cur},sc.classList.contains("strip-on")?7000:3000); // held while the remote is in Latest Mix's videos
+  uiTimer=setTimeout(function idle(){if(inMix()||inRow()){uiTimer=setTimeout(idle,2000); return} sc.classList.remove("strip-on"); if(isFull()) sc.classList.add("fs-idle"); browse=cur},sc.classList.contains("strip-on")?7000:3000); // held while the remote is in Latest Mix's videos or on the buttons
 }
 // The small TV's Mute and Full screen buttons fade away when the mouse rests on the picture or leaves it, and after a tap,
 // as they do in full screen (by request); a move or a tap on the picture, or the keyboard's focus, brings them back. On a
@@ -881,8 +881,10 @@ function fsKey(e){ // keys that only mean something in full screen
 $("strip").addEventListener("click",e=>{const b=e.target.closest(".sc"); if(b){tune(+b.dataset.i); wakeUI(true)}});
 // Swiping or scrolling: when the view nears either end, shift it by one copy so the row never runs out
 $("strip").addEventListener("scroll",()=>{if(!stripMoving) settleStrip()},{passive:true}); // same picture, one copy over
-// Any sliding through the strip (scroll, swipe, wheel, touch, hover) keeps it open until 7 s after it stops
-["mousemove","scroll","wheel","touchstart","touchmove","pointerdown"].forEach(ev=>$("strip").addEventListener(ev,()=>wakeUI(true),{passive:true}));
+// Any sliding through the strip (scroll, swipe, wheel, touch, hover) keeps it open until 7 s after it stops. Only while
+// it is open: closed, it can't be touched, and the end of its own smooth scroll to the channel browsed had opened it
+// again just after Back closed it (the TV remote, 29 Nov 2026)
+["mousemove","scroll","wheel","touchstart","touchmove","pointerdown"].forEach(ev=>$("strip").addEventListener(ev,()=>{if(stripOn()) wakeUI(true)},{passive:true}));
 // Hover opens the strip only on moving INTO the bottom area, so a click that closed it isn't undone by the next jiggle
 let inBottom=false;
 $("fsCatch").addEventListener("mousemove",e=>{const r=$("screen").getBoundingClientRect(), now=e.clientY>r.top+r.height*.8;
@@ -1358,14 +1360,19 @@ async function syncClock(){
 syncClock(); setInterval(syncClock,HOUR);
 
 /* ---------- TV app remote ----------
-   The app turns each remote key into ogtv.remote(name), and the remote works like a TV's: left/right, the channel
-   keys and ⏩/⏪ change channel (right is the next number); up/down set the volume (the app moves the TV's own
+   The app turns each remote key into ogtv.remote(name), and the remote works like a TV's: left/right and the channel
+   keys change channel (right is the next number); ⏪ plays what's on from its start and ⏩ goes back to live, in every
+   look (on Latest Mix: the video from its start, and the next video); up/down set the volume (the app moves the TV's own
    volume and sends "unmute"; where the TV's volume is fixed, as on a stick, it sends volup/voldown and OGTV's own
    volume moves). OK opens the channel list in the plain look (left/right browse it, OK tunes) and shows the channel
    in the retro set, on every channel (on Latest Mix too, by request, 29 Nov 2026: OK again on Latest Mix itself opens the
    mix's videos to pick from); Info shows what's on; the last-channel key goes back to the channel before; play and pause do
    that; Menu turns the Mode knob one setting per press (from Normal: Clean, Quiet, Full, Steady, Tinted, Normal) and the red
    key swaps retro and plain; digits tune as on the keyboard. "up"/"down" are channel keys from app 1.0.
+   The plain look has the website's full-screen buttons above the channel list (Retro, Help, Radio, From start; Pause on
+   the right): up from the list moves onto them, left/right along them, OK presses one, down goes back to the list; on
+   Latest Mix, up from them goes on to its videos and down from those comes back. Help is about the remote: up/down read
+   on, Back or OK closes it.
    remote("back") returns false when there is nothing to close, and the app then offers to exit. */
 const stripOn=()=>$("screen").classList.contains("strip-on");
 const press=key=>document.body.dispatchEvent(new KeyboardEvent("keydown",{key,bubbles:true,cancelable:true}));
@@ -1373,17 +1380,43 @@ function step(d){tune(cur+d); if(retro) osdChannel(cur)}
 const MENU_FX=[3,4,FX_RADIO,0,1,2,FX_OFF]; // Menu from Normal: Clean, Quiet, Radio, Full, Steady, Tinted, then Normal again
 function nowInfo(){if(retro) osdChannel(cur); else {showBanner(); wakeUI(false)}}
 const channelList=()=>isFull()?wakeUI(true):nowInfo(); // the retro set has no channel list
+// The full-screen buttons' row, left to right (Pause at the far right), and the remote's place in it. Functions and
+// vars, not consts: wakeUI asks inRow() and can run before this part of the script has
+var rowLast="", ROW_IDS=["retroFs","helpFs","radioFs","startFs","pauseFs"];
+function rowBtns(){return ROW_IDS.map(id=>$(id)).filter(b=>b&&!b.disabled&&b.offsetParent!==null)}
+function inRow(){const a=document.activeElement; return !!a&&!!ROW_IDS&&ROW_IDS.includes(a.id)}
+function rowEnter(){wakeUI(true); const bs=rowBtns(), b=bs.find(x=>x.id===rowLast)||bs.find(x=>x.id==="startFs")||bs[0]; if(b) b.focus({preventScroll:true})}
+function rowMove(d){const bs=rowBtns(), at=bs.indexOf(document.activeElement), b=bs[Math.max(0,Math.min(bs.length-1,at+d))]; if(b){b.focus({preventScroll:true}); rowLast=b.id} wakeUI(true)}
+function rowLeave(){if(inRow()) document.activeElement.blur()}
+function rowPress(){const b=document.activeElement; rowLast=b.id; b.click(); if(retro) rowLeave(); else if(inRow()) wakeUI(true)} // Retro: the set has no row
+// Up from the buttons on Latest Mix: its videos. Not while they are still loading (a fresh start): the remote had
+// nothing to land on there, slipped back into the channel list unseen, and right then OK tuned to Just News
+function mixUp(){if(!latestItems().length){showMix(3000); return}
+  rowLeave(); openMix(); if(!inMix()){renderMix(true); mixTo(mixCards()[0],true)} if(!inMix()) rowEnter()}
+// ⏪ and ⏩ in every look (by request, 29 Nov 2026: "the user should be able to watch the video from start too, in all
+// modes"): ⏪ the programme on now from its beginning (pressed again, from the beginning again); on Latest Mix the video
+// playing, from its beginning. ⏩ back to live from there; on Latest Mix the next video. A live broadcast is always at its
+// live moment, so they only say so
+function tvSay(osd){if(retro) tvOsd(`<b>${osd}</b>`); else showBanner()}
+function tvFromStart(){if(pickOn()){playMix(lxPick.v.id,true); tvSay("FROM START"); return}
+  const s=slotAt(CHANNELS[cur],tvNow()); if(MODE!=="yt"||!s||s.live||s.pending||s.menu){tvSay("LIVE"); return}
+  fromStart()}
+function tvForward(){if(soOn()) goLive(); else if(pickOn()){nextInMix(); tvSay("NEXT")} else tvSay("LIVE")}
 window.ogtv={
   remote(k){
-    if(k==="back"){if(stripOn()){closeStrip(); return true} if(mixOpen()){hideMix(true); return true} return false}
+    if($("help").open){if(k==="back"||k==="ok"){closeHelp(); if(inRow()) wakeUI(true)} return true} // Help: Back or OK closes it, back onto the buttons
+    if(k==="back"){if(inRow()){rowLeave(); closeStrip(); return true} if(stripOn()){closeStrip(); return true} if(mixOpen()){hideMix(true); return true} return false}
     if(!started) return true; // the ident plays through
     if(/^[0-9]$/.test(k)){press(k); return true}
     if(inMix()&&["left","right","up","down","ok","ff","rew"].includes(k)){wakeUI(stripOn()); if(k==="ok") document.activeElement.click(); else mixMove({ff:"down",rew:"up"}[k]||k); return true} // in Latest Mix's carousel (⏩ ⏪: the next or last category)
-    if(stripOn()&&k==="ok"&&browse===cur&&CHANNELS[cur].menu){closeStrip(); openMix(); return true} // OK on Latest Mix itself in the channel list: its videos to pick from
+    if(inRow()&&(k==="left"||k==="right"||k==="ok")){if(k==="ok") rowPress(); else rowMove(k==="right"?1:-1); return true} // along the buttons; OK presses one
+    if(stripOn()&&k==="ok"&&browse===cur&&CHANNELS[cur].menu){if(!latestItems().length){showMix(3000); wakeUI(true); return true} closeStrip(); openMix(); return true} // OK on Latest Mix itself in the channel list: its videos to pick from (still loading: the list stays)
     if(stripOn()&&(k==="left"||k==="right"||k==="ok")){press({left:"ArrowLeft",right:"ArrowRight",ok:"Enter"}[k]); if(k==="ok") closeStrip(); return true} // browsing the channel list; OK tunes and closes it
     switch(k){
-      case "right": case "chup": case "ff": case "up": step(1); break;
-      case "left": case "chdown": case "rew": case "down": step(-1); break;
+      case "right": case "chup": case "up": step(1); break;
+      case "left": case "chdown": case "down": step(-1); break;
+      case "rew": tvFromStart(); break;
+      case "ff": tvForward(); break;
       case "volup": setVol((muted?0:vol)+5); break; // setVol shows the level and turns the sound on above 0
       case "voldown": setVol((muted?0:vol)-5); break;
       case "unmute": if(muted) setSound(true); break;
@@ -1401,13 +1434,15 @@ window.ogtv={
     }
     return true;
   },
-  // The D-pad's up and down (app 1.6 asks here first, and sets the volume when this returns false). On Latest Mix, with
-  // its videos and the channel list both up, they move between the two (by request, 29 Nov 2026: the mix's videos
-  // couldn't be reached): up from the channel list into the videos (left/right browse them, OK plays one), down back
-  // to the channel list. Anywhere else they stay the volume.
-  nav(k){if(!started||!CHANNELS[cur].menu) return false;
-    if(inMix()){if(k==="down"){document.activeElement.blur(); channelList()} return true} // up in the videos: already at the top
-    if(k==="up"&&stripOn()){wakeUI(true); openMix(); return true}
+  // The D-pad's up and down (app 1.6 asks here first, and sets the volume when this returns false). With the channel
+  // list up they move between the rows stacked above it, as the website draws them: the list, the full-screen buttons
+  // (by request, 29 Nov 2026), and on Latest Mix its videos at the top (left/right browse them, OK plays one). In Help
+  // they read on. Anywhere else they stay the volume.
+  nav(k){if(!started) return false;
+    const h=$("help"); if(h.open){h.scrollBy({top:k==="down"?140:-140,behavior:smooth()}); return true}
+    if(inMix()){if(k==="down"){document.activeElement.blur(); rowEnter()} return true} // up in the videos: already at the top
+    if(inRow()){if(k==="down"){rowLeave(); channelList()} else if(CHANNELS[cur].menu) mixUp(); return true}
+    if(k==="up"&&stripOn()){rowEnter(); return true}
     return false},
   pause(){if(MODE==="yt"&&player) player.pauseVideo(); pausedAt=Date.now(); keepAwake(false)}, // the app went to the background
   resume(){playingKey=null; tick()}, // back in front: rejoin the programme at this moment
