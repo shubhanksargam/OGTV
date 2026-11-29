@@ -565,7 +565,11 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(
   background:conic-gradient(from 20deg,#f7e9cb,#a07743 18%,#fdf3de 33%,#7f5b30 52%,#f1dcb0 70%,#9d7442 86%,#f7e9cb); /* a brushed-gold ring */
   box-shadow:0 12px 22px rgba(0,0,0,.6),0 3px 5px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.35)}
 .dk-disc img{position:absolute;inset:5px;width:calc(100% - 10px);height:calc(100% - 10px);border-radius:50%;object-fit:cover;background:#191520;pointer-events:none;
-  filter:grayscale(1) contrast(1.15) brightness(1.04)} /* every disc's picture in black and white (by request, 23 Nov 2026) */
+  filter:grayscale(1) contrast(1.15) brightness(1.04);opacity:0;transition:opacity .45s ease} /* every disc's picture in black and white (by request, 23 Nov 2026) */
+.dk-disc img.in{opacity:1} /* the programme's picture fades in over the channel's own cover once it has loaded (js/dial.js) */
+.dk-art{position:absolute;inset:5px;border-radius:50%;overflow:hidden;pointer-events:none;background:#2a2630} /* each channel's own cover, drawn: there from the first paint */
+.dk-art svg{display:block;width:100%;height:100%}
+.dk-defs{position:absolute;width:0;height:0;overflow:hidden}
 .dk-gloss{position:absolute;inset:5px;border-radius:50%;pointer-events:none;
   background:radial-gradient(circle,transparent 0 31%,rgba(0,0,0,.35) 32%,transparent 34% 63%,rgba(0,0,0,.2) 64%,transparent 67%),
     conic-gradient(from 300deg,transparent,rgba(255,255,255,.3) 40deg,transparent 80deg 190deg,rgba(255,255,255,.14) 225deg,transparent 260deg);
@@ -615,7 +619,7 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(
 @keyframes dial-spin{to{transform:rotate(1turn)}}
 @media (prefers-reduced-motion:reduce){.dial.loading .dial-spin .vinyl-sweep{animation:none}.dial-ring,.dial-info{transition:none}}
 @media (max-width:560px){.dial{height:300px}.di-title{font-size:1.02rem}.di-bar{width:80px}}
-@media (prefers-reduced-motion:reduce){.dk-name{transition:none}}
+@media (prefers-reduced-motion:reduce){.dk-name,.dk-disc img{transition:none}}
 .now-main>:empty,.now-side>:empty{display:none}
 .now-side{align-self:stretch;padding-left:22px;border-left:1px solid var(--line)}
 .now-yt .lby{margin-top:0}

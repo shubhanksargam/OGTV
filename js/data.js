@@ -20,28 +20,30 @@ const OGTV_DATA=(()=>{try{
   const readyNow=()=>CHANNELS.map(isReady);
   let wasReady=readyNow();
 
-  // Fetching: the wanted channel's files all at once; the rest four at a time, in the queue's order, once those are in and
+  // Fetching: the wanted channel's files all at once; the rest four at a time, in the queue's order (the record's in sight first), once those are in and
   // the first programme is playing (go), so they don't hold up its picture on a slow connection. A failed file is tried
   // again after 2, 5, 15, then every 30 s, and at once when the connection comes back
   const LIMIT=4, BACKOFF=[2e3,5e3,15e3,30e3], queue=[], active=new Map(), waiting=new Map();
-  let held=true;
+  let held=true, farHeld=true; // farHeld: the channels out of sight on the record wait until the covers in sight are in (far)
+  const NEAR=5; // the record shows the channels up to five either side of the one playing
   const wanted=j=>j.next?!!next&&next.need.has(j.c)&&next.want.get(j.c)===j.s:!have.has(j.c)&&want.get(j.c)===j.s;
   const jobKey=j=>(j.next?"n:":"")+j.c+"?"+j.s;
   function pump(){
     while(queue.length){const j=queue[0], k=jobKey(j);
       if(!wanted(j)||active.has(k)||waiting.has(k)){queue.shift(); continue}
-      if(!j.hi&&(held||active.size>=LIMIT||[...active.values()].some(x=>x.hi))) break; // the wanted channel's first
+      if(!j.hi&&(held||(!j.near&&farHeld)||active.size>=LIMIT||[...active.values()].some(x=>x.hi))) break; // the wanted channel's first, then the record's in sight
       queue.shift(); active.set(k,j); const el=document.createElement("script"); el.src=`js/c/${encodeURIComponent(j.c)}.js?v=${encodeURIComponent(j.s)}`;
-      el.setAttribute("fetchpriority",j.hi?"high":"low");
+      el.setAttribute("fetchpriority",j.hi||j.near?"high":"low");
       const end=()=>{el.remove(); active.delete(k);
         if(wanted(j)){const t=j.tries=(j.tries||0)+1; waiting.set(k,{j,timer:setTimeout(()=>{waiting.delete(k); queue.unshift(j); pump()},BACKOFF[Math.min(t,BACKOFF.length)-1])})} // not in: try again
         pump()};
       el.onload=el.onerror=end;
       document.head.appendChild(el)}}
   addEventListener("online",()=>{for(const [k,w] of waiting){clearTimeout(w.timer); waiting.delete(k); queue.unshift(w.j)} pump()});
-  const jobs=(i,hi)=>chCats(CHANNELS[(i%CHANNELS.length+CHANNELS.length)%CHANNELS.length]).filter(c=>want.has(c)&&!have.has(c)).map(c=>({c,s:want.get(c),hi}));
+  const jobs=(i,hi,near=false)=>chCats(CHANNELS[(i%CHANNELS.length+CHANNELS.length)%CHANNELS.length]).filter(c=>want.has(c)&&!have.has(c)).map(c=>({c,s:want.get(c),hi,near}));
   const first=q=>{const keys=new Set(q.map(jobKey)); for(let i=queue.length-1;i>=0;i--) if(keys.has(jobKey(queue[i]))) queue.splice(i,1); queue.unshift(...q); pump()};
-  const go=()=>{if(held){held=false; pump()}};
+  const far=()=>{if(farHeld){farHeld=false; pump()}};
+  const go=()=>{if(held){held=false; pump(); setTimeout(far,10e3)}}; // the rest follow the covers in sight (js/dial.js calls far), or 10 s on
 
   // Every file in js/c/ calls this with its videos (a hand-picked copy stands in for the feed's, as js/feeds.js has it)
   function put(c,s,list){if(!Array.isArray(list)) return; const v=list.filter(x=>!handKeys.has(x.id+"|"+x.cat));
@@ -66,10 +68,12 @@ const OGTV_DATA=(()=>{try{
     all,                       // resolves once every category is in
     loaded:()=>allDone,
     // The channel the page opens on, then the others by their distance from it round the record: those once the first
-    // programme plays (go, from js/app.js), or after 6 s whatever happens
-    start(i){urgent=i; const q=jobs(i,true); for(let d=1;d<=CHANNELS.length/2;d++) q.push(...jobs(i+d,false),...jobs(i-d,false));
-      queue.push(...q.filter(j=>!j.hi)); first(q.filter(j=>j.hi)); setTimeout(go,6e3)},
+    // programme plays (go, from js/app.js; or after 60 s whatever happens: on a slow connection nothing else competes with the picture), the ones
+    // in sight on the record first and the rest once their covers are in (far, from js/dial.js)
+    start(i){urgent=i; const q=jobs(i,true); for(let d=1;d<=CHANNELS.length/2;d++) q.push(...jobs(i+d,false,d<=NEAR),...jobs(i-d,false,d<=NEAR));
+      queue.push(...q.filter(j=>!j.hi)); first(q.filter(j=>j.hi)); setTimeout(go,60e3)},
     go,
+    far,
     // A channel tuned to before its videos are in: its files first
     need(i){urgent=i; const q=jobs(i,true); if(q.length) first(q)},
     put,

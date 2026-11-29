@@ -175,7 +175,7 @@ function listRow(c,i,t,now){const day=guideSlots(c,t,gB||guideEnd(now)), s=day[0
     +`<ol class="lprogs"><li class="lat${on?" lon":""}"><time>${s.live?"Live":fmt(s.start)}</time><div><b>${badge(s)}${esc(s.live?onAir(s):s.v.t)}</b>`
     +(s.live?"":`<span class="lby" data-a="${id}">by ${esc(ytChannel(s))}</span>`)+`<small>${meta}</small>`
     +(on&&!s.live?`<i class="lbar"><i style="width:${((now-s.start)/(s.end-s.start)*100).toFixed(1)}%"></i></i>`:"")
-    +(on&&!s.live&&MODE!=="fallback"?guideStart(c,i,s):"")
+    +(on&&!s.live?guideStart(c,i,s):"")
     +(s.live?liveSince(s.v):descDiv(s.v))+`</div></li>`
     +(nx?`<li class="lnx"><time>${fmt(nx.start)}</time><div>${badge(nx)}${esc(onAir(nx))}${nx.live?"":` <span>· ${esc(nx.v.src)}</span>`}</div></li>`:"")+`</ol>`
     +(more?`<button class="lmore" data-k="${c.key}" aria-expanded="${open}">${open?"Hide":(gAt?fmt(gAt)+" onwards":"Rest of today")+" · "+more}</button>`:"")
@@ -307,37 +307,59 @@ function soundBtn(off){const b=$("sound"), say=off?"Turn sound on":"Mute";
 let MODE="loading", player=null, playingKey=null, playingId=null, playingEnd=0, ended=false, muted=true, skips=0, bufTimer=0;
 const slotKey=(ch,s)=>s.live?ch.key+s.v.id:ch.key+s.start+s.v.id; // a live stream keeps playing across hour blocks
 let ytApi=false; // YouTube's player API is here
-function loadYT(){
+// YouTube's player script (fetched early: index.html preloads it). The screen never links out to YouTube (by request,
+// 29 Nov 2026): however long it takes, the static's glitch covers the screen until a picture plays. A failed fetch (no
+// connection, a dropped one) is tried again after 3, 6, 9... s (at most every 30 s), and at once when the connection is back.
+let ytTries=0, ytTimer=0, ytFailed=false;
+function loadYT(){clearTimeout(ytTimer); if(ytApi) return; ytFailed=false; const n=++ytTries;
+  const old=document.getElementById("www-widgetapi-script"); if(old) old.remove();
+  if(window.YT&&!window.YT.Player) window.YT.loading=0; // the try before got half way: YouTube's loader runs again
   const s=document.createElement("script"); s.src="https://www.youtube.com/iframe_api";
-  s.onerror=()=>fallback(); document.head.appendChild(s);
-  setTimeout(()=>{if(MODE==="loading"&&!ytApi)fallback()},8000); // the API never came (blocked): the player has its own 8 s, from when it is made
-}
+  const fail=()=>{if(n!==ytTries||ytApi) return; ytFailed=true; s.remove(); if(navigator.onLine) ytTimer=setTimeout(loadYT,Math.min(30e3,3e3*n));
+    restGo()}; // no picture can come for now (YouTube is blocked or the connection is down): the rest needn't wait for it
+  s.onerror=fail; s.onload=()=>{const w=document.getElementById("www-widgetapi-script"); if(w) w.addEventListener("error",fail)}; // its second half can fail too
+  document.head.appendChild(s)}
+addEventListener("online",()=>{if(!ytApi&&ytFailed) loadYT()});
+// The rest (the record's covers, then the other channels' lists: js/dial.js, js/data.js) come after the picture, once it has a
+// little in hand (8 s loaded ahead, or 12 s after it started), so on a slow connection they don't make it stall just as it starts
+let restDone=false, restLooking=false;
+function restGo(){if(restDone) return; restDone=true; if(DATA) DATA.go(); if(typeof dialGo==="function") dialGo()}
+function restWhenSteady(){if(restDone||restLooking) return; restLooking=true; const t0=Date.now();
+  const look=()=>{if(restDone) return; let ahead=99; try{const d=player.getDuration(), f=player.getVideoLoadedFraction(), t=player.getCurrentTime(); if(d>0&&!onNow().live) ahead=d*f-t}catch(e){}
+    if(ahead>=8||Date.now()-t0>12e3) restGo(); else setTimeout(look,1000)};
+  look()}
 // Shared by the player's first creation and every later recreation (see recreatePlayer): the ongoing playback events
 // don't depend on how the player came to exist, only onReady differs (the first video has its own sound-permission
 // dance; a recreated one just carries over the current volume).
 const playerEvents={
   onStateChange:e=>{const S=YT.PlayerState; dbg("video: "+({"-1":"unstarted",0:"ended",1:"playing",2:"paused",3:"buffering",5:"cued"}[e.data]||e.data));
     clearTimeout(bufTimer); clearTimeout(stallTimer);
-    if(e.data===S.PLAYING){if(ended&&!handing&&atRealEnd()===false){ended=false; gapHushed=false; interlude.stop(); $("card").hidden=true} hidePauseScreen(); rejoin();remote.playing();$("set").classList.remove("idle");hideStatic(); if(subsFor!==playingId){subsFor=playingId; applySubs()} videoUp=true; if(DATA) DATA.go(); openIris(); tvGo(); fadeCard(); keepAwake(true); skips=0; retries=0} // captions once per video, not on every resume
+    if(e.data===S.PLAYING){if(ended&&!handing&&atRealEnd()===false){ended=false; gapHushed=false; interlude.stop(); $("card").hidden=true} hidePauseScreen(); rejoin();remote.playing();$("set").classList.remove("idle");hideStatic(); if(subsFor!==playingId){subsFor=playingId; applySubs()} videoUp=true; restWhenSteady(); openIris(); tvGo(); fadeCard(); keepAwake(true); skips=0; retries=0} // captions once per video, not on every resume
     else if(e.data===S.BUFFERING){if(started&&!handing&&Date.now()-resumedAt>6e3&&!(TV_APP&&Date.now()-startedAt<8e3)) bufTimer=setTimeout(showStatic,800); // TV app: no static (with its own OGTV) for a stall just after the intro // no static while a resume catches up // a brief stall shows no static; the ident covers loading
-      stallTimer=setTimeout(()=>skip("stall"),25e3)} // stuck loading (a weak or dropped connection): try again
-    else if(e.data===S.UNSTARTED||e.data===S.CUED) stallTimer=setTimeout(()=>{if(!needTap) skip("stall")},12e3) // ready but never started (YouTube sometimes ignores the play): try the programme again -- unless the browser blocked autoplay and the picture is waiting for the viewer's tap
+      stallAfter(25e3)} // stuck loading (a weak or dropped connection): try again -- but not while the video is still coming in
+    else if(e.data===S.UNSTARTED||e.data===S.CUED) stallAfter(12e3,()=>!needTap) // ready but never started (YouTube sometimes ignores the play): try the programme again -- unless the browser blocked autoplay and the picture is waiting for the viewer's tap
     else if(e.data===S.PAUSED){keepAwake(false); pausedAt=Date.now(); remote.paused(); $("set").classList.add("idle"); if(!ended&&!staticOn&&!onNow().menu) showPauseScreen()} // a backstop for pauses that don't go through pauseNow() (media keys, Bluetooth); never while static is covering a tune-in, so the two overlays can't clash
     else if(e.data===S.ENDED){if(!atRealEnd()) return; if(pickOn()){nextInMix(); return} if(soOn()){goLive(); return} if(slotAt(CHANNELS[cur],tvNow()).live) skip(); else if(tvNow()>=playingEnd-1000){playingKey=null; tick()} else {ended=true;hideStatic();showCard();keepAwake(false);try{player.mute()}catch(e){}}}},
   onError:e=>skip(e.data), onAutoplayBlocked:()=>soundRefused()};
-// Also runs if the API arrives after the timeout: the player takes over from the link-out card
+// Runs once YouTube's script is in, however late (the static covers the screen until then)
 window.onYouTubeIframeAPIReady=()=>{ytApi=true; firstPlayer()};
+let firstTimer=0, firstTries=0;
 // The first player is made once the API is here and the channel's videos are in (js/data.js: until then it is tuning in;
 // their arrival, ogtv-data below, calls this again)
 function firstPlayer(){if(!ytApi||player||pendingPlayer) return;
   const s=onNow(); if(s.pending||s.menu) return; const firstKey=pickOn()?"pick|"+lxPick.n:slotKey(CHANNELS[cur],s);
-  setTimeout(()=>{if(MODE==="loading")fallback()},8000); // never ready: the link-out card meanwhile
-  player=new YT.Player("yt",{videoId:s.v.id,playerVars:{autoplay:1,mute:1,controls:0,rel:0,playsinline:1,disablekb:1,iv_load_policy:3,...(s.live?{}:{start:Math.floor((tvNow()-s.start)/1000)})},
-    events:{...playerEvents, onReady:()=>{MODE="yt"; if(muted&&primed&&!started){player.setVolume(0);player.unMute(); if(TV_APP) player.setVolume(0)} // sound allowed: open it silently, it fades up after the ident
+  const p=player=new YT.Player("yt",{videoId:s.v.id,playerVars:{autoplay:1,mute:1,controls:0,rel:0,playsinline:1,disablekb:1,iv_load_policy:3,...(s.live?{}:{start:Math.floor((tvNow()-s.start)/1000)})},
+    events:{...playerEvents, onReady:()=>{if(player!==p) return; MODE="yt"; if(muted&&primed&&!started){player.setVolume(0);player.unMute(); if(TV_APP) player.setVolume(0)} // sound allowed: open it silently, it fades up after the ident
               else {player.setVolume(vol);muted?player.mute():player.unMute()}
               player.playVideo();if(!muted)checkSound();$("sound").hidden=false;
               playingKey=firstKey;tick(); // reloads only if the programme changed while loading
               $("modeNote").textContent=""}}}); // no line under the TV while it plays (by request)
+  // Never ready: the static stays up; while YouTube's frame is still arriving it is waited for, and only one that has loaded
+  // and still isn't ready (stuck) is made again, checked after 20, 40, then every 60 s
+  watchFrame(); clearTimeout(firstTimer);
+  const check=()=>{firstTimer=setTimeout(()=>{if(MODE!=="loading"||player!==p) return; if(frameArriving()) return check(); dbg("player never ready: made again");
+    try{p.destroy()}catch(e){} player=null; const fresh=document.createElement("div"); fresh.id="yt"; $("yt").replaceWith(fresh); firstPlayer()},Math.min(60e3,20e3*++firstTries))};
+  check();
 };
 // A fresh YT.Player, used for every channel/programme switch instead of loadVideoById: on a browser that reports no
 // hover, YouTube answers loadVideoById on an existing player by showing its own touch-style chrome (a title bar, a
@@ -364,8 +386,13 @@ function recreatePlayer(s,at=chNow()){renewDue=false;
   const p=pendingPlayer=new YT.Player("yt",{videoId:s.v.id,playerVars:{autoplay:1,mute:1,controls:0,rel:0,playsinline:1,disablekb:1,iv_load_policy:3,...(s.live?{}:{start:Math.max(0,Math.floor((at-s.start)/1000))})},
     events:{...playerEvents, onReady:()=>{if(p!==pendingPlayer)return; player=p; pendingPlayer=null;
       player.setVolume(vol); muted?player.mute():player.unMute(); player.playVideo(); if(!muted)checkSound(); $("sound").hidden=false}}});
-  clearTimeout(stallTimer); stallTimer=setTimeout(()=>{if(!needTap) skip("stall")},15e3); // never even ready (the embed didn't load): try again; its first state change takes over
+  watchFrame(); clearTimeout(stallTimer);
+  const never=()=>{stallTimer=setTimeout(()=>{if(frameArriving()) return never(); if(!needTap) skip("stall")},15e3*(1+retries))}; never(); // never even ready (the embed didn't load): try again, allowing longer each time, and never while YouTube's frame is still arriving on a slow connection; its first state change takes over
 }
+// YouTube's frame for a new player: its page and scripts are large and can take a minute on a weak connection. A player isn't
+// given up on while its frame is still arriving (no load event yet), only once it has loaded and still isn't ready, or after 90 s
+function watchFrame(){const fr=$("yt"); if(fr&&fr.tagName==="IFRAME"&&!fr._at){fr._at=Date.now(); fr.addEventListener("load",()=>{fr._loaded=true},{once:true})}}
+function frameArriving(){watchFrame(); const fr=$("yt"); return !!fr&&fr.tagName==="IFRAME"&&!fr._loaded&&Date.now()-fr._at<90e3&&navigator.onLine}
 // While a channel is playing the screen stays on (Screen Wake Lock), so a phone or laptop doesn't dim and lock
 // mid-programme; it is let go when playback stops. Browsers drop the lock when the tab is hidden, so it is
 // taken again on return. Browsers without Wake Lock simply behave as before.
@@ -442,6 +469,12 @@ document.addEventListener("visibilitychange",()=>{if(document.visibilityState===
 // Offline, nothing is dropped: the programme picks up again when the connection is back.
 const GONE=[100,101,150], RETRY=[5e3,15e3,60e3];
 let retries=0, retryTimer=0, stallTimer=0;
+// A stall is only a stall if nothing is arriving: on a slow connection the video keeps loading (its loaded share grows), so
+// the wait starts over rather than throwing away what has come and starting the programme again (the static stays meanwhile)
+const loadedNow=()=>{try{return player.getVideoLoadedFraction()||0}catch(e){return 0}};
+function stallAfter(ms,still){clearTimeout(stallTimer); let was=loadedNow();
+  const look=()=>{const f=loadedNow(); if(f>was){was=f; stallTimer=setTimeout(look,ms); return} if(!still||still()) skip("stall")};
+  stallTimer=setTimeout(look,ms)}
 const replay=()=>{clearTimeout(retryTimer); playingKey=null; tick()};
 function skip(code){
   clearTimeout(retryTimer); clearTimeout(stallTimer);
@@ -470,10 +503,6 @@ document.addEventListener("visibilitychange",()=>{if(document.hidden||MODE!=="yt
   if(!renewDue) return; renewDue=false; if(!player||keepPlayer||ended||pausedAt) return;
   let left=Infinity; try{if(!onNow().live){const d=player.getDuration(), t=player.getCurrentTime(); if(d>0) left=(d-t)*1e3}}catch(e){} // a live stream's duration means nothing
   if(left>120e3){playingKey=null; tick()}});
-function fallback(){
-  MODE="fallback"; hideStatic(); playingKey=null; tick(); videoUp=true; openIris();
-  $("modeNote").innerHTML="<strong>Preview mode.</strong> This viewer blocks embedded YouTube, so the screen shows what is on air with a link that opens YouTube at the exact live moment. Host this same file on your own site and the screen plays the video itself.";
-}
 function toggleSound(){if(MODE!=="yt"||!player)return;soundTapped=true;if(muted&&needTap){tapHint();return}muted=!muted;muted?player.mute():player.unMute();
   soundBtn(muted); knobs(); if(muted){interlude.stop(); staticSound.stop()}}
 /* Opening ident plays through by itself: OGTV forms, the bloom sounds as the iris opens, then the channel plays and
@@ -484,7 +513,7 @@ let startedAt=0, started=false, soundTapped=false, primed=false, introTimer=0, b
 const REDUCED=matchMedia("(prefers-reduced-motion: reduce)").matches;
 function start(done){if(started)return; started=true; startedAt=Date.now(); clearTimeout(introTimer); setTimeout(guideLater,600); setTimeout(termsPop,1500); if(!RESUME) track("start","Opened"); // a resume after a reload is the same viewing
   countChannel(); const el=$("start"); if(done===true) el.hidden=true; else {el.classList.add("out"); setTimeout(()=>el.hidden=true,400); bloom()}
-  if(MODE==="yt"&&!videoUp) showStatic(); // still tuning in: static until the picture comes
+  if(!videoUp) showStatic(); // still tuning in: static until the picture comes
   setTimeout(()=>(window.requestIdleCallback||setTimeout)(()=>interlude.warm()),3000); // the interlude's audio engine, made ahead of time
   if(!soundTapped) soundIn(); mixWake()}
 function soundIn(){if(!primed)return; // not allowed yet: unmuting would make the browser pause the video; the first tap turns it on
@@ -506,7 +535,7 @@ function runIdent(){
   setTimeout(formedNow,6000)} // in case the animation never reports (a hidden tab)
 function openIris(){if(opened||started||!logoDone||!pressed||!(videoUp||capped))return;
   opened=true;
-  if(MODE==="yt"&&!videoUp) showStatic(); // the slow-load fallback (capped): the iris is about to open with no picture behind it yet -- cover with static, not YouTube's own raw loading frame
+  if(!videoUp) showStatic(); // a slow load (capped): the iris is about to open with no picture behind it yet (YouTube's player may not even be here) -- cover with static, never YouTube's own loading frame
   $("start").classList.add("open"); bloomTimer=setTimeout(bloom,100); introTimer=setTimeout(()=>start(true),REDUCED?600:1700)}
 // Once OGTV has formed the intro asks for a press of the play button (the TV app goes straight on). The press (the
 // button, a tap or click anywhere on the intro, Enter or Space) is the viewer's go-ahead for sound on every device and
@@ -1028,16 +1057,15 @@ function playIcon(on){const b=$("pauseFs"); b.innerHTML=on?PAUSE_ICON:PLAY_ICON;
 $("pauseFs").addEventListener("click",()=>{togglePause(); wakeUI(false)});
 document.querySelector(".crt-glass").addEventListener("click",()=>{if(!retro||Date.now()-fullAskedAt<600) return; const now=Date.now(); if(now-lastTap<400) return; lastTap=now; togglePause()});
 
-const ytLink=(id,sec)=>"https://www.youtube.com/watch?v="+encodeURIComponent(id)+"&t="+sec+"s";
 // After Coming up next the new programme isn't announced with static: the card stays up while it loads, then fades
 // away once the picture is playing (or after 8 s at most), so the programme appears from behind it.
 let handing=false, handTimer=0;
-function handOver(){handing=true; clearTimeout(handTimer); handTimer=setTimeout(fadeCard,8000)}
+function handOver(){handing=true; clearTimeout(handTimer); handTimer=setTimeout(()=>{if(handing&&!picturePlaying()){showStatic(); hidePanel()} fadeCard()},8000)} // still not playing (a slow connection): the static takes over from the card, never YouTube's own loading frame
+function picturePlaying(){try{return !!player&&player.getPlayerState()===YT.PlayerState.PLAYING}catch(e){return false}}
 function fadeCard(){if(!handing)return; handing=false; clearTimeout(handTimer); const c=$("card"); c.classList.add("fading");
   setTimeout(()=>{if(!c.classList.contains("fading"))return; c.hidden=true; c.classList.remove("fading")},850)}
 function showCard(msg){
   const now=tvNow(), ch=CHANNELS[cur], s=pickOn()?pickSlot():slotAt(ch,now); if(s.pending||s.menu) return; const nx=s.picked?s:slotAt(ch,s.end);
-  const off=Math.floor((now-s.start)/1000);
   handing=false; const card=$("card"); card.hidden=false; card.classList.remove("fading");
   card.classList.toggle("interlude",MODE==="yt"&&!msg); // fades up with the jingle's bloom
   if(MODE==="yt"){ // interstitial between programmes
@@ -1046,10 +1074,6 @@ function showCard(msg){
     card.innerHTML=`<span class="kicker">${msg?"Programme unavailable":"Coming up next"}</span>
       <h2>${esc(onAir(nx))}</h2><p>${esc(msg||catLabel(nx.v.cat)+" · "+langName(nx.v)+" · starts at "+fmt(nx.start))}</p>
       <span class="count" id="count"></span>`;
-  }else{
-    card.innerHTML=`<span class="kicker">On air now · ${esc(catLabel(s.v.cat))} · ${esc(langName(s.v))}</span>
-      <h2>${esc(s.v.t)}</h2><p>${esc(s.v.src)}. Started at ${fmt(s.start)}, ends at ${fmt(s.end)}.</p>
-      <a class="watch" id="watch" href="${ytLink(s.v.id,off)}" target="_blank" rel="noopener">Watch from this moment on YouTube</a>`;
   }
 }
 
@@ -1103,7 +1127,6 @@ function tick(){
       // never the next song). A touch screen then shows YouTube's own controls (see recreatePlayer): renewed on return.
       if((keepPlayer||document.hidden)&&player){player.loadVideoById(s.live?{videoId:s.v.id}:{videoId:s.v.id,startSeconds:Math.max(0,Math.floor((now-s.start)/1000))}); if(muted)player.mute(); else player.unMute(); if(document.hidden&&!keepPlayer&&!HOVER) renewDue=true}
       else recreatePlayer(s,now)}
-    else if(MODE==="fallback") showCard();
     $("nowTitle").textContent=onAir(s);
     const hh=h=>String(Math.floor(h)%24).padStart(2,"0")+":"+String(Math.round(h%1*60)).padStart(2,"0"); // 6.5 → 06:30
     const hours=s.part.from===0&&s.part.to===24?"":`: ${hh(s.part.from)}–${hh(s.part.to)}`; // all-day blocks need no hours
@@ -1118,7 +1141,6 @@ function tick(){
   $("nowTime").textContent=s.live?`LIVE · ${langName(s.v)}`:s.picked?`Latest Mix · ${LX_FMT.dur(s.v.sec)} · ${langName(s.v)}`:`${so?"From the start · ":""}${fmt(s.start)} – ${fmt(s.end)} · ${langName(s.v)}`;
   $("nowBar").style.width=s.live?"100%":((now-s.start)/(s.end-s.start)*100).toFixed(1)+"%";
   if(MODE==="yt"&&ended){const c=$("count");if(c){const r=Math.ceil((s.end-now)/1000);c.textContent=Math.floor(r/60)+":"+String(r%60).padStart(2,"0")}}
-  if(MODE==="fallback"){const w=$("watch");if(w)w.href=ytLink(s.v.id,Math.floor((now-s.start)/1000))}
   if(radio) renderRadio(); // the radio's face keeps up: its progress each second, the programme when it changes
   startBtns();
 }
@@ -1128,7 +1150,7 @@ function tuningIn(ch,real){
   $("clock").innerHTML=fmt(real)+"<small>IST</small>"; osd(); $("chanbug").textContent=ch.n+" · "+ch.name;
   if(DATA) DATA.need(cur);
   if(MODE==="yt"&&player) try{if(player.getPlayerState()===YT.PlayerState.PLAYING) player.pauseVideo()}catch(e){}
-  if(started&&MODE!=="fallback"&&!staticOn){showStatic(); hidePanel()}
+  if(started&&!staticOn){showStatic(); hidePanel()}
   const key="pending|"+ch.key; if(playingKey===key) return;
   playingKey=key; playingId=null; playingEnd=0; ended=false; gapHushed=false; tuneFlip=true;
   clearTimeout(stallTimer); clearTimeout(bufTimer); clearTimeout(retryTimer); interlude.stop(); $("card").hidden=true; hidePauseScreen();
@@ -1322,7 +1344,7 @@ window.ogtv={
   },
   pause(){if(MODE==="yt"&&player) player.pauseVideo(); pausedAt=Date.now(); keepAwake(false)}, // the app went to the background
   resume(){playingKey=null; tick()}, // back in front: rejoin the programme at this moment
-  ready(){return videoUp||MODE==="fallback"}, // the app's intro waits for the picture
+  ready(){return videoUp}, // the app's intro waits for the picture (it has its own time limit)
   introDone(){if(!started) start(true)}, // the app's iris is open: the channel's sound rises
 };
 if(TV_APP) track("app-tv-start","TV app opened");
