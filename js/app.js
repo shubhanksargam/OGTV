@@ -296,7 +296,7 @@ function nzBuild(){if(nzBuilt) return; nzBuilt=true; const box=document.createEl
 let glitchHold=false, glitchHide=false, glitchCap=0, glitchPainted=false;
 function glitchGo(){clearTimeout(glitchCap); if(!glitchHold) return; glitchHold=false;
   if(glitchHide||(MODE==="yt"&&player&&player.getPlayerState&&player.getPlayerState()===1)){glitchHide=false; hideStatic()}} // the picture is playing: up it comes
-function showStatic(){staticSince=Date.now(); updateStaticInfo(); if(staticOn)return; staticOn=true; $("static").hidden=false; if(TV_APP) $("screen").classList.add("glitch-fx"); staticSound.start();
+function showStatic(){staticSince=Date.now(); updateStaticInfo(); if(staticOn)return; staticOn=true; $("static").hidden=false; $("screen").classList.add("glitch-fx"); staticSound.start();
   const id=$("ident"); id.style.animation="none"; void id.offsetWidth; id.style.animation=""; if(NZ) nzBuild(); else drawNoise()}
 // The channel panel, over the static while tuning in: retro's own green VFD readout, or in the plain look the same
 // panel full screen already shows (minimized plain has none otherwise). Full screen plain gets it from the real
@@ -1273,11 +1273,13 @@ function renderMix(force){const el=$("lxStrip"); if(!el||(!force&&inMix())) retu
     :`<p class="lxs-empty">${LATEST?"Nothing in the mix right now.":"Loading the mix…"}</p>`;
   el.scrollLeft=x; if(had){const b=el.querySelector(`.lxs-c[data-id="${had}"]`); if(b) b.focus({preventScroll:true})}}
 const mixCards=()=>[...$("lxStrip").querySelectorAll(".lxs-c")];
+// The row's height, for the full-screen buttons that sit above it (styles: --lxs-h); it changes with the screen's size
+if(window.ResizeObserver) new ResizeObserver(()=>$("screen").style.setProperty("--lxs-h",$("lxStrip").offsetHeight+"px")).observe($("lxStrip"));
 function mixTo(b,focus){if(!b) return; if(focus) b.focus({preventScroll:true}); const el=$("lxStrip"); el.scrollTo({left:b.offsetLeft-(el.clientWidth-b.offsetWidth)/2,behavior:focus?smooth():"auto"})}
 // Up for a while (6 s, or as long as the keyboard or the pointer is in it); on Latest Mix only
 function showMix(ms=6000){if(!CHANNELS[cur].menu) return; const sc=$("screen"), was=mixOpen(); sc.classList.add("lxs-on");
   if(!was&&!inMix()){renderMix(true); mixTo($("lxStrip").querySelector(".lxs-c.on"))} startBtns(); // never rebuilt under the remote (it lost its place on a Fire Stick)
-  clearTimeout(mixTimer); mixTimer=setTimeout(function idle(){if(mixPinned||inMix()||$("lxStrip").matches(":hover")){mixTimer=setTimeout(idle,2000); return} hideMix()},ms)}
+  clearTimeout(mixTimer); mixTimer=setTimeout(function idle(){if(mixPinned||inMix()||inRow()||$("lxStrip").matches(":hover")){mixTimer=setTimeout(idle,2000); return} hideMix()},ms)} // up while the remote is on the buttons above it too
 function hideMix(byHand){clearTimeout(mixTimer); mixPinned=false; if(byHand) mixQuiet=true; if(inMix()) document.activeElement.blur(); $("screen").classList.remove("lxs-on"); startBtns()}
 function openMix(){mixQuiet=false; showMix(); mixTo($("lxStrip").querySelector(".lxs-c.on")||mixCards()[0],true)}
 // The button's press wakes the carousel before its click arrives (a tap's pointerdown, the mouse over the picture), so
@@ -1370,9 +1372,9 @@ syncClock(); setInterval(syncClock,HOUR);
    that; Menu turns the Mode knob one setting per press (from Normal: Clean, Quiet, Full, Steady, Tinted, Normal) and the red
    key swaps retro and plain; digits tune as on the keyboard. "up"/"down" are channel keys from app 1.0.
    The plain look has the website's full-screen buttons above the channel list (Retro, Help, Radio, From start; Pause on
-   the right): up from the list moves onto them, left/right along them, OK presses one, down goes back to the list; on
-   Latest Mix, up from them goes on to its videos and down from those comes back. Help is about the remote: up/down read
-   on, Back or OK closes it.
+   the right): up from the list moves onto them, left/right along them, OK presses one, down goes back to the list. On
+   Latest Mix its videos sit between the list and the buttons (by request), and up and down go through the three in that
+   order. Help is about the remote: up/down read on, Back or OK closes it.
    remote("back") returns false when there is nothing to close, and the app then offers to exit. */
 const stripOn=()=>$("screen").classList.contains("strip-on");
 const press=key=>document.body.dispatchEvent(new KeyboardEvent("keydown",{key,bubbles:true,cancelable:true}));
@@ -1389,10 +1391,11 @@ function rowEnter(){wakeUI(true); const bs=rowBtns(), b=bs.find(x=>x.id===rowLas
 function rowMove(d){const bs=rowBtns(), at=bs.indexOf(document.activeElement), b=bs[Math.max(0,Math.min(bs.length-1,at+d))]; if(b){b.focus({preventScroll:true}); rowLast=b.id} wakeUI(true)}
 function rowLeave(){if(inRow()) document.activeElement.blur()}
 function rowPress(){const b=document.activeElement; rowLast=b.id; b.click(); if(retro) rowLeave(); else if(inRow()) wakeUI(true)} // Retro: the set has no row
-// Up from the buttons on Latest Mix: its videos. Not while they are still loading (a fresh start): the remote had
-// nothing to land on there, slipped back into the channel list unseen, and right then OK tuned to Just News
-function mixUp(){if(!latestItems().length){showMix(3000); return}
-  rowLeave(); openMix(); if(!inMix()){renderMix(true); mixTo(mixCards()[0],true)} if(!inMix()) rowEnter()}
+// Into Latest Mix's videos (from the list below them or the buttons above), at the one playing; false while they are
+// still loading (a fresh start), when the remote goes on past them: it had had nothing to land on there, slipped back
+// into the channel list unseen, and right then OK tuned to Just News
+function mixGo(){if(!latestItems().length){showMix(3000); return false}
+  rowLeave(); openMix(); if(!inMix()){renderMix(true); mixTo(mixCards()[0],true)} return inMix()}
 // ⏪ and ⏩ in every look (by request, 29 Nov 2026: "the user should be able to watch the video from start too, in all
 // modes"): ⏪ the programme on now from its beginning (pressed again, from the beginning again); on Latest Mix the video
 // playing, from its beginning. ⏩ back to live from there; on Latest Mix the next video. A live broadcast is always at its
@@ -1435,14 +1438,14 @@ window.ogtv={
     return true;
   },
   // The D-pad's up and down (app 1.6 asks here first, and sets the volume when this returns false). With the channel
-  // list up they move between the rows stacked above it, as the website draws them: the list, the full-screen buttons
-  // (by request, 29 Nov 2026), and on Latest Mix its videos at the top (left/right browse them, OK plays one). In Help
-  // they read on. Anywhere else they stay the volume.
+  // list up they move between the rows stacked above it, as the website draws them: the list, on Latest Mix its videos
+  // (left/right browse them, OK plays one), and the full-screen buttons at the top (by request, 29 Nov 2026: the buttons
+  // above the mix's videos). In Help they read on. Anywhere else they stay the volume.
   nav(k){if(!started) return false;
     const h=$("help"); if(h.open){h.scrollBy({top:k==="down"?140:-140,behavior:smooth()}); return true}
-    if(inMix()){if(k==="down"){document.activeElement.blur(); rowEnter()} return true} // up in the videos: already at the top
-    if(inRow()){if(k==="down"){rowLeave(); channelList()} else if(CHANNELS[cur].menu) mixUp(); return true}
-    if(k==="up"&&stripOn()){rowEnter(); return true}
+    if(inMix()){if(k==="down"){document.activeElement.blur(); channelList()} else rowEnter(); return true}
+    if(inRow()){if(k==="down"&&!(CHANNELS[cur].menu&&mixGo())){rowLeave(); channelList()} return true} // up on the buttons: already at the top
+    if(k==="up"&&stripOn()){if(!(CHANNELS[cur].menu&&mixGo())) rowEnter(); return true}
     return false},
   pause(){if(MODE==="yt"&&player) player.pauseVideo(); pausedAt=Date.now(); keepAwake(false)}, // the app went to the background
   resume(){playingKey=null; tick()}, // back in front: rejoin the programme at this moment

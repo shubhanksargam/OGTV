@@ -325,11 +325,13 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(
 .tv-app .set.on .screen:not(.pseudo-fs){border-radius:0}
 .tv-app .set.on .screen:not(.pseudo-fs):not(:fullscreen) .crt-glass{z-index:9;border-radius:6% / 9%;box-shadow:0 0 0 40px #050404}
 .tv-app .set.on .screen.retro:not(.fx-clean):not(.pseudo-fs):not(:fullscreen)::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:rgba(255,140,50,.09)}
-/* TV app, the normal look: the static under the retro set's Steady filter, by request (29 Nov 2026): the scanlines and the
-   dark edges, without the tracking band or the tape's readout. Only while the static shows (.glitch-fx). Not the grain:
-   on a Fire Stick it took the snow from about 58 frames a second to 43, and over the snow it hardly shows. */
-.tv-app .screen.glitch-fx:not(.retro) .vhs{display:block;z-index:3}
-.tv-app .screen.glitch-fx:not(.retro) .vhs::after,.tv-app .screen.glitch-fx:not(.retro) .vhs :is(.osd,.grain){display:none}
+/* The static under the retro set's Steady filter, in every look, on the website and the TV app alike (by request, 29 Nov
+   2026: first the TV app's normal look, then "the glitch across all modes in every website and tv app"): the scanlines
+   and the dark edges, without the tracking band or the tape's readout, whatever the Mode knob says (even Clean and Quiet,
+   which otherwise drop the lines). Only while the static shows (.glitch-fx). Not the grain: on a Fire Stick it took the
+   snow from about 58 frames a second to 43, and over the snow it hardly shows. */
+.screen.glitch-fx .vhs{display:block!important;z-index:3}
+.screen.glitch-fx .vhs::after,.screen.glitch-fx .vhs :is(.osd,.grain){display:none!important}
 .vhs::before{content:"";position:absolute;inset:0;z-index:1;background:
   repeating-linear-gradient(0deg,rgba(0,0,0,.28) 0 1px,transparent 1px 3px),
   radial-gradient(110% 90% at 50% 50%,transparent 55%,rgba(0,0,0,.55))}
@@ -857,7 +859,6 @@ html:has(.pseudo-fs){overflow:hidden} /* filling the window: no page scrollbar o
 .tv-app .screen .fs,.tv-app .screen .sound,.tv-app #keyFs,.tv-app #keyHelp{display:none!important} /* the Mode knob stays: the remote's Menu key turns it */
 .tv-app .screen .retro-fs{left:14px}.tv-app .screen .help-fs{left:72px}.tv-app .screen .radio-fs{left:130px}.tv-app .screen .start-fs{left:188px}
 .tv-app .screen :is(.retro-fs,.help-fs,.radio-fs,.start-fs,.pause-fs):focus{outline:2px solid var(--marigold);outline-offset:3px;opacity:1!important}
-.tv-app .screen.strip-on .lxs{bottom:calc(5vh + 186px)} /* Latest Mix's videos above the buttons, which sit above the channel list (a TV page is only 540 px high) */
 /* Help in the TV app is about the remote: the website's sections (mouse, touch, keyboard) give way to its own */
 .help .h-tv{display:none}
 .tv-app .help .h-tv{display:block}
@@ -1084,3 +1085,14 @@ html.terms-lock,html.terms-lock body{overflow:hidden}
    up, the channel banner keeps away (the card marked Playing says what's on) */
 .screen.retro .lxs{bottom:3%;left:4%;right:4%;padding:4px 6px;gap:8px}
 .screen.lxs-on .banner{opacity:0!important;visibility:hidden}
+/* Full screen on Latest Mix, the website and the TV app alike (by request, 29 Nov 2026: "the other buttons like retro mode
+   and from start should be above the mix thread"): its videos' row at the foot, where the buttons were, and the buttons
+   above it; with the channel list up, from the bottom: the list, the videos, the buttons. --lxs-h is the row's height,
+   which app.js measures (it is smaller on a phone). On the narrowest phones From start and the sound button still sit a
+   row above the others, as they do without the mix */
+.screen:is(.pseudo-fs,:fullscreen).lxs-on .lxs{bottom:14px}
+.screen:is(.pseudo-fs,:fullscreen).lxs-on :is(.fs,.sound,.retro-fs,.help-fs,.radio-fs,.start-fs,.pause-fs){bottom:calc(22px + var(--lxs-h,58px))}
+.screen:is(.pseudo-fs,:fullscreen).strip-on .lxs{bottom:calc(5vh + 126px)}
+.screen:is(.pseudo-fs,:fullscreen).strip-on.lxs-on :is(.fs,.sound,.retro-fs,.help-fs,.radio-fs,.start-fs,.pause-fs){bottom:calc(5vh + 134px + var(--lxs-h,58px))}
+@media (max-width:560px){.screen:is(.pseudo-fs,:fullscreen).lxs-on .sound{bottom:calc(80px + var(--lxs-h,58px))}.screen:is(.pseudo-fs,:fullscreen).strip-on.lxs-on .sound{bottom:calc(5vh + 192px + var(--lxs-h,58px))}}
+@media (max-width:359px){.screen:is(.pseudo-fs,:fullscreen).lxs-on .start-fs{bottom:calc(80px + var(--lxs-h,58px))}.screen:is(.pseudo-fs,:fullscreen).strip-on.lxs-on .start-fs{bottom:calc(5vh + 192px + var(--lxs-h,58px))}}
