@@ -1363,7 +1363,7 @@ window.ogtv={
   // couldn't be reached): up from the channel list into the videos (left/right browse them, OK plays one), down back
   // to the channel list. Anywhere else they stay the volume.
   nav(k){if(!started||!CHANNELS[cur].menu) return false;
-    if(inMix()){if(k==="down"){document.activeElement.blur(); if(!stripOn()) channelList()} return true} // up in the videos: already at the top
+    if(inMix()){if(k==="down"){document.activeElement.blur(); channelList()} return true} // up in the videos: already at the top
     if(k==="up"&&stripOn()){wakeUI(true); openMix(); return true}
     return false},
   pause(){if(MODE==="yt"&&player) player.pauseVideo(); pausedAt=Date.now(); keepAwake(false)}, // the app went to the background
