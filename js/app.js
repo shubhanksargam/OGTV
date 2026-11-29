@@ -293,7 +293,7 @@ function nzBuild(){if(nzBuilt) return; nzBuilt=true; const box=document.createEl
 // clip's end is static to static. The static is held there until a moment after the hand-over (glitchHold: a picture
 // that came up meanwhile waits, glitchHide), so the channel always comes up out of the static; at most 6 s if the app
 // never hands over.
-let glitchHold=false, glitchHide=false, glitchCap=0, glitchPainted=false;
+let glitchHold=false, glitchHide=false, glitchCap=0, glitchPainted=false, soundWithPicture=false;
 function glitchGo(){clearTimeout(glitchCap); if(!glitchHold) return; glitchHold=false;
   if(glitchHide||(MODE==="yt"&&player&&player.getPlayerState&&player.getPlayerState()===1)){glitchHide=false; hideStatic()}} // the picture is playing: up it comes
 function showStatic(){staticSince=Date.now(); updateStaticInfo(); if(staticOn)return; staticOn=true; $("static").hidden=false; $("screen").classList.add("glitch-fx"); staticSound.start();
@@ -314,6 +314,7 @@ function updateStaticInfo(){const ch=CHANNELS[cur], s=onNow(), nx=upNext(), flip
 function hideStatic(){if(glitchHold){glitchHide=true; return} // keep it up at least 1.2s so the logo finishes resolving
   const wait=Math.max(0,1200-(Date.now()-staticSince));
   setTimeout(()=>{if(!staticOn||Date.now()-staticSince<1200)return; staticOn=false; cancelAnimationFrame(staticRAF); $("static").hidden=true; $("screen").classList.remove("glitch-fx"); staticSound.stop();
+    if(soundWithPicture){soundWithPicture=false; if(MODE==="yt"&&player&&!muted) player.setVolume(vol)} // the first start in the TV app: the sound arrives with the picture
     if(panelDue) waitSteady()},wait)} // the panel under the TV and the record, once the picture has settled
 
 // The sound button on the picture is an icon (by request): a speaker with waves while the sound is on (press to mute), crossed
@@ -344,7 +345,8 @@ addEventListener("online",()=>{if(!ytApi&&ytFailed) loadYT()});
 let restDone=false, restLooking=false;
 function restGo(){if(restDone) return; restDone=true; if(DATA) DATA.go(); if(typeof dialGo==="function") dialGo()}
 function restWhenSteady(){if(restDone||restLooking) return; restLooking=true; const t0=Date.now();
-  const look=()=>{if(restDone) return; let ahead=99; try{const d=player.getDuration(), f=player.getVideoLoadedFraction(), t=player.getCurrentTime(); if(d>0&&!onNow().live) ahead=d*f-t}catch(e){}
+  const look=()=>{if(restDone) return; if(TV_APP&&(!started||staticOn||Date.now()-startedAt<4e3)){setTimeout(look,1000); return} // the TV app: not under its opening or just as the picture comes out of the static
+    let ahead=99; try{const d=player.getDuration(), f=player.getVideoLoadedFraction(), t=player.getCurrentTime(); if(d>0&&!onNow().live) ahead=d*f-t}catch(e){}
     if(ahead>=8||Date.now()-t0>12e3) restGo(); else setTimeout(look,1000)};
   look()}
 // Shared by the player's first creation and every later recreation (see recreatePlayer): the ongoing playback events
@@ -353,8 +355,9 @@ function restWhenSteady(){if(restDone||restLooking) return; restLooking=true; co
 const playerEvents={
   onStateChange:e=>{const S=YT.PlayerState; dbg("video: "+({"-1":"unstarted",0:"ended",1:"playing",2:"paused",3:"buffering",5:"cued"}[e.data]||e.data));
     clearTimeout(bufTimer); clearTimeout(stallTimer);
-    if(e.data===S.PLAYING){if(ended&&!handing&&atRealEnd()===false){ended=false; gapHushed=false; interlude.stop(); $("card").hidden=true} hidePauseScreen(); rejoin();remote.playing();$("set").classList.remove("idle");hideStatic(); if(subsFor!==playingId){subsFor=playingId; applySubs()} videoUp=true; restWhenSteady(); openIris(); tvGo(); fadeCard(); keepAwake(true); skips=0; retries=0} // captions once per video, not on every resume
-    else if(e.data===S.BUFFERING){if(started&&!handing&&Date.now()-resumedAt>6e3&&!(TV_APP&&Date.now()-startedAt<8e3)) bufTimer=setTimeout(showStatic,800); // TV app: no static (with its own OGTV) for a stall just after the intro // no static while a resume catches up // a brief stall shows no static; the ident covers loading
+    if(e.data===S.PLAYING){if(ended&&!handing&&atRealEnd()===false){ended=false; gapHushed=false; interlude.stop(); $("card").hidden=true} hidePauseScreen(); rejoin();remote.playing();$("set").classList.remove("idle");hideStatic(); if(subsFor!==playingId){subsFor=playingId; applySubs()} videoUp=true; restWhenSteady(); openIris(); tvGo(); if(TV_APP&&NATIVE_INTRO) introReady(); fadeCard(); keepAwake(true); skips=0; retries=0} // captions once per video, not on every resume
+    else if(e.data===S.BUFFERING){if(TV_APP&&NATIVE_INTRO&&!started) introReady(); // the app's opening can end now: its last 6 s or so (on a Fire Stick) and YouTube's last seconds of loading go together
+      if(started&&!handing&&Date.now()-resumedAt>6e3&&!(TV_APP&&Date.now()-startedAt<8e3)) bufTimer=setTimeout(showStatic,800); // TV app: no static (with its own OGTV) for a stall just after the intro // no static while a resume catches up // a brief stall shows no static; the ident covers loading
       stallAfter(25e3)} // stuck loading (a weak or dropped connection): try again -- but not while the video is still coming in
     else if(e.data===S.UNSTARTED||e.data===S.CUED) stallAfter(12e3,()=>!needTap,"unstarted") // ready but never started (YouTube sometimes ignores the play): try the programme again -- unless the browser blocked autoplay and the picture is waiting for the viewer's tap
     else if(e.data===S.PAUSED){keepAwake(false); pausedAt=Date.now(); remote.paused(); $("set").classList.add("idle"); if(!ended&&!staticOn&&!onNow().menu) showPauseScreen()} // a backstop for pauses that don't go through pauseNow() (media keys, Bluetooth); never while static is covering a tune-in, so the two overlays can't clash
@@ -368,7 +371,7 @@ let firstTimer=0, firstTries=0;
 function firstPlayer(){if(!ytApi||player||pendingPlayer) return;
   const s=onNow(); if(s.pending||s.menu) return; const firstKey=pickOn()?"pick|"+lxPick.n:slotKey(CHANNELS[cur],s);
   const p=player=new YT.Player("yt",{videoId:s.v.id,playerVars:{autoplay:1,mute:1,controls:0,rel:0,playsinline:1,disablekb:1,iv_load_policy:3,...(s.live?{}:{start:Math.floor((tvNow()-s.start)/1000)})},
-    events:{...playerEvents, onReady:()=>{if(player!==p) return; MODE="yt"; if(muted&&primed&&!started){player.setVolume(0);player.unMute(); if(TV_APP) player.setVolume(0)} // sound allowed: open it silently, it fades up after the ident
+    events:{...playerEvents, onReady:()=>{if(player!==p) return; MODE="yt"; if(TV_APP&&NATIVE_INTRO&&!started) introReady(); // the player is in and fetching the programme: the app's opening can end (a first buffering began before this, on a Fire Stick, and came with no event) if(muted&&primed&&!started){player.setVolume(0);player.unMute(); if(TV_APP) player.setVolume(0)} // sound allowed: open it silently, it fades up after the ident
               else {player.setVolume(vol);muted?player.mute():player.unMute()}
               player.playVideo();if(!muted)checkSound();$("sound").hidden=false;
               playingKey=firstKey;tick(); // reloads only if the programme changed while loading
@@ -530,7 +533,7 @@ function toggleSound(){if(MODE!=="yt"||!player)return;soundTapped=true;if(muted&
    the channel starts muted until the first tap or key. */
 let startedAt=0, started=false, soundTapped=false, primed=false, introTimer=0, bloomTimer=0, needTap=false; // needTap: sound only after a tap on the picture (soundRefused)
 const REDUCED=matchMedia("(prefers-reduced-motion: reduce)").matches;
-function start(done){if(started)return; started=true; startedAt=Date.now(); clearTimeout(introTimer); setTimeout(guideLater,600); setTimeout(termsPop,1500); if(!RESUME) track("start","Opened"); // a resume after a reload is the same viewing
+function start(done){if(started)return; started=true; startedAt=Date.now(); clearTimeout(introTimer); setTimeout(guideLater,TV_APP?30e3:600); setTimeout(termsPop,1500); if(!RESUME) track("start","Opened"); // a resume after a reload is the same viewing
   countChannel(); const el=$("start"); if(done===true) el.hidden=true; else {el.classList.add("out"); setTimeout(()=>el.hidden=true,400); bloom()}
   if(!videoUp) showStatic(); // still tuning in: static until the picture comes
   setTimeout(()=>(window.requestIdleCallback||setTimeout)(()=>interlude.warm()),3000); // the interlude's audio engine, made ahead of time
@@ -538,6 +541,7 @@ function start(done){if(started)return; started=true; startedAt=Date.now(); clea
 function soundIn(){if(!primed)return; // not allowed yet: unmuting would make the browser pause the video; the first tap turns it on
   if(needTap){tapHint(); return}
   if(MODE==="yt"&&player) player.setVolume(0); setSound(true); if(MODE!=="yt"||!player)return; let v=0; // fade up to the viewer's level
+  if(TV_APP&&glitchHold){player.setVolume(0); soundWithPicture=true; return} // the app's opening: as on a channel change, the sound comes with the picture (hideStatic), at once
   if(TV_APP){player.setVolume(0); let k=0; // the TV app: the channel's sound rises gently over about 3 s as the picture takes over, slow at
     // first; counted in steps, not by the clock, so a stall (YouTube keeps a TV's page busy just then) pauses the rise rather than jumping it
     const rise=setInterval(()=>{if(!player){clearInterval(rise); return} k=Math.min(1,k+0.034); player.setVolume(Math.round(vol*k*k)); if(k>=1)clearInterval(rise)},100); return} // the programme changed mid-rise: the new player opens at the viewer's level
@@ -615,7 +619,10 @@ function unlock(){if(started||!identAc)return; primed=true; identAc.resume().cat
 // muted, and a reloaded page has had no click; the first tap or key brings the sound as usual), the TV app as its sound was
 if(RESUME){$("start").hidden=true; if(!RESUME.sound) primed=false; setTimeout(()=>start(true),0)}
 else if(!NATIVE_INTRO) runIdent();
-if(TV_APP) (window.requestIdleCallback||setTimeout)(()=>{tvHiss.make(); if(NZ) nzBuild()},{timeout:3000}); // and the snow's frames, made before the static first shows // the static's hiss, ready for the first static (the app's own opening never calls prepareChime)
+// The static's hiss and the snow's frames, ready before the static first shows (the app's own opening never calls
+// prepareChime). Under the app's own opening, once the first picture is up beneath it (introReady, at the TV app remote):
+// before that a Fire Stick's page thread is wanted for YouTube's player
+if(TV_APP&&!NATIVE_INTRO) (window.requestIdleCallback||setTimeout)(()=>{tvHiss.make(); if(NZ) nzBuild()},{timeout:3000});
 if(TV_APP&&!NATIVE_INTRO&&!RESUME) setTimeout(prepareChime,0); // ready long before the hand-over
 function identOut(ac,vol){ // a limiter so nothing clips, a level, and a hall send
   const sr=ac.sampleRate, lim=ac.createDynamicsCompressor(); lim.threshold.value=-10; lim.ratio.value=12; lim.attack.value=0.002; lim.release.value=0.2; lim.connect(ac.destination);
@@ -718,23 +725,17 @@ const staticSound=(()=>{
   return {start,stop};
 })();
 document.addEventListener("visibilitychange",()=>{if(document.hidden) staticSound.stop(); else if(staticOn) staticSound.start()}); // the static is heard only while it can be seen
-/* The TV app's hiss: the same sound (the hiss through its filters, the whistle under it), rendered once offline into a
-   2 s loop and played as an ordinary audio clip, because a TV's browser can send live Web Audio to an output that never
-   reaches the speakers (see the chime). Twice the website's level, for a TV's speakers, and it follows the volume. A 10 s
-   clip, at 24 kHz (the hiss stops at 7 kHz): a Fire Stick paused about 0.3 s each time a loop came round, and a channel
-   change there takes 6-7 s, so the loop's end is seldom reached. */
+/* The TV app's hiss: the same sound (the hiss through its filters, the whistle under it) played as an ordinary audio clip,
+   because a TV's browser can send live Web Audio to an output that never reaches the speakers (see the chime). Twice the
+   website's level, for a TV's speakers, and it follows the volume. A 10 s clip, at 24 kHz (the hiss stops at 7 kHz): a
+   Fire Stick paused about 0.3 s each time a loop came round, and a channel change there takes 6-7 s, so the loop's end is
+   seldom reached. A file (audio/tv-hiss.ogg, 52 KB, rendered from this same recipe by the scratch script render-hiss.mjs:
+   band-passed noise at 0.06, 1200-7000 Hz, a 2600 Hz whistle at 0.008, all at 0.6 x 100/70 x 2), not made on the page:
+   making it took about 0.6 s of a Fire Stick's page thread just as the first picture was being made (29 Nov 2026). */
 const tvHiss=(()=>{
-  let el=null, making=false, want=false, fade=0;
-  function make(){if(el||making||!window.OfflineAudioContext)return; making=true;
-    try{const sr=24000, off=new OfflineAudioContext(2,sr*10,sr), noise=off.createBuffer(1,sr*10,sr), d=noise.getChannelData(0);
-      for(let i=0;i<d.length;i++) d[i]=Math.random()*2-1;
-      const o=off.createGain(); o.gain.value=0.6*(100/70)*2; o.connect(off.destination); // the loudest volume, made softer on the clip
-      const hiss=off.createBufferSource(), hp=off.createBiquadFilter(), lp=off.createBiquadFilter(), g=off.createGain();
-      hiss.buffer=noise; hp.type="highpass"; hp.frequency.value=1200; lp.type="lowpass"; lp.frequency.value=7000; g.gain.value=0.06;
-      hiss.connect(hp); hp.connect(lp); lp.connect(g); g.connect(o); hiss.start(0);
-      const w=off.createOscillator(), wg=off.createGain(); w.frequency.value=2600; wg.gain.value=0.008; w.connect(wg); wg.connect(o); w.start(0); // 26,000 whole turns in 10 s: it loops without a click
-      off.startRendering().then(buf=>{el=new Audio(URL.createObjectURL(wavBlob(buf))); el.loop=true; el.preload="auto"; making=false; if(want) start()}).catch(()=>{making=false})}catch(e){making=false}}
-  function start(){want=true; clearInterval(fade); if(!el) return make(); el.volume=Math.min(1,Math.max(0.05,vol/70)*0.7); el.currentTime=0; el.play().catch(()=>{})}
+  let el=null, want=false, fade=0;
+  function make(){if(el)return; el=new Audio("audio/tv-hiss.ogg?v=1"); el.loop=true; el.preload="auto"}
+  function start(){want=true; clearInterval(fade); if(!el) make(); el.volume=Math.min(1,Math.max(0.05,vol/70)*0.7); el.currentTime=0; el.play().catch(()=>{})}
   function stop(){want=false; if(!el||el.paused) return; clearInterval(fade); // out over about 150 ms, as the picture returns
     fade=setInterval(()=>{if(!el) return; el.volume=Math.max(0,el.volume-0.25*el.volume-0.01); if(el.volume<=0.01){clearInterval(fade); el.pause()}},25)}
   return {make,start,stop};
@@ -1239,8 +1240,8 @@ async function loadLatest(){if(latestLoading) return; latestLoading=true;
   try{const r=await fetch("js/latest.json?t="+Date.now(),{cache:"no-store"}); if(!r.ok) throw new Error("HTTP "+r.status);
     const j=await r.json(); if(!j||!Array.isArray(j.items)) throw new Error("no list");
     LATEST={at:j.at, got:Date.now(), n:j.n, items:j.items.filter(v=>v&&/^[\w-]{11}$/.test(v.id)&&v.t)};
-    renderMix(); if(typeof dialRefresh==="function") dialRefresh(); if(guideBuilt) renderGuide();
-    if(CHANNELS[cur].menu&&!pickOn()){playingKey=null; tick()}} // Latest Mix was waiting for it: it plays now
+    if(CHANNELS[cur].menu&&!pickOn()){playingKey=null; tick()} // Latest Mix was waiting for it: it plays now, first (the player is made sooner)
+    renderMix(); if(typeof dialRefresh==="function") dialRefresh(); if(guideBuilt) renderGuide();}
   catch(e){setTimeout(loadLatest,60e3)} // tried again in a minute
   finally{latestLoading=false}}
 // The mix, in trending order: in each category its first videos this browser can play (a spare fills in for one it was
@@ -1264,6 +1265,7 @@ let mixQuiet=false; // put away by hand: no wake brings it back until the mouse 
 const mixOpen=()=>$("screen").classList.contains("lxs-on");
 const inMix=()=>$("lxStrip").contains(document.activeElement)&&document.activeElement.classList.contains("lxs-c");
 function renderMix(force){const el=$("lxStrip"); if(!el||(!force&&inMix())) return; // not while the keyboard is in it, unless asked
+  if(!mixOpen()) return; // nor while it is put away: showMix draws it as it comes up. It cost a Fire Stick about 0.9 s (two drawings, each laying out the page) just as the first picture was being made
   const had=inMix()?document.activeElement.dataset.id:"", x=el.scrollLeft;
   const list=latestItems(), groups=LX_GROUPS(), playing=pickOn()?lxPick.v.id:"";
   const ordered=groups.flatMap(g=>list.filter(v=>v.g===g)).concat(list.filter(v=>!groups.includes(v.g))); let last=null;
@@ -1451,13 +1453,25 @@ window.ogtv={
   resume(){playingKey=null; tick()}, // back in front: rejoin the programme at this moment
   ready(){return videoUp}, // the app's intro waits for the picture (it has its own time limit)
   introDone(){const g=glitchHold; if(!started) start(true); // the app's iris is open: the channel's sound rises
-    if(g){if(staticOn) staticSound.start(); nowInfo(); clearTimeout(glitchCap); glitchCap=setTimeout(glitchGo,800)}}, // app 1.7: on the static, its hiss and the channel's banner, then the picture
-  introGlitch(){if(started) return true; glitchHold=true; clearTimeout(glitchCap); glitchCap=setTimeout(glitchGo,6000); showStatic();
-    requestAnimationFrame(()=>requestAnimationFrame(()=>glitchPainted=true)); return true}, // app 1.7: its clip's iris is opening onto the static
+    if(g){staticSince=Date.now(); const id=$("ident"); id.style.animation="none"; void id.offsetWidth; id.style.animation=""; // app 1.7: the page's static, as on a channel change (by request, 30 Nov 2026):
+      if(staticOn) staticSound.start(); nowInfo(); clearTimeout(glitchCap); glitchCap=setTimeout(glitchGo,1200)}}, // the ident forming, the hiss, the channel's banner; the picture after 1.2 s at the least, with its sound
   glitchUp(){return glitchPainted||started}, // app 1.7: the static has been painted, so the clip can give way to it (a second of black otherwise, on a Fire Stick)
 };
+// App 1.7's opening holds OGTV formed until the page is ready, which it reads from ogtv.introGlitch being there, and then
+// opens its iris onto the page's static, out of which the picture comes. Since app.js 363 the page is ready only once
+// YouTube's player is in and fetching the first programme beneath the opening (its onReady; or its first buffering or
+// playing, whichever comes first; by request, 30 Nov 2026: "There should not be any lag from startup to the first channel's video being played"):
+// the opening's last seconds (the play mark, the press, the iris: about 6 s on a Fire Stick, whose page thread YouTube
+// keeps full) then go along with YouTube's last seconds of loading, and the static is a short way into the picture, not
+// 10-15 s of waiting for it. Readiness at page load had the iris open long before; at playing, it made the picture later
+// still. The snow's frames and the hiss are made then too. At most 15 s after the page started (the clip's own still runs
+// out about 7 s after that). The page's static then plays out as a channel change does (introDone).
+function glitchIn(){if(started) return true; glitchHold=true; clearTimeout(glitchCap); glitchCap=setTimeout(glitchGo,6000); showStatic();
+  requestAnimationFrame(()=>requestAnimationFrame(()=>glitchPainted=true)); return true} // its iris is opening onto the static
+function introReady(){if(!window.ogtv||ogtv.introGlitch) return; if(NZ) nzBuild(); tvHiss.make(); ogtv.introGlitch=glitchIn}
+if(TV_APP&&NATIVE_INTRO&&!RESUME) setTimeout(introReady,15e3);
 if(TV_APP) track("app-tv-start","TV app opened");
 // The programme guide is built once the intro has handed over (or after 12 s if no one presses play)
 let guideBuilt=false;
 function guideLater(){if(guideBuilt)return; guideBuilt=true; renderGuide()}
-setTimeout(guideLater,12000);
+setTimeout(guideLater,TV_APP?45e3:12000); // the TV app never shows the guide: not while its first picture is being made

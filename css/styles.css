@@ -1065,8 +1065,8 @@ html.terms-lock,html.terms-lock body{overflow:hidden}
 .room-full .wrap > :not(.main), .room-full #main-tv > :not(#room){display:none}
 /* Latest Mix (channel 45): over the picture, the carousel of the mix, words only, category by category (labels as the
    full-screen channel strip's), the one playing marked; above the buttons, and above the channel strip when that is up */
-.lxs{position:absolute;left:0;right:0;bottom:60px;z-index:5;display:flex;align-items:stretch;gap:8px;overflow-x:auto;padding:4px 14px 6px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 22px,#000 calc(100% - 22px),transparent);mask-image:linear-gradient(90deg,transparent,#000 22px,#000 calc(100% - 22px),transparent);scroll-snap-type:x proximity;scrollbar-width:none;container-type:inline-size;
-  background:linear-gradient(to top,rgba(8,6,12,.78),rgba(8,6,12,.55) 70%,transparent);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .3s ease,transform .3s ease,visibility 0s linear .3s}
+.lxs{position:absolute;left:0;right:0;bottom:44px;z-index:5;display:flex;align-items:stretch;gap:8px;overflow-x:auto;padding:4px 14px 22px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 22px,#000 calc(100% - 22px),transparent);mask-image:linear-gradient(90deg,transparent,#000 22px,#000 calc(100% - 22px),transparent);scroll-snap-type:x proximity;scrollbar-width:none;container-type:inline-size;
+  background:linear-gradient(to bottom,transparent,rgba(8,6,12,.55) 22%,rgba(8,6,12,.78) 45%,rgba(8,6,12,.78) 62%,rgba(8,6,12,.55) 80%,transparent); /* dark behind the cards, fading out above and below them alike (by request, 30 Nov 2026: it stopped hard under them); 16 px more room below for the fade, the row 16 px lower, so the cards stay put */opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .3s ease,transform .3s ease,visibility 0s linear .3s}
 .lxs::-webkit-scrollbar{display:none}
 .lxs-on .lxs{opacity:1;visibility:visible;transform:none;transition:opacity .25s ease,transform .25s ease}
 .strip-on .lxs{bottom:clamp(170px,30%,250px)}
@@ -1080,19 +1080,19 @@ html.terms-lock,html.terms-lock body{overflow:hidden}
 .lxs-by b{color:var(--marigold);font-weight:700}
 .lxs-empty{color:var(--muted);margin:8px 2px}
 @container (max-width:460px){.lxs-c{width:124px;padding:5px 7px}.lxs-t{font-size:.68rem}.lxs-by{font-size:.58rem}.lxs-g{font-size:.54rem}}
-@media (max-width:560px){.lxs{gap:7px;padding:4px 10px 6px}}
+@media (max-width:560px){.lxs{gap:7px;padding:4px 10px 22px}}
 /* the retro set's buttons are on its panel, not over the picture: the carousel sits at the foot of the tube. While it is
    up, the channel banner keeps away (the card marked Playing says what's on) */
-.screen.retro .lxs{bottom:3%;left:4%;right:4%;padding:4px 6px;gap:8px}
+.screen.retro .lxs{bottom:3%;left:4%;right:4%;padding:4px 6px;gap:8px;background:linear-gradient(to top,rgba(8,6,12,.78),rgba(8,6,12,.55) 70%,transparent)} /* at the foot of the tube: dark to its edge */
 .screen.lxs-on .banner{opacity:0!important;visibility:hidden}
 /* Full screen on Latest Mix, the website and the TV app alike (by request, 29 Nov 2026: "the other buttons like retro mode
    and from start should be above the mix thread"): its videos' row at the foot, where the buttons were, and the buttons
    above it; with the channel list up, from the bottom: the list, the videos, the buttons. --lxs-h is the row's height,
    which app.js measures (it is smaller on a phone). On the narrowest phones From start and the sound button still sit a
    row above the others, as they do without the mix */
-.screen:is(.pseudo-fs,:fullscreen).lxs-on .lxs{bottom:14px}
-.screen:is(.pseudo-fs,:fullscreen).lxs-on :is(.fs,.sound,.retro-fs,.help-fs,.radio-fs,.start-fs,.pause-fs){bottom:calc(22px + var(--lxs-h,58px))}
-.screen:is(.pseudo-fs,:fullscreen).strip-on .lxs{bottom:calc(5vh + 126px)}
-.screen:is(.pseudo-fs,:fullscreen).strip-on.lxs-on :is(.fs,.sound,.retro-fs,.help-fs,.radio-fs,.start-fs,.pause-fs){bottom:calc(5vh + 134px + var(--lxs-h,58px))}
-@media (max-width:560px){.screen:is(.pseudo-fs,:fullscreen).lxs-on .sound{bottom:calc(80px + var(--lxs-h,58px))}.screen:is(.pseudo-fs,:fullscreen).strip-on.lxs-on .sound{bottom:calc(5vh + 192px + var(--lxs-h,58px))}}
-@media (max-width:359px){.screen:is(.pseudo-fs,:fullscreen).lxs-on .start-fs{bottom:calc(80px + var(--lxs-h,58px))}.screen:is(.pseudo-fs,:fullscreen).strip-on.lxs-on .start-fs{bottom:calc(5vh + 192px + var(--lxs-h,58px))}}
+.screen:is(.pseudo-fs,:fullscreen).lxs-on .lxs{bottom:0}
+.screen:is(.pseudo-fs,:fullscreen).lxs-on :is(.fs,.sound,.retro-fs,.help-fs,.radio-fs,.start-fs,.pause-fs){bottom:calc(6px + var(--lxs-h,74px))}
+.screen:is(.pseudo-fs,:fullscreen).strip-on .lxs{bottom:calc(5vh + 110px)}
+.screen:is(.pseudo-fs,:fullscreen).strip-on.lxs-on :is(.fs,.sound,.retro-fs,.help-fs,.radio-fs,.start-fs,.pause-fs){bottom:calc(5vh + 116px + var(--lxs-h,74px))}
+@media (max-width:560px){.screen:is(.pseudo-fs,:fullscreen).lxs-on .sound{bottom:calc(64px + var(--lxs-h,74px))}.screen:is(.pseudo-fs,:fullscreen).strip-on.lxs-on .sound{bottom:calc(5vh + 174px + var(--lxs-h,74px))}}
+@media (max-width:359px){.screen:is(.pseudo-fs,:fullscreen).lxs-on .start-fs{bottom:calc(64px + var(--lxs-h,74px))}.screen:is(.pseudo-fs,:fullscreen).strip-on.lxs-on .start-fs{bottom:calc(5vh + 174px + var(--lxs-h,74px))}}
