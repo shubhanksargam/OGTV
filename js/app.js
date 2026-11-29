@@ -881,7 +881,7 @@ document.addEventListener("fullscreenchange",onFullscreenChange);
 document.addEventListener("webkitfullscreenchange",onFullscreenChange);
 /* Retro camcorder look, remembered per browser */
 let retro=!TV_APP; try{localStorage.removeItem("ogtv-retro"); const s=sessionStorage.getItem("ogtv-retro"); retro=TV_APP?s==="1":s!=="0"}catch(e){} // every visit and channel page opens in retro, the TV app in the plain look; a change lasts for this tab (or app session) only
-function setRetro(on){retro=on; if(!on) staticSound.stop(); $("main-tv").classList.toggle("retro-on",on); $("screen").classList.toggle("retro",on); $("set").classList.toggle("on",on); knobs(); $("retro").setAttribute("aria-pressed",on); $("retroFs").setAttribute("aria-pressed",on);
+function setRetro(on){retro=on; if(!on) staticSound.stop(); if(!on&&radio&&radioKind(cur)!=="music") applyRadio(false); $("main-tv").classList.toggle("retro-on",on); $("screen").classList.toggle("retro",on); $("set").classList.toggle("on",on); knobs(); $("retro").setAttribute("aria-pressed",on); $("retroFs").setAttribute("aria-pressed",on);
   try{sessionStorage.setItem("ogtv-retro",on?"1":"0")}catch(e){} osd(); if(staticOn) updateStaticInfo(); // turning retro on mid-tune-in: fill it in, not a blank green box
   if(on){if(radio) setFx(FX_RADIO); else if(fxLevel===FX_RADIO) setFx(FX_START)} // the knob shows Radio exactly when Radio is on
   if(roomFull()) onFullscreenChange()} // already full screen: stay full screen, in the other look
@@ -973,7 +973,7 @@ const FX_START=TV_APP?3:2; // Tinted on the website, Clean in the TV app (no eff
 let fxLevel=FX_START;
 function showFx(n){$("knobMode").title="Mode: "+FX_NAMES[n]; $("knobMode").style.setProperty("--rot",FX_DEG[n]+"deg")}
 function setFx(n,osdToo){n=Math.max(0,Math.min(FX_OFF,n)); if(osdToo) tvOsd(`<b>MODE</b> ${FX_NAMES[n].toUpperCase()}`);
-  if(n===FX_OFF){fxLevel=FX_START; showFx(FX_START); setRetro(false); return} // back at the start setting next time; Radio stays as it was (by request, 29 Nov 2026: a music channel stays a radio in the normal look too)
+  if(n===FX_OFF){fxLevel=FX_START; showFx(FX_START); setRetro(false); return} // back at the start setting next time; a music channel stays a radio in the normal look, any other channel goes back to its picture (setRetro; by request, 29 Nov 2026)
   fxLevel=n;
   const sc=$("screen"); sc.classList.toggle("fx-steady",n>=1); sc.classList.toggle("fx-nolines",n>=2); sc.classList.toggle("fx-clean",n>=3);
   if(n>=4) staticSound.stop(); showFx(n);
