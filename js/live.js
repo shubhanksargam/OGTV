@@ -23,9 +23,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "evoS4J9hRNk",
-   "t": "Delimitation Bill 2026 Update LIVE : stalin se nahin bani bat, indi ko laga bara jhatka!",
-   "since": "2026-11-29T13:59:01Z",
+   "id": "Bi_KrOLflOU",
+   "t": "Delimitation Bill 2026 LIVE: parisiman par rahul-stalin ki nahin bani bat- sutr | INDI Blo",
+   "since": "2026-11-29T12:42:20Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "W8xAcWPJ298",
-   "t": "LIVE: Rahul, Sonia, Kharge Meet Sharad Pawar In Mumbai To Seek Support On Delimitation Bil",
-   "since": "2026-11-29T15:42:05Z",
+   "id": "yShTAQVB1E8",
+   "t": "LIVE: Opposition Leaders Head To Mumbai To Meet Sharad Pawar After Chennai Delimitation Me",
+   "since": "2026-11-29T14:34:48Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,18 +72,18 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "qB96M2Dg_q0",
-   "t": "US-IRAN WAR LIVE: Trump's Big Announcement On Military Action Against Iran | Hormuz War | ",
-   "since": "2026-11-29T16:39:19Z",
+   "id": "lxswyaOD8KQ",
+   "t": "LIVE | KASH PATEL PRESSED ON TRUMP'S NAME IN EPSTEIN FILES | FIERY HEARING | DEMS GRILLED ",
+   "since": "2026-11-30T00:21:46Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "QOim9_fWXYw",
-   "t": "Live : aaj ki bari khabren | Anant Singh Daughter Wedding | UP Election 2027 | Delimitatio",
-   "since": "2026-11-29T13:24:10Z",
+   "id": "yOcTNzt3XGQ",
+   "t": "Ramgarh Road Accident LIVE Updates : bhishan sarak hadse men ek hi parivar ke 13 logon ki ",
+   "since": "2026-11-29T16:01:02Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
