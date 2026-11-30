@@ -81,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "u-bM_k3jygE",
-   "t": "Live : aaj ki bari khabren| Delimitation Bill 2026| UP Election 2027 | CM Samrat | RJD| An",
-   "since": "2026-11-30T15:06:45Z",
+   "id": "uSirKGM9GiU",
+   "t": "Delimitation Bill Live: aaj ki bari khabren | Parliament Special Session | PM Modi | RJD |",
+   "since": "2026-11-30T17:13:47Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
