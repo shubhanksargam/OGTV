@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "SD-EUlYP_bQ",
-   "t": "Lokasbha men pesh huaa parisiman bil LIVE | Delimitation Bill News | Lok Sabha | India Blo",
-   "since": "2026-11-30T08:12:34Z",
+   "id": "FOqI7FskBY8",
+   "t": "Sansad se rahul gandhi... sidhe LIVE | Delimitation Bill Parliament Session News | Modi | ",
+   "since": "2026-11-30T08:41:20Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,23 +30,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "tTxSHY53i8E",
-   "t": "Delimitation Bill Live Update LIVE: parisiman bil par sansad se sidhe LIVE | PM Modi | Ind",
-   "since": "2026-11-30T07:19:25Z",
+   "id": "2cUbQONlVLw",
+   "t": "Delimitation Bill 2026 LIVE : parishman bil par lokasbha men jordar bahas shuru LIVE",
+   "since": "2026-11-30T09:03:01Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "2eRJdkkzkFw",
-   "t": "Delimitation Bill Rahul Gandhi Speech Viral Live: Rahul Gandhi |Parliament Special Session",
-   "since": "2026-11-30T03:33:43Z",
+   "id": "9XgALIJzqUo",
+   "t": "PM Modi Speech on Delimitation Bill Viral Live: Rahul Gandhi | Parliament Special Session ",
+   "since": "2026-11-30T05:51:23Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "_osvkGjj-EY",
-   "t": "Mid Day Prime LIVE : purane-nae vidheyak men 5 bare antar | parisiman aur mahila aarakshan",
-   "since": "2026-11-30T07:32:37Z",
+   "id": "GD6H1bpDGXU",
+   "t": "Lok Sabha LIVE : parisiman bil | Delimitation Bill | Parliament Session | Amit Shah | Akhi",
+   "since": "2026-11-30T09:06:25Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "zQVuRrEFs6o",
-   "t": "US-Iran War LIVE: US Tests Nuclear-Capable ICBM As Global Tensions Escalate Like Never Bef",
-   "since": "2026-11-30T01:28:43Z",
+   "id": "MWuA75oqSJ8",
+   "t": "Russia-Ukraine War LIVE: Putin Unleashes Hypersonic Missile Terror On Ukraine, Blasts Shak",
+   "since": "2026-11-30T02:49:33Z",
    "src": "WION",
    "lang": "en"
   },
@@ -95,10 +95,17 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "XZtqditiR1M",
-   "t": "Delimitation Bill News LIVE: lokasbha men parisiman bil pesh ! | Lok Sabha | India Bloc",
-   "since": "2026-11-30T05:52:00Z",
+   "id": "Z-9AAV3SA-w",
+   "t": "Lok Sabha LIVE: lokasbha ki karyavahi laiv | India Bloc | Delimitation Bill News",
+   "since": "2026-11-30T06:30:44Z",
    "src": "Zee Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "HnhDGtsdKi4",
+   "t": "Akhilesh Yadav Live | Bihar News | News4Nation",
+   "since": "2026-11-30T08:44:19Z",
+   "src": "News4Nation",
    "lang": "hi"
   },
   {
@@ -111,9 +118,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "UODnwQMVhwc",
-   "t": "Special Lok Sabha Session LIVE: Centre's Big Delimitation Push | PM Modi | Rahul Gandhi | ",
-   "since": "2026-11-30T05:29:36Z",
+   "id": "bu5rbMtvATE",
+   "t": "Special Parliament Session 2026 LIVE: Ruckus in Lok Sabha as Government Introduces Delimit",
+   "since": "2026-11-30T06:18:00Z",
    "src": "IGR",
    "lang": "en"
   },
@@ -125,9 +132,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "zQVuRrEFs6o",
-   "t": "US-Iran War LIVE: US Tests Nuclear-Capable ICBM As Global Tensions Escalate Like Never Bef",
-   "since": "2026-11-30T01:28:43Z",
+   "id": "cFLc6rs7Hyc",
+   "t": "Saudi Under Attack LIVE: Houthis Claim Attacks On Key Saudi Ports Jeddah And Jizan In New ",
+   "since": "2026-11-30T08:35:44Z",
    "src": "WION",
    "lang": "en"
   },
