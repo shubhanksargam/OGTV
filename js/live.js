@@ -2,65 +2,58 @@
 const LIVE = {
  "news": [
   {
-   "id": "Nn4ISdWUhE4",
-   "t": "Parliament Session Delimitation Bill LIVE Update: parisiman bil par lokasbha se laiv | PM ",
-   "since": "2026-11-30T05:32:12Z",
+   "id": "MS0K7auKUyw",
+   "t": "Delimitation Bill 2026: sadan ke bahar Rahul Gandhi aur Kiren Rijiju ke bich huee batchit ",
+   "since": "2026-11-30T18:14:40Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "463D9gCf3Fg",
-   "t": "Delimitation Bill Parliament Session News LIVE: sansad se rahul gandhi, sidhe LIVE | Big B",
-   "since": "2026-11-30T07:46:28Z",
+   "id": "cKndg-A1RFs",
+   "t": "Parliament Session Delimitation Bill LIVE Update: aadhi rat huaa 'khela'? | PM Modi | Rahu",
+   "since": "2026-11-30T18:02:52Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "FOqI7FskBY8",
-   "t": "Sansad se rahul gandhi... sidhe LIVE | Delimitation Bill Parliament Session News | Modi | ",
-   "since": "2026-11-30T08:41:20Z",
+   "id": "Bm9csd7jI9I",
+   "t": "Achanak palat gae sansad?parisiman bil par sansadmen ghamasan?LIVE | Delimitation Bill | L",
+   "since": "2026-11-30T15:33:15Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "SBzTJVouT78",
-   "t": "Delimitation Bill 2026 Update LIVE: parisiman bil sansad se sidha | Parliament Session | A",
-   "since": "2026-11-30T05:28:37Z",
+   "id": "J9BbwxCDnPU",
+   "t": "Aaj Ki Baat LIVE | Rajat Sharma : modi ke saport men MPs kaise aae ? | Delimitation Bill |",
+   "since": "2026-11-30T15:00:37Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "2cUbQONlVLw",
-   "t": "Delimitation Bill 2026 LIVE : parishman bil par lokasbha men jordar bahas shuru LIVE",
-   "since": "2026-11-30T09:03:01Z",
+   "id": "SW9a_oGKcts",
+   "t": "Delimitation Bill 2026 Live : parisiman bil..kangres ke sath dhokha..rahul bhi rah hairan!",
+   "since": "2026-11-30T18:37:55Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "9XgALIJzqUo",
-   "t": "PM Modi Speech on Delimitation Bill Viral Live: Rahul Gandhi | Parliament Special Session ",
-   "since": "2026-11-30T05:51:23Z",
+   "id": "LlY8ERLIvz4",
+   "t": "Live: Desh Ki Pathshala With Sushant Sinha |desh ki pathshala Episode 165 | PM Modi | Deli",
+   "since": "2026-11-30T15:20:31Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "GD6H1bpDGXU",
-   "t": "Lok Sabha LIVE : parisiman bil | Delimitation Bill | Parliament Session | Amit Shah | Akhi",
-   "since": "2026-11-30T09:06:25Z",
-   "src": "DD News",
-   "lang": "hi"
-  },
-  {
-   "id": "A5QiklLA2WE",
-   "t": "LIVE: NDTV Creators’ Manch 2026 | Day 3: Varanasi Edition | Music, Art, Poetry & Culture",
-   "since": "2026-11-30T05:00:45Z",
+   "id": "5CKksNr3VMc",
+   "t": "Lok Sabha LIVE | Special Parliament Session 2026 | Delimitation Bill | Modi Vs Oppn | Rahu",
+   "since": "2026-11-30T13:56:25Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "xBeUG47WKNU",
-   "t": "Delimitation Debate LIVE: Special Parliament Session On Delimitation Bill | Modi Govt vs O",
-   "since": "2026-11-30T05:33:25Z",
+   "id": "xg0lS_u_VYU",
+   "t": "Rajdeep Show LIVE: Congress Isolated On Delimitation? INDIA Bloc Rift Deepens In Parliamen",
+   "since": "2026-11-30T15:34:43Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,76 +65,62 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "8LXyErfu-bw",
-   "t": "LIVE | Trump’s EXPLOSIVE Warning Stuns Iran: 'We’ll Bomb Again' | Trump Latest News Live |",
-   "since": "2026-11-30T01:57:54Z",
+   "id": "LNXZ61PGp3k",
+   "t": "Donald Trump Speech LIVE: Trump’s Sudden Announcement Before Christmas 2026 | US News LIVE",
+   "since": "2026-11-30T17:08:54Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "60a0FtIF_M0",
-   "t": "Lok Sabha Live: Special Parliament Session | Delimitation Bill | Women Reservation | Modi ",
-   "since": "2026-11-30T05:33:02Z",
+   "id": "Joz6KGOggYs",
+   "t": "Hegseth Grilled LIVE: Ossoff Explodes in Fiery Senate Hearing Over US-Iran War Claims | N1",
+   "since": "2026-11-30T12:57:46Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "mY7u88UJrpI",
-   "t": "Delimitation Bill LIVE Updates : sansad ka vishesh satr | Parliament Session | INDIA BLOC ",
-   "since": "2026-11-30T07:40:25Z",
+   "id": "u-bM_k3jygE",
+   "t": "Live : aaj ki bari khabren| Delimitation Bill 2026| UP Election 2027 | CM Samrat | RJD| An",
+   "since": "2026-11-30T15:06:45Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "Z-9AAV3SA-w",
-   "t": "Lok Sabha LIVE: lokasbha ki karyavahi laiv | India Bloc | Delimitation Bill News",
-   "since": "2026-11-30T06:30:44Z",
-   "src": "Zee Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "HnhDGtsdKi4",
-   "t": "Akhilesh Yadav Live | Bihar News | News4Nation",
-   "since": "2026-11-30T08:44:19Z",
-   "src": "News4Nation",
-   "lang": "hi"
-  },
-  {
-   "id": "-1ZwQELLvjg",
-   "t": "Lokasbha men naya parisiman bil pesh: vipaksh ka hangama, bil par 16 ghante hogi bahas LIV",
-   "since": "2026-11-30T07:19:02Z",
-   "src": "First Bihar Jharkhand",
+   "id": "yKwcBm5xU-k",
+   "t": "Abhi transphar-posting par shiksha mantri mithilesh tivari ne bulaee pres konphrens,ho gay",
+   "since": "2026-11-30T13:10:30Z",
+   "src": "Kashish News",
    "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "bu5rbMtvATE",
-   "t": "Special Parliament Session 2026 LIVE: Ruckus in Lok Sabha as Government Introduces Delimit",
-   "since": "2026-11-30T06:18:00Z",
+   "id": "0_rPWUdvKxc",
+   "t": "The Palki Sharma Show | November 30, 2026 | IGR | India Global Review",
+   "since": "2026-11-30T15:30:02Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "NNTBS3AjWc8",
-   "t": "Houthis Bombard Key Saudi Targets, Leave Pakistan Army Red-Faced | Firstpost Live",
-   "since": "2026-11-30T04:29:59Z",
+   "id": "qzFJCzMr5rg",
+   "t": "LIVE | 'Carrier-Killer at Sea': Putin Launches Russia's Newest Nuclear-Powered Submarine |",
+   "since": "2026-11-30T15:27:18Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "cFLc6rs7Hyc",
-   "t": "Saudi Under Attack LIVE: Houthis Claim Attacks On Key Saudi Ports Jeddah And Jizan In New ",
-   "since": "2026-11-30T08:35:44Z",
+   "id": "MWuA75oqSJ8",
+   "t": "Russia-Ukraine War LIVE: Putin Unleashes Hypersonic Missile Terror On Ukraine, Blasts Shak",
+   "since": "2026-11-30T02:49:33Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "osukQRIIJzg",
-   "t": "Lok Sabha Session LIVE: Delimitation Bill 2026 | INDIA bloc Vs BJP NDA | DMK MPs | Parliam",
-   "since": "2026-11-30T07:40:56Z",
+   "id": "d9iI6EhuOAQ",
+   "t": "LIVE: Duterte On Trial At ICC Over Death Squads | Ex-Philippines President Faces Humanity ",
+   "since": "2026-11-30T09:08:58Z",
    "src": "Mint",
    "lang": "en"
   },
