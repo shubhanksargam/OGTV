@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "4MsC5NFxni8",
-   "t": "Rajya Sabha LIVE On Delimitation Bill: kros voting ka pura 'raj'? | Sansad LIVE | Congress",
-   "since": "2026-12-02T08:40:52Z",
+   "id": "dvkIgyBGJiE",
+   "t": "Parisiman bil par rajyasbha men sabse bara phaisla! sabhi hairanLIVE | Rajya Sabha | Kharg",
+   "since": "2026-12-02T10:28:37Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,16 +30,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "K4jV_lLTvaQ",
-   "t": "Delimitation Bill in Rajya Sabha LIVE: rajyasbha men parisiman bil pesh.. palat gaya pura ",
-   "since": "2026-12-02T08:46:00Z",
+   "id": "IXntYHSwZv8",
+   "t": "Delimitation Bill Rajya Sabha Voting LIVE: rajyasbha men bil par voting se pahle bara ulat",
+   "since": "2026-12-02T09:37:32Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "s97mKSX6QD0",
-   "t": "LIVE: Delimitation Bill | Lok Sabha | Women Reservation | PM Modi | Rajya Sabha | Aman Cho",
-   "since": "2026-12-02T07:32:30Z",
+   "id": "c8TMK7V9iw8",
+   "t": "PM Modi Speech on Delimitation Bill Viral Live: Rahul Gandhi |Parliament Special Session R",
+   "since": "2026-12-02T08:37:47Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ggedIRVSfPc",
-   "t": "Mallikarjun Kharge LIVE: Rajya Sabha Debate On Women's Reservation, Delimitation Bill | IN",
-   "since": "2026-12-02T09:03:50Z",
+   "id": "oDX-VHMPDwM",
+   "t": "RAJYA SABHA LIVE DEBATE | DELIMITATION 2026 | Parliament LIVE: Lok Sabha Session | NDTV LI",
+   "since": "2026-12-02T10:25:12Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "1cwE9HxzaxY",
-   "t": "Rajya Sabha LIVE: Delimitation Bill Faces Crucial Test After Lok Sabha Clearance | WION",
-   "since": "2026-12-02T09:07:35Z",
+   "id": "Abcdy65P438",
+   "t": "Pacific Rim Earthquake LIVE : Three Major Quakes In Three Days, Ring Of Fire Awakens Again",
+   "since": "2026-12-02T09:40:56Z",
    "src": "WION",
    "lang": "en"
   },
@@ -79,33 +79,19 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "7JFm08bwucs",
-   "t": "Delimitation Battle in Rajya Sabha LIVE: 16-Hour Debate Over Historic Bills | Parliament |",
-   "since": "2026-12-02T08:33:16Z",
+   "id": "1A6SRy9oM4U",
+   "t": "‘Be A Man!’ Elissa Slotkin Challenges Pete Hegseth Over Standing Up To Trump In Tense Sena",
+   "since": "2026-12-02T08:44:03Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "cOWQBZMirZ4",
-   "t": "Delimitation Bill 2026 LIVE : parisiman bil 2026 ke lie in sansdon par kros voting ka aaro",
-   "since": "2026-12-02T08:56:01Z",
+   "id": "wwVbeA6laN8",
+   "t": "Delimitation Bill In Rajyasabha LIVE : parisiman bil par rajyasbha men jordar hangama! Kha",
+   "since": "2026-12-02T10:41:36Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "6rU6Yzce_AU",
-   "t": "Amit Shah On On Delimitation LIVE : rajyasbha men parisiman par kendriy grih mantri amit s",
-   "since": "2026-12-02T09:09:09Z",
-   "src": "Zee Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "0MlgGrQg328",
-   "t": "Delimitation Bill: parisiman bil ke paksh men vot dene ke aarop par bharke Pappu Yadav | A",
-   "since": "2026-12-02T05:37:42Z",
-   "src": "ABP Bihar",
    "lang": "hi"
   },
   {
@@ -116,9 +102,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "iTEPpXhynPQ",
-   "t": "Bihar vidhanmandal ke shitkalin satr ka tisre din, vipaksh ka jordar hangama LIVE",
-   "since": "2026-12-02T08:39:08Z",
+   "id": "vDUEvX0grjA",
+   "t": "Parisiman bil ko par rajyasbha men aamne samne aae mallikarjun kharge aur amit shah LIVE",
+   "since": "2026-12-02T10:26:18Z",
    "src": "First Bihar Jharkhand",
    "lang": "hi"
   }
@@ -132,23 +118,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "hn9ZtC18IHY",
-   "t": "SAUDI HOUTHI WAR LIVE: Deadly Houthi Attack In Saudi Arabia Reports Say 60 Yemeni Soldiers",
-   "since": "2026-12-02T06:46:42Z",
+   "id": "F1QNZHS2qtY",
+   "t": "US Iran War LIVE: Ghalibaf Warns Gulf Oil Exports Could Stop If Tehran Is Blocked",
+   "since": "2026-12-02T03:45:19Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "1cwE9HxzaxY",
-   "t": "Rajya Sabha LIVE: Delimitation Bill Faces Crucial Test After Lok Sabha Clearance | WION",
-   "since": "2026-12-02T09:07:35Z",
+   "id": "Abcdy65P438",
+   "t": "Pacific Rim Earthquake LIVE : Three Major Quakes In Three Days, Ring Of Fire Awakens Again",
+   "since": "2026-12-02T09:40:56Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "V1qgY1Ba9Us",
-   "t": "LIVE: Mallikarjun Kharge Speaks In Rajya Sabha On Delimitation Bill, Congress' Stand In Fo",
-   "since": "2026-12-02T09:05:00Z",
+   "id": "rKAGZButlko",
+   "t": "RAJYA SABHA LIVE: Govt To Bring Delimitation Bill To RS After Lok Sabha Clearance | JP Nad",
+   "since": "2026-12-02T07:39:51Z",
    "src": "Mint",
    "lang": "en"
   },
