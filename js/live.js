@@ -2,96 +2,103 @@
 const LIVE = {
  "news": [
   {
-   "id": "W1q88LYumQ0",
-   "t": "Breaking News: Mallikarjun Kharge se milne pahunche rohit pavar, NCP (SP) se diya tha isti",
-   "since": "2026-12-04T06:53:30Z",
+   "id": "lc2DBjxbGE8",
+   "t": "Black & White with Anjana Om Kashyap LIVE | Women Reservation Bill | BJP | PM Modi | Rahul",
+   "since": "2026-12-04T15:23:22Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "ChMO8F0Fs8c",
-   "t": "NCP-SP Party Clash News LIVE: NCP sharad gut men utha vidroh ka tuphan! istiphon ki lain? ",
-   "since": "2026-12-04T08:00:14Z",
+   "id": "DTveeJB3Bh8",
+   "t": "Clash on RJD Over Delimitation Bill Cross-voting LIVE: Misa Bharti ka kabulnama | Lalu Yad",
+   "since": "2026-12-04T12:06:06Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "b3Cc60P6xi4",
-   "t": "Today Breaking News LIVE | Delimitation Bill Passed | Parliament | PM Modi | Amit Shah |Mi",
-   "since": "2026-12-04T07:37:14Z",
+   "id": "gKn4tYmTI9g",
+   "t": "Rajyasbha men kisne ki kros voting? khulase se rahul bhi hairan! | Delimitation Bill | Mod",
+   "since": "2026-12-04T14:42:37Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "-ODK4Ps40rk",
-   "t": "Kahani Kursi Ki LIVE | Saurav Sharma: sapa ka irada UP ke tukre? kisne diya vipaksh ko dho",
-   "since": "2026-12-04T07:27:03Z",
+   "id": "z3GvYlXlt4Q",
+   "t": "Aaj Ki Baat LIVE : PM modi ka desh ki mahilaon ko naya kamitment | PM Modi Tirupati Visit ",
+   "since": "2026-12-04T15:00:29Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "M-DOfVJEniY",
-   "t": "Rajya Sabha LIVE: shah ke is bayan se hil uthi sansand,bhashan vayral| Amit Shah Vs Kharge",
-   "since": "2026-12-04T07:07:41Z",
+   "id": "dyQgYoNDg7s",
+   "t": "DNA LIVE: chunavi rajy chhorkar 'dakshin' kyon gae piem? | bangladesh ki sena..hasina ke s",
+   "since": "2026-12-04T15:20:51Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "XsDgAiNDrYA",
-   "t": "Live: sansad se mahila aarakshan bil pas, muslim mahilaon ki balle balle! | PM Modi | Deli",
-   "since": "2026-12-04T06:41:00Z",
+   "id": "SP8g70FAzlc",
+   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala EP 169 | PM Modi | Delimita",
+   "since": "2026-12-04T15:13:48Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "kho_oKPTKSY",
-   "t": "News Punch LIVE : bil pas bana naya itihas jashn men duba desh | DD News",
-   "since": "2026-12-04T08:29:06Z",
+   "id": "yxXsR5uRlYU",
+   "t": "DECODE Live: Sudhir Chaudhary | Delimitation | Kathmulla | PM Modi Tirupati | DMK Congress",
+   "since": "2026-12-04T15:28:14Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "4vRTTpJ9Em8",
-   "t": "Captain Amarinder Singh Today News | Amarinder Singh Returns To Congress, \"Won't Fight Pol",
-   "since": "2026-12-04T08:12:41Z",
+   "id": "aesryInomA4",
+   "t": "Delimitation Bill | Rahul's Revenge? Street Rampage Unleashed | India Matters LIVE",
+   "since": "2026-12-04T15:28:55Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "efmGPi_mEVE",
-   "t": "LIVE: Captain Amarinder Singh Rejoins Congress | Punjab Politics | Punjab Elections 2027",
-   "since": "2026-12-04T07:28:13Z",
+   "id": "HPr5qi1j7Yk",
+   "t": "Rajdeep Sardesai Show Live: Delimitation Good Or Bad For Democracy? Prashant Kishor | RJD ",
+   "since": "2026-12-04T15:36:25Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "Huly-IQjnwI",
-   "t": "Saudi Under Attack LIVE: Houthis Claim Deadly Missile Attack On King Khalid Airport Again ",
-   "since": "2026-12-04T01:26:04Z",
+   "id": "ccOpQWVtauc",
+   "t": "LIVE | India: Baby Trafficking Racket BUSTED: Tribal Babies on Sale for Up to ₹5 Lakh | GR",
+   "since": "2026-12-04T15:29:41Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "mU6NW-CL1Fw",
-   "t": "Trump LIVE: Huge Announcement Sparks US High Alert Fears | Breaking News | WORLD NEWS LIVE",
-   "since": "2026-12-04T01:30:16Z",
+   "id": "0EiBPbsnKb0",
+   "t": "US News Live: Biggest Arrest in US History? DOJ Drops Trump Assassination Plot Bombshell",
+   "since": "2026-12-04T12:13:32Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "bNEms201k24",
-   "t": "LIVE: Republicans Turn on Trump Ally! Nvidia CEO Grilled Over China Chip Scandal | Trump |",
-   "since": "2026-12-04T07:46:40Z",
+   "id": "3Hq8RgmzsHI",
+   "t": "LIVE: Kash Patel LOSES COOL In Fiery Senate Hearing | FBI Director Grilled On Capitol Hill",
+   "since": "2026-12-04T08:33:34Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "cFzC6LE9oRY",
-   "t": "Delimitation Bill Cross Voting News LIVE: Tejashwi Yadav sahit RJD sansdon par Lalu Yadav ",
-   "since": "2026-12-04T07:53:37Z",
+   "id": "dZu9oTZY1E4",
+   "t": "Anant Singh in Jail Live : anant sinh ne kiya sarendar peshi ke bad gae beoor jel !| Dular",
+   "since": "2026-12-04T15:22:02Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "kecFbMH5lbM",
+   "t": "Delimitation Bill Cross Voting : lalu parivar phir bikhra! ghar chhorkar kahan gaeen rohin",
+   "since": "2026-12-04T11:38:53Z",
+   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -100,48 +107,34 @@ const LIVE = {
    "since": "2026-12-04T05:14:02Z",
    "src": "ABP Bihar",
    "lang": "hi"
-  },
-  {
-   "id": "heCk-05ctPM",
-   "t": "Bihar Vidhansabha se shitkalin satr dekhiye Live | Bihar News | News4Nation",
-   "since": "2026-12-04T08:33:22Z",
-   "src": "News4Nation",
-   "lang": "hi"
-  },
-  {
-   "id": "LooDGOag89c",
-   "t": "Bihar vidhanmandal ke shitkalin satr ka aakhiri din: vipaksh ka jordar hangama LIVE",
-   "since": "2026-12-04T08:31:52Z",
-   "src": "First Bihar Jharkhand",
-   "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "oDFaRVkX1O8",
-   "t": "LIVE: Nvidia CEO Jensen Huang Testifies Before US Senate | IGR | India Global Review",
-   "since": "2026-12-03T15:05:35Z",
+   "id": "OD_zqPP6qP8",
+   "t": "The Palki Sharma Show | December 4, 2026 | IGR | India Global Review",
+   "since": "2026-12-04T15:29:17Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "XaX5ikrbCAI",
-   "t": "War Escalates As Iran Claims More Tankers Hit Naval Mines in Hormuz, Defying Trump's US Bl",
-   "since": "2026-12-04T03:26:21Z",
+   "id": "gRiyTNArZ7I",
+   "t": "LIVE: US Aircraft Carrier Leaves War Zone After Iran's Threatens to Destroy Trump's Ships ",
+   "since": "2026-12-04T15:27:35Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "Huly-IQjnwI",
-   "t": "Saudi Under Attack LIVE: Houthis Claim Deadly Missile Attack On King Khalid Airport Again ",
-   "since": "2026-12-04T01:26:04Z",
+   "id": "ccOpQWVtauc",
+   "t": "LIVE | India: Baby Trafficking Racket BUSTED: Tribal Babies on Sale for Up to ₹5 Lakh | GR",
+   "since": "2026-12-04T15:29:41Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "X7tW1gLx49E",
-   "t": "Philippines Senate LIVE | VP Sara Duterte Faces Senators In Explosive Impeachment Hearing ",
-   "since": "2026-12-04T05:35:56Z",
+   "id": "R7GtQU_n2mk",
+   "t": "LIVE | 'Day Of Rage': Hezbollah Supporters Clash With Lebanese Police Amid Anti-Government",
+   "since": "2026-12-04T12:41:37Z",
    "src": "Mint",
    "lang": "en"
   },
