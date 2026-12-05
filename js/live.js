@@ -2,16 +2,16 @@
 const LIVE = {
  "news": [
   {
-   "id": "8IDE2MxDkiU",
-   "t": "Round Table Live With Anjana Om Kashyap | Women Reservation | PM Modi | Rahul Gandhi | Aaj",
-   "since": "2026-12-05T15:28:09Z",
+   "id": "3-3AGyav2Nw",
+   "t": "Cross Voting Bihar Politics: misa bharti samet 3 RJD sansad honge parti se nilanbit? | Tej",
+   "since": "2026-12-05T17:23:32Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "XOYAAAthDRE",
-   "t": "RJD Family Cross Voting Controversy LIVE: lalu parivar men phut ka sabse bara karan chal g",
-   "since": "2026-12-05T17:28:50Z",
+   "id": "R-czRg41M5g",
+   "t": "UP Election 2027 LIVE: yupi men tuta sabse bara rikord, 17 din men 52 lakh+ votar...! | Br",
+   "since": "2026-12-05T17:06:47Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -23,9 +23,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "aUnTlZ0Ns1E",
-   "t": "Aaj Ki Badi Khabar LIVE: PM Modi Tirupati Visit | UPPSC PCS Prelims 2026 | CM Yogi |RJD Cr",
-   "since": "2026-12-05T01:07:52Z",
+   "id": "H8TChFMkkAs",
+   "t": "Kahani Kursi Ki Live: bhaee-bahan se rohini ka morcha, RJD ka ab kya hoga? RJD Rift | Lalu",
+   "since": "2026-12-05T07:31:17Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -51,23 +51,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "TLBQrPe9S30",
-   "t": "Live: Smriti Irani Slams Rahul Gandhi | Calls Him 'Politically Incompetent' | Delimitation",
-   "since": "2026-12-05T17:26:37Z",
+   "id": "9g3z99zDoNI",
+   "t": "Balochistan Mine Attack News Live: Mine Attack Leaves 8 Dead, Including 3 Foreign Workers ",
+   "since": "2026-12-05T18:06:05Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "fC43Kxi5Q9U",
-   "t": "Saudi Under Attack LIVE: Huge Explosions Rock Riyadh as Houthi Missiles Rain Down | WION",
-   "since": "2026-12-05T01:40:51Z",
+   "id": "A074i_CevXY",
+   "t": "Russia-Ukraine War LIVE: Russian Missiles Hit Shopping Centre as Deadly Attacks Rock Ukrai",
+   "since": "2026-12-05T01:28:27Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "an0WIDOKLXU",
-   "t": "Trump LIVE: President's White House Speech Goes Viral | Trump News LIVE | Full Address Liv",
-   "since": "2026-12-05T17:07:40Z",
+   "id": "7uOzvvlJopI",
+   "t": "Trump LIVE: President Trump Delivers Major Nuclear Emergency Warning | US On High? | Trump",
+   "since": "2026-12-05T18:33:17Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -111,23 +111,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Kz208HKLHMg",
-   "t": "LIVE: Houthis Fire Ballistic Missile At Saudi Port, Riyadh Warns Of Retaliation After Fara",
-   "since": "2026-12-05T11:27:13Z",
+   "id": "FBPGdrCN8o8",
+   "t": "LIVE | Iran Claims Another U.S. F-16 Downed: Trump's Setback As Tehran's Missile Threat Gr",
+   "since": "2026-12-05T15:12:19Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "fC43Kxi5Q9U",
-   "t": "Saudi Under Attack LIVE: Huge Explosions Rock Riyadh as Houthi Missiles Rain Down | WION",
-   "since": "2026-12-05T01:40:51Z",
+   "id": "A074i_CevXY",
+   "t": "Russia-Ukraine War LIVE: Russian Missiles Hit Shopping Centre as Deadly Attacks Rock Ukrai",
+   "since": "2026-12-05T01:28:27Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "MC6oKPkEYIE",
-   "t": "LIVE: US Army Set to Execute Nidal Hasan by Firing Squad in First Such Military Execution ",
-   "since": "2026-12-05T17:37:05Z",
+   "id": "_Afxbh3LFsc",
+   "t": "LIVE: 'SHE WAS 20 YEARS YOUNGER!' Jensen Huang Grilled Over Affair As Senator Raises Secur",
+   "since": "2026-12-05T03:53:26Z",
    "src": "Mint",
    "lang": "en"
   },
