@@ -2,72 +2,72 @@
 const LIVE = {
  "news": [
   {
-   "id": "PWGrWZvxWFE",
-   "t": "Roka yupi ka bantvara,modi ka chunavi nara! UP Election 2027 | PM Modi | Akhilesh Yadav | ",
-   "since": "2026-12-05T12:21:28Z",
+   "id": "8IDE2MxDkiU",
+   "t": "Round Table Live With Anjana Om Kashyap | Women Reservation | PM Modi | Rahul Gandhi | Aaj",
+   "since": "2026-12-05T15:28:09Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "QwoFGNKv7lQ",
-   "t": "Sandeep Chaudhary LIVE: mile 1.5 karor vot...kise paregi chunavi chot ? | UP Election 2027",
-   "since": "2026-12-05T13:28:55Z",
+   "id": "XOYAAAthDRE",
+   "t": "RJD Family Cross Voting Controversy LIVE: lalu parivar men phut ka sabse bara karan chal g",
+   "since": "2026-12-05T17:28:50Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "P-ScD9roj2w",
-   "t": "News Headquarter LIVE : paharon par barph'bhari'kahin jashn, kahin jam! |Himachal | Heavy ",
-   "since": "2026-12-05T13:27:26Z",
+   "id": "_39l2zznsZ0",
+   "t": "Parisiman par mili har ke bad Rahul ka chaunkane vala ailan! LIVE | Delimitation Bill | Ra",
+   "since": "2026-12-05T16:16:13Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "H8TChFMkkAs",
-   "t": "Kahani Kursi Ki Live: bhaee-bahan se rohini ka morcha, RJD ka ab kya hoga? RJD Rift | Lalu",
-   "since": "2026-12-05T07:31:17Z",
+   "id": "aUnTlZ0Ns1E",
+   "t": "Aaj Ki Badi Khabar LIVE: PM Modi Tirupati Visit | UPPSC PCS Prelims 2026 | CM Yogi |RJD Cr",
+   "since": "2026-12-05T01:07:52Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "Dox4hda_5qs",
-   "t": "Australian Citizens Hostage LIVE : ostreliyaee nagrikon ko bandhak banate hi pakistan men ",
-   "since": "2026-12-05T12:46:11Z",
+   "id": "Qe7-ugkoaIY",
+   "t": "Big Announcement In Mathura LIVE: mathura par ailan, alart par phors..sadhu-santon ne sabk",
+   "since": "2026-12-05T14:46:43Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "DTI9avotWKw",
-   "t": "Aar Paar With Rubika Liyaquat : India Alliance Clash | Delimitation Bill Cross Voting | Ra",
-   "since": "2026-12-05T13:15:16Z",
+   "id": "qYeLMbYlFyc",
+   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode 170 | PM Modi | UP ",
+   "since": "2026-12-05T15:20:51Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "wwYe6jKkmoA",
-   "t": "Rohit Pawar News LIVE | Rohit Pawar Eyes Congress: India's Political Realignments",
-   "since": "2026-12-05T13:15:36Z",
+   "id": "VnFRckZrUD0",
+   "t": "Delimitation Bill | 'Traitor' Politics: Has Congress Crossed The Line With Street Protests",
+   "since": "2026-12-05T16:40:59Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "XgH7qA-LNZQ",
-   "t": "Asaduddin Owaisi Live: Owaisi Makes Big Claim Against Congress | Rahul Gandhi | Bihar Elec",
-   "since": "2026-12-05T13:27:05Z",
+   "id": "TLBQrPe9S30",
+   "t": "Live: Smriti Irani Slams Rahul Gandhi | Calls Him 'Politically Incompetent' | Delimitation",
+   "since": "2026-12-05T17:26:37Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "A074i_CevXY",
-   "t": "Russia-Ukraine War LIVE: Russian Missiles Hit Shopping Centre as Deadly Attacks Rock Ukrai",
-   "since": "2026-12-05T01:28:27Z",
+   "id": "fC43Kxi5Q9U",
+   "t": "Saudi Under Attack LIVE: Huge Explosions Rock Riyadh as Houthi Missiles Rain Down | WION",
+   "since": "2026-12-05T01:40:51Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "xir8PTjbYVQ",
-   "t": "Trump LIVE: Did Trump Sign a Nuclear Strike Order on Iran? | Iran on High Alert? | US News",
-   "since": "2026-12-05T13:09:25Z",
+   "id": "an0WIDOKLXU",
+   "t": "Trump LIVE: President's White House Speech Goes Viral | Trump News LIVE | Full Address Liv",
+   "since": "2026-12-05T17:07:40Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -81,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "6uk1XQyZcZ0",
-   "t": "Delimitation Bill Update Live : Tejashwi Yadav ab parti pad se denge istipha?| Lalu Yadav ",
-   "since": "2026-12-05T12:17:47Z",
+   "id": "1tmrdG05GKY",
+   "t": "Delimitation Bill Update Live : Tejashwi Yadav ka RJD parti pad se istipha par bara apdet!",
+   "since": "2026-12-05T14:52:38Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -104,9 +104,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "JFPcm5NITos",
-   "t": "The Palki Sharma Show LIVE: Jensen Huang Grilled | Hasina's Party Under Attack |Spicejet G",
-   "since": "2026-12-05T05:10:39Z",
+   "id": "Y_3x2kZRBK8",
+   "t": "LIVE: US Senators Humiliate Jensen Huang | Has AI Broken the Internet? | The Palki Sharma ",
+   "since": "2026-12-05T15:59:16Z",
    "src": "IGR",
    "lang": "en"
   },
@@ -118,16 +118,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "A074i_CevXY",
-   "t": "Russia-Ukraine War LIVE: Russian Missiles Hit Shopping Centre as Deadly Attacks Rock Ukrai",
-   "since": "2026-12-05T01:28:27Z",
+   "id": "fC43Kxi5Q9U",
+   "t": "Saudi Under Attack LIVE: Huge Explosions Rock Riyadh as Houthi Missiles Rain Down | WION",
+   "since": "2026-12-05T01:40:51Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "9YhcWD9vMuo",
-   "t": "LIVE: Ruben Gallego Tells Nvidia CEO Jensen Huang 'You Sold Out Your Country' in Senate He",
-   "since": "2026-12-05T12:24:46Z",
+   "id": "MC6oKPkEYIE",
+   "t": "LIVE: US Army Set to Execute Nidal Hasan by Firing Squad in First Such Military Execution ",
+   "since": "2026-12-05T17:37:05Z",
    "src": "Mint",
    "lang": "en"
   },
