@@ -429,7 +429,6 @@
     {"playlist": "PLEK4199_zBwCqNxwJygffUonzfROKn0Kh", "src": "Speed Records: Top Punjabi Hits", "cat": "punjabi", "lang": "hi", "take": 60, "minMin": 2, "maxMin": 12, "skip": "audio|radio|\\bmp3\\b|lyrical|lyric|slowed|reverb|lofi|\\b8d\\b"},
     {"playlist": "RDCLAK5uy_nvOP2zYXgysTuhzHxjDja5-tEyp_k93SQ", "src": "Iconic Punjabi Hits", "cat": "punjabi", "lang": "hi", "take": 60, "minMin": 2, "maxMin": 12, "skip": "audio|radio|\\bmp3\\b|lyrical|lyric|slowed|reverb|lofi|\\b8d\\b"},
     {"playlist": "PLmfcCDSUSykbw9ewtVgSDKazPDwoTBm8E", "src": "Most viewed Punjabi songs", "cat": "punjabi", "lang": "hi", "take": 60, "minMin": 2, "maxMin": 12, "skip": "audio|radio|\\bmp3\\b|lyrical|lyric|slowed|reverb|lofi|\\b8d\\b"},
-    {"id": "UCOsyDsO5tIt-VZ1iwjdQmew", "src": "Speed Records", "cat": "punjabi", "lang": "hi", "minMin": 2, "maxMin": 12, "skip": "audio|radio|\\bmp3\\b|lyrical|lyric|slowed|reverb|lofi|\\b8d\\b"},
     {"id": "UCcvNYxWXR_5TjVK7cSCdW-g", "src": "T-Series Apna Punjab", "cat": "punjabi", "lang": "hi", "minMin": 2, "maxMin": 12, "skip": "audio|radio|\\bmp3\\b|lyrical|lyric|slowed|reverb|lofi|\\b8d\\b"},
     {"id": "UC783dnzJqf2ghHp_pFLYbGA", "src": "Desi Melodies", "cat": "punjabi", "lang": "hi", "minMin": 2, "maxMin": 12, "skip": "audio|radio|\\bmp3\\b|lyrical|lyric|slowed|reverb|lofi|\\b8d\\b"},
     {"playlist": "PLjxsdvPZH24OZoxZSnuEqrW1crVtceCNG", "src": "All Out 00s Hindi", "cat": "hits2000", "lang": "hi", "take": 100, "minMin": 2, "maxMin": 12, "skip": "audio|radio|\\bmp3\\b|lyrical|lyric|slowed|reverb|lofi|\\b8d\\b"},
