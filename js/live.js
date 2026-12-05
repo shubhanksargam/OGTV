@@ -2,30 +2,37 @@
 const LIVE = {
  "news": [
   {
-   "id": "lc2DBjxbGE8",
-   "t": "Black & White with Anjana Om Kashyap LIVE | Women Reservation Bill | BJP | PM Modi | Rahul",
-   "since": "2026-12-04T15:23:22Z",
+   "id": "uMxEMcFL1Tg",
+   "t": "Aaj Tak LIVE TV: PM Modi | Rohit Pawar | Kharge | NCP | UP-Punjab Election | Amit Shah | R",
+   "since": "2026-12-05T01:04:00Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "zB_glh__WhM",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 5 December ",
-   "since": "2026-12-04T22:35:17Z",
+   "id": "qzgry36dBJg",
+   "t": "Clash on RJD Over Delimitation Bill Cross-voting LIVE: Misa Bharti ka kabulnama | Lalu Yad",
+   "since": "2026-12-05T00:00:16Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "gKn4tYmTI9g",
-   "t": "Rajyasbha men kisne ki kros voting? khulase se rahul bhi hairan! | Delimitation Bill | Mod",
-   "since": "2026-12-04T14:42:37Z",
+   "id": "ybwLoTV5Toc",
+   "t": "Aaj Ki Taaza Khabar LIVE : 05 December 2026 | Baba Bageshwar | Gonda | Bihar | Tejashwi | ",
+   "since": "2026-12-05T01:59:21Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "wk766Vd7iXQ",
-   "t": "Aaj Ki Taaza Khabar LIVE: PM Modi | Amit Shah | Rahul Gandhi | Kharge | Congress | BJP | Z",
-   "since": "2026-12-05T00:28:44Z",
+   "id": "aUnTlZ0Ns1E",
+   "t": "Aaj Ki Badi Khabar LIVE: PM Modi Tirupati Visit | UPPSC PCS Prelims 2026 | CM Yogi |RJD Cr",
+   "since": "2026-12-05T01:07:52Z",
+   "src": "India TV",
+   "lang": "hi"
+  },
+  {
+   "id": "sb2ErqAi4DU",
+   "t": "Today Big Breaking News LIVE : abhi ki 100 bari khabren LIVE | PM Modi | Rahul Gandhi | Ze",
+   "since": "2026-12-05T01:59:21Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -37,46 +44,53 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "3qDBH-bdt1E",
-   "t": "NDTV Chai Stop | Anatomy Of The Big 'Betrayal' | Piping Hot Delimitation Politics | NDTV L",
-   "since": "2026-12-04T14:26:50Z",
+   "id": "RfXi1bcSdhs",
+   "t": "News@10 : DD News",
+   "since": "2026-12-05T04:30:50Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "3RMz5y_Wrt4",
+   "t": "NDTV LIVE: Delimitation Bill | Jensen Huang | US | Trump | PM Modi | Rahul Gandhi | INDIA ",
+   "since": "2026-12-05T01:32:23Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "u7WuhEh0HTk",
-   "t": "PM Modi Offers Prayers At Tirumala Temple | Tirupati | Andhra Pradesh | Delimitation | CM ",
-   "since": "2026-12-04T18:11:03Z",
+   "id": "FXT4TPWU51M",
+   "t": "PM Modi's Madurai Visit: Deepam Row Puts Vijay Govt In Focus | Tirupati | Tamil Nadu Polit",
+   "since": "2026-12-05T02:17:50Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "dzhVjLSZGNs",
-   "t": "Russia-Ukraine War LIVE: Ukraine Strikes Russia's Kerch Bridge Again, Putin Vows Painful R",
-   "since": "2026-12-04T08:06:42Z",
+   "id": "A074i_CevXY",
+   "t": "Russia-Ukraine War LIVE: Russian Missiles Hit Shopping Centre as Deadly Attacks Rock Ukrai",
+   "since": "2026-12-05T01:28:27Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "Ln1qrRfYQPw",
-   "t": "US NEWS LIVE: Oval Office Emergency Broadcast, Trump Drops Historic White House Bombshell",
-   "since": "2026-12-04T18:02:21Z",
+   "id": "ukKjFKiT6Jo",
+   "t": "LIVE | Nuclear Attack Rumors? Trump’s Iran Warning Sparks Panic Worldwide | Nuclear Strike",
+   "since": "2026-12-05T02:05:19Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "2WfoU0zArHw",
-   "t": "LIVE: Trump at Reagan Forum | First Sitting President Addresses Reagan Defense Forum | His",
-   "since": "2026-12-05T00:31:06Z",
+   "id": "GBr6Z2Z-bis",
+   "t": "LIVE: NVIDIA CEO Jensen Huang’s Explosive Congressional Hearing: “Don’t Recall” Answers | ",
+   "since": "2026-12-05T04:11:33Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "g5uEAxEOsec",
-   "t": "Delimitation Bill Cross Voting Update Live : RJD men bhari baval ! parti men ab bhari tut ",
-   "since": "2026-12-04T17:53:54Z",
+   "id": "VeXG6Enr9d0",
+   "t": "Delimitation Bill RJD Crisis Live : kros voting ko lekar Tejashwi Yadav par giri gaj!| Roh",
+   "since": "2026-12-05T04:24:27Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -104,23 +118,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "gRiyTNArZ7I",
-   "t": "LIVE: US Aircraft Carrier Leaves War Zone After Iran's Threatens to Destroy Trump's Ships ",
-   "since": "2026-12-04T15:27:35Z",
+   "id": "FmmDd692q8U",
+   "t": "LIVE: Bukele's Forces Join Haiti Troops In Major Push Against Gang Stronghold",
+   "since": "2026-12-05T02:32:39Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "Huly-IQjnwI",
-   "t": "Saudi Under Attack LIVE: Houthis Claim Deadly Missile Attack On King Khalid Airport Again ",
-   "since": "2026-12-04T01:26:04Z",
+   "id": "A074i_CevXY",
+   "t": "Russia-Ukraine War LIVE: Russian Missiles Hit Shopping Centre as Deadly Attacks Rock Ukrai",
+   "since": "2026-12-05T01:28:27Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "ZCQX93Ax2OI",
-   "t": "WATCH LIVE: Mercosur Summit Underway In Uruguay! Regional Cooperation In Focus",
-   "since": "2026-12-04T15:02:42Z",
+   "id": "_Afxbh3LFsc",
+   "t": "LIVE: 'SHE WAS 20 YEARS YOUNGER!' Jensen Huang Grilled Over Affair As Senator Raises Secur",
+   "since": "2026-12-05T03:53:26Z",
    "src": "Mint",
    "lang": "en"
   },
