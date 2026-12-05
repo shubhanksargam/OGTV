@@ -9,45 +9,38 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "qzgry36dBJg",
-   "t": "Clash on RJD Over Delimitation Bill Cross-voting LIVE: Misa Bharti ka kabulnama | Lalu Yad",
-   "since": "2026-12-05T00:00:16Z",
+   "id": "5KbYMUesRSE",
+   "t": "Nikay Chunav Results LIVE: AAP ne jiti 45 siten | Breaking News | BJP | Congress | Punjab ",
+   "since": "2026-12-05T08:55:49Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "ybwLoTV5Toc",
-   "t": "Aaj Ki Taaza Khabar LIVE : 05 December 2026 | Baba Bageshwar | Gonda | Bihar | Tejashwi | ",
-   "since": "2026-12-05T01:59:21Z",
+   "id": "X3TOeYz3KnM",
+   "t": "Parisiman bil pas honeke bad dharadhar istiphe? Delimitation Bill | Rajya Sabha | Modi | R",
+   "since": "2026-12-05T07:01:58Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "aUnTlZ0Ns1E",
-   "t": "Aaj Ki Badi Khabar LIVE: PM Modi Tirupati Visit | UPPSC PCS Prelims 2026 | CM Yogi |RJD Cr",
-   "since": "2026-12-05T01:07:52Z",
+   "id": "H8TChFMkkAs",
+   "t": "Kahani Kursi Ki Live: bhaee-bahan se rohini ka morcha, RJD ka ab kya hoga? RJD Rift | Lalu",
+   "since": "2026-12-05T07:31:17Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "sb2ErqAi4DU",
-   "t": "Today Big Breaking News LIVE : abhi ki 100 bari khabren LIVE | PM Modi | Rahul Gandhi | Ze",
-   "since": "2026-12-05T01:59:21Z",
+   "id": "Ed7xV4Mx5lc",
+   "t": "RJD Party Cross Voting Clash LIVE: ek aur istipha, lalu ki parti men bhagdar LIVE | Rohini",
+   "since": "2026-12-05T05:44:08Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "PegWWlDZURc",
-   "t": "Aaj Ki Badi Khabar With Sushant Sinha LIVE: PM Modi | Delimitation Bill | Rahul Gandhi | C",
-   "since": "2026-12-05T00:23:02Z",
+   "id": "bNnsOfxqUxg",
+   "t": "Live: Muslim mahilaon ko bhi milega aarakshan! | Delimitation Bill Pass |Women Reservation",
+   "since": "2026-12-05T06:25:32Z",
    "src": "News18 India",
-   "lang": "hi"
-  },
-  {
-   "id": "RfXi1bcSdhs",
-   "t": "News@10 : DD News",
-   "since": "2026-12-05T04:30:50Z",
-   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -58,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "FXT4TPWU51M",
-   "t": "PM Modi's Madurai Visit: Deepam Row Puts Vijay Govt In Focus | Tirupati | Tamil Nadu Polit",
-   "since": "2026-12-05T02:17:50Z",
+   "id": "n1uTymKlvn0",
+   "t": "Prashant Kishor Exclusive LIVE: Delimitation Bill Dilutes 'One Person, One Vote' | Lok Sab",
+   "since": "2026-12-05T08:00:23Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,25 +65,25 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ukKjFKiT6Jo",
-   "t": "LIVE | Nuclear Attack Rumors? Trump’s Iran Warning Sparks Panic Worldwide | Nuclear Strike",
-   "since": "2026-12-05T02:05:19Z",
+   "id": "APWU-F6PB70",
+   "t": "Trump Announcement LIVE: White House Lockdown Statement Sparks Nationwide Questions | US N",
+   "since": "2026-12-05T08:29:44Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "GBr6Z2Z-bis",
-   "t": "LIVE: NVIDIA CEO Jensen Huang’s Explosive Congressional Hearing: “Don’t Recall” Answers | ",
-   "since": "2026-12-05T04:11:33Z",
+   "id": "ajPzK_CK6M8",
+   "t": "LIVE: China-Linked AI Firm Exposed? Megaspeed & the Nvidia Chip Bombshell, Explained | N18",
+   "since": "2026-12-05T06:02:24Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "VeXG6Enr9d0",
-   "t": "Delimitation Bill RJD Crisis Live : kros voting ko lekar Tejashwi Yadav par giri gaj!| Roh",
-   "since": "2026-12-05T04:24:27Z",
+   "id": "qoKVPy2aZ9I",
+   "t": "Delimitation Bill RJD Crisis Live : RJD men Lalu Yadav ka Tejashwi Yadav par bara ekshan !",
+   "since": "2026-12-05T09:08:06Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -111,16 +104,16 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "OD_zqPP6qP8",
-   "t": "The Palki Sharma Show | December 4, 2026 | IGR | India Global Review",
-   "since": "2026-12-04T15:29:17Z",
+   "id": "JFPcm5NITos",
+   "t": "The Palki Sharma Show LIVE: Jensen Huang Grilled | Hasina's Party Under Attack |Spicejet G",
+   "since": "2026-12-05T05:10:39Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "FmmDd692q8U",
-   "t": "LIVE: Bukele's Forces Join Haiti Troops In Major Push Against Gang Stronghold",
-   "since": "2026-12-05T02:32:39Z",
+   "id": "cKfevD5j6LM",
+   "t": "Saudi Houthi War LIVE: Houthis Claim Deadly Saudi Strike, Syria's Navy Chief Among Four Ki",
+   "since": "2026-12-05T08:21:38Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -132,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "_Afxbh3LFsc",
-   "t": "LIVE: 'SHE WAS 20 YEARS YOUNGER!' Jensen Huang Grilled Over Affair As Senator Raises Secur",
-   "since": "2026-12-05T03:53:26Z",
+   "id": "rsfWq1uOpR8",
+   "t": "LIVE: Sara Duterte Under Fire! Chel Diokno Grills VP Over Wealth, Bank Account | Philippin",
+   "since": "2026-12-05T02:24:39Z",
    "src": "Mint",
    "lang": "en"
   },
