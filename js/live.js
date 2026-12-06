@@ -2,17 +2,10 @@
 const LIVE = {
  "news": [
   {
-   "id": "3-3AGyav2Nw",
-   "t": "Cross Voting Bihar Politics: misa bharti samet 3 RJD sansad honge parti se nilanbit? | Tej",
-   "since": "2026-12-05T17:23:32Z",
+   "id": "A1gjxU8UCYY",
+   "t": "Delimitation Bill par ghamasan, dibet men mach gaya hangama! | Rahul Gandhi | Aaj Tak Hind",
+   "since": "2026-12-05T17:54:31Z",
    "src": "Aaj Tak",
-   "lang": "hi"
-  },
-  {
-   "id": "R-czRg41M5g",
-   "t": "UP Election 2027 LIVE: yupi men tuta sabse bara rikord, 17 din men 52 lakh+ votar...! | Br",
-   "since": "2026-12-05T17:06:47Z",
-   "src": "ABP News",
    "lang": "hi"
   },
   {
@@ -37,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "qYeLMbYlFyc",
-   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode 170 | PM Modi | UP ",
-   "since": "2026-12-05T15:20:51Z",
+   "id": "K93RvFxL3ZU",
+   "t": "Aaj Ki Badi Khabar With Sushant Sinha LIVE: PM Modi | Delimitation Bill | Cross Voting | U",
+   "since": "2026-12-05T23:17:19Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -72,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "yFsc97VEzRc",
-   "t": "Nidal Hasan Set For Firing Squad Execution At Fort Hood, 2009 Shooting Convict Faces Death",
-   "since": "2026-12-05T13:06:36Z",
+   "id": "gmdHx9vQT5Q",
+   "t": "Nidal Hasan Execution: Fort Hood Shooter Executed After 2009 Attack | Victims' Families Sp",
+   "since": "2026-12-06T00:02:07Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -85,13 +78,6 @@ const LIVE = {
    "t": "Delimitation Bill Update Live : Tejashwi Yadav ka RJD parti pad se istipha par bara apdet!",
    "since": "2026-12-05T14:52:38Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "kecFbMH5lbM",
-   "t": "Delimitation Bill Cross Voting : lalu parivar phir bikhra! ghar chhorkar kahan gaeen rohin",
-   "since": "2026-12-04T11:38:53Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -125,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "_Afxbh3LFsc",
-   "t": "LIVE: 'SHE WAS 20 YEARS YOUNGER!' Jensen Huang Grilled Over Affair As Senator Raises Secur",
-   "since": "2026-12-05T03:53:26Z",
+   "id": "MC6oKPkEYIE",
+   "t": "LIVE: US Army Set to Execute Nidal Hasan by Firing Squad in First Such Military Execution ",
+   "since": "2026-12-05T17:37:05Z",
    "src": "Mint",
    "lang": "en"
   },
