@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "HLcznH6yL04",
-   "t": "Maharashtra Politics News LIVE: maharashtr men banega tisra dipti siem?, is khabar ne hila",
-   "since": "2026-12-06T15:15:03Z",
+   "id": "2dqG0iVrfZQ",
+   "t": "Aaj Ki Taja Khabar LIVE: rat ki 100 khabren | Headlines Today | Hindi News | Kejriwal | PM",
+   "since": "2026-12-06T17:35:29Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "pS-VsYKINDM",
-   "t": "LIVE: Congress Scores Big In Ladakh Hill Council Polls, Strong Showing In Key Local Electi",
-   "since": "2026-12-06T15:29:54Z",
+   "id": "UXtMLVFjk8M",
+   "t": "Live: Congress vs BJP Erupts Over PM Modi's Tirupparankundram Temple Visit In Madurai",
+   "since": "2026-12-06T19:00:52Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -81,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "oCYlBXoMMJI",
-   "t": "RJD MLA Meeting LIVE : tejasvi aavas par RJD vidhaykon ki baithak | Lalu Yadav | RJD | Tej",
-   "since": "2026-12-06T13:10:27Z",
+   "id": "fQgP0c-NLgo",
+   "t": "Delimitation Bill Update Live : Tejashwi Yadav ab parti pad se denge istipha?| Lalu Yadav ",
+   "since": "2026-12-06T14:15:10Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "56eUBKs66eA",
-   "t": "LIVE: Chuck Schumer's Planned 2028 Retirement Opens US Senate Race and Democratic Leadersh",
-   "since": "2026-12-06T17:07:42Z",
+   "id": "LpTyClYkEWE",
+   "t": "LIVE: Doha Forum Day 2 Brings Hilary Clinton, Hakan Fidan, Qatar PM and World Leaders In Q",
+   "since": "2026-12-06T12:28:50Z",
    "src": "Mint",
    "lang": "en"
   },
