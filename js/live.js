@@ -9,58 +9,58 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "BVE9qZqFWqU",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 6 December ",
-   "since": "2026-12-06T00:07:31Z",
+   "id": "LDpSgkTuItE",
+   "t": "Mathura Breaking News LIVE: kar seva men jahan par baval vahan se sidha tasviren | Kar Sew",
+   "since": "2026-12-06T07:14:37Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "LPUo2HfSi0o",
-   "t": "Today Breaking News LIVE | Baba Bageshwar | US F-16 | Yogi |Akhilesh | Hormuz | Rahul | Mo",
-   "since": "2026-12-06T01:29:11Z",
+   "id": "MJ-w98Q1zCc",
+   "t": "Aaj Ki Taaza Khabar LIVE : 06 December 2026 | Baba Bageshwar | Mathura | Bihar | Tejashwi ",
+   "since": "2026-12-06T04:51:52Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "bye7NC1Pcp0",
-   "t": "Aaj Ka Rashifal, 06 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
-   "since": "2026-12-06T01:52:27Z",
+   "id": "bH05N7J14z8",
+   "t": "Kahani Kursi Ki LIVE: apna-apna 6 disanbar, 'shaury' par siyasat jamkar | Mathura News",
+   "since": "2026-12-06T07:27:52Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "bqieWGFFtDg",
-   "t": "Aaj Ki Taaza Khabar LIVE: PM Modi | Amit Shah | Rahul Gandhi | Kharge | Congress | BJP | Z",
-   "since": "2026-12-06T00:23:45Z",
+   "id": "JLOCbsmNmj8",
+   "t": "Mathura On High Alert LIVE: sadhu-santon ka mathura par ailan! haee alart par mathura, kuc",
+   "since": "2026-12-06T02:49:37Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "8qk0NKlfzGw",
-   "t": "Today's Breaking News LIVE: Delimitation Bill | Rahul Gandhi | PM Modi | Akhilesh Yadav | ",
-   "since": "2026-12-05T23:55:11Z",
+   "id": "Jp2wzxQh8gQ",
+   "t": "Mathura News LIVE: mathura men karseva shuru, pulis aur santon ke bich gahmagahmi ,nmabhum",
+   "since": "2026-12-06T06:27:05Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "uL0WNwn_zcI",
-   "t": "Naya Savera LIVE: tirupti men 61van DGsP/IGsP sammelan | PM ki maujudgi men rashtriy surak",
-   "since": "2026-12-06T02:28:52Z",
+   "id": "IHjbiuVTANk",
+   "t": "Mid Day Prime LIVE : pradhanmantri modi ka tamilnadu daura aaj | DD News",
+   "since": "2026-12-06T07:28:58Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
    "id": "hWJOrWn9nLU",
-   "t": "NDTV LIVE: PM Modi Visit To Madurai | Trump | Delimitation Cross Voting | Rahul Gandhi | C",
+   "t": "NDTV LIVE: PM Modi Visit To Madurai | Delimitation Cross Voting | Rahul Gandhi | Women's Q",
    "since": "2026-12-06T01:31:50Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "I1ABS2ZMrcQ",
-   "t": "LIVE: PM Modi To Visit Lord Murugan's Subramaniya Swami Temple In Madurai, Deepam Row | In",
-   "since": "2026-12-06T01:51:08Z",
+   "id": "LL1405qYMS8",
+   "t": "LIVE: PM Modi To Visit Lord Murugan Temple On Babri Masjid Demolition Anniversary | India ",
+   "since": "2026-12-06T04:42:11Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -79,18 +79,18 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "r0gNskrho_M",
-   "t": "NVIDIA China AI Controversy | Blacklisted AI Firm Raises New Questions Over Hacking Connec",
-   "since": "2026-12-06T00:57:13Z",
+   "id": "1Y1qa5P1RVQ",
+   "t": "LIVE: 'Blocker & Fighter': Waltz's Message to Trump as Next Press Secretary Before Congres",
+   "since": "2026-12-06T04:26:06Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "FT_Qi5mhRc0",
-   "t": "Delimitation Bill RJD Crisis Live : Rohini Acharya ne ab Lalu Yadav se bhi kiya saval!| Te",
-   "since": "2026-12-06T02:34:09Z",
+   "id": "OWCMo6WUy3A",
+   "t": "Delimitation Bill RJD Crisis Live: RJD men Tejashwi Yadav ko lekar chaunkanevala apdet!| R",
+   "since": "2026-12-06T07:11:04Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -111,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "FBPGdrCN8o8",
-   "t": "LIVE | Iran Claims Another U.S. F-16 Downed: Trump's Setback As Tehran's Missile Threat Gr",
-   "since": "2026-12-05T15:12:19Z",
+   "id": "tYVQpus31tU",
+   "t": "US Iran War LIVE: US Fighter Jet Down Near Iran Navy Drone Boat Helps Rescue Ejected Pilot",
+   "since": "2026-12-06T06:32:33Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "pG7s-Rbo4TU",
-   "t": "LIVE | 'SHE DIDN'T APPROACH ME!' Jensen Huang's SHOCKING Testimony About Alice | NVIDIA",
-   "since": "2026-12-05T07:31:06Z",
+   "id": "-w3Ory0yt4U",
+   "t": "LIVE: Victims, Families Speak After Fort Hood Gunman Nidal Hasan Executed by Firing Squad ",
+   "since": "2026-12-06T07:32:58Z",
    "src": "Mint",
    "lang": "en"
   },
