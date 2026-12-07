@@ -2,132 +2,125 @@
 const LIVE = {
  "news": [
   {
-   "id": "mwtVADP9r9s",
-   "t": "Weather Updates LIVE: paharon ki barphabari se maidanon men sardi ka sitam | Snowfall | Co",
-   "since": "2026-12-07T09:31:33Z",
+   "id": "xJCS1-VBylc",
+   "t": "Black & white With Anjana Om Kashyap LIVE |UP Election |Akhilesh Yadav |PM Modi |BJP | Rah",
+   "since": "2026-12-07T15:25:10Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "AHcoJp8wG5A",
-   "t": "Lalu vs Rahul Over Delimitation Bill Cross-voting LIVE: bharke tejasvi..macha baval! | Mis",
-   "since": "2026-12-07T09:15:19Z",
+   "id": "FvMKgHhvxCE",
+   "t": "RJD Leaders Resign News LIVE: aadhi rat RJD se ek aur istipha! | Lalu Yadav | Big Breaking",
+   "since": "2026-12-07T16:55:38Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "W_sJwm4oXrQ",
+   "id": "G8ChcgcCmnA",
    "t": "Mathura Kar Seva: mathura bana chhavni! | Mathura News | Krishna Janmabhoomi | Mathura Lat",
-   "since": "2026-12-07T07:06:06Z",
+   "since": "2026-12-07T17:04:50Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "UZqa3jwuTzg",
-   "t": "Kahani Kursi Ki LIVE | Saurav Sharma: aaj vidhanasbhaon men voting, pahli muhar kahan se? ",
-   "since": "2026-12-07T07:28:55Z",
+   "id": "cJ7-4zXF84w",
+   "t": "Aaj Ki Baat LIVE : kitne rajyon se mahila aarakshan par muhar ? | Delimitation Bill | Rahu",
+   "since": "2026-12-07T14:59:33Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "BGHnSED0LbM",
-   "t": "Mathura High Alert News LIVE: mathura se aaee hosh urane vali khabar | UP | Karseva| Shahi",
-   "since": "2026-12-07T05:52:28Z",
+   "id": "GFjoa1eYGL4",
+   "t": "Today Big Breaking News LIVE: abhi ki sabse bari khabren LIVE | Delimitation Bill | RJD Cr",
+   "since": "2026-12-07T16:20:02Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "ENpKcIFjOGI",
-   "t": "LIVE: BJP ki pres konphrens men sudhanshu trivedi ka bara bayan | Sudhanshu Trivedi PC | P",
-   "since": "2026-12-07T06:13:16Z",
+   "id": "-USO2fUpnhA",
+   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode 172 | PM Modi | FCR",
+   "since": "2026-12-07T15:21:10Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "y7dvqAZ-Gr0",
-   "t": "Iss Waqt LIVE : mahila aarakshan par 7 rajyon ki vidhanasbhaon men charcha | vipaksh ke ru",
-   "since": "2026-12-07T09:28:22Z",
-   "src": "DD News",
-   "lang": "hi"
-  },
-  {
-   "id": "J-Obzghd9bY",
-   "t": "Bilkis Bano Case LIVE Updates | Supreme Court Allows Bilkis Bano To Join Convicts' Appeals",
-   "since": "2026-12-07T09:30:28Z",
+   "id": "Gkw2Ve2OYjM",
+   "t": "Delimitation Bill | Prashant Kishor LIVE: Debate On Delimitation Bills in Bihar Assembly |",
+   "since": "2026-12-07T14:53:25Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "XMbkWDlhUQE",
-   "t": "India Today LIVE: Saudi Vs Houthi War | PM Modi | Rahul Gandhi | Delimitation Bill | UP El",
-   "since": "2026-12-07T01:27:53Z",
+   "id": "4LW6LzH7FyE",
+   "t": "Uttar Pradesh 2027 Election A Do-or-Die Battle For Opposition After NDA's Delimitation Win",
+   "since": "2026-12-07T18:27:09Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "BvFnrTddlPQ",
-   "t": "Russia-Ukraine War LIVE: Putin Unleashes Hypersonic Missile Terror On Ukraine, Blasts Shak",
-   "since": "2026-12-07T08:32:11Z",
+   "id": "-nL9fhSjGY4",
+   "t": "US-Iran War LIVE: US Fires Nuclear-Capable ICBM In Major Deterrence Signal | WION News",
+   "since": "2026-12-07T01:28:55Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "Y27rbJyfAU0",
-   "t": "Trump LIVE | Trump Declares EMERGENCY From Whitehouse; Drops NUCLEAR Bombshell On Iran",
-   "since": "2026-12-07T03:26:13Z",
+   "id": "o9VK6b--63c",
+   "t": "Donald Trump LIVE: Trump's Stunning Announcement | Trump Latest News LIVE | US News | Whit",
+   "since": "2026-12-07T18:03:31Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "E7_BUgbkVBU",
-   "t": "LIVE: Todd Blanche Defends NVIDIA CEO: ‘No Evidence’ Jensen Huang Committed Any Crime | N1",
-   "since": "2026-12-07T07:06:05Z",
+   "id": "t1qhIxgtBTE",
+   "t": "LIVE | Jensen Huang Loses Cool in Fiery Senate Hearing Over Nvidia-China Chip Scandal | Tr",
+   "since": "2026-12-07T14:49:01Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "oWsoQFuvyOE",
-   "t": "RJD Crisis Live : lalu parivar ne kangres ko dhokha diya ? Rabri Devi | Lalu Yadav | Tejas",
-   "since": "2026-12-07T09:55:49Z",
+   "id": "7dGmUxGXMYU",
+   "t": "Bahas Bihar Ki LIVE:kangres, RJD ko chhor degi?Congress- RJD| Tejashwi| Rahul Gandhi| Biha",
+   "since": "2026-12-07T18:01:14Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "MmZqKKXjnWk",
-   "t": "Rohini Acharya Vs Tejsahwi Yadav : Mama Sadhu Yadav ne jamkar sunaya, sanjay aur tejasvi p",
-   "since": "2026-12-06T11:29:32Z",
+   "id": "3nJbG8aQqbg",
+   "t": "Tejashwi Yadav aur Rahul Gandhi ke bich bari darar... tutne vala hai RJD aur Congress ka g",
+   "since": "2026-12-07T11:33:51Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "PsA6SXMeZ-Y",
-   "t": "LIVE: Saudi Arabia’s Landmark Tower Hit in Houthi Drone Attack | Faisaliah Tower",
-   "since": "2026-12-07T09:58:52Z",
+   "id": "TPv_b7EwSNo",
+   "t": "The Palki Sharma Show | December 7, 2026 | IGR | India Global Review",
+   "since": "2026-12-07T15:29:08Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "7Gttx9GOhkc",
-   "t": "Houthis Fury: MBS' Skyscraper, Red Sea Power Plant Hit | Saudi Under Drone Attack | Firstp",
-   "since": "2026-12-07T04:30:17Z",
+   "id": "I7OhPHq2HbU",
+   "t": "LIVE: Bio-Drones? Is Putin's Russia Turning Pigeons Into Drones for Spying? | Vantage on F",
+   "since": "2026-12-07T15:28:57Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "BvFnrTddlPQ",
-   "t": "Russia-Ukraine War LIVE: Putin Unleashes Hypersonic Missile Terror On Ukraine, Blasts Shak",
-   "since": "2026-12-07T08:32:11Z",
+   "id": "-nL9fhSjGY4",
+   "t": "US-Iran War LIVE: US Fires Nuclear-Capable ICBM In Major Deterrence Signal | WION News",
+   "since": "2026-12-07T01:28:55Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "oMNcIyy_Kq0",
-   "t": "LIVE: World Leaders Gather in Jordan for Summit on Humanitarian Law and Civilian Protectio",
-   "since": "2026-12-07T07:42:50Z",
+   "id": "TPidogxClbE",
+   "t": "LIVE | 'Tears & Mourning': US Holds Memorial Ceremony In Washington; 85 Years Of Pearl Har",
+   "since": "2026-12-07T17:43:00Z",
    "src": "Mint",
    "lang": "en"
   },
