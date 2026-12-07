@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "G8ChcgcCmnA",
-   "t": "Mathura Kar Seva: mathura bana chhavni! | Mathura News | Krishna Janmabhoomi | Mathura Lat",
-   "since": "2026-12-07T17:04:50Z",
+   "id": "vqFj4SniQRQ",
+   "t": "Today Breaking News LIVE | Akhilesh Yadav | Rahul Gandhi | INDIA Alliance | Ram Mandir | U",
+   "since": "2026-12-07T23:53:21Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "GFjoa1eYGL4",
-   "t": "Today Big Breaking News LIVE: abhi ki sabse bari khabren LIVE | Delimitation Bill | RJD Cr",
-   "since": "2026-12-07T16:20:02Z",
+   "id": "5XOx_lqBtHA",
+   "t": "Mathura Krishna Janmabhoomi Big News LIVE : mathura krishn janmabhumi par yogi ka ekshan d",
+   "since": "2026-12-07T18:34:42Z",
    "src": "Zee News",
    "lang": "hi"
   },
