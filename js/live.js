@@ -2,23 +2,23 @@
 const LIVE = {
  "news": [
   {
-   "id": "vxhXDIx5iGs",
-   "t": "Bihar Assembly LIVE: bihar vidhanasbha se Delimitation Bill parit | RJD | BJP | Women Rese",
-   "since": "2026-12-07T05:37:26Z",
+   "id": "mwtVADP9r9s",
+   "t": "Weather Updates LIVE: paharon ki barphabari se maidanon men sardi ka sitam | Snowfall | Co",
+   "since": "2026-12-07T09:31:33Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "6CMnMxmTVQE",
-   "t": "Lalu Yadav First Reaction on Misa Bharti Cross Voting LIVE: tut gae RJD? | Tejashwi | Biha",
-   "since": "2026-12-07T03:51:59Z",
+   "id": "AHcoJp8wG5A",
+   "t": "Lalu vs Rahul Over Delimitation Bill Cross-voting LIVE: bharke tejasvi..macha baval! | Mis",
+   "since": "2026-12-07T09:15:19Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "uCQIMWNcom0",
-   "t": "Kar Seva LIVE | Mathura News | Krishna Janmabhoomi| Muslim Reaction on Kar Seva | BJP | CM",
-   "since": "2026-12-07T07:34:56Z",
+   "id": "W_sJwm4oXrQ",
+   "t": "Mathura Kar Seva: mathura bana chhavni! | Mathura News | Krishna Janmabhoomi | Mathura Lat",
+   "since": "2026-12-07T07:06:06Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,44 +30,44 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "i7hXTVCHubE",
-   "t": "Lalu on Rahul Over Delimitation Bill Cross-voting LIVE: bharke lalu.. tuta parivar !aa gay",
-   "since": "2026-12-07T07:53:56Z",
+   "id": "BGHnSED0LbM",
+   "t": "Mathura High Alert News LIVE: mathura se aaee hosh urane vali khabar | UP | Karseva| Shahi",
+   "since": "2026-12-07T05:52:28Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "nselWGS7GOw",
-   "t": "LIVE: bihar vidhanasbha men parisiman bil pas | Delimitation Bill | RJD | Tejashwi Yadav |",
-   "since": "2026-12-07T07:45:48Z",
+   "id": "ENpKcIFjOGI",
+   "t": "LIVE: BJP ki pres konphrens men sudhanshu trivedi ka bara bayan | Sudhanshu Trivedi PC | P",
+   "since": "2026-12-07T06:13:16Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "8j11GfGjj1E",
-   "t": "Mid Day Prime LIVE : bihar vidhanasbha se mahila aarakshan se jura prastav parit | Women R",
-   "since": "2026-12-07T07:28:35Z",
+   "id": "y7dvqAZ-Gr0",
+   "t": "Iss Waqt LIVE : mahila aarakshan par 7 rajyon ki vidhanasbhaon men charcha | vipaksh ke ru",
+   "since": "2026-12-07T09:28:22Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "vj5jy1c1Itw",
-   "t": "LIVE: INDIA Bloc Plans Strategy Against FCRA Bill Without NCP(SP) And RJD After Delimitati",
-   "since": "2026-12-07T07:18:46Z",
+   "id": "J-Obzghd9bY",
+   "t": "Bilkis Bano Case LIVE Updates | Supreme Court Allows Bilkis Bano To Join Convicts' Appeals",
+   "since": "2026-12-07T09:30:28Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "k7x59jyz6K0",
-   "t": "LIVE: Nirmala Sitharaman Exclusive On Delimitation & Women’s Reservation | Marya Shakil",
-   "since": "2026-12-07T07:32:21Z",
+   "id": "XMbkWDlhUQE",
+   "t": "India Today LIVE: Saudi Vs Houthi War | PM Modi | Rahul Gandhi | Delimitation Bill | UP El",
+   "since": "2026-12-07T01:27:53Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "-nL9fhSjGY4",
-   "t": "US-Iran War LIVE: US Fires Nuclear-Capable ICBM In Major Deterrence Signal | WION News",
-   "since": "2026-12-07T01:28:55Z",
+   "id": "BvFnrTddlPQ",
+   "t": "Russia-Ukraine War LIVE: Putin Unleashes Hypersonic Missile Terror On Ukraine, Blasts Shak",
+   "since": "2026-12-07T08:32:11Z",
    "src": "WION",
    "lang": "en"
   },
@@ -88,17 +88,10 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "flevxE6eyAQ",
-   "t": "Delimitation Bill in Bihar Assembly Live : bihar vidhanasbha men parisiman bil par Tejashw",
-   "since": "2026-12-07T06:24:25Z",
+   "id": "oWsoQFuvyOE",
+   "t": "RJD Crisis Live : lalu parivar ne kangres ko dhokha diya ? Rabri Devi | Lalu Yadav | Tejas",
+   "since": "2026-12-07T09:55:49Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "FtecOgGlIAg",
-   "t": "LIVE",
-   "since": "2026-12-07T08:14:13Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -111,30 +104,30 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "Y_3x2kZRBK8",
-   "t": "LIVE: US Senators Humiliate Jensen Huang | Has AI Broken the Internet? | The Palki Sharma ",
-   "since": "2026-12-05T15:59:16Z",
+   "id": "PsA6SXMeZ-Y",
+   "t": "LIVE: Saudi Arabia’s Landmark Tower Hit in Houthi Drone Attack | Faisaliah Tower",
+   "since": "2026-12-07T09:58:52Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "FBPGdrCN8o8",
-   "t": "LIVE | Iran Claims Another U.S. F-16 Downed: Trump's Setback As Tehran's Missile Threat Gr",
-   "since": "2026-12-05T15:12:19Z",
+   "id": "7Gttx9GOhkc",
+   "t": "Houthis Fury: MBS' Skyscraper, Red Sea Power Plant Hit | Saudi Under Drone Attack | Firstp",
+   "since": "2026-12-07T04:30:17Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "-nL9fhSjGY4",
-   "t": "US-Iran War LIVE: US Fires Nuclear-Capable ICBM In Major Deterrence Signal | WION News",
-   "since": "2026-12-07T01:28:55Z",
+   "id": "BvFnrTddlPQ",
+   "t": "Russia-Ukraine War LIVE: Putin Unleashes Hypersonic Missile Terror On Ukraine, Blasts Shak",
+   "since": "2026-12-07T08:32:11Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "A77fZpjKlSE",
-   "t": "LIVE | Netanyahu Faces Fresh Criticism As Tucker Carlson Speaks In Doha | Middle East Cris",
-   "since": "2026-12-07T07:47:44Z",
+   "id": "oMNcIyy_Kq0",
+   "t": "LIVE: World Leaders Gather in Jordan for Summit on Humanitarian Law and Civilian Protectio",
+   "since": "2026-12-07T07:42:50Z",
    "src": "Mint",
    "lang": "en"
   },
