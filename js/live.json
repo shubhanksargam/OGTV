@@ -1,89 +1,103 @@
 {
  "news": [
   {
-   "id": "xeuQMzyTt7k",
-   "t": "Aaj Tak LIVE TV: PM Modi | Akhilesh Yadav | Rahul Gandhi | UP Election 2027 | Women Reserv",
-   "since": "2026-12-07T01:05:16Z",
+   "id": "vxhXDIx5iGs",
+   "t": "Bihar Assembly LIVE: bihar vidhanasbha se Delimitation Bill parit | RJD | BJP | Women Rese",
+   "since": "2026-12-07T05:37:26Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "LXbqwGYWlhQ",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 7 December ",
-   "since": "2026-12-06T23:42:39Z",
+   "id": "6CMnMxmTVQE",
+   "t": "Lalu Yadav First Reaction on Misa Bharti Cross Voting LIVE: tut gae RJD? | Tejashwi | Biha",
+   "since": "2026-12-07T03:51:59Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "nm0o9LnM1UA",
-   "t": "Today Breaking News LIVE | Mathura Kar Seva | Premanand Maharaj | Gold Price | RJD Crisis ",
-   "since": "2026-12-06T23:42:37Z",
+   "id": "uCQIMWNcom0",
+   "t": "Kar Seva LIVE | Mathura News | Krishna Janmabhoomi| Muslim Reaction on Kar Seva | BJP | CM",
+   "since": "2026-12-07T07:34:56Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "n2J6LwamY5E",
-   "t": "Aaj Ki Badi Khabar LIVE: Delimitation Bill 2026 Pass | Women Reservation Bill | RJD Crisis",
-   "since": "2026-12-07T01:00:39Z",
+   "id": "UZqa3jwuTzg",
+   "t": "Kahani Kursi Ki LIVE | Saurav Sharma: aaj vidhanasbhaon men voting, pahli muhar kahan se? ",
+   "since": "2026-12-07T07:28:55Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "RkbPqbSjrr8",
-   "t": "Aaj Ki Taaza Khabar LIVE: PM Modi | Amit Shah | Rahul Gandhi | Kharge | Congress | BJP | Z",
-   "since": "2026-12-07T00:29:26Z",
+   "id": "i7hXTVCHubE",
+   "t": "Lalu on Rahul Over Delimitation Bill Cross-voting LIVE: bharke lalu.. tuta parivar !aa gay",
+   "since": "2026-12-07T07:53:56Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "cZ8WbKTRXds",
-   "t": "Today's Morning Headlines: Delimitation Bill | Women Reservation Bill | PM Modi | Weather ",
-   "since": "2026-12-07T00:28:15Z",
+   "id": "nselWGS7GOw",
+   "t": "LIVE: bihar vidhanasbha men parisiman bil pas | Delimitation Bill | RJD | Tejashwi Yadav |",
+   "since": "2026-12-07T07:45:48Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "XH8wKyAcWXI",
-   "t": "PM Modi At Thiruparankundram: Temple Visit, Cultural Assertion Or Political Outreach? | LI",
-   "since": "2026-12-07T01:02:37Z",
+   "id": "8j11GfGjj1E",
+   "t": "Mid Day Prime LIVE : bihar vidhanasbha se mahila aarakshan se jura prastav parit | Women R",
+   "since": "2026-12-07T07:28:35Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "vj5jy1c1Itw",
+   "t": "LIVE: INDIA Bloc Plans Strategy Against FCRA Bill Without NCP(SP) And RJD After Delimitati",
+   "since": "2026-12-07T07:18:46Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "UXtMLVFjk8M",
-   "t": "Live: Congress vs BJP Erupts Over PM Modi's Tirupparankundram Temple Visit In Madurai",
-   "since": "2026-12-06T19:00:52Z",
+   "id": "k7x59jyz6K0",
+   "t": "LIVE: Nirmala Sitharaman Exclusive On Delimitation & Women’s Reservation | Marya Shakil",
+   "since": "2026-12-07T07:32:21Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "7ovqwRBxWBI",
-   "t": "Russia-Ukraine War LIVE: Russian Missiles Strike Kyiv, Fresh Explosions Rock Ukrainian Cap",
-   "since": "2026-12-06T01:34:17Z",
+   "id": "-nL9fhSjGY4",
+   "t": "US-Iran War LIVE: US Fires Nuclear-Capable ICBM In Major Deterrence Signal | WION News",
+   "since": "2026-12-07T01:28:55Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "zWdogsUJAvk",
-   "t": "Trump LIVE: President Trump Delivers Major Nuclear Emergency Warning | US On High? | Trump",
-   "since": "2026-12-06T12:02:32Z",
+   "id": "Y27rbJyfAU0",
+   "t": "Trump LIVE | Trump Declares EMERGENCY From Whitehouse; Drops NUCLEAR Bombshell On Iran",
+   "since": "2026-12-07T03:26:13Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "i8USKcOjDxA",
-   "t": "LIVE: NVIDIA Under Fire Again | Jensen Huang Faces Intensifying Scrutiny | Scandal Fallout",
-   "since": "2026-12-07T00:46:55Z",
+   "id": "E7_BUgbkVBU",
+   "t": "LIVE: Todd Blanche Defends NVIDIA CEO: ‘No Evidence’ Jensen Huang Committed Any Crime | N1",
+   "since": "2026-12-07T07:06:05Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "fQgP0c-NLgo",
-   "t": "Delimitation Bill Update Live : Tejashwi Yadav ab parti pad se denge istipha?| Lalu Yadav ",
-   "since": "2026-12-06T14:15:10Z",
+   "id": "flevxE6eyAQ",
+   "t": "Delimitation Bill in Bihar Assembly Live : bihar vidhanasbha men parisiman bil par Tejashw",
+   "since": "2026-12-07T06:24:25Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "FtecOgGlIAg",
+   "t": "LIVE",
+   "since": "2026-12-07T08:14:13Z",
+   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -110,16 +124,16 @@
    "lang": "en"
   },
   {
-   "id": "7ovqwRBxWBI",
-   "t": "Russia-Ukraine War LIVE: Russian Missiles Strike Kyiv, Fresh Explosions Rock Ukrainian Cap",
-   "since": "2026-12-06T01:34:17Z",
+   "id": "-nL9fhSjGY4",
+   "t": "US-Iran War LIVE: US Fires Nuclear-Capable ICBM In Major Deterrence Signal | WION News",
+   "since": "2026-12-07T01:28:55Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "LpTyClYkEWE",
-   "t": "LIVE: Doha Forum Day 2 Brings Hilary Clinton, Hakan Fidan, Qatar PM and World Leaders In Q",
-   "since": "2026-12-06T12:28:50Z",
+   "id": "A77fZpjKlSE",
+   "t": "LIVE | Netanyahu Faces Fresh Criticism As Tucker Carlson Speaks In Doha | Middle East Cris",
+   "since": "2026-12-07T07:47:44Z",
    "src": "Mint",
    "lang": "en"
   },
