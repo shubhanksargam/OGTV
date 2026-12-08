@@ -2,23 +2,23 @@
 const LIVE = {
  "news": [
   {
-   "id": "qOKxs3k9XIU",
-   "t": "Akhilesh Yadav Reached Ayodhya LIVE: virodh ke bich ayodhya pahunchenge akhilesh yadav | D",
-   "since": "2026-12-08T05:41:50Z",
+   "id": "5wEOuqgIw3Q",
+   "t": "Akhilesh Yadav Ram Mandir Visit LIVE: ram mandir darshan karne pahunche akhilesh | Dimple ",
+   "since": "2026-12-08T08:06:34Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "D0HpdiP-8Ng",
-   "t": "Akhilesh Yadav Ram Mandir Visit LIVE Updates: akhilesh par bharke sant! | SP vs BJP | Ayod",
-   "since": "2026-12-08T06:57:47Z",
+   "id": "wTYBcV2a88M",
+   "t": "Big Breaking on Akhilesh Yadav Ram Mandir Visit LIVE: ayodhya pahunche akhilesh | Ayodhya ",
+   "since": "2026-12-08T08:50:32Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "lZj-bDPcwlc",
-   "t": "Karseva par bara khulasa! sidha LIVE | Mathura News | Krishna Janmabhoomi| Muslim Reaction",
-   "since": "2026-12-08T07:00:16Z",
+   "id": "4XsC8HG76G8",
+   "t": "Akhilesh ka PDA rath ayodhya men hajaron logon ne ghera!LIVE | Akhilesh Yadav Ayodhya Visi",
+   "since": "2026-12-08T09:20:17Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "KKN_mqgK1z0",
-   "t": "Akhilesh Yadav Ayodhya Visit LIVE Updates: akhilesh yadav ke ayodhya daure par sadhu-santo",
-   "since": "2026-12-08T07:27:25Z",
+   "id": "EyfUyfLew38",
+   "t": "Akhilesh Yadav Ayodhya Visit Live: akhilesh ke ayodhya pahunchte hi achanak kyon bharke sa",
+   "since": "2026-12-08T09:22:26Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,23 +44,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "KZaeMl_syJQ",
-   "t": "Mid Day Prime LIVE : akhilesh ko yad aae ramalla | DD News",
-   "since": "2026-12-08T07:30:31Z",
+   "id": "clD4nGA_Bd4",
+   "t": "LIVE: PM Modi Addresses Public Meeting in Moga, Punjab",
+   "since": "2026-12-08T08:43:59Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "KemtkWBvSdg",
-   "t": "INDIA Bloc Rift | NCP(SP) Hits Back At Congress | Delimitation Bill | INDIA Bloc LIVE | Ra",
-   "since": "2026-12-08T05:58:08Z",
+   "id": "E7eKpyyC6nc",
+   "t": "PM Modi LIVE: BJP-SAD's First Big Rally In Moga | SAD-BJP Alliance | PM Modi | Sukhbir Sin",
+   "since": "2026-12-08T08:47:30Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "0eu4SLm7NVU",
-   "t": "India Today LIVE: Akhilesh Ayodhya Visit | Delimitation Bill | PM Modi | Rahul Gandhi | UP",
-   "since": "2026-12-08T01:27:04Z",
+   "id": "6BvcCrEAIlg",
+   "t": "LIVE: PM Modi's Moga Rally | BJP-Akali Dal Alliance Sends 2027 Poll Signal | Punjab Electi",
+   "since": "2026-12-08T09:03:01Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,32 +72,32 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "H58tsvS9sSg",
-   "t": "Trump Live: Donald Trump Announces Nuke Action Against Iran? | Iran War | Nuclear War | US",
-   "since": "2026-12-08T05:46:13Z",
+   "id": "F0FDkRpv8Mo",
+   "t": "Trump Speech LIVE: Christmas Message to America Sparks Major Reactions | US Breaking News",
+   "since": "2026-12-08T07:18:11Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "PHeJqQPNsic",
-   "t": "Bernie Sanders Confronts Nvidia CEO Jensen Huang Over Trump's Role, China Chip Exports | N",
-   "since": "2026-12-08T05:20:45Z",
+   "id": "oCkMEBdUR8M",
+   "t": "Jensen Huang Senate Hearing Live | 'I Was Unfaithful': Nvidia CEO On Affair & China Chip S",
+   "since": "2026-12-08T08:49:48Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "Gx7fBL1hgsE",
-   "t": "RJD Congress Alliance Break Live : RJD se gathbandhan torne ko lekar Congress men halchal ",
-   "since": "2026-12-08T07:14:36Z",
+   "id": "zzUbW1UBz6Y",
+   "t": "Lalu Prasad Yadav Z+ Security Live : lalu-rabri ne Z+ suraksha lene se kiya inkar ! | Teja",
+   "since": "2026-12-08T09:22:19Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "MmZqKKXjnWk",
-   "t": "Rohini Acharya Vs Tejsahwi Yadav : Mama Sadhu Yadav ne jamkar sunaya, sanjay aur tejasvi p",
-   "since": "2026-12-06T11:29:32Z",
+   "id": "3nJbG8aQqbg",
+   "t": "Tejashwi Yadav aur Rahul Gandhi ke bich bari darar... tutne vala hai RJD aur Congress ka g",
+   "since": "2026-12-07T11:33:51Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -111,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "TXiPb3Vkp5g",
-   "t": "LIVE: Iran's Nuclear Fatwa No Longer Exists, Abbas Araghchi Makes Startling Admission| Fir",
-   "since": "2026-12-08T04:29:49Z",
+   "id": "RMRpF3P8Mrs",
+   "t": "Iran Develops Hybrid Missiles to Challenge US and NATO Air Defences | Firstpost Live | 4K",
+   "since": "2026-12-08T06:29:40Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "NRuyRL76HOY",
-   "t": "LIVE: Carney Says Canada and India Have Re-Engaged as He Faces Questions on Modi's Upcomin",
-   "since": "2026-12-08T05:04:09Z",
+   "id": "jpS-YUPupk8",
+   "t": "World News Live: UN rights council presses Myanmar to comply with Rohingya genocide ruling",
+   "since": "2026-12-08T08:19:53Z",
    "src": "Mint",
    "lang": "en"
   },
