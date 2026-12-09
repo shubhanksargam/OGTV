@@ -2,65 +2,65 @@
 const LIVE = {
  "news": [
   {
-   "id": "UWfahjFy4sY",
-   "t": "Superfast News LIVE: bari khabren phataphat andaj men | BJP Meeting | UP Elections | Amit ",
-   "since": "2026-12-09T02:09:17Z",
+   "id": "Zqx6k7Y0TXI",
+   "t": "Black & White with Anjana Om Kashyap LIVE: UP Politics | Afghanistan | Pakistan | Taj Maha",
+   "since": "2026-12-09T15:25:32Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "MHJ2c3jZzVQ",
-   "t": "Akhilesh Donation In Ram Mandir LIVE: akhilesh ka ram mandir men charhava dekh ‘gadgad’ hu",
-   "since": "2026-12-09T03:44:00Z",
+   "id": "BgxNwekne9w",
+   "t": "Sandeep Chaudhary LIVE: Rahul Gandhi ka 'gathbandhan chhoro'..akhilesh bole sathi joro! | ",
+   "since": "2026-12-09T13:28:43Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "udEBaEhsqwA",
-   "t": "Afghanistan Airstrike On Pakistan LIVE: aphganistan ne pakistan par ki eyrastraik | Taliba",
-   "since": "2026-12-09T04:51:21Z",
+   "id": "Af7evKLV_W8",
+   "t": "Dimple Yadav:torphor...pattharbaji ki tasviren sidha LIVE| Akhilesh Yadav Ayodhya Visit Li",
+   "since": "2026-12-09T17:27:25Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "0AHsNvi45gQ",
-   "t": "🔴 Abhi Abhi LIVE: yupi ilekshan se pahle phir bahar aaya jinna ka jinn | AMU | Union Hall",
-   "since": "2026-12-09T05:29:31Z",
+   "id": "uLyHg5FbR8M",
+   "t": "Aaj Ki Baat LIVE | Rajat Sharma : mahilaon ke lie yogi kya ailan karenge? | UP Election 20",
+   "since": "2026-12-09T15:00:24Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "NbarJ_0WCYE",
-   "t": "Today Big Breaking News LIVE : abhi ki sabse bari khabren LIVE | PM Modi | UP Election 202",
-   "since": "2026-12-09T03:32:44Z",
+   "id": "xxLHAloLHU4",
+   "t": "Taliban Attack On ISI Headquarters LIVE: ISI ke adde par bhishan hamla..munir ki sena ke u",
+   "since": "2026-12-09T17:20:39Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "LYYHjMWsvUU",
-   "t": "UP Election 2027 News Live : SP-Congress men nahin hoga gathbandhan? | Rahul Gandhi vs Akh",
-   "since": "2026-12-09T05:48:53Z",
+   "id": "-ft5nUvVr6g",
+   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala EP 174 | Akhilesh Yadav | R",
+   "since": "2026-12-09T15:16:22Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "4JZPi2b07fw",
-   "t": "11 Baje LIVE : Akhilesh Yadav se savdhan rahen | Ayodhya daure par Mayawati ka hamla | DD ",
-   "since": "2026-12-09T05:28:33Z",
+   "id": "heX6LG0vIWU",
+   "t": "LIVE News Night : phaislon par kaibinet ki muhar | PM Modi | Cabinet Decisions | Sagarmala",
+   "since": "2026-12-09T14:30:57Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "d9BVjFAgac8",
-   "t": "LIVE: PM Modi, Sukhbir Badal's Mega Moga Rally Full Speech | BJP-SAD Power Show Ahead Of P",
-   "since": "2026-12-09T04:55:17Z",
+   "id": "pqJoY7OxtJ4",
+   "t": "Donald Trump LIVE | 'Iran Has Been At War With America Since 1979': POTUS Trump | US News",
+   "since": "2026-12-09T18:40:56Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "pRhqh4oEg6s",
-   "t": "India Today LIVE: Youth Congress Stir | Amit Shah | PM Modi | Rahul Gandhi | UP Elections ",
-   "since": "2026-12-09T01:38:40Z",
+   "id": "4gFnpQjp3n4",
+   "t": "LIVE: Decoding The Big 2027 Election Battlegrounds | 4 States, 4 Equations, Highest Stakes",
+   "since": "2026-12-09T13:41:16Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,48 +72,55 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "tIGLt1GcaFw",
-   "t": "Donald Trump LIVE: 'Lockdown Now' | Immediate Order Sends Shockwaves Across Nation | US Ne",
-   "since": "2026-12-09T02:35:59Z",
+   "id": "_-eXXGvB9m8",
+   "t": "LIVE | Trump Drops NUCLEAR Bombshell On Iran, Russia, China | Declares EMERGENCY From Whit",
+   "since": "2026-12-09T14:01:55Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "ly9Ol_RmpO4",
-   "t": "LIVE: ‘I Need To Go Home’: Amy Klobuchar Reflects On Minnesota Tragedies In Senate Farewel",
-   "since": "2026-12-09T03:51:17Z",
+   "id": "60p8k45mR5I",
+   "t": "US IRAN WAR LIVE: Trump's Big Announcement On Military Action Against Iran | Hormuz War | ",
+   "since": "2026-12-09T19:50:08Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "W0Eo-Ymeqns",
-   "t": "RJD Congress Alliance Break LIVE : Rahul Gandhi ne ab RJD par bihar kangres ko de diya nay",
-   "since": "2026-12-09T05:33:46Z",
+   "id": "HDzbjufgZec",
+   "t": "Iran America War LIVE: eeran amerika yuddh ka bara apdet!| Netanyahu | Trump | Houthis Sau",
+   "since": "2026-12-09T12:54:51Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "MmZqKKXjnWk",
-   "t": "Rohini Acharya Vs Tejsahwi Yadav : Mama Sadhu Yadav ne jamkar sunaya, sanjay aur tejasvi p",
-   "since": "2026-12-06T11:29:32Z",
+   "id": "3nJbG8aQqbg",
+   "t": "Tejashwi Yadav aur Rahul Gandhi ke bich bari darar... tutne vala hai RJD aur Congress ka g",
+   "since": "2026-12-07T11:33:51Z",
    "src": "ABP Bihar",
+   "lang": "hi"
+  },
+  {
+   "id": "4Xw_9AhTYhk",
+   "t": "Urdu skulon ki chhutti ke vivad men kaun sahi? shiksha mantri aur dipti CM aamne-samne? in",
+   "since": "2026-12-09T16:18:47Z",
+   "src": "Kashish News",
    "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "uaks4xc6w6k",
-   "t": "The Palki Sharma Show LIVE: China's Secret Space Weapon | US Soldiers to Leave Europe? | I",
-   "since": "2026-12-09T05:30:10Z",
+   "id": "MraNS_lNFxA",
+   "t": "The Palki Sharma Show | December 9, 2026 | IGR | India Global Review",
+   "since": "2026-12-09T15:29:28Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "tCZwXV-A6_A",
-   "t": "HOUTHI LIVE: Riyadh's Iconic Kingdom Tower Hit by Missiles | Saudi Arabia Escalates Yemen ",
-   "since": "2026-12-09T05:15:56Z",
+   "id": "nrNXsGiCqqQ",
+   "t": "LIVE | 'Dare Us, Get Hit': Iran Test Fires New Missile That Can Strike Anywhere in Europe ",
+   "since": "2026-12-09T15:26:51Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -125,9 +132,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "KlJLq6pN5xQ",
-   "t": "LIVE: Iranian FM Abbas Araqchi Meets Iraqi Counterpart Fuad Hussein for Talks | Iran War",
-   "since": "2026-12-09T06:13:29Z",
+   "id": "QEEaPP7Wrx0",
+   "t": "LIVE | Rubio Speaks On Iran War, Ukraine Conflict And US Relations With NATO | Nvidia Scan",
+   "since": "2026-12-09T17:55:13Z",
    "src": "Mint",
    "lang": "en"
   },
