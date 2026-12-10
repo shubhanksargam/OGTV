@@ -100,10 +100,13 @@ class MainActivity : Activity() {
         }
         offline = OfflineView(this, tv) { retry() }
         // The opening plays natively over the page while it loads (see IntroView): always on a TV, on a phone unless it is
-        // turned off in Help; upright on a phone, its own upright cut
+        // turned off in Help; upright on a phone, its own upright cut. A TV's ends on the page's static (onIris); a phone's
+        // dissolves as the page brings the console up (onHandOver: the page is told as the dissolve begins)
         val portrait = !tv && resources.configuration.orientation != Configuration.ORIENTATION_LANDSCAPE
         val opening = tv || getSharedPreferences("ogtv", MODE_PRIVATE).getBoolean("opening", true)
-        if (opening) intro = IntroView(this, portrait, tappable = !tv, onIris = { js("window.ogtv&&ogtv.introGlitch&&ogtv.introGlitch()") }) { introDone() }
+        if (opening) intro = IntroView(this, portrait, tappable = !tv, phone = !tv,
+            onHandOver = { introTick.removeCallbacks(tellPage); introTick.post(tellPage) },
+            onIris = { js("window.ogtv&&ogtv.introGlitch&&ogtv.introGlitch()") }) { introDone() }
         root = FrameLayout(this).apply {
             setBackgroundColor(if (tv) Color.BLACK else Phone.GROUND)
             addView(web)
@@ -176,13 +179,15 @@ class MainActivity : Activity() {
 
     // ---------- The opening ----------
 
-    // Asks the page whether it has loaded (its static can come up under the opening's iris); the opening holds OGTV
+    // A TV: asks the page whether it has loaded (its static can come up under the opening's iris); the opening holds OGTV
     // formed until then. The channel's picture needn't be up: it comes up out of the static after the opening. Then,
-    // from the iris on, whether its static has been painted, which the opening waits for at its end
+    // from the iris on, whether its static has been painted, which the opening waits for at its end. A phone: whether the
+    // first programme is playing under the opening (ogtv.ready), which OGTV holds for
     private val pollPage = object : Runnable {
         override fun run() {
             val i = intro ?: return
-            web.evaluateJavascript("window.ogtv&&ogtv.introGlitch?(ogtv.glitchUp&&ogtv.glitchUp()?2:1):0") { s ->
+            if (!tv) web.evaluateJavascript("window.ogtv&&ogtv.ready&&ogtv.ready()?1:0") { s -> if (s == "1") i.pictureUp() }
+            else web.evaluateJavascript("window.ogtv&&ogtv.introGlitch?(ogtv.glitchUp&&ogtv.glitchUp()?2:1):0") { s ->
                 if (s == "1" || s == "2") i.pageReady()
                 if (s == "2") i.pagePainted() // its static is on screen under the clip
             }
@@ -259,7 +264,7 @@ class MainActivity : Activity() {
     // comes back upright from full screen, or steps aside (into its picture-in-picture window while a picture plays)
     private fun back() {
         if (failed) return if (tv) exitOnSecondBack() else { moveTaskToBack(true); Unit }
-        intro?.let { if (!tv) { it.skip(); return } }
+        intro?.let { if (!tv) { it.hurry(); return } } // the opening's dissolve at once
         web.evaluateJavascript("window.ogtv?ogtv.remote('back'):false") { handled ->
             if (handled == "true") return@evaluateJavascript
             val p = phone
@@ -450,8 +455,9 @@ class MainActivity : Activity() {
         const val TV_CLASS = """(function(){var a=function(){document.documentElement.classList.add("tv-app","native-intro")};""" +
             """if(document.documentElement)a();else document.addEventListener("readystatechange",a,{once:true})})();"""
 
-        // The same for the phone app (app.js sets the rest of its looks once its scripts have run)
-        const val PHONE_CLASS = """(function(){var a=function(){document.documentElement.classList.add("phone-app","app","native-intro")};""" +
+        // The same for the phone app (app.js sets the rest of its looks once its scripts have run). intro-wait: the console
+        // stays dark until the page starts (the opening's dissolve), then comes up in its own order (js/app.js phoneReveal)
+        const val PHONE_CLASS = """(function(){var a=function(){document.documentElement.classList.add("phone-app","app","native-intro","intro-wait")};""" +
             """if(document.documentElement)a();else document.addEventListener("readystatechange",a,{once:true})})();"""
 
         // Runs at the start of every YouTube frame in the home build's phone mode: the frame always reads as in view (hidden

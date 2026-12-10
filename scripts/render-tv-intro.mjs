@@ -26,8 +26,8 @@ const T_ASK = 2360;          // OGTV has formed (the V's animation ends): the pl
 const T_GO = T_ASK + 1000;   // the play mark has settled: the press (class .go)
 const T_IRIS = T_GO + 350;   // the website opens its iris 350 ms after the press (class .open)
 // The phone app's upright cut (node scripts/render-tv-intro.mjs portrait, app 2.0): the same opening at a phone's shape,
-// 900x2000, ending as the iris starts (IntroView opens the iris itself, onto the console), with its last frame as a picture
-// (drawable-nodpi/ogtv_intro_portrait_end.jpg) for that iris; the chime is the TV clip's
+// 900x2000, ending as the iris starts. The phone app plays only its forming and its still, and dissolves it onto the
+// console (IntroView, since 11 Dec 2026); the chime is the TV clip's, played as OGTV settles
 const PORTRAIT = process.argv.includes("portrait");
 const T_END = PORTRAIT ? T_IRIS : T_IRIS + 1750; // the iris (0.1 s late, 1.5 s long) is open and the static has filled the screen a moment
 const T_STILL = 20000;       // the hold: OGTV formed, still, at most this long (the app jumps on as soon as the page has loaded)
@@ -125,12 +125,10 @@ const listFile = join(tmpdir(), "ogtv-intro-list.txt"); writeFileSync(listFile, 
 const at = k => Math.round(k * 1000 / FPS + (k > kAsk ? T_STILL : 0)); // a frame's time in the clip
 const stillFrom = at(kAsk), stillTo = at(kAsk + 1), irisAt = at(kIris), clipEnd = at(total);
 const outFrame = Math.round(irisAt * FPS / 1000); // the iris's first frame, counted in the clip's own frames
-if (PORTRAIT) { // no snow in it, and its last frame for the app's own iris
+if (PORTRAIT) { // no snow in it
   ff(["-f", "concat", "-safe", "0", "-i", listFile, "-vf", `fps=${FPS},format=yuv420p`, "-c:v", "libx264", "-preset", "slow", "-crf", "16",
     "-profile:v", "high", "-level", "4.2", "-force_key_frames", String(stillTo / 1000), "-movflags", "+faststart", join(OUT, "ogtv_intro_portrait.mp4")]);
-  const nodpi = join(ROOT, "android/app/src/main/res/drawable-nodpi"); mkdirSync(nodpi, {recursive: true});
-  ff(["-i", join(frames, `f${String(total).padStart(4, "0")}.png`), "-q:v", "3", join(nodpi, "ogtv_intro_portrait_end.jpg")]);
-  console.log(`\nwrote ogtv_intro_portrait.mp4 (${(clipEnd / 1000).toFixed(2)} s with its still) and drawable-nodpi/ogtv_intro_portrait_end.jpg`);
+  console.log(`\nwrote ogtv_intro_portrait.mp4 (${(clipEnd / 1000).toFixed(2)} s with its still)`);
   console.log(`IntroView: STILL_FROM_MS = ${stillFrom}, STILL_TO_MS = ${stillTo}, IRIS_MS = ${irisAt} (the TV clip's must match)`);
   process.exit(0);
 }
