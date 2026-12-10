@@ -1,32 +1,95 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
 
     <uses-permission android:name="android.permission.INTERNET" />
 
-    <!-- A TV app: no touchscreen needed, and it shows in the Android TV / Fire TV launcher -->
+    <!-- One app for TVs and phones: no touchscreen needed (TVs), and it shows in the Android TV / Fire TV launcher -->
     <uses-feature android:name="android.software.leanback" android:required="false" />
     <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
 
     <application
         android:allowBackup="false"
         android:banner="@drawable/banner"
+        android:enableOnBackInvokedCallback="true"
         android:hardwareAccelerated="true"
         android:icon="@mipmap/ic_launcher"
         android:label="OGTV"
         android:theme="@style/OGTV"
-        android:usesCleartextTraffic="false">
+        android:usesCleartextTraffic="false"
+        tools:targetApi="33">
 
+        <!-- On a TV it holds landscape itself (MainActivity); on a phone it turns with the phone (upright: the console,
+             sideways: full screen), without being made again, so the programme plays on through a turn -->
         <activity
             android:name=".MainActivity"
             android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|uiMode|density"
             android:exported="true"
             android:launchMode="singleTask"
-            android:screenOrientation="landscape">
+            android:resizeableActivity="true"
+            android:supportsPictureInPicture="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
                 <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
             </intent-filter>
+            <!-- A link to a channel (shared from the app, or found anywhere) opens the app on that channel. The site proves the
+                 app is its own in /.well-known/assetlinks.json. Generated from js/channels.js: a new channel needs adding -->
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" />
+                <data android:host="ogtv.co.in" />
+                <data android:pathPrefix="/latest-mix" />
+                <data android:pathPrefix="/just-news" />
+                <data android:pathPrefix="/khabar" />
+                <data android:pathPrefix="/magadh-times" />
+                <data android:pathPrefix="/newsroom" />
+                <data android:pathPrefix="/gyaan" />
+                <data android:pathPrefix="/discover" />
+                <data android:pathPrefix="/curious" />
+                <data android:pathPrefix="/india-in-data" />
+                <data android:pathPrefix="/classroom" />
+                <data android:pathPrefix="/digital-system-design" />
+                <data android:pathPrefix="/tech" />
+                <data android:pathPrefix="/paisa" />
+                <data android:pathPrefix="/baatcheet" />
+                <data android:pathPrefix="/niche" />
+                <data android:pathPrefix="/cricket" />
+                <data android:pathPrefix="/khel" />
+                <data android:pathPrefix="/cricket-classics" />
+                <data android:pathPrefix="/football" />
+                <data android:pathPrefix="/international-sports" />
+                <data android:pathPrefix="/sehat" />
+                <data android:pathPrefix="/rasoi" />
+                <data android:pathPrefix="/safar" />
+                <data android:pathPrefix="/bachche" />
+                <data android:pathPrefix="/aangan" />
+                <data android:pathPrefix="/comedy" />
+                <data android:pathPrefix="/purvaiya" />
+                <data android:pathPrefix="/fiction" />
+                <data android:pathPrefix="/retro-movies" />
+                <data android:pathPrefix="/classics" />
+                <data android:pathPrefix="/south-gems" />
+                <data android:pathPrefix="/select" />
+                <data android:pathPrefix="/desi-pop" />
+                <data android:pathPrefix="/drive" />
+                <data android:pathPrefix="/vibe" />
+                <data android:pathPrefix="/2010s-hits" />
+                <data android:pathPrefix="/2000s-hits" />
+                <data android:pathPrefix="/90s-hits" />
+                <data android:pathPrefix="/deccan-chargers" />
+                <data android:pathPrefix="/anthems" />
+                <data android:pathPrefix="/global-hits" />
+                <data android:pathPrefix="/gym" />
+                <data android:pathPrefix="/punjabi" />
+                <data android:pathPrefix="/raag" />
+                <data android:pathPrefix="/sadabahar" />
+                <data android:pathPrefix="/bhakti" />
+                <data android:pathPrefix="/sargam" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
         </activity>
     </application>
 </manifest>

@@ -10,6 +10,16 @@ const ESC={"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}, esc=t=>S
 // there, the app is already full screen, and the remote reaches the page through window.ogtv (end of this file).
 const TV_APP=/[?&]app=tv\b/.test(location.search)||/OGTV-AndroidTV/.test(navigator.userAgent);
 if(TV_APP) document.documentElement.classList.add("tv-app");
+// Inside the OGTV phone app (Android phones and tablets, app 2.0): the app passes ?app=phone and tags its user agent. Like the
+// TV app it plays the opening itself and has sound from the start (APP: either app). Unlike it, the page is a console while the
+// phone is upright (the picture fading into what's on, over the record of channels; no modes) and becomes the TV app's full
+// screen, with every mode, when the phone is turned sideways (phoneLook). The app's media session, picture-in-picture window and
+// volume follow the page through its bridge (toApp, appState), which the app offers to ogtv.co.in only.
+const PHONE_APP=!TV_APP&&(/[?&]app=phone\b/.test(location.search)||/OGTV-Android\//.test(navigator.userAgent)), APP=TV_APP||PHONE_APP;
+if(PHONE_APP) document.documentElement.classList.add("phone-app");
+if(APP) document.documentElement.classList.add("app");
+function toApp(m){try{if(PHONE_APP&&window.ogtvApp) ogtvApp.postMessage(JSON.stringify(m))}catch(e){}}
+function appHaptic(k){let q=false; try{q=muted}catch(e){} toApp({t:"haptic",k,quiet:q})} // a knob's click, a notch of the record ("notch") and a disc picked ("select"), which also sound in the app unless OGTV is muted, a channel tuned: felt in the hand
 // The TV app from 1.5 plays the opening itself, natively (it marks the page before it draws): the page shows no intro of
 // its own (the app says so in its user agent), tells the app when its picture is up (ogtv.ready), and starts the channel's sound when the app's iris has
 // opened (ogtv.introDone)
@@ -225,13 +235,16 @@ let lastCh=null; // the channel before this one, for the TV app remote's last-ch
 function tune(i){tuneFlip=false; const to=(i+CHANNELS.length)%CHANNELS.length;
   if(startOver&&to!==cur){if(startOver.ch===cur&&soOn()) startOver.leftAt=Date.now(); // leaving its From start: kept 2 minutes
     else if(startOver.ch===to){if(soFor(to)){delete startOver.leftAt; startOver.at=Date.now()} else startOver=null}} // back in time: it carries on
-  if(TV_APP&&to!==cur) lastCh=cur; cur=to; radioFor(cur);
+  if(TV_APP&&to!==cur) lastCh=cur; if(to!==cur) appHaptic("tune"); cur=to; radioFor(cur);
   countChannel(); browse=cur; clearDigits(); markGuide();
   showAddress(); aboutChannel();
   playingKey=null; tick(); showBanner(); if($("screen").classList.contains("strip-on")) renderStrip(); knobs(); vfd();
   if(typeof dialTo==="function") dialTo(cur)} // the channel record under the TV turns to it (js/dial.js)
 let digits="", digitTimer=0;
-function tuneNumber(n){const i=CHANNELS.findIndex(c=>c.n===n); if(i>=0){tune(i); if(retro) osdChannel(cur)}}
+function typeDigit(d){digits+=d; clearTimeout(digitTimer); showDigits(); // "1" then "2" = channel 12; waits a moment for a second digit
+  if(digits.length>=2||+digits*10>CHANNELS[CHANNELS.length-1].n){tuneNumber(+digits);digits=""}
+  else digitTimer=setTimeout(()=>{tuneNumber(+digits);digits=""},900)}
+function tuneNumber(n){numpad(false); const i=CHANNELS.findIndex(c=>c.n===n); if(i>=0){tune(i); if(retro) osdChannel(cur)}}
 addEventListener("keydown",e=>{
   if(e.target.closest&&e.target.closest("input,select,textarea"))return;
   if($("help").open)return; // while Help is open, keys are for it (Esc closes it)
@@ -241,12 +254,8 @@ addEventListener("keydown",e=>{
   // Like the TV remote: left/right change channel, up/down set the volume; in retro each shows the set's own readout,
   // exactly as turning the Channel or Volume knob does (setVol shows the volume itself)
   if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault(); tune(cur+(e.key==="ArrowRight"?1:-1)); if(retro) osdChannel(cur)}
-  else if(e.key==="ArrowUp"||e.key==="ArrowDown"){e.preventDefault(); setVol((muted?0:vol)+(e.key==="ArrowUp"?5:-5))}
-  else if(/^[0-9]$/.test(e.key)){ // "1" then "2" = channel 12; waits a moment for a second digit
-    digits+=e.key; clearTimeout(digitTimer); showDigits();
-    if(digits.length>=2||+digits*10>CHANNELS[CHANNELS.length-1].n){tuneNumber(+digits);digits=""}
-    else digitTimer=setTimeout(()=>{tuneNumber(+digits);digits=""},900);
-  }
+  else if(e.key==="ArrowUp"||e.key==="ArrowDown"){e.preventDefault(); setVol((muted?0:vlev())+(e.key==="ArrowUp"?5:-5))}
+  else if(/^[0-9]$/.test(e.key)) typeDigit(e.key);
   else if(e.key==="m"||e.key==="M"){toggleSound(); if(retro) osdVolume()} // as the set's Mute key
   else if((e.key===" "||e.key==="k"||e.key==="K")&&!(e.target.closest&&e.target.closest("button,a"))){e.preventDefault(); togglePause()}
   else if(e.key==="f"||e.key==="F") toggleFullscreen();
@@ -282,7 +291,7 @@ function noiseFrame(){const img=nctx.createImageData(nimg.width,nimg.height), px
 // shows ("the glitch in fire tv is not smooth like website", 29 Nov 2026). Instead, eight frames are drawn once, and the
 // compositor shows them in turn (opacity in steps, see .nz in styles.css). It keeps its own time however busy the page is.
 // Under Reduce Motion the drawn snow stays, at its slow pace.
-const NZ=TV_APP&&!stillNoise; let nzBuilt=false;
+const NZ=APP&&!stillNoise; let nzBuilt=false;
 function nzBuild(){if(nzBuilt) return; nzBuilt=true; const box=document.createElement("div"); box.className="nz";
   for(let i=0;i<8;i++){const c=document.createElement("canvas"); c.width=noise.width; c.height=noise.height;
     c.getContext("2d").putImageData(noiseFrame(),0,0); c.style.animationDelay=-i*20+"ms"; box.appendChild(c)} // 20 ms each, one at a time
@@ -345,7 +354,7 @@ addEventListener("online",()=>{if(!ytApi&&ytFailed) loadYT()});
 let restDone=false, restLooking=false;
 function restGo(){if(restDone) return; restDone=true; if(DATA) DATA.go(); if(typeof dialGo==="function") dialGo()}
 function restWhenSteady(){if(restDone||restLooking) return; restLooking=true; const t0=Date.now();
-  const look=()=>{if(restDone) return; if(TV_APP&&(!started||staticOn||Date.now()-startedAt<4e3)){setTimeout(look,1000); return} // the TV app: not under its opening or just as the picture comes out of the static
+  const look=()=>{if(restDone) return; if(APP&&(!started||staticOn||Date.now()-startedAt<4e3)){setTimeout(look,1000); return} // the TV and phone apps: not under its opening or just as the picture comes out of the static
     let ahead=99; try{const d=player.getDuration(), f=player.getVideoLoadedFraction(), t=player.getCurrentTime(); if(d>0&&!onNow().live) ahead=d*f-t}catch(e){}
     if(ahead>=8||Date.now()-t0>12e3) restGo(); else setTimeout(look,1000)};
   look()}
@@ -355,9 +364,9 @@ function restWhenSteady(){if(restDone||restLooking) return; restLooking=true; co
 const playerEvents={
   onStateChange:e=>{const S=YT.PlayerState; dbg("video: "+({"-1":"unstarted",0:"ended",1:"playing",2:"paused",3:"buffering",5:"cued"}[e.data]||e.data));
     clearTimeout(bufTimer); clearTimeout(stallTimer);
-    if(e.data===S.PLAYING){if(ended&&!handing&&atRealEnd()===false){ended=false; gapHushed=false; interlude.stop(); $("card").hidden=true} hidePauseScreen(); rejoin();remote.playing();$("set").classList.remove("idle");hideStatic(); if(subsFor!==playingId){subsFor=playingId; applySubs()} videoUp=true; restWhenSteady(); openIris(); tvGo(); if(TV_APP&&NATIVE_INTRO) introReady(); fadeCard(); keepAwake(true); skips=0; retries=0} // captions once per video, not on every resume
-    else if(e.data===S.BUFFERING){if(TV_APP&&NATIVE_INTRO&&!started) introReady(); // the app's opening can end now: its last 6 s or so (on a Fire Stick) and YouTube's last seconds of loading go together
-      if(started&&!handing&&Date.now()-resumedAt>6e3&&!(TV_APP&&Date.now()-startedAt<8e3)) bufTimer=setTimeout(showStatic,800); // TV app: no static (with its own OGTV) for a stall just after the intro // no static while a resume catches up // a brief stall shows no static; the ident covers loading
+    if(e.data===S.PLAYING){if(ended&&!handing&&atRealEnd()===false){ended=false; gapHushed=false; interlude.stop(); $("card").hidden=true} hidePauseScreen(); rejoin();remote.playing();$("set").classList.remove("idle");hideStatic(); if(subsFor!==playingId){subsFor=playingId; applySubs()} videoUp=true; restWhenSteady(); openIris(); tvGo(); if(APP&&NATIVE_INTRO) introReady(); fadeCard(); keepAwake(true); skips=0; retries=0} // captions once per video, not on every resume
+    else if(e.data===S.BUFFERING){if(APP&&NATIVE_INTRO&&!started) introReady(); // the app's opening can end now: its last 6 s or so (on a Fire Stick) and YouTube's last seconds of loading go together
+      if(started&&!handing&&Date.now()-resumedAt>6e3&&!(APP&&Date.now()-startedAt<8e3)) bufTimer=setTimeout(showStatic,800); // TV app: no static (with its own OGTV) for a stall just after the intro // no static while a resume catches up // a brief stall shows no static; the ident covers loading
       stallAfter(25e3)} // stuck loading (a weak or dropped connection): try again -- but not while the video is still coming in
     else if(e.data===S.UNSTARTED||e.data===S.CUED) stallAfter(12e3,()=>!needTap,"unstarted") // ready but never started (YouTube sometimes ignores the play): try the programme again -- unless the browser blocked autoplay and the picture is waiting for the viewer's tap
     else if(e.data===S.PAUSED){keepAwake(false); pausedAt=Date.now(); remote.paused(); $("set").classList.add("idle"); if(!ended&&!staticOn&&!onNow().menu) showPauseScreen()} // a backstop for pauses that don't go through pauseNow() (media keys, Bluetooth); never while static is covering a tune-in, so the two overlays can't clash
@@ -371,7 +380,7 @@ let firstTimer=0, firstTries=0;
 function firstPlayer(){if(!ytApi||player||pendingPlayer) return;
   const s=onNow(); if(s.pending||s.menu) return; const firstKey=pickOn()?"pick|"+lxPick.n:slotKey(CHANNELS[cur],s);
   const p=player=new YT.Player("yt",{videoId:s.v.id,playerVars:{autoplay:1,mute:1,controls:0,rel:0,playsinline:1,disablekb:1,iv_load_policy:3,...(s.live?{}:{start:Math.floor((tvNow()-s.start)/1000)})},
-    events:{...playerEvents, onReady:()=>{if(player!==p) return; MODE="yt"; if(TV_APP&&NATIVE_INTRO&&!started) introReady(); // the player is in and fetching the programme: the app's opening can end (a first buffering began before this, on a Fire Stick, and came with no event) if(muted&&primed&&!started){player.setVolume(0);player.unMute(); if(TV_APP) player.setVolume(0)} // sound allowed: open it silently, it fades up after the ident
+    events:{...playerEvents, onReady:()=>{if(player!==p) return; MODE="yt"; if(APP&&NATIVE_INTRO&&!started) introReady(); if(muted&&primed&&!started){player.setVolume(0);player.unMute(); if(APP) player.setVolume(0)} // sound allowed: open it silently, it fades up after the ident. introReady: the player is in and fetching the programme, so the app's opening can end (a first buffering began before this, on a Fire Stick, and came with no event)
               else {player.setVolume(vol);muted?player.mute():player.unMute()}
               player.playVideo();if(!muted)checkSound();$("sound").hidden=false;
               playingKey=firstKey;tick(); // reloads only if the programme changed while loading
@@ -462,6 +471,7 @@ const dbg=/[?&]debug\b/.test(location.search)?(()=>{const box=document.createEle
 // page (a touch on the video counts); after 15 minutes paused it stops, and the TV is off.
 const remote=(()=>{
   const ms=navigator.mediaSession;
+  if(PHONE_APP) return {playing(){appState()},paused(){appState()},meta(){setTimeout(appState,0)}}; // the phone app's own media session has the buttons (one owner): it is told what plays
   if(!ms||TV_APP||!/Android/.test(navigator.userAgent)) return {playing(){},paused(){},meta(){}};
   const el=new Audio("/audio/silence.mp3?v=2"); el.loop=true; el.preload="auto"; el.setAttribute("playsinline","");
   let offTimer=0;
@@ -541,8 +551,8 @@ function start(done){if(started)return; started=true; startedAt=Date.now(); clea
 function soundIn(){if(!primed)return; // not allowed yet: unmuting would make the browser pause the video; the first tap turns it on
   if(needTap){tapHint(); return}
   if(MODE==="yt"&&player) player.setVolume(0); setSound(true); if(MODE!=="yt"||!player)return; let v=0; // fade up to the viewer's level
-  if(TV_APP&&glitchHold){player.setVolume(0); soundWithPicture=true; return} // the app's opening: as on a channel change, the sound comes with the picture (hideStatic), at once
-  if(TV_APP){player.setVolume(0); let k=0; // the TV app: the channel's sound rises gently over about 3 s as the picture takes over, slow at
+  if(APP&&glitchHold){player.setVolume(0); soundWithPicture=true; return} // the app's opening: as on a channel change, the sound comes with the picture (hideStatic), at once
+  if(APP){player.setVolume(0); let k=0; // the TV and phone apps: the channel's sound rises gently over about 3 s as the picture takes over, slow at
     // first; counted in steps, not by the clock, so a stall (YouTube keeps a TV's page busy just then) pauses the rise rather than jumping it
     const rise=setInterval(()=>{if(!player){clearInterval(rise); return} k=Math.min(1,k+0.034); player.setVolume(Math.round(vol*k*k)); if(k>=1)clearInterval(rise)},100); return} // the programme changed mid-rise: the new player opens at the viewer's level
   const fade=setInterval(()=>{if(!player){clearInterval(fade); return} v=Math.min(vol,v+vol/10); player.setVolume(v); if(v>=vol)clearInterval(fade)},80)}
@@ -610,8 +620,8 @@ $("start").addEventListener("click",pressPlay); addEventListener("keydown",press
 /* Ident sound, made with Web Audio (no files): as the iris opens, a warm D major add-9 chord blooms with a high
    glint and a hall tail. A context made now tells us whether sound is allowed yet ("running"). */
 const AC=window.AudioContext||window.webkitAudioContext;
-let bloomed=false, identAc=null; try{identAc=AC&&!TV_APP?new AC():null}catch(e){} // the TV app plays its chime as a clip (below)
-primed=TV_APP||!!identAc&&identAc.state==="running"; // sound allowed: the channel opens silently and fades up after the ident
+let bloomed=false, identAc=null; try{identAc=AC&&!APP?new AC():null}catch(e){} // the TV app plays its chime as a clip (below)
+primed=APP||!!identAc&&identAc.state==="running"; // sound allowed: the channel opens silently and fades up after the ident
 function unlock(){if(started||!identAc)return; primed=true; identAc.resume().catch(()=>{}); // a gesture during the ident
   if(MODE==="yt"&&player&&!needTap){player.setVolume(0); player.unMute()}} // allowed now; fades up after the ident
 ["pointerup","click","keydown"].forEach(ev=>addEventListener(ev,unlock,true)); // (taps count on release)
@@ -633,7 +643,7 @@ function identOut(ac,vol){ // a limiter so nothing clips, a level, and a hall se
 }
 function bloom(delay=0){ // delay: seconds on the audio clock
   clearTimeout(bloomTimer); if(bloomed||!AC)return; bloomed=true;
-  if(TV_APP){if(tvChime){tvChime.currentTime=0; tvChime.play().catch(()=>{})} return}
+  if(APP){if(tvChime){tvChime.currentTime=0; tvChime.play().catch(()=>{})} return}
   try{const ac=identAc&&identAc.state!=="closed"?identAc:new AC();
     const asked=performance.now(); // allowed only later (a tap after the iris) is too late for it
     ac.resume().then(()=>{if(ac.state!=="running"||performance.now()-asked>1500){ac.close();return} bloomNotes(ac,ac.currentTime+0.03+delay); setTimeout(()=>ac.close(),5000)}).catch(()=>{})}catch(e){}
@@ -705,7 +715,7 @@ const interlude=(()=>{
 const staticSound=(()=>{
   let ac=null, out=null;
   function start(){stop(); if(muted||!started||document.hidden)return;
-    if(TV_APP){if(retro?fxLevel<4:!radio) tvHiss.start(); return} // the TV hisses in the normal look too (by request, 29 Nov 2026), not in Quiet or Radio
+    if(APP){if(TV_APP?(retro?fxLevel<4:!radio):retro&&fxLevel<4) tvHiss.start(); return} // the TV hisses in the normal look too (by request, 29 Nov 2026), not in Quiet or Radio; the phone app as the website, from the clip
     if(!AC||!retro||fxLevel>=4)return; // on the website only the retro TV hisses, and not in its Quiet mode, nor unseen
     try{const a=ac=new AC(); a.resume().then(()=>{if(a!==ac)return; if(a.state!=="running"){a.close(); ac=null; return}
       const sr=a.sampleRate, t=a.currentTime+0.02, noise=a.createBuffer(1,sr*2,sr), d=noise.getChannelData(0);
@@ -719,7 +729,7 @@ const staticSound=(()=>{
       const w=a.createOscillator(), wg=a.createGain(); w.frequency.value=2600; // the whistle, steady under the hiss
       wg.gain.setValueAtTime(0.0001,t); wg.gain.exponentialRampToValueAtTime(0.008,t+0.04);
       w.connect(wg); wg.connect(o); w.start(t)}).catch(()=>{})}catch(e){}}
-  function stop(){if(TV_APP) tvHiss.stop(); const a=ac, o=out; ac=out=null; if(!a)return;
+  function stop(){if(APP) tvHiss.stop(); const a=ac, o=out; ac=out=null; if(!a)return;
     try{if(o){o.gain.cancelScheduledValues(a.currentTime); o.gain.setValueAtTime(o.gain.value,a.currentTime); o.gain.setTargetAtTime(0,a.currentTime,0.12)}}catch(e){}
     setTimeout(()=>a.close().catch(()=>{}),800)}
   return {start,stop};
@@ -749,7 +759,7 @@ function checkSound(tries=0,asks=0,p=player){ // refused (muted again or paused 
     if(document.hidden){soundOnReturn=true; return}
     const st=player.getPlayerState();
     // The TV app always allows sound: a player that is still loading is asked again, and the TV never goes quiet by itself
-    if(TV_APP){if(player.isMuted()&&tries<15){player.unMute(); if(!started) player.setVolume(0); checkSound(tries+1,0,p)} return}
+    if(APP){if(player.isMuted()&&tries<15){player.unMute(); if(!started) player.setVolume(0); checkSound(tries+1,0,p)} return}
     // Not started yet: still loading, or YouTube's own ad before the programme (the player says "unstarted" for as long
     // as the ad runs, often past 11 s). Not a refusal -- a refusing browser says so (onAutoplayBlocked) or pauses the
     // video -- so it's looked at again until the programme plays; a player that never starts is the stall watchdog's.
@@ -760,14 +770,14 @@ function checkSound(tries=0,asks=0,p=player){ // refused (muted again or paused 
     // again (a browser that refuses pauses the video, or YouTube reports it) before it counts as a refusal
     if(player.isMuted()&&st===YT.PlayerState.PLAYING&&asks<3){player.unMute(); checkSound(tries,asks+1,p); return}
     if(player.isMuted()||st===YT.PlayerState.PAUSED||st===YT.PlayerState.UNSTARTED){muted=true; keepPlayer=true; player.mute(); player.playVideo(); soundBtn(true); knobs()
-      if(st===YT.PlayerState.PAUSED&&!TV_APP) tapMode(true)} // paused on unmuting: this browser wants a tap on the picture
+      if(st===YT.PlayerState.PAUSED&&!APP) tapMode(true)} // paused on unmuting: this browser wants a tap on the picture
     else if(needTap) tapMode(false)},900)}
 /* Some browsers let a video make sound only after a tap on the video itself: the built-in browsers of apps such as X,
    Instagram and WhatsApp (Android WebViews), where OGTV's Sound button, knob and keys can't turn it on. YouTube tells
    the page when the browser refuses (onAutoplayBlocked): the channel carries on muted, picture first, the layers over
    the picture let taps through to it, and "Tap the picture for sound" shows. Such a tap counts inside YouTube's player
    for a few seconds, and the sound is turned on within them; after that it is allowed for every programme. */
-function soundRefused(){dbg("sound refused: waiting for a tap on the picture"); if(TV_APP||MODE!=="yt"||!player)return;
+function soundRefused(){dbg("sound refused: waiting for a tap on the picture"); if(APP||MODE!=="yt"||!player)return;
   if(document.hidden){soundOnReturn=true; return} // not judged while the page can't be seen (see checkSound)
   muted=true; keepPlayer=true; player.mute(); player.playVideo(); soundBtn(true); knobs(); tapMode(true); if(started) tapHint()}
 // Back in view after a sound check was put off: the sound is asked for again, and judged now
@@ -794,6 +804,7 @@ $("sound").addEventListener("click",toggleSound);
 // screen fills it (as .pseudo-fs) with the channel strip and banner. Turning retro on or off while full
 // screen just swaps the two looks. Without element full screen (iPhone) the room fills the window instead.
 function toggleFullscreen(){
+  if(PHONE_APP&&window.ogtvApp){toApp({t:"full",on:!roomFull()}); return} // the phone app turns the phone: sideways is full screen (phoneLook)
   const room=$("room"), fsEl=document.fullscreenElement||document.webkitFullscreenElement;
   if(fsEl){(document.exitFullscreen||document.webkitExitFullscreen).call(document);return}
   if(room.classList.contains("pseudo-fs")){room.classList.remove("pseudo-fs"); onFullscreenChange(); return}
@@ -852,7 +863,7 @@ function renderStrip(smooth=true){
   const f=stripCard(copy,browse); stripMoving=true;
   if(f) f.scrollIntoView({inline:"center",block:"nearest",behavior:smooth?"smooth":"auto"});
   clearTimeout(settleTimer); settleTimer=setTimeout(()=>{stripMoving=false; settleStrip()},smooth?700:30);
-  if(TV_APP&&started) schedSync(); // the next 3 hours follow the list
+  if(APP&&started) schedSync(); // the next 3 hours follow the list
 }
 function settleStrip(){ // keep the middle of the view inside the middle copy, without any visible change
   const strip=$("strip"), w=copyWidth(), mid=stripMid(); if(!w)return;
@@ -918,7 +929,7 @@ if(/iPhone|iPod/.test(navigator.userAgent)&&!(navigator.standalone||matchMedia("
     tip.innerHTML="For true full screen, tap <b>Share</b> then <b>Add to Home Screen</b>. Swipe to change channel.";
     tip.addEventListener("click",()=>tip.remove()); document.body.appendChild(tip); setTimeout(()=>tip.remove(),9000);
     try{sessionStorage.setItem("ogtv-ios-tip","1")}catch(e){}},6500)}
-function onFullscreenChange(){const sc=$("screen"); document.documentElement.classList.toggle("room-full",roomFull()); // the page beneath the full-window TV isn't drawn (css: .room-full)
+function onFullscreenChange(){const sc=$("screen"); document.documentElement.classList.toggle("room-full",roomFull()); setOn(); // the page beneath the full-window TV isn't drawn (css: .room-full)
   $("keyFs").textContent=roomFull()?"Exit full screen":"Full screen";
   sc.classList.toggle("pseudo-fs",roomFull()&&!retro); // plain look: the bare screen fills the room
   if(!roomFull()) try{screen.orientation&&screen.orientation.unlock&&screen.orientation.unlock()}catch(e){}
@@ -927,8 +938,10 @@ function onFullscreenChange(){const sc=$("screen"); document.documentElement.cla
 document.addEventListener("fullscreenchange",onFullscreenChange);
 document.addEventListener("webkitfullscreenchange",onFullscreenChange);
 /* Retro camcorder look, remembered per browser */
-let retro=!TV_APP; try{localStorage.removeItem("ogtv-retro"); const s=sessionStorage.getItem("ogtv-retro"); retro=TV_APP?s==="1":s!=="0"}catch(e){} // every visit and channel page opens in retro, the TV app in the plain look; a change lasts for this tab (or app session) only
-function setRetro(on){retro=on; if(!on) staticSound.stop(); if(!on&&radio&&radioKind(cur)!=="music") applyRadio(false); $("main-tv").classList.toggle("retro-on",on); $("screen").classList.toggle("retro",on); $("set").classList.toggle("on",on); knobs(); $("retro").setAttribute("aria-pressed",on); $("retroFs").setAttribute("aria-pressed",on);
+let retro=!APP; try{localStorage.removeItem("ogtv-retro"); const s=sessionStorage.getItem("ogtv-retro"); retro=TV_APP?s==="1":PHONE_APP?false:s!=="0"}catch(e){} // every visit and channel page opens in retro, the TV app in the plain look; a change lasts for this tab (or app session) only
+// The TV set, with its panel of knobs and keys: the retro look's (the phone app's console, upright, has none: phoneLook)
+function setOn(){$("set").classList.toggle("on",retro)}
+function setRetro(on){retro=on; if(!on) staticSound.stop(); if(!on&&radio&&radioKind(cur)!=="music") applyRadio(false); $("main-tv").classList.toggle("retro-on",on); $("screen").classList.toggle("retro",on); setOn(); knobs(); $("retro").setAttribute("aria-pressed",on); $("retroFs").setAttribute("aria-pressed",on);
   try{sessionStorage.setItem("ogtv-retro",on?"1":"0")}catch(e){} osd(); if(staticOn) updateStaticInfo(); // turning retro on mid-tune-in: fill it in, not a blank green box
   if(on){if(radio) setFx(FX_RADIO); else if(fxLevel===FX_RADIO) setFx(FX_START)} // the knob shows Radio exactly when Radio is on
   if(roomFull()) onFullscreenChange()} // already full screen: stay full screen, in the other look
@@ -941,6 +954,10 @@ ${p(d.getUTCHours())}:${p(d.getUTCMinutes())}:${p(d.getUTCSeconds())}`}
 const TAG_NAMES={kishore:"Kishore Kumar",mukesh:"Mukesh",lata:"Lata Mangeshkar",rafi:"Mohammed Rafi","60s":"the 60s","70s":"the 70s","80s":"the 80s",bulletin:"DD bulletins",roundup:"the day's roundup",reports:"ground reports",updates:"latest updates",analysis:"analysis",deep:"deep dives",coke:"Coke Studio",inst:"instrumental",vocal:"vocal",dd:"Doordarshan",mytho:"mythology",auto:"cars & bikes",explain:"explainers",
   india:"India",world:"world",deep:"deep dives",learn:"learning",review:"reviews",scenic:"scenic",walk:"walks",sports:"sports fitness",army:"army training",soviet:"Soviet-style training",kahani:"kahaniyan",kavi:"kavi sammelan",mushaira:"mushaira",sitcom:"family sitcoms",olympic:"the Games",kbc:"KBC",dailybrief:"The Daily Brief",zmarkets:"Markets by Zerodha",firstsports:"First Sports",latest:"latest highlights",talent:"Hustle & I-Popstar",vantagenew:"Vantage, latest",vantage:"Vantage",palki:"Palki Sharma",fpshows:"Firstpost shows",igr:"IGR",trending:"trending",voices:"voices",stars:"stars",indie:"indie",chart:"charts",worldcharts:"world charts",alltime:"all-time hits",telugu:"Telugu",tamil:"Tamil",malayalam:"Malayalam",kannada:"Kannada",classic:"classics",ashtak:"Hanuman Ashtak",mrityunjay:"Mahamrityunjay Mantra",chalisa:"Hanuman Chalisa",punjabi:"Punjabi",dhh:"desi hip-hop",rap:"rap",rock:"rock",phonk:"phonk",tourism:"tourism",heritage:"heritage",food:"food",folk:"folk",prime:"India's big moments",f1:"F1 & MotoGP",tennis:"tennis",fixtures:"international fixtures",more:"golf, cycling & swimming",workout:"workouts",yoga:"yoga",news:"news"}; // how a part's tag reads in "On air because"
 let vol=70; try{const v=+localStorage.getItem("ogtv-vol"); if(v>0&&v<=100) vol=v}catch(e){}
+// The phone app: one volume, the phone's own, as on a real set. The Volume knob shows and sets it (the app says where it is:
+// appVol), the phone's volume keys turn the knob, and the player itself stays at full
+let appVol=null; if(PHONE_APP) vol=100;
+const vlev=()=>PHONE_APP&&appVol!==null?appVol:vol;
 const CH_STEP=360*5/CHANNELS.length, VOL_DEG=2.7, VOL_MIN=-135; // all the channels take five turns of the knob; volume sweeps -135° (silent) to +135° (full)
 // The Channel knob's angle keeps counting as it turns, so each change moves it the short way round (never a spin back)
 let chIdx=cur, chAngle=cur*CH_STEP;
@@ -948,15 +965,16 @@ function chRot(){const n=CHANNELS.length; let d=((cur-chIdx)%n+n)%n; if(d>n/2) d
 let osdTimer=0;
 function tvOsd(html){const o=$("tvOsd"); o.innerHTML=html; o.classList.add("on"); clearTimeout(osdTimer); osdTimer=setTimeout(()=>o.classList.remove("on"),1600)}
 const osdChannel=i=>tvOsd(`<b>CH ${String(CHANNELS[i].n).padStart(2,"0")}</b> ${esc(CHANNELS[i].name.toUpperCase())}`);
-const osdVolume=()=>tvOsd(`<b>VOLUME</b> <span class="vbars">${"<i></i>".repeat(Math.round((muted?0:vol)/5))}</span> ${muted?"MUTE":vol}`);
+const osdVolume=()=>tvOsd(`<b>VOLUME</b> <span class="vbars">${"<i></i>".repeat(Math.round((muted?0:vlev())/5))}</span> ${muted?"MUTE":vlev()}`);
 // The panel's display: channel number in big digits, name in the pixel font; long names scroll
 function vfd(){const c=CHANNELS[cur], name=$("vfdName"), box=name.parentElement;
   $("vfdN").textContent=String(c.n).padStart(2,"0"); name.textContent=c.name.toUpperCase();
   box.classList.remove("scroll"); name.style.removeProperty("--dist");
   requestAnimationFrame(()=>{const over=name.scrollWidth-box.clientWidth;
     if(over>2){name.style.setProperty("--dist",-(over+8)+"px"); name.style.setProperty("--dur",Math.max(4,over/14)+"s"); box.classList.add("scroll")}})}
-function knobs(){$("keyMute").setAttribute("aria-pressed",muted); $("keyMute").textContent=muted?"Sound":"Mute"; $("knobCh").style.setProperty("--rot",chRot()+"deg"); $("knobVol").style.setProperty("--rot",(VOL_MIN+(muted?0:vol)*VOL_DEG)+"deg")}
-function setVol(v){vol=Math.max(0,Math.min(100,Math.round(v))); try{localStorage.setItem("ogtv-vol",vol)}catch(e){}
+function knobs(){$("keyMute").setAttribute("aria-pressed",muted); $("keyMute").textContent=muted?"Sound":"Mute"; $("knobCh").style.setProperty("--rot",chRot()+"deg"); $("knobVol").style.setProperty("--rot",(VOL_MIN+(muted?0:vlev())*VOL_DEG)+"deg")}
+function setVol(v){if(PHONE_APP&&appVol!==null){appVol=Math.max(0,Math.min(100,Math.round(v))); toApp({t:"vol",v:appVol}); if(appVol>0&&muted) setSound(true); else knobs(); osdVolume(); return}
+  vol=Math.max(0,Math.min(100,Math.round(v))); try{localStorage.setItem("ogtv-vol",vol)}catch(e){}
   if(MODE==="yt"&&player) player.setVolume(vol);
   if(vol===0&&!muted) setSound(false); else if(vol>0&&muted) setSound(true); else knobs();
   osdVolume()}
@@ -977,21 +995,21 @@ function turnable(el,{onTurn,onDone,onClick}){
 }
 let chPreview=0;
 turnable($("knobCh"),{
-  onTurn:d=>{$("knobCh").style.setProperty("--rot",(chAngle+d)+"deg"); chPreview=(cur+Math.round(d/CH_STEP)+CHANNELS.length*10)%CHANNELS.length; osdChannel(chPreview)},
+  onTurn:d=>{$("knobCh").style.setProperty("--rot",(chAngle+d)+"deg"); const p=(cur+Math.round(d/CH_STEP)+CHANNELS.length*10)%CHANNELS.length; if(p!==chPreview) appHaptic("tick"); chPreview=p; osdChannel(chPreview)},
   onDone:()=>{chPreview!==cur?tune(chPreview):knobs()},
   onClick:side=>{if(!started) start(); tune(cur+side); osdChannel(cur)}});
-let volAtStart=vol;
-$("knobVol").addEventListener("pointerdown",()=>{volAtStart=muted?0:vol});
+let volAtStart=vol, volTick=null;
+$("knobVol").addEventListener("pointerdown",()=>{volAtStart=muted?0:vlev(); volTick=null});
 turnable($("knobVol"),{
-  onTurn:d=>setVol(volAtStart+d/VOL_DEG),
+  onTurn:d=>{const v=volAtStart+d/VOL_DEG, n=Math.round(v/5); if(n!==volTick){if(volTick!==null) appHaptic("tick"); volTick=n} setVol(v)},
   onDone:()=>{},
-  onClick:side=>{if(!started) start(); if(side<0){if(!muted) setVol(vol-10); else osdVolume()} else setVol((muted?0:vol)+10)}}); // muted counts as 0, so up is always one step
+  onClick:side=>{if(!started) start(); if(side<0){if(!muted) setVol(vlev()-10); else osdVolume()} else setVol((muted?0:vlev())+10)}}); // muted counts as 0, so up is always one step
 $("knobCh").addEventListener("wheel",e=>{e.preventDefault(); tune(cur+(e.deltaY>0?1:-1)); osdChannel(cur)},{passive:false});
-$("knobVol").addEventListener("wheel",e=>{e.preventDefault(); setVol((muted?0:vol)+(e.deltaY>0?-5:5))},{passive:false});
+$("knobVol").addEventListener("wheel",e=>{e.preventDefault(); setVol((muted?0:vlev())+(e.deltaY>0?-5:5))},{passive:false});
 $("knobCh").addEventListener("keydown",e=>{const k=e.key; if(!/^Arrow/.test(k)) return; e.preventDefault(); e.stopPropagation();
   tune(cur+(k==="ArrowRight"||k==="ArrowUp"?1:-1)); osdChannel(cur)});
 $("knobVol").addEventListener("keydown",e=>{const k=e.key; if(!/^Arrow/.test(k)) return; e.preventDefault(); e.stopPropagation();
-  setVol((muted?0:vol)+(k==="ArrowRight"||k==="ArrowUp"?5:-5))});
+  setVol((muted?0:vlev())+(k==="ArrowRight"||k==="ArrowUp"?5:-5))});
 $("retro").addEventListener("click",()=>{setRetro(!retro); if(retro) track("retro-on","Retro mode on")});
 $("retroFs").addEventListener("click",()=>{setRetro(!retro); if(retro) track("retro-on","Retro mode on"); wakeUI(false)});
 /* Help: everything about using OGTV, in a dialog from the button beside Retro mode (or H). Its topics jump within it */
@@ -1027,7 +1045,7 @@ function setFx(n,osdToo){n=Math.max(0,Math.min(FX_OFF,n)); if(osdToo) tvOsd(`<b>
   if(retro&&(n===FX_RADIO)!==radio) applyRadio(n===FX_RADIO)} // the knob at Radio is Radio on
 let fxPreview=0;
 turnable($("knobMode"),{
-  onTurn:d=>{fxPreview=Math.max(0,Math.min(FX_OFF,fxLevel+Math.round(d/30))); $("knobMode").style.setProperty("--rot",FX_DEG[fxPreview]+"deg"); tvOsd(`<b>MODE</b> ${FX_NAMES[fxPreview].toUpperCase()}`)},
+  onTurn:d=>{const f=Math.max(0,Math.min(FX_OFF,fxLevel+Math.round(d/30))); if(f!==fxPreview) appHaptic("tick"); fxPreview=f; $("knobMode").style.setProperty("--rot",FX_DEG[fxPreview]+"deg"); tvOsd(`<b>MODE</b> ${FX_NAMES[fxPreview].toUpperCase()}`)},
   onDone:()=>setFx(fxPreview,true),
   onClick:side=>setFx(fxLevel+side,true)});
 $("knobMode").addEventListener("wheel",e=>{e.preventDefault(); setFx(fxLevel+(e.deltaY>0?1:-1),true)},{passive:false});
@@ -1056,7 +1074,7 @@ function setRadio(on){if(retro) setFx(on?FX_RADIO:FX_START,true); else applyRadi
 // tuning to any other channel turns it off again, the retro TV's Mode knob going back to where it was. Turning Radio on or off
 // by hand holds for that kind of channel (music, or the rest) for the rest of the visit.
 const radioKind=i=>CHANNELS[i]&&CHANNELS[i].group==="Music"?"music":"tv";
-function radioFor(i){const k=radioKind(i), want=k in radioChoice?radioChoice[k]:k==="music"&&!TV_APP; if(want===radio) return; // the TV app shows every channel's picture unless Radio is chosen (by request, 29 Nov 2026)
+function radioFor(i){const k=radioKind(i), want=(!PHONE_APP||lookNow==="full")&&(k in radioChoice?radioChoice[k]:k==="music"&&!TV_APP); if(want===radio) return; // the TV app shows every channel's picture unless Radio is chosen (by request, 29 Nov 2026)
   radioAuto=true;
   try{if(retro){if(want){fxBefore=fxLevel; setFx(FX_RADIO)} else setFx(fxBefore!==null&&fxBefore!==FX_RADIO?fxBefore:FX_START)} else applyRadio(want)}
   finally{radioAuto=false}}
@@ -1086,6 +1104,7 @@ else radioFor(cur); // otherwise Radio if OGTV opens on a music channel (radioFo
 // the window at once, and the first tap or key makes it true full screen (browsers only allow that after the
 // visitor does something). Exit full screen leaves it.
 function autoFull(){
+  if(PHONE_APP){phoneLook(); addEventListener("resize",phoneLook); return} // the phone app: the console upright, full screen sideways
   if(!TV_APP&&matchMedia("(pointer:coarse) and (hover:none)").matches) return; // phones and tablets open in the normal view; Maximize is a tap away
   if(document.fullscreenElement||document.webkitFullscreenElement) return; const room=$("room"); room.classList.add("pseudo-fs"); onFullscreenChange(); // the page may have opened so already (index.html's boot line: no jump), the rest follows here
   if(TV_APP) return; // the app is full screen already
@@ -1423,14 +1442,14 @@ function renderSched(i){const el=$("sched"); if(!el) return; schedFor=i; const c
   const draw=k=>{el.innerHTML=head+`<ol class="sd-list">${nowRow}${rest.slice(0,k).map(row).join("")}${k<rest.length?more(rest.slice(k)):""}</ol>`};
   let k=Math.min(rest.length,7); draw(k); while(k>0&&el.scrollHeight>el.clientHeight+1) draw(--k)} // as many as fit above the buttons
 // Whether it is up, and of which channel: called on every change of the screen's look, the pause and the list's place
-function schedSync(){if(!TV_APP) return; const sc=$("screen"), list=stripOn(), on=sc.classList.contains("sched-on");
+function schedSync(){if(!APP) return; const sc=$("screen"), list=stripOn(), on=sc.classList.contains("sched-on");
   const want=started&&isFull()&&!radio&&!retro&&(list||!$("pauseScreen").hidden), i=list?browse:cur;
   if(!want){if(on) sc.classList.remove("sched-on"); clearInterval(schedTimer); schedTimer=0; clearTimeout(schedDraw); return} // (classList.add or remove re-sets the attribute even unchanged, and the watcher below would run again)
   const room=list+"|"+sc.classList.contains("lxs-on")+"|"+sc.style.getPropertyValue("--lxs-h"); // the room it has, above the buttons: drawn again when it changes (it counts the rows that fit)
   clearTimeout(schedDraw); if(!on||schedFor<0||room!==schedRoom){schedRoom=room; renderSched(i)} else if(schedFor!==i) schedDraw=setTimeout(()=>renderSched(i),140); // moving along the list: drawn once it rests
   if(!on) sc.classList.add("sched-on");
   if(!schedTimer) schedTimer=setInterval(()=>{if(sc.classList.contains("sched-on")) renderSched(schedFor)},30e3)}
-if(TV_APP){const w=new MutationObserver(schedSync); w.observe($("screen"),{attributes:true,attributeFilter:["class","style"]}); w.observe($("pauseScreen"),{attributes:true,attributeFilter:["hidden"]});
+if(APP){const w=new MutationObserver(schedSync); w.observe($("screen"),{attributes:true,attributeFilter:["class","style"]}); w.observe($("pauseScreen"),{attributes:true,attributeFilter:["hidden"]});
   addEventListener("ogtv-data",()=>{if($("screen").classList.contains("sched-on")) renderSched(schedFor)})}
 // The full-screen buttons' row, left to right (Pause at the far right), and the remote's place in it. Functions and
 // vars, not consts: wakeUI asks inRow() and can run before this part of the script has
@@ -1457,6 +1476,7 @@ function tvFromStart(){if(pickOn()){playMix(lxPick.v.id,true); tvSay("FROM START
 function tvForward(){if(soOn()) goLive(); else if(pickOn()){nextInMix(); tvSay("NEXT")} else tvSay("LIVE")}
 window.ogtv={
   remote(k){
+    if(k==="back"&&PHONE_APP&&!$("help").open&&aboutOpen()){closeAbout(); return true} // the phone app's About page: Back comes back to the console
     if($("help").open){if(k==="back"||k==="ok"){closeHelp(); if(inRow()) wakeUI(true)} return true} // Help: Back or OK closes it, back onto the buttons
     if(k==="back"){if(inRow()){rowLeave(); closeStrip(); return true} if(stripOn()){closeStrip(); return true} if(mixOpen()){hideMix(true); return true} return false}
     if(!started) return true; // the ident plays through
@@ -1504,6 +1524,11 @@ window.ogtv={
     if(g){staticSince=Date.now(); const id=$("ident"); id.style.animation="none"; void id.offsetWidth; id.style.animation=""; // app 1.7: the page's static, as on a channel change (by request, 30 Nov 2026):
       if(staticOn) staticSound.start(); nowInfo(); clearTimeout(glitchCap); glitchCap=setTimeout(glitchGo,1200)}}, // the ident forming, the hiss, the channel's banner; the picture after 1.2 s at the least, with its sound
   glitchUp(){return glitchPainted||started}, // app 1.7: the static has been painted, so the clip can give way to it (a second of black otherwise, on a Fire Stick)
+  // The phone app (2.0): its picture-in-picture window shows the picture alone (phoneLook); the phone's volume, as the
+  // retro set's Volume knob shows it in full screen; and what the app is, for Help
+  pip(on){document.documentElement.classList.toggle("pip",!!on); if(on){if(help.open) closeHelp(); numpad(false); if(stripOn()) closeStrip()} phoneLook(); appState(); return true},
+  sysVol(v){appVol=Math.max(0,Math.min(100,Math.round(+v||0))); knobs(); return true},
+  app(info){appInfo(info||{}); return true},
 };
 // App 1.7's opening holds OGTV formed until the page is ready, which it reads from ogtv.introGlitch being there, and then
 // opens its iris onto the page's static, out of which the picture comes. Since app.js 363 the page is ready only once
@@ -1517,8 +1542,206 @@ window.ogtv={
 function glitchIn(){if(started) return true; glitchHold=true; clearTimeout(glitchCap); glitchCap=setTimeout(glitchGo,6000); showStatic();
   requestAnimationFrame(()=>requestAnimationFrame(()=>glitchPainted=true)); return true} // its iris is opening onto the static
 function introReady(){if(!window.ogtv||ogtv.introGlitch) return; if(NZ) nzBuild(); tvHiss.make(); ogtv.introGlitch=glitchIn}
-if(TV_APP&&NATIVE_INTRO&&!RESUME) setTimeout(introReady,15e3);
+if(APP&&NATIVE_INTRO&&!RESUME) setTimeout(introReady,15e3);
 if(TV_APP) track("app-tv-start","TV app opened");
+if(PHONE_APP) track("app-phone-start","Phone app opened");
+/* ---------- The phone app ---------- */
+// What the app's media session, notification and picture-in-picture window show: sent whenever it changes
+var appLast; // var with no value: autoFull (above) calls phoneLook, and so appState, before this line runs (a value here would undo it)
+function appState(){if(!PHONE_APP||!CHANNELS[cur]) return; const c=CHANNELS[cur];
+  const m={t:"state",n:c.n,name:c.name,slug:chSlug(c),title:$("nowTitle").textContent||"",id:playingId||"",playing:started&&tvPlaying(),radio,retro,full:roomFull(),started,music:radioKind(cur)==="music",look:lookNow};
+  const s=JSON.stringify(m); if(s!==appLast){appLast=s; toApp(m); heroUpdate()}}
+if(PHONE_APP) setInterval(()=>{heroUpdate(); appState()},1000);
+// The phone app's three looks (by request, 10 Dec 2026). Upright, the console: the picture across the top, fading into the dark
+// under the channel and what's on, Netflix-like, with the record of channels coming up below it; no retro set, no knobs, no
+// modes. Sideways on a phone, the TV app's full screen with every mode (Retro, Radio, the Mode knob), as they were last left
+// there. And the picture-in-picture window: the picture alone. A tablet (600 px and more both ways) keeps the console
+function phoneWide(){return matchMedia("(orientation:landscape) and (max-height:599px)").matches}
+var lookNow, fullRetro; // vars with no value: autoFull (above) calls phoneLook before this line runs (a value here would undo it)
+function phoneLook(){if(!PHONE_APP) return; const h=document.documentElement, look=h.classList.contains("pip")?"pip":phoneWide()?"full":"console";
+  if(look===lookNow) return; if(lookNow==="full") fullRetro=retro; lookNow=look; if(look!=="console") closeAbout(); // About is the console's
+  $("room").classList.toggle("pseudo-fs",look!=="console"); h.classList.toggle("phone-console",look==="console");
+  const want=look==="full"&&!!fullRetro; radioAuto=true; try{if(retro!==want) setRetro(want); radioFor(cur)}finally{radioAuto=false}
+  onFullscreenChange(); heroUpdate(true); appState()}
+// The console's words over the fading picture: the channel, what's on, its times and maker, and what's next. They rise in as a
+// channel comes in (after its static), the record turning with them; after 6 s the lesser lines fade, leaving more of the
+// picture, and a touch on the picture brings them back
+var heroKey, heroCalm; // no values, as above
+function heroUpdate(force){const hero=$("hero"); if(!hero||lookNow!=="console") return; const c=CHANNELS[cur], tuning=!started||$("nowPanel").classList.contains("tuning");
+  const title=tuning?"":$("nowTitle").textContent, key=cur+"|"+title; hero.classList.toggle("tuning",tuning);
+  if(key!==heroKey||force){heroKey=key; $("heroN").textContent=String(c.n).padStart(2,"0"); $("heroName").textContent=c.name; $("heroTitle").textContent=title;
+    hero.classList.remove("in"); void hero.offsetWidth; if(!tuning) hero.classList.add("in"); heroWake(); if(typeof mixThreadSync==="function") mixThreadSync()} // the channel changed: Latest Mix's thread comes or goes
+  const by=$("nowYt").querySelector(".lby"), s=onNow();
+  $("heroBy").textContent=by?by.textContent:""; $("heroTime").textContent=s&&s.live?"Live":$("nowTime").textContent;
+  $("heroBar").style.width=$("nowBar").style.width||"0%"; $("heroNext").textContent=$("next").textContent; hero.classList.toggle("live",!!(s&&s.live));
+  const behind=soOn(), paused=started&&!tuning&&!tvPlaying(); // the icons gold only when on: From start while behind the live moment. Tuning in isn't a pause
+  $("hkSound").toggleAttribute("data-off",muted); $("hkSound").setAttribute("aria-label",muted?"Sound on":"Sound off");
+  $("hkPause").toggleAttribute("data-off",paused); $("hkPause").setAttribute("aria-label",paused?"Play":"Pause");
+  $("hkStart").setAttribute("aria-pressed",String(behind)); $("hkStart").setAttribute("aria-label",behind?"Back to live":"From start")}
+function heroWake(){const h=$("hero"), f=$("cfade"); if(!h) return; h.classList.remove("calm"); if(f) f.classList.remove("calm"); clearTimeout(heroCalm);
+  heroCalm=setTimeout(()=>{h.classList.add("calm"); if(f) f.classList.add("calm")},6000)}
+// Latest Mix's thread (by request, 10 Dec 2026): a very thin film strip of the mix's videos round the record, like a camera
+// roll, turned on its own (a drag, a flick), wrapping round. Each frame passing the middle ticks as the record's discs do; a
+// tap plays that video from its start, from whatever channel is on (playMix tunes to Latest Mix). The middle frame is in
+// colour; the video playing is marked as the record marks its channel, and left
+// alone the thread goes back to it, the short way round. Frames are made only for what is in sight, and only moved (transform)
+function mixThread(){const band=$("mThread"), line=band&&band.querySelector(".mt-line"); if(!band) return;
+  const PITCH=40, FW=34, FH=20, GAP=34; // px between frames along the thread; a frame's size; its distance below the record's rim
+  let items=[], key="", pos=0, target=0, raf=0, drag=null, idle=0, notchAt=null, spun=false, away=false, lastPid="";
+  const pool=[];
+  const order=()=>{const l=latestItems(), g=LX_GROUPS(); return g.flatMap(x=>l.filter(v=>v.g===x)).concat(l.filter(v=>!g.includes(v.g)))}; // as the mix's own list
+  const playingId=()=>CHANNELS[cur]&&CHANNELS[cur].menu&&pickOn()?lxPick.v.id:"";
+  // The thread's circle: the record's own (its centre above the record, js/dial.js dialGeo), a little wider than its rim, so
+  // it runs parallel to the rim's gold edge (by request), under it. Before the record is drawn, about where it will be
+  function arc(w){const g=typeof dialGeo==="function"&&dialGeo(), d=$("dial");
+    if(g&&d){const dr=d.getBoundingClientRect(), br=band.getBoundingClientRect(); return {r:g.R+GAP, cx:dr.left-br.left+g.W/2, cy:dr.top-br.top+g.cy}}
+    const r=Math.max(w<560?520:720,w*.85)+150; return {r, cx:w/2, cy:62-r}}
+  const nearest=p=>{const n=items.length, b=Math.round(target); let d=((p-b)%n+n)%n; if(d>n/2) d-=n; return b+d};
+  function draw(){const n=items.length; band.classList.toggle("empty",!n); if(!n) return;
+    const w=band.clientWidth, {r,cx,cy}=arc(w), step=PITCH/r, half=Math.ceil(Math.asin(Math.min(1,(Math.max(cx,w-cx)+FW)/r))/step)+1, need=2*half+1, pid=playingId();
+    while(pool.length<need){const b=document.createElement("button"); b.type="button"; b.className="mt-f"; b.innerHTML='<img alt="" decoding="async">'; band.append(b); pool.push(b)}
+    const base=Math.round(pos);
+    pool.forEach((b,k)=>{if(k>=need){b.hidden=true; return} const o=k-half, i=((base+o)%n+n)%n, v=items[i], a=(base+o-pos)*step, mid=Math.abs(base+o-pos)<.5;
+      b.hidden=false; b.style.transform=`translate(${(cx+r*Math.sin(a)-FW/2).toFixed(1)}px,${(cy+r*Math.cos(a)-FH/2).toFixed(1)}px) rotate(${(-a*180/Math.PI).toFixed(2)}deg)${mid?" scale(1.3)":""}`; // round the bottom of the circle, tilted with it
+      b.classList.toggle("c",mid); b.classList.toggle("on",v.id===pid); if(b.dataset.id!==v.id){b.dataset.id=v.id; b.firstChild.src=`https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`; b.setAttribute("aria-label",v.t)}});
+    const yL=cy+Math.sqrt(Math.max(0,r*r-cx*cx)), yR=cy+Math.sqrt(Math.max(0,r*r-(w-cx)*(w-cx)));
+    line.firstChild.setAttribute("d",`M0 ${yL.toFixed(1)} A${r.toFixed(1)} ${r.toFixed(1)} 0 0 0 ${w} ${yR.toFixed(1)}`); // the thread itself
+  }
+  function glide(){if(raf) return; raf=requestAnimationFrame(function go(){raf=0; const d=target-pos; if(Math.abs(d)<.002){pos=target; spun=false; draw(); return} pos+=d*.18; notch(); draw(); raf=requestAnimationFrame(go)})}
+  function notch(){const k=Math.round(pos); if(k!==notchAt){if(notchAt!==null&&(drag||spun)) appHaptic("notch"); notchAt=k}}
+  function poke(){away=true; clearTimeout(idle); idle=setTimeout(()=>{away=false; home()},15e3)}
+  function home(){const p=items.findIndex(v=>v.id===playingId()); if(p>=0&&!drag){target=nearest(p); glide()}} // back to the video playing
+  band.addEventListener("pointerdown",e=>{e.stopPropagation(); if(!items.length) return; cancelAnimationFrame(raf); raf=0; drag={x:e.clientX,p:pos,id:e.pointerId,on:false,pts:[[performance.now(),e.clientX]]}});
+  band.addEventListener("pointermove",e=>{e.stopPropagation(); if(!drag||e.pointerId!==drag.id) return; const dx=e.clientX-drag.x;
+    if(!drag.on){if(Math.abs(dx)<5) return; drag.on=true; band.setPointerCapture(e.pointerId)}
+    pos=target=drag.p-dx/PITCH; notch(); draw(); poke(); drag.pts.push([performance.now(),e.clientX]); if(drag.pts.length>6) drag.pts.shift()});
+  band.addEventListener("pointerup",e=>{e.stopPropagation(); const d=drag; drag=null; if(!d) return;
+    if(!d.on){const f=e.target.closest&&e.target.closest(".mt-f"); if(f&&f.dataset.id){appHaptic("select"); playMix(f.dataset.id); lastPid=f.dataset.id;
+      target=nearest(items.findIndex(v=>v.id===f.dataset.id)); glide(); poke()} return}
+    const [t0,x0]=d.pts[0], [t1,x1]=d.pts[d.pts.length-1], v=(x1-x0)/Math.max(16,t1-t0); spun=true; target=Math.round(pos-v*260/PITCH); glide(); poke()}); // a flick carries on
+  band.addEventListener("pointercancel",e=>{e.stopPropagation(); drag=null; target=Math.round(pos); glide()});
+  ["click","touchstart","touchmove","touchend"].forEach(t=>band.addEventListener(t,e=>e.stopPropagation(),{passive:true})); // not the record's
+  // Only while Latest Mix is on (by request): it rises in as the channel comes, at the video playing, and fades away on any other
+  function sync(){const on=!!(CHANNELS[cur]&&CHANNELS[cur].menu); if(band.classList.contains("on")===on) return; band.classList.toggle("on",on);
+    if(on){away=false; clearTimeout(idle); lastPid=""; refresh()} else drag=null}
+  window.mixThreadSync=sync;
+  function refresh(){sync(); const l=order(), k=l.map(v=>v.id).join(); if(k!==key){const keep=items[((Math.round(pos)%(items.length||1))+(items.length||1))%(items.length||1)];
+      key=k; items=l; const p=keep?items.findIndex(v=>v.id===keep.id):-1; pos=target=p>=0?p:Math.max(0,items.findIndex(v=>v.id===playingId())); draw()}
+    const pid=playingId(); if(pid&&pid!==lastPid){lastPid=pid; if(!away) home()} // the mix moved on to its next video: the thread follows, unless in hand
+    else if(!raf&&!drag) draw()}
+  if(!LATEST&&typeof loadLatest==="function") loadLatest();
+  setInterval(refresh,1500); if(window.ResizeObserver) new ResizeObserver(draw).observe(band); refresh()}
+// The number pad (a remote's number keys): tap the channel's number, then a channel's
+function numpad(on){const p=$("numpad"); if(!p) return; if(on===undefined) on=p.hidden; if(p.hidden===!on) return; p.hidden=!on; if(on) appHaptic("tick")}
+// Share (the phone app, and the website too, by request): the channel's own address, which opens on that channel (in the
+// app where it is installed). The app has Android's share sheet; a browser its own where it has one (phones, and most
+// computers); anywhere else the address is copied, and "Link copied" says so
+function shareNow(){const c=CHANNELS[cur], title=$("nowTitle").textContent||"", url=`https://ogtv.co.in/${chSlug(c)}/`, text=c.name+(title&&!/^Tuning in/.test(title)?": "+title:"");
+  track("share","Shared "+c.name);
+  if(PHONE_APP&&window.ogtvApp) return toApp({t:"share",url,title:text});
+  if(navigator.share) return navigator.share({title:"OGTV · "+c.name,text,url}).catch(e=>{if(e&&e.name!=="AbortError") copyLink(url)}); // AbortError: the sheet was closed
+  copyLink(url)}
+function copyLink(url){const done=()=>shareNote("Link copied"), old=()=>{const a=document.createElement("textarea"); a.value=url; a.setAttribute("readonly",""); a.style.cssText="position:fixed;opacity:0";
+    document.body.append(a); a.select(); let ok=false; try{ok=document.execCommand("copy")}catch(e){} a.remove(); ok?done():shareNote(url)};
+  try{navigator.clipboard.writeText(url).then(done,old)}catch(e){old()}}
+let noteTimer=0;
+function shareNote(t){let n=$("shareNote"); if(!n){n=document.createElement("div"); n.id="shareNote"; n.className="share-note"; n.setAttribute("role","status")}
+  (document.fullscreenElement||document.webkitFullscreenElement||document.body).append(n); n.textContent=t; n.classList.add("on");
+  clearTimeout(noteTimer); noteTimer=setTimeout(()=>n.classList.remove("on"),2200)}
+if($("shareBtn")) $("shareBtn").addEventListener("click",shareNow);
+if($("keyShare")) $("keyShare").addEventListener("click",shareNow); // the retro set's panel, in full screen
+if($("shareFs")) $("shareFs").addEventListener("click",()=>{shareNow(); wakeUI(false)});
+// What the app is (its version, whether it plays on with the screen off) and its settings, in Help
+function appInfo(i){const a=$("appAbout"); if(!a) return; const home=!!i.home;
+  document.querySelectorAll(".h-store").forEach(e=>e.hidden=home); document.querySelectorAll(".h-home").forEach(e=>e.hidden=!home);
+  $("setOpening").checked=i.opening!==false; $("setBgRow").hidden=!home; $("setBg").checked=i.bg!==false;
+  if(typeof i.vol==="number"){appVol=i.vol; knobs()}
+  a.innerHTML=`OGTV app ${esc(i.ver||"")}${home?" (home build)":""} · <a href="/terms/">Terms of Use</a> · <a href="/privacy/">Privacy Policy</a> · privacy@ogtv.co.in`}
+if(PHONE_APP){
+  const hero=document.createElement("section"); hero.className="hero"; hero.id="hero"; hero.setAttribute("aria-label","Now on OGTV");
+  hero.innerHTML=`<div class="hero-text"><button type="button" class="hero-ch" id="heroCh" aria-label="Channel number pad"><b id="heroN"></b><span id="heroName"></span><i class="hero-live">Live</i></button>
+    <h2 class="hero-title" id="heroTitle"></h2><div class="hero-meta hero-sub"><span id="heroTime"></span><span id="heroBy"></span></div>
+    <i class="hero-bar"><i id="heroBar"></i></i><p class="hero-next hero-sub" id="heroNext"></p></div>
+    <div class="hero-keys" role="toolbar" aria-label="Controls">
+    <button type="button" id="hkSound" aria-label="Sound"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.8 9.6h2.6l3.6-3v10.8l-3.6-3H4.8z"/><path class="i-on" d="M14.9 9.4a3.7 3.7 0 0 1 0 5.2M17.3 7.2a6.9 6.9 0 0 1 0 9.6"/><path class="i-off" d="M15.6 10.1l3.8 3.8M19.4 10.1l-3.8 3.8"/></svg></button><button type="button" id="hkPause" aria-label="Play or pause"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-on" d="M9.2 6.2v11.6M14.8 6.2v11.6"/><path class="i-off" d="M8.6 6.3v11.4l9.1-5.7z"/></svg></button>
+    <button type="button" id="hkStart" aria-label="From start"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 4.5v5h5"/><path d="M4.6 14.5a8 8 0 1 0 1.9-8.3L3.5 9.5"/><path d="M10.6 9.6v4.8l3.8-2.4z"/></svg></button><button type="button" id="hkFull" aria-label="Full screen"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.6 9V4.6H9M15 4.6h4.4V9M19.4 15v4.4H15M9 19.4H4.6V15"/></svg></button>
+    <button type="button" id="hkShare" aria-label="Share this channel"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 14.5V4"/><path d="M8 7.6 12 3.8l4 3.8"/><path d="M7.2 10.5H6a1.8 1.8 0 0 0-1.8 1.8v6.2A1.8 1.8 0 0 0 6 20.3h12a1.8 1.8 0 0 0 1.8-1.8v-6.2a1.8 1.8 0 0 0-1.8-1.8h-1.2"/></svg></button><button type="button" id="hkHelp" aria-label="Help and settings"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.3"/><path d="M10 9.9a2.05 2.05 0 1 1 2.85 1.9c-.5.24-.85.62-.85 1.2v.3"/><path d="M12 16.3v.1"/></svg></button></div>`;
+  $("room").after(hero);
+  const lb=document.createElement("div"); lb.className="cbrand"; // the console's foot: About on the left, OGTV's logo on the right (by request)
+  lb.innerHTML='<button type="button" class="cb-about" id="aboutBtn" aria-label="About">about.</button><span class="logo" aria-hidden="true"><svg class="logo-mark" viewBox="0 0 150 120" aria-hidden="true"><use href="#ogmark"></use></svg><span class="logo-word">GTV</span></span>'; $("dial").after(lb);
+  const th=document.createElement("div"); th.className="mthread-a"; // Latest Mix's thread under the record, by OGTV's logo (mixThread; by request, moved from above it)
+  th.innerHTML='<div class="mthread" id="mThread" role="group" aria-label="Latest Mix: its videos, turned on their own"><svg class="mt-line" aria-hidden="true"><path/></svg></div>';
+  lb.before(th); mixThread();
+  const cf=document.createElement("div"); cf.className="cfade"; cf.id="cfade"; cf.setAttribute("aria-hidden","true"); $("yt").after(cf); // the picture's fade (css: .cfade), next to the player: the static, later, covers it
+  // Turning the record to another channel puts that channel's words (what's on it, with Watch) where the console's words are,
+  // over the picture still playing; the record goes back to the channel on after a while, and its words with it
+  const di=$("dialInfo"); hero.append(di); di.addEventListener("click",e=>{const w=e.target.closest(".dial-watch"); if(w){appHaptic("select"); tune(+w.dataset.i)}});
+  const key=(id,fn)=>$(id).addEventListener("click",()=>{appHaptic("tick"); if(!started) return; fn(); heroUpdate(); heroWake()});
+  key("hkSound",()=>{toggleSound()}); key("hkPause",togglePause); key("hkStart",()=>{soOn()?tvForward():tvFromStart()});
+  key("hkFull",toggleFullscreen); key("hkShare",shareNow); $("hkHelp").addEventListener("click",openHelp);
+  $("screen").addEventListener("click",()=>{if(lookNow==="console") heroWake()});
+  const pad=document.createElement("div"); pad.className="numpad"; pad.id="numpad"; pad.hidden=true; pad.setAttribute("role","group"); pad.setAttribute("aria-label","Channel number");
+  pad.innerHTML=[1,2,3,4,5,6,7,8,9].map(d=>`<button type="button" data-d="${d}">${d}</button>`).join("")+'<button type="button" class="np-x" aria-label="Close">×</button><button type="button" data-d="0">0</button><span class="np-typed" id="npTyped"></span>';
+  document.body.append(pad);
+  pad.addEventListener("click",e=>{const b=e.target.closest("button"); if(!b) return; if(!b.dataset.d){numpad(false); return} appHaptic("tick"); if(!started) return; typeDigit(b.dataset.d); $("npTyped").textContent=digits?"CH "+digits:""});
+  $("heroCh").addEventListener("click",()=>{if(started){$("npTyped").textContent=""; numpad()}});
+  addEventListener("pointerdown",e=>{if(!pad.hidden&&!e.target.closest("#numpad,#heroCh")) numpad(false)},true);
+  // How to use the app: in Help, and in the About page's guide
+  const GUIDE=`<ul class="ab-list">
+    <li><b>Change channel:</b> swipe across the picture, or turn the record under it and tap a disc or Watch. Tap the channel's number for a number pad.</li>
+    <li><b>Full screen:</b> turn the phone sideways, or the full-screen button. There you have the channel list (tap the picture), the next 3 hours, and every look: Retro with its knobs, Radio and the rest. Turn the phone upright again for the console.</li>
+    <li><b>From the start:</b> the circular arrow plays the programme on now from its beginning; it turns gold while you are behind, and a tap goes back to live.</li>
+    <li><b>Volume:</b> the phone's volume keys (in full screen, the retro TV's Volume knob is the same volume). The speaker button silences OGTV alone.</li>
+    <li class="h-store"><b>Leaving the app:</b> the picture carries on in a small window over your other apps, with previous, pause and next. Close the window to stop. With the screen off, OGTV pauses, and picks up live when you come back.</li>
+    <li class="h-home" hidden><b>Leaving the app:</b> a channel with a picture carries on in a small window; music carries on as sound, with the screen off too. The notification pauses it and changes channel.</li>
+    <li><b>Headphones and Bluetooth:</b> play and pause, and next and previous change channel.</li>
+    <li><b>Share:</b> sends the channel's address; it opens the app on that channel, or the website.</li></ul>`;
+  const hs=document.createElement("section"); hs.className="h-phone"; hs.id="h-phone";
+  hs.innerHTML=`<h3>The OGTV app</h3><p>Every channel is always on, so you join each programme where it is, like real TV.</p>${GUIDE}<p>The app's settings, the channels, the Terms of Use and the Privacy Policy are in About, at the foot of the screen.</p>`;
+  help.insertBefore(hs,$("h-start"));
+  // The About page (by request, 10 Dec 2026): the app, a guide, the channels with what's on, the Terms of Use and the Privacy
+  // Policy, over the console. The picture goes on in a small window at the foot, as small as YouTube allows a player (200 px
+  // tall); a tap on it, the back arrow, or Back comes back to the console. The legal pages are the site's own (/terms/,
+  // /privacy/), read once into the page, so there is one text of each
+  const ab=document.createElement("section"); ab.className="about-page"; ab.id="aboutPage"; ab.hidden=true; ab.setAttribute("aria-label","About OGTV");
+  ab.innerHTML=`<header class="ab-top"><button type="button" class="ab-back" id="aboutBack" aria-label="Back to OGTV"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></button>
+    <span class="logo" aria-hidden="true"><svg class="logo-mark" viewBox="0 0 150 120"><use href="#ogmark"></use></svg><span class="logo-word">GTV</span></span></header>
+    <nav class="ab-nav" aria-label="About">${[["app","The app"],["guide","Guide"],["channels","Channels"],["terms","Terms"],["privacy","Privacy"]].map(([k,t])=>`<a href="#ab-${k}" data-k="${k}">${t}</a>`).join("")}</nav>
+    <section class="ab-sec" id="ab-app"><h2>TV that's always on</h2>
+      <p>OGTV is free TV made from official YouTube uploads: 47 channels of news, knowledge, sports, lifestyle, entertainment and music, in Hindi and English. Every channel runs to a schedule, so everyone watching sees the same moment and you join each programme where it is, like real TV. There is nothing to sign up for.</p>
+      <p>It opens on Latest Mix: the last two days' trending videos from every channel, one after another.</p>
+      <h3>The app</h3>
+      <p>Held upright, the picture, what's on, and the record of channels. Turned sideways, full screen, with the channel list, the next three hours and the retro TV with its knobs. Leave the app and the picture plays on in a small window.</p>
+      <div class="h-set"><label><input type="checkbox" id="setOpening"> Play the opening when OGTV starts</label><label id="setBgRow" hidden><input type="checkbox" id="setBg"> Keep playing with the screen off</label></div>
+      <p class="h-about" id="appAbout"></p></section>
+    <section class="ab-sec" id="ab-guide"><h2>Guide</h2>${GUIDE}</section>
+    <section class="ab-sec" id="ab-channels"><h2>Channels</h2><p class="ab-note">What's on now. Tap one to watch it.</p><div id="abChannels"></div></section>
+    <section class="ab-sec ab-legal" id="ab-terms"><h2>Terms of Use</h2><div id="abTerms"><p class="ab-note">Loading…</p></div></section>
+    <section class="ab-sec ab-legal" id="ab-privacy"><h2>Privacy Policy</h2><div id="abPrivacy"><p class="ab-note">Loading…</p></div></section>`;
+  document.body.append(ab);
+  $("setOpening").addEventListener("change",e=>toApp({t:"set",k:"opening",v:e.target.checked}));
+  $("setBg").addEventListener("change",e=>toApp({t:"set",k:"bg",v:e.target.checked}));
+  $("aboutBtn").addEventListener("click",()=>{appHaptic("tick"); openAbout()});
+  $("aboutBack").addEventListener("click",closeAbout);
+  $("room").addEventListener("click",e=>{if(aboutOpen()){e.preventDefault(); e.stopPropagation(); closeAbout()}},true); // the small window: back to the console
+  ab.addEventListener("click",e=>{const c=e.target.closest(".ab-ch"); if(c){appHaptic("select"); closeAbout(); tune(+c.dataset.i); return}
+    const a=e.target.closest("a"); if(!a) return; const h=a.getAttribute("href")||"";
+    const to=h.startsWith("#ab-")?h.slice(1):/^\/terms\/?/.test(h)?"ab-terms":/^\/privacy\/?/.test(h)?"ab-privacy":""; // the page's own sections, and the legal pages' links to each other
+    if(to){e.preventDefault(); $(to).scrollIntoView({behavior:smooth(),block:"start"})}});
+}
+function aboutOpen(){return document.documentElement.classList.contains("about-open")}
+function openAbout(){if(!PHONE_APP||aboutOpen()) return; numpad(false); renderAboutChannels(); loadLegal();
+  document.documentElement.classList.add("about-open"); const p=$("aboutPage"); p.hidden=false; p.scrollTop=0; track("about","About opened")}
+function closeAbout(){if(!aboutOpen()) return; document.documentElement.classList.remove("about-open"); $("aboutPage").hidden=true; heroWake()}
+// The channels, by kind, with what is on each now (where its programmes are loaded; otherwise what it is)
+function renderAboutChannels(){let g=""; $("abChannels").innerHTML=CHANNELS.map((c,i)=>{const s=onNow(i), on=s&&!s.pending&&!s.menu?onAir(s):c.en||"";
+  return (c.group!==g?(g=c.group,`<h3>${esc(g)}</h3>`):"")+`<button type="button" class="ab-ch${i===cur?" on":""}" data-i="${i}"><b>${c.n}</b><span><em>${esc(c.name)}</em><small>${esc(on)}</small></span></button>`}).join("")}
+var legalRead; // the Terms and the Privacy Policy, read once from the site's own pages
+function loadLegal(){if(legalRead) return; legalRead=true;
+  [["/terms/","abTerms"],["/privacy/","abPrivacy"]].forEach(([u,id])=>fetch(u).then(r=>r.ok?r.text():Promise.reject()).then(t=>{
+    const m=new DOMParser().parseFromString(t,"text/html").querySelector("main.legal"); if(!m) throw 0; const h=m.querySelector("h1"); if(h) h.remove();
+    m.querySelectorAll("script,style,iframe").forEach(e=>e.remove()); $(id).innerHTML=m.innerHTML})
+    .catch(()=>{legalRead=false; $(id).innerHTML=`<p class="ab-note">Couldn't load it just now. It is also at ogtv.co.in${u}.</p>`}))}
 // The programme guide is built once the intro has handed over (or after 12 s if no one presses play)
 let guideBuilt=false;
 function guideLater(){if(guideBuilt)return; guideBuilt=true; renderGuide()}

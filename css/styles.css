@@ -321,10 +321,10 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(
    plays on (the retro set showed no picture, 29 Nov 2026). So the tube's rounded corners are a mask over the picture (the
    glass, above the strip and the banner too), and the tape's warm colour is a see-through wash over the video alone
    (under the static and the Coming up next card, as the filter was) */
-.tv-app .screen #yt{filter:none}
-.tv-app .set.on .screen:not(.pseudo-fs){border-radius:0}
-.tv-app .set.on .screen:not(.pseudo-fs):not(:fullscreen) .crt-glass{z-index:9;border-radius:6% / 9%;box-shadow:0 0 0 40px #050404}
-.tv-app .set.on .screen.retro:not(.fx-clean):not(.pseudo-fs):not(:fullscreen)::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:rgba(255,140,50,.09)}
+:is(.tv-app,.phone-app) .screen #yt{filter:none}
+:is(.tv-app,.phone-app) .set.on .screen:not(.pseudo-fs){border-radius:0}
+:is(.tv-app,.phone-app) .set.on .screen:not(.pseudo-fs):not(:fullscreen) .crt-glass{z-index:9;border-radius:6% / 9%;box-shadow:0 0 0 40px #050404}
+:is(.tv-app,.phone-app) .set.on .screen.retro:not(.fx-clean):not(.pseudo-fs):not(:fullscreen)::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:rgba(255,140,50,.09)}
 /* The static under the retro set's Steady filter, in every look, on the website and the TV app alike (by request, 29 Nov
    2026: first the TV app's normal look, then "the glitch across all modes in every website and tv app"): the scanlines
    and the dark edges, without the tracking band or the tape's readout, whatever the Mode knob says (even Clean and Quiet,
@@ -385,6 +385,20 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(
 @media (max-width:359px){.screen .start-fs{left:14px;bottom:72px}.screen.strip-on .start-fs{bottom:calc(5vh + 184px)}} /* the narrowest phones: above Full screen */
 /* nothing to start over (a live broadcast): the button rests, dimmed */
 :is(#startBtn,#startFs,#keyStart):disabled{opacity:.38;cursor:default}
+/* Share in full screen, beside From start (the header has its own): the channel's address, in the browser's share sheet or
+   copied (js/app.js shareNow). Not on a TV, which has nowhere to share to */
+.share-fs{display:none;position:absolute;left:304px;bottom:14px;z-index:6;width:48px;height:48px;padding:0;place-items:center;border-radius:999px;border:0;cursor:pointer;
+  background:rgba(0,0,0,.55);color:#fff;box-shadow:0 6px 20px rgba(0,0,0,.4);transition:bottom .3s ease,opacity .4s}
+@media (hover:hover){.share-fs:hover{background:rgba(0,0,0,.8)}}
+.screen:fullscreen .share-fs,.screen:-webkit-full-screen .share-fs,.screen.pseudo-fs .share-fs{display:grid}
+.screen.fs-idle .share-fs{opacity:0!important;pointer-events:none}
+.screen.strip-on .share-fs{bottom:calc(5vh + 126px);opacity:1!important}
+@media (max-width:359px){.screen .share-fs{left:72px;bottom:72px}.screen.strip-on .share-fs{bottom:calc(5vh + 184px)}} /* the narrowest phones: above Retro */
+.tv-app :is(.share-fs,.share-btn){display:none!important}
+.share-note{position:fixed;left:50%;bottom:28px;z-index:2147483001;transform:translate(-50%,12px);max-width:calc(100vw - 32px);padding:10px 18px;border-radius:999px;
+  background:rgba(20,17,28,.94);color:var(--ink);font:500 .92rem/1.25 var(--body);box-shadow:0 10px 30px rgba(0,0,0,.45);opacity:0;pointer-events:none;overflow-wrap:anywhere;
+  transition:opacity .25s ease,transform .25s ease}
+.share-note.on{opacity:1;transform:translate(-50%,0)}
 /* Pause/Play in maximized view, bottom right, coming and going with the other full-screen buttons */
 .pause-fs{display:none;position:absolute;right:14px;bottom:14px;z-index:6;width:48px;height:48px;border-radius:999px;border:0;place-items:center;
   background:rgba(0,0,0,.55);color:#fff;box-shadow:0 6px 20px rgba(0,0,0,.4);cursor:pointer;transition:bottom .3s ease,opacity .4s}
@@ -432,6 +446,7 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(
   opacity:0;transform:translate(-50%,18px);transition:opacity .35s ease,transform .35s ease,bottom .35s ease}
 .screen.banner-on .banner{opacity:1;transform:translateX(-50%)}
 .screen:has(> .card.interlude:not([hidden])) .banner{opacity:0!important} /* Coming up next stays in full view on small screens */
+#screen.radio .banner{opacity:0!important;visibility:hidden} /* Radio: its own screen says what's on, and the banner ran into its picture's window on a phone turned sideways (by request, 11 Dec 2026: everywhere) */
 .screen.strip-on .banner{bottom:calc(5vh + 190px)} /* above the buttons, which sit above the strip */
 .bn-n{font:700 clamp(2.6rem,5vw,4.4rem)/1 "Unbounded",var(--body);letter-spacing:-.04em;color:var(--marigold);min-width:1.5em;text-align:center}
 .bn-body{display:flex;flex-direction:column;gap:6px;min-width:0}
@@ -861,6 +876,7 @@ html:has(.pseudo-fs){overflow:hidden} /* filling the window: no page scrollbar o
 .tv-app .screen :is(.retro-fs,.help-fs,.radio-fs,.start-fs,.pause-fs):focus{outline:2px solid var(--marigold);outline-offset:3px;opacity:1!important}
 /* Help in the TV app is about the remote: the website's sections (mouse, touch, keyboard) give way to its own */
 .help .h-tv{display:none}
+.help .h-phone{display:none}
 .tv-app .help .h-tv{display:block}
 .tv-app .help :is(.help-toc,section:not(.h-tv)){display:none}
 .tv-app .help .help-x:focus{outline:2px solid var(--marigold);outline-offset:3px}
@@ -868,14 +884,14 @@ html:has(.pseudo-fs){overflow:hidden} /* filling the window: no page scrollbar o
    the channel list is up (the channel it is on) and while paused. Dark from the left edge, fading into the picture; it ends
    above the buttons, fading out. Only opacity and a slide: drawn by the graphics chip, smooth on a Fire Stick */
 .sched{display:none}
-.tv-app .sched{display:flex;flex-direction:column;gap:10px;position:absolute;left:0;top:0;bottom:72px;width:min(38vw,370px);padding:48px 26px 22px 18px;box-sizing:border-box;overflow:hidden;
+:is(.tv-app,.phone-app) .sched{display:flex;flex-direction:column;gap:10px;position:absolute;left:0;top:0;bottom:72px;width:min(38vw,370px);padding:48px 26px 22px 18px;box-sizing:border-box;overflow:hidden;
   background:linear-gradient(90deg,rgba(8,6,12,.94),rgba(8,6,12,.82) 60%,transparent);-webkit-mask-image:linear-gradient(#000 calc(100% - 26px),transparent);mask-image:linear-gradient(#000 calc(100% - 26px),transparent);
   opacity:0;visibility:hidden;transform:translateX(-16px);transition:opacity .3s ease,transform .3s ease,visibility 0s linear .3s} /* its foot moves at once: it counts the rows that fit as it is drawn */
-.tv-app .screen.sched-on .sched{opacity:1;visibility:visible;transform:none;transition:opacity .3s ease,transform .3s ease}
-.tv-app .screen.strip-on .sched{bottom:calc(5vh + 186px)} /* above the buttons, which sit above the channel list */
-.tv-app .screen.lxs-on .sched{bottom:calc(66px + var(--lxs-h,74px))} /* Latest Mix: above the buttons over its videos */
-.tv-app .screen.strip-on.lxs-on .sched{bottom:calc(5vh + 176px + var(--lxs-h,74px))}
-.tv-app .screen.sched-on .banner,.tv-app .screen:has(> .card.interlude:not([hidden])) .sched{opacity:0!important} /* it says what the banner would; Coming up next stays in full view */
+:is(.tv-app,.phone-app) .screen.sched-on .sched{opacity:1;visibility:visible;transform:none;transition:opacity .3s ease,transform .3s ease}
+:is(.tv-app,.phone-app) .screen.strip-on .sched{bottom:calc(5vh + 186px)} /* above the buttons, which sit above the channel list */
+:is(.tv-app,.phone-app) .screen.lxs-on .sched{bottom:calc(66px + var(--lxs-h,74px))} /* Latest Mix: above the buttons over its videos */
+:is(.tv-app,.phone-app) .screen.strip-on.lxs-on .sched{bottom:calc(5vh + 176px + var(--lxs-h,74px))}
+:is(.tv-app,.phone-app) .screen.sched-on .banner,:is(.tv-app,.phone-app) .screen:has(> .card.interlude:not([hidden])) .sched{opacity:0!important} /* it says what the banner would; Coming up next stays in full view */
 .sd-head{margin:0;display:flex;flex-direction:column;gap:3px}
 .sd-k{font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--marigold)}
 .sd-ch{font-family:var(--display);font-weight:700;font-size:1.02rem;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -1037,8 +1053,13 @@ html:has(.pseudo-fs){overflow:hidden} /* filling the window: no page scrollbar o
    (in the page's order From start sat between Mute and Help, leaving each alone on a half row) */
 .room:is(:fullscreen,.pseudo-fs) .key#keyMute{order:1}
 .room:is(:fullscreen,.pseudo-fs) .key#keyHelp{order:2}
-.room:is(:fullscreen,.pseudo-fs) .key#keyStart{order:3}
-.room:is(:fullscreen,.pseudo-fs) .key#keyFs{order:4}
+.room:is(:fullscreen,.pseudo-fs) .key#keyShare{order:3;grid-column:1/-1}
+.room:is(:fullscreen,.pseudo-fs) .key#keyStart{order:4}
+.room:is(:fullscreen,.pseudo-fs) .key#keyFs{order:5}
+/* Share on the retro set's panel: only where the set fills the screen (the header's Share is out of sight), as Help; not on a TV */
+.key-share{display:none}
+.room:is(:fullscreen,.pseudo-fs) .key-share{display:block}
+.tv-app .key-share{display:none!important}
 /* a phone, on its side or upright (the set then lies on its side): a short panel, so a little less space between things */
 @media (max-height:500px),(orientation:portrait) and (max-width:500px){
   .room:is(:fullscreen,.pseudo-fs) .set.on .set-panel{gap:6px;padding-top:8px;padding-bottom:8px}
@@ -1120,8 +1141,163 @@ html.terms-lock,html.terms-lock body{overflow:hidden}
    which app.js measures (it is smaller on a phone). On the narrowest phones From start and the sound button still sit a
    row above the others, as they do without the mix */
 .screen:is(.pseudo-fs,:fullscreen).lxs-on .lxs{bottom:0}
-.screen:is(.pseudo-fs,:fullscreen).lxs-on :is(.fs,.sound,.retro-fs,.help-fs,.radio-fs,.start-fs,.pause-fs){bottom:calc(6px + var(--lxs-h,74px))}
+.screen:is(.pseudo-fs,:fullscreen).lxs-on :is(.fs,.sound,.retro-fs,.help-fs,.radio-fs,.start-fs,.pause-fs,.share-fs){bottom:calc(6px + var(--lxs-h,74px))}
 .screen:is(.pseudo-fs,:fullscreen).strip-on .lxs{bottom:calc(5vh + 110px)}
-.screen:is(.pseudo-fs,:fullscreen).strip-on.lxs-on :is(.fs,.sound,.retro-fs,.help-fs,.radio-fs,.start-fs,.pause-fs){bottom:calc(5vh + 116px + var(--lxs-h,74px))}
+.screen:is(.pseudo-fs,:fullscreen).strip-on.lxs-on :is(.fs,.sound,.retro-fs,.help-fs,.radio-fs,.start-fs,.pause-fs,.share-fs){bottom:calc(5vh + 116px + var(--lxs-h,74px))}
 @media (max-width:560px){.screen:is(.pseudo-fs,:fullscreen).lxs-on .sound{bottom:calc(64px + var(--lxs-h,74px))}.screen:is(.pseudo-fs,:fullscreen).strip-on.lxs-on .sound{bottom:calc(5vh + 174px + var(--lxs-h,74px))}}
 @media (max-width:359px){.screen:is(.pseudo-fs,:fullscreen).lxs-on .start-fs{bottom:calc(64px + var(--lxs-h,74px))}.screen:is(.pseudo-fs,:fullscreen).strip-on.lxs-on .start-fs{bottom:calc(5vh + 174px + var(--lxs-h,74px))}}
+
+/* ---------- The phone app (html.phone-app: ?app=phone, app 2.0) ----------
+   The website's console upright, the TV app's full screen sideways (js/app.js phoneFit). The site's own extras (the Home and
+   Maximize buttons, the channel directory, the uses and questions, the footer) are left out: the app is the TV. About moves
+   into Help, with the app's settings. */
+.phone-app :is(#home,#maximize,.directory,.uses,.faq,.seo-intro,footer.about){display:none!important}
+.phone-app .help .h-phone{display:block}
+.phone-app .help :is(#h-app,#h-keys){display:none}
+.phone-app .help-toc a:is([href="#h-app"],[href="#h-keys"]){display:none}
+.h-set{display:flex;flex-direction:column;gap:12px;margin:14px 0 6px}
+.h-set label{display:flex;gap:12px;align-items:center;font-weight:500}
+.h-set input{width:20px;height:20px;accent-color:var(--marigold)}
+.h-about{font-size:.85rem;color:var(--muted);margin-top:14px}
+/* The number pad (tap the channel's number): across the foot of the screen, under the picture, never over it */
+.numpad{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:14px 16px; /* the app keeps the page clear of the bars */
+  background:rgba(20,17,28,.97);border-top:1px solid var(--line);box-shadow:0 -12px 30px rgba(0,0,0,.45)}
+.numpad[hidden]{display:none}
+.numpad button{height:54px;border-radius:12px;border:1px solid var(--line);background:var(--panel-2);color:var(--ink);font:500 1.35rem/1 "Unbounded",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+.numpad button:active{background:var(--marigold);color:var(--marigold-ink)}
+.numpad .np-x{font-size:1.6rem;color:var(--muted)}
+.np-typed{display:flex;align-items:center;justify-content:center;font:1.3rem/1 "VT323",monospace;color:#7df0c8;letter-spacing:.08em}
+/* The picture-in-picture window: the picture alone */
+.pip :is(.fs-ui,.tv-osd,.lxs,.retro-fs,.help-fs,.radio-fs,.start-fs,.pause-fs,.share-fs,.fs,.sound,.tap-hint,.numpad,.terms-veil,.bug){display:none!important}
+/* The console (html.phone-console: the phone app upright). The picture runs edge to edge across the top and fades into the
+   dark under what's on, Netflix-like; the words rise in as a channel comes in, and the record of channels comes up below.
+   No retro set, no knobs, no modes (those are the full screen's). The fade is a layer of its own that only changes its
+   opacity, drawn by the graphics chip */
+.hero{display:none}
+.phone-console,.phone-console body{background:#08070b}
+.phone-console body{padding:0;margin:0}
+.phone-console :is(header.top,#nowPanel,.guide,.lxs){display:none!important}
+.phone-console :is(.wrap,.main,.tv){max-width:none;padding:0;margin:0;gap:0}
+.phone-console .room{margin:0;position:relative;z-index:1}
+.phone-console .screen{border-radius:0;box-shadow:none}
+.phone-console .screen :is(.retro-fs,.help-fs,.radio-fs,.start-fs,.pause-fs,.share-fs,.fs,.sound,.tap-hint,.bug){display:none!important}
+.phone-console .hero{--vh:calc(min(100vw,var(--room-w,100vw)) * 9 / 16);display:block;position:relative;z-index:2;margin-top:calc(var(--vh) * -.46);padding:calc(var(--vh) * .2) 20px 6px;pointer-events:none}
+/* The fade is a layer inside the screen (js/app.js adds .cfade) at z-index 3: over the picture, and over the static's glitch
+   as a channel changes, the Coming up next interlude and the pause screen too, so the screen fades into the dark whatever is on
+   it (by request). A phone's WebView (the A35, 10 Dec 2026) drew YouTube's video over the fade outside the screen and at
+   z-index 0 inside it, where desktop Chrome drew it under. The static's own banner gives way to the console's words */
+.cfade{display:none}
+.phone-console .static :is(.static-info,.static-info-plain){display:none!important}
+.phone-console .cfade{display:block;position:absolute;inset:0;z-index:3;pointer-events:none;transition:opacity 1.2s ease;
+  /* every edge diffused into the dark, as the record's is (by request): a short fade at the top, the deep one at the foot
+     under the words, and soft sides */
+  background:linear-gradient(180deg,#08070b 0%,rgba(8,7,11,.55) 5%,rgba(8,7,11,0) 17%,rgba(8,7,11,0) 54%,rgba(8,7,11,.55) 70%,rgba(8,7,11,.9) 83%,#08070b 100%),
+    linear-gradient(90deg,rgba(8,7,11,.8) 0%,rgba(8,7,11,.3) 4%,rgba(8,7,11,0) 10%,rgba(8,7,11,0) 90%,rgba(8,7,11,.3) 96%,rgba(8,7,11,.8) 100%)}
+.phone-console .cfade.calm{opacity:.82}
+.hero-text{display:flex;flex-direction:column;gap:6px;transition:opacity .4s ease}
+.hero.tuning .hero-text>:not(.hero-ch){opacity:0} /* tuning in: the channel's number and name stay, over the static; the rest rises in with the picture */
+.hero-ch{pointer-events:auto;align-self:flex-start;display:flex;align-items:center;gap:10px;background:none;border:0;padding:4px 0;color:#f6efe3;font:600 .72rem/1 "Unbounded",system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;-webkit-tap-highlight-color:transparent}
+.hero-ch b{color:var(--marigold);font-weight:700;letter-spacing:.06em}
+.hero-live{display:none;font-style:normal;color:#fff;background:#e5483a;border-radius:3px;padding:3px 6px 2px;letter-spacing:.12em;font-size:.6rem}
+.hero.live .hero-live{display:inline-block}
+.hero-title{margin:0;font:700 clamp(1.45rem,6.4vw,2rem)/1.12 "Mukta",system-ui,sans-serif;color:#fff;text-wrap:balance;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-shadow:0 2px 18px rgba(0,0,0,.55)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.86rem;color:#c9c0b3}
+.hero-meta span:empty{display:none}
+.hero-bar{display:block;height:3px;border-radius:2px;background:rgba(255,255,255,.14);overflow:hidden;margin:4px 0 2px;max-width:420px}
+.hero-bar>i{display:block;height:100%;width:0;background:var(--marigold);border-radius:2px;transition:width 1s linear}
+.hero-next{margin:0;font-size:.86rem;color:#9e968a;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hero-next:empty{display:none}
+.hero-sub{transition:opacity .9s ease}
+.hero.calm .hero-sub{opacity:0}
+.hero.in .hero-text>*{animation:hero-up .8s cubic-bezier(.2,.8,.2,1) backwards}
+.hero.in .hero-text>:nth-child(2){animation-delay:.08s}
+.hero.in .hero-text>:nth-child(3){animation-delay:.16s}
+.hero.in .hero-text>:nth-child(n+4){animation-delay:.24s}
+@keyframes hero-up{from{opacity:0;transform:translateY(14px)}}
+.hero-keys{pointer-events:auto;display:flex;justify-content:space-between;gap:6px;margin:16px -6px 0;max-width:460px}
+.hero-keys button{width:46px;height:46px;display:grid;place-items:center;border:0;border-radius:50%;background:none;color:#e9e1d4;-webkit-tap-highlight-color:transparent;transition:color .2s ease,background .2s ease}
+.hero-keys button:active{background:rgba(255,255,255,.08)}
+.hero-keys [aria-pressed="true"]{color:var(--marigold)}
+.hero-keys .i-off{display:none}
+.hero-keys [data-off] .i-on{display:none}
+.hero-keys [data-off] .i-off{display:inline}
+/* The record comes up under the words: its discs alone, on the dark, no panel. Its centre's words (js/app.js moves them into the
+   console's words) show in their place only while it is turned to another channel, with Watch */
+.phone-console .dial{flex:1 1 216px;height:auto;min-height:172px;max-height:216px;margin-top:4px;background:none;border:0;border-radius:0;animation:rec-up 1s .15s cubic-bezier(.2,.8,.2,1) backwards;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 56px);mask-image:linear-gradient(180deg,transparent 0,#000 56px)} /* the record's body fades up into the dark, as the picture fades down */
+.hero .dial-info{position:absolute;left:20px;right:20px;top:auto;bottom:74px;width:auto;transform:none;align-items:flex-start;text-align:left;gap:5px;
+  opacity:0;visibility:hidden;transition:opacity .35s ease,visibility 0s linear .35s}
+.hero .dial-info:has(.dial-watch){opacity:1;visibility:visible;transition:opacity .35s ease}
+.hero .hero-text{transition:opacity .35s ease}
+.hero:has(.dial-info .dial-watch) .hero-text{opacity:0}
+.hero .di-name{font:700 1.5rem/1.15 "Mukta",system-ui,sans-serif;text-transform:none;letter-spacing:0;color:#fff}
+.hero .di-k{color:#c9c0b3}
+.hero .di-title{color:#e9e1d4;font-size:1rem}
+.hero .dial-watch{margin-left:6px}
+@keyframes rec-up{from{opacity:0;transform:translateY(60px)}}
+/* OGTV's logo at the foot of the console, on the right (by request, 10 Dec 2026): the console fills the screen's height and
+   the logo takes the room left under the record */
+.cbrand{display:none}
+/* The console is exactly one screen, never scrolled (by request): the picture, the words and the strip keep their size, and
+   the record gives way first (its faded top shrinks, down to what its discs need) when the words run long */
+html.phone-console,.phone-console body{height:100%;overflow:hidden}
+.phone-console .tv{height:100svh;overflow:hidden}
+.phone-console :is(.room,.hero,.mthread-a,.cbrand){flex:none}
+.phone-console .cbrand{display:flex;justify-content:space-between;align-items:flex-end;margin-top:auto;padding:16px 22px 20px;font-size:1.4rem} /* no safe-area padding: the app keeps the page clear of the bars itself, and the WebView still reports them */
+.cb-about{position:relative;top:6px;background:none;border:0;padding:6px 0;color:#b9ae9f;font:300 .78rem/1 "Unbounded",system-ui,sans-serif;letter-spacing:.06em;text-transform:lowercase;-webkit-tap-highlight-color:transparent} /* a little lower, on the logo's foot, minimal and thin, in small letters (by request) */
+.cb-about:active{color:var(--marigold)}
+/* The About page (the phone app): over the console, the picture minimised to a small window at the foot, as small as YouTube
+   allows its player (200 px tall); a tap on the window comes back. Sections: the app, a guide, the channels, the legal pages */
+.about-page{position:fixed;inset:0;z-index:70;overflow-y:auto;overscroll-behavior:contain;background:#08070b;color:var(--ink);padding:0 0 248px}
+.about-page[hidden]{display:none}
+.ab-top{display:flex;align-items:center;justify-content:space-between;padding:14px 16px 6px 8px;font-size:1.15rem}
+.ab-back{width:44px;height:44px;display:grid;place-items:center;background:none;border:0;color:#e9e1d4;border-radius:50%}
+.ab-back:active{background:rgba(255,255,255,.08)}
+.ab-nav{position:sticky;top:0;z-index:2;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 16px;background:linear-gradient(#08070b 70%,rgba(8,7,11,0))}
+.ab-nav::-webkit-scrollbar{display:none}
+.ab-nav a{flex:none;padding:7px 11px;border-radius:999px;border:1px solid var(--line);color:#e9e1d4;text-decoration:none;font-size:.8rem;font-weight:500}
+.ab-nav a:active{border-color:var(--marigold);color:var(--marigold)}
+.ab-sec{padding:18px 20px 8px;scroll-margin-top:56px}
+.ab-sec h2{margin:0 0 10px;font:700 1.45rem/1.2 "Mukta",system-ui,sans-serif;color:#fff}
+.ab-sec h3{margin:20px 0 8px;font:600 .72rem/1 "Unbounded",system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--marigold)}
+.ab-sec p,.ab-list li{font-size:.98rem;line-height:1.55;color:#d9d0c3}
+.ab-list{margin:0;padding-left:18px}
+.ab-list li{margin-bottom:8px}
+.ab-note{color:var(--muted)!important;font-size:.88rem!important}
+.ab-sec .h-set{margin:16px 0}
+.ab-ch{display:flex;align-items:flex-start;gap:14px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid rgba(255,255,255,.06);padding:12px 0;color:inherit;-webkit-tap-highlight-color:transparent}
+.ab-ch b{flex:none;width:30px;font:700 1rem/1.3 "Unbounded",system-ui,sans-serif;color:var(--marigold)}
+.ab-ch span{display:flex;flex-direction:column;gap:2px;min-width:0}
+.ab-ch em{font-style:normal;font-weight:700;color:#fff}
+.ab-ch small{font-size:.85rem;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ab-ch.on em::after{content:"  ·  Watching";color:var(--marigold);font-weight:500;font-size:.8rem}
+.ab-ch:active{background:rgba(255,255,255,.04)}
+.ab-legal h2+div h2,.ab-legal div h2{font:600 .72rem/1.3 "Unbounded",system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--marigold);margin:22px 0 8px}
+.ab-legal a{color:var(--marigold)}
+.ab-legal ul{padding-left:18px;color:#d9d0c3}
+/* The picture, minimised: the TV's screen in a small window at the foot, over the About page */
+.about-open .room{position:fixed!important;right:min(12px,calc((100vw - 356px) / 2));bottom:12px;width:356px;z-index:80;border-radius:14px;overflow:hidden;cursor:pointer;
+  box-shadow:0 18px 44px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.08);animation:mini-in .35s cubic-bezier(.2,.8,.2,1)}
+.about-open .room *{pointer-events:none}
+.about-open :is(.cfade,.hero,.dial,.cbrand,.mthread-a){display:none!important}
+/* Latest Mix's thread (js/app.js mixThread): a hairline arc, parallel to the record's rim, strung with small frames of the
+   mix's videos, black and white as the discs are; the middle one in colour with a gold edge, the one playing with the
+   record's red dot. It fades at both ends, in the dark under the record, above OGTV's logo (by request). Only transforms move */
+.mthread-a{display:none}
+.phone-console .mthread-a{display:block;position:relative;height:66px;margin-top:6px;z-index:3}
+.mthread{position:absolute;left:0;right:0;top:-40px;height:110px;overflow:hidden;pointer-events:none;user-select:none;-webkit-user-select:none; /* reaches up to the rim, its ends rising with it; only the frames take touches, the record keeps the rest */
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent);mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent);
+  opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .5s ease,transform .6s cubic-bezier(.2,.8,.2,1),visibility 0s linear .6s}
+.mthread.on{opacity:1;visibility:visible;transform:none;transition:opacity .5s ease .1s,transform .7s cubic-bezier(.2,.8,.2,1) .1s} /* only while Latest Mix is on: it rises in, and fades away on any other channel */
+.mthread.empty{display:none}
+.mt-line{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.mt-line path{fill:none;stroke:#c9a24a;stroke-width:.6;opacity:.55}
+.mt-f{position:absolute;left:0;top:0;width:34px;height:20px;padding:0;border:0;border-radius:3px;overflow:hidden;background:#15121b;transform-origin:50% 50%;pointer-events:auto;touch-action:pan-y;
+  box-shadow:0 0 0 .5px rgba(255,255,255,.22);opacity:.6;-webkit-tap-highlight-color:transparent;will-change:transform}
+.mt-f[hidden]{display:none}
+.mt-f img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1)}
+.mt-f.c{opacity:1;box-shadow:0 0 0 1px var(--marigold),0 4px 12px rgba(0,0,0,.6);z-index:1}
+.mt-f.c img{filter:none}
+.mt-f.on::after{content:"";position:absolute;right:2px;top:2px;width:4px;height:4px;border-radius:50%;background:#e5483a;box-shadow:0 0 0 1px rgba(0,0,0,.5)}
+@keyframes mini-in{from{opacity:0;transform:translateY(24px) scale(.96)}}
+@media (prefers-reduced-motion:reduce){.hero.in .hero-text>*,.phone-console .dial{animation:none}}
