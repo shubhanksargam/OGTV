@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="no_signal">NO SIGNAL</string>
     <string name="offline">OGTV needs the internet\n\nTrying again by itself. Press OK to try now.</string>
+    <string name="offline_phone">OGTV needs the internet. Trying again by itself.</string>
+    <string name="try_again">Try again</string>
     <string name="back_again">Press Back again to leave OGTV</string>
     <string name="old_webview">For smooth playback, update Android System WebView in your TV\'s app store</string>
+    <string name="old_webview_phone">For smooth playback, update Android System WebView in the Play Store</string>
+    <string name="previous">Previous channel</string>
+    <string name="next">Next channel</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="playing_channel">Playing</string>
+    <string name="sc_latest">Latest Mix</string>
+    <string name="sc_news">Just News</string>
 </resources>

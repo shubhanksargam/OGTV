@@ -24,6 +24,7 @@ dial.querySelector(".dial-record").replaceWith(cv);
 const tc=document.createElement("canvas"); tc.className="dial-record dial-tint"; tc.setAttribute("aria-hidden","true"); cv.after(tc);
 const TINT={Latest:"214,174,96",News:"229,72,58",Knowledge:"63,184,168",Sports:"70,180,90",Lifestyle:"242,160,61",Entertainment:"79,124,240",Music:"163,92,240"};
 let geo=null, tintAt=null;
+window.dialGeo=()=>geo&&W?{W,H,R:geo.R,cy:geo.cy}:null; // the record's circle (its centre, above the record, and its rim), for Latest Mix's thread in the phone app, which runs parallel to the rim
 // Each channel's own cover (by request, 29 Nov 2026): a real black-and-white photo of something that stands for it (a cricket
 // ball, a sitar, a diya lamp...), each free to use (CC0 or public domain, img/covers/sources.json), about 4 KB, fetched only
 // for the discs that come into sight. It shows first; the programme's own YouTube picture comes once the TV's picture plays
@@ -117,11 +118,14 @@ function showInfo(i){shown=i; info._k=infoKey(i); const c=CHANNELS[i], now=chNow
 // Turning: the record glides to its target channel, easing in the last stretch
 function glide(){if(!raf) raf=requestAnimationFrame(step)}
 function step(){raf=0; const diff=target-pos;
-  if(still()||Math.abs(diff)<.003){pos=target; render(); return}
-  pos+=diff*.16; render(); raf=requestAnimationFrame(step)}
+  if(still()||Math.abs(diff)<.003){pos=target; render(); spun=false; return}
+  pos+=diff*.16; if(spun) notch(); render(); raf=requestAnimationFrame(step)}
 function turnTo(t){target=t; glide()}
+// The phone app: each disc that passes the centre is felt and heard (a notch), while the record is turned by hand or carries on
+// from a flick (spun); a turn the page makes itself (a channel changed some other way) is silent
+let notchAt=null, spun=false; function notch(){const n=Math.round(pos); if(n!==notchAt){if(notchAt!==null&&typeof appHaptic==="function") appHaptic("notch"); notchAt=n}}
 function poke(){clearTimeout(idle); idle=setTimeout(()=>{if(!drag&&at(target)!==cur) dialTo(cur)},IDLE)}
-function watch(i){poke(); if(i!==cur) tune(i); else dialTo(cur)} // tune() turns the record (dialTo)
+function watch(i){poke(); if(typeof appHaptic==="function") appHaptic("select"); if(i!==cur) tune(i); else dialTo(cur)} // tune() turns the record (dialTo); a disc picked is felt and heard in the phone app
 // The record turns to a channel the shortest way round (tune() calls this for every channel change); while the channel
 // is still tuning in, the turn waits for a steady picture (dialBusy)
 function turnToChannel(i){const base=Math.round(target); items.forEach((it,k)=>it.b.classList.toggle("cur",k===cur)); shown=-1; turnTo(base+wrapD(i-base))}
@@ -144,12 +148,12 @@ dial.addEventListener("pointermove",e=>{if(!drag||e.pointerId!==drag.id) return;
   if(!drag.on){if(Math.abs(dx)<6) return;
     if(Math.abs(e.clientY-drag.y)>Math.abs(dx)){drag=null; glide(); return} // a scroll down the page, not a turn
     drag.on=true; dial.setPointerCapture(e.pointerId); dial.classList.add("turning")}
-  pos=drag.p-dx/(r*STEP); drag.pts.push([performance.now(),e.clientX]); if(drag.pts.length>6) drag.pts.shift(); render(); poke()});
+  pos=drag.p-dx/(r*STEP); notch(); drag.pts.push([performance.now(),e.clientX]); if(drag.pts.length>6) drag.pts.shift(); render(); poke()});
 function letGo(){if(!drag) return; const d=drag; drag=null; dial.classList.remove("turning");
   if(!d.on){glide(); return}
   dragged=true; setTimeout(()=>{dragged=false},0); // the click that ends a turn isn't a tap
   const [t0,x0]=d.pts[0], [t1,x1]=d.pts[d.pts.length-1], v=(x1-x0)/Math.max(16,t1-t0); // px per ms: a flick carries on
-  turnTo(Math.round(pos-v*220/(r*STEP)))}
+  spun=true; turnTo(Math.round(pos-v*220/(r*STEP)))}
 dial.addEventListener("pointerup",letGo); dial.addEventListener("pointercancel",letGo);
 dial.addEventListener("click",e=>{if(dragged) return;
   const w=e.target.closest(".dial-watch"); if(w) return watch(+w.dataset.i);

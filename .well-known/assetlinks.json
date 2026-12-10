@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "si.thebharat.ogtv",
+    "sha256_cert_fingerprints": [
+      "4B:94:42:64:85:28:5E:79:41:3F:92:99:67:7C:90:A8:8B:EC:BE:09:AF:2E:ED:FA:80:F9:79:02:40:6F:99:9E"
+    ]
+  }
+}]

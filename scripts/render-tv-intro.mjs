@@ -25,7 +25,11 @@ const FPS = 60;
 const T_ASK = 2360;          // OGTV has formed (the V's animation ends): the play mark starts to appear (class .ask)
 const T_GO = T_ASK + 1000;   // the play mark has settled: the press (class .go)
 const T_IRIS = T_GO + 350;   // the website opens its iris 350 ms after the press (class .open)
-const T_END = T_IRIS + 1750; // the iris (0.1 s late, 1.5 s long) is open and the static has filled the screen a moment
+// The phone app's upright cut (node scripts/render-tv-intro.mjs portrait, app 2.0): the same opening at a phone's shape,
+// 900x2000, ending as the iris starts (IntroView opens the iris itself, onto the console), with its last frame as a picture
+// (drawable-nodpi/ogtv_intro_portrait_end.jpg) for that iris; the chime is the TV clip's
+const PORTRAIT = process.argv.includes("portrait");
+const T_END = PORTRAIT ? T_IRIS : T_IRIS + 1750; // the iris (0.1 s late, 1.5 s long) is open and the static has filled the screen a moment
 const T_STILL = 20000;       // the hold: OGTV formed, still, at most this long (the app jumps on as soon as the page has loaded)
 const CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe";
 const FFMPEG = process.env.FFMPEG || "ffmpeg";
@@ -68,8 +72,10 @@ ws.onmessage = e => { const m = JSON.parse(e.data); const p = m.id && pending.ge
 const evaluate = async expression => { const r = await send("Runtime.evaluate", {expression, awaitPromise: true, returnByValue: true});
   if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description || r.exceptionDetails.text); return r.result.value; };
 
-// The TV page's layout: 960x540 CSS pixels at 2x, so OGTV and the static have the size they have on the TV
-await send("Emulation.setDeviceMetricsOverride", {width: 960, height: 540, deviceScaleFactor: 2, mobile: false});
+// The TV page's layout: 960x540 CSS pixels at 2x, so OGTV and the static have the size they have on the TV (upright: a
+// phone's, 450x1000, the website's own intro as a phone shows it)
+await send("Emulation.setDeviceMetricsOverride", PORTRAIT ? {width: 450, height: 1000, deviceScaleFactor: 2, mobile: true}
+  : {width: 960, height: 540, deviceScaleFactor: 2, mobile: false});
 await send("Page.enable");
 await send("Page.navigate", {url: `http://127.0.0.1:${port}/`});
 await sleep(1500);
@@ -98,7 +104,7 @@ for (let f = 0; f <= total; f++) {
 }
 
 // The chime: the website's own bloom (identOut and bloomNotes from js/app.js) at the TV app's level, rendered offline
-const wav = await evaluate(`(async()=>{const TV_APP=true; ${fn("identOut")} ${fn("bloomNotes")}
+const wav = PORTRAIT ? "" : await evaluate(`(async()=>{const TV_APP=true; ${fn("identOut")} ${fn("bloomNotes")}
   const sr=48000, off=new OfflineAudioContext(2,Math.round(sr*3.4),sr); bloomNotes(off,0.02); const b=await off.startRendering();
   const n=b.length, l=b.getChannelData(0), r=b.getChannelData(1), out=new Int16Array(n*2);
   for(let i=0;i<n;i++){out[i*2]=Math.max(-1,Math.min(1,l[i]))*32767; out[i*2+1]=Math.max(-1,Math.min(1,r[i]))*32767}
@@ -119,6 +125,15 @@ const listFile = join(tmpdir(), "ogtv-intro-list.txt"); writeFileSync(listFile, 
 const at = k => Math.round(k * 1000 / FPS + (k > kAsk ? T_STILL : 0)); // a frame's time in the clip
 const stillFrom = at(kAsk), stillTo = at(kAsk + 1), irisAt = at(kIris), clipEnd = at(total);
 const outFrame = Math.round(irisAt * FPS / 1000); // the iris's first frame, counted in the clip's own frames
+if (PORTRAIT) { // no snow in it, and its last frame for the app's own iris
+  ff(["-f", "concat", "-safe", "0", "-i", listFile, "-vf", `fps=${FPS},format=yuv420p`, "-c:v", "libx264", "-preset", "slow", "-crf", "16",
+    "-profile:v", "high", "-level", "4.2", "-force_key_frames", String(stillTo / 1000), "-movflags", "+faststart", join(OUT, "ogtv_intro_portrait.mp4")]);
+  const nodpi = join(ROOT, "android/app/src/main/res/drawable-nodpi"); mkdirSync(nodpi, {recursive: true});
+  ff(["-i", join(frames, `f${String(total).padStart(4, "0")}.png`), "-q:v", "3", join(nodpi, "ogtv_intro_portrait_end.jpg")]);
+  console.log(`\nwrote ogtv_intro_portrait.mp4 (${(clipEnd / 1000).toFixed(2)} s with its still) and drawable-nodpi/ogtv_intro_portrait_end.jpg`);
+  console.log(`IntroView: STILL_FROM_MS = ${stillFrom}, STILL_TO_MS = ${stillTo}, IRIS_MS = ${irisAt} (the TV clip's must match)`);
+  process.exit(0);
+}
 ff(["-f", "concat", "-safe", "0", "-i", listFile, "-vf", `fps=${FPS},format=yuv420p`, "-c:v", "libx264", "-preset", "slow", "-crf", "16",
   "-x264-params", `zones=${outFrame},${Math.round(clipEnd * FPS / 1000) + 5},crf=${process.env.SNOW_CRF || 30}`,
   "-profile:v", "high", "-level", "4.2", "-force_key_frames", String(stillTo / 1000), "-movflags", "+faststart", join(OUT, "ogtv_intro.mp4")]);

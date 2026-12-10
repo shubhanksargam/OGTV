@@ -2,7 +2,12 @@ package si.thebharat.ogtv
 
 import android.annotation.SuppressLint
 import android.app.Activity
+import android.app.UiModeManager
+import android.content.Intent
+import android.content.pm.ActivityInfo
 import android.content.pm.ApplicationInfo
+import android.content.pm.PackageManager
+import android.content.res.Configuration
 import android.graphics.Bitmap
 import android.graphics.Color
 import android.media.AudioManager
@@ -12,7 +17,6 @@ import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
 import android.os.SystemClock
-import android.view.Gravity
 import android.view.KeyEvent
 import android.view.View
 import android.view.WindowManager
@@ -23,43 +27,70 @@ import android.webkit.WebResourceRequest
 import android.webkit.WebView
 import android.webkit.WebViewClient
 import android.widget.FrameLayout
-import android.widget.TextView
 import android.widget.Toast
 import androidx.webkit.WebViewCompat
 import androidx.webkit.WebViewFeature
 
 /**
- * OGTV on the TV: the live site in one full-screen WebView. The page keeps the schedule, the player and the
- * look; this activity only passes the remote's keys to it (window.ogtv.remote), pauses it in the background,
- * and shows a "no internet" screen that keeps retrying.
+ * OGTV: the live site in one WebView. The page keeps the schedule, the player and the look; this activity plays the opening,
+ * shows a "no signal" screen that keeps retrying, and joins the page to the device.
+ *
+ * On a TV (Android TV, Fire TV) it is the TV app as it was: ?app=tv, the remote's keys passed to the page (window.ogtv.remote),
+ * landscape, paused in the background. On a phone or tablet (app 2.0) it opens ?app=phone, where the page is a console upright
+ * and the TV app's full screen sideways, and [Phone] adds what a page can't do: the media session for headphones and
+ * Bluetooth, picture-in-picture, the phone's volume, haptics, sharing, and (home build) playing on with the screen off.
  */
 class MainActivity : Activity() {
-    private lateinit var web: WebView
-    private lateinit var offline: TextView
+    lateinit var web: WebView
+        private set
+    private lateinit var root: FrameLayout
+    private lateinit var offline: OfflineView
     private val main = Handler(Looper.getMainLooper())
     private var failed = false
     private var retryMs = RETRY_FIRST
     private var lastBack = 0L
-    private var paused = false
+    private var paused = false // the page was paused by the app (it went to the background)
     private var intro: IntroView? = null
     private val introTick = Handler(Looper.getMainLooper())
+    var tv = true
+        private set
+    private var site = "https://$SITE_HOST" // a debug build can be pointed at a local copy (adb ... --es site http://localhost:8123)
+    private var phone: Phone? = null
+    private var backCallback: Any? = null
 
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON) // never dim mid-programme
+        val debug = applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0
+        tv = when (if (debug) intent.getStringExtra("mode") else null) { "tv" -> true; "phone" -> false; else -> onTv() }
+        // A debug build keeps the site it was pointed at (extra "site": a laptop's address, or "live" for ogtv.co.in again), so
+        // opening it from the launcher or a shortcut while testing uses the same site
+        if (debug) {
+            val p = getSharedPreferences("ogtv", MODE_PRIVATE)
+            intent.getStringExtra("site")?.let { s -> if (s.startsWith("http")) p.edit().putString("debugSite", s.trimEnd('/')).apply() else p.edit().remove("debugSite").apply() }
+            p.getString("debugSite", null)?.let { site = it }
+        }
+        if (tv) {
+            requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE
+            window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON) // never dim mid-programme
+        }
         // Debug builds only: the page can be inspected from a laptop (chrome://inspect over adb)
-        if (applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0) WebView.setWebContentsDebuggingEnabled(true)
+        if (debug) WebView.setWebContentsDebuggingEnabled(true)
 
-        web = WebView(this).apply {
+        web = PageView(this).apply {
+            // The home build on a phone plays on with the screen off: the WebView goes on as if in view (see PageView)
+            keepInView = !tv && BuildConfig.HOME && getSharedPreferences("ogtv", MODE_PRIVATE).getBoolean("bg", true)
             setBackgroundColor(Color.BLACK)
             isFocusable = true
             isFocusableInTouchMode = true
             with(settings) {
                 javaScriptEnabled = true
-                domStorageEnabled = true // volume and subtitles are remembered in localStorage
+                domStorageEnabled = true // volume, settings and the Terms' consent are remembered in localStorage
                 mediaPlaybackRequiresUserGesture = false // sound from the start, no "press to start"
-                userAgentString = tvUserAgent(userAgentString)
+                userAgentString = if (tv) tvUserAgent(userAgentString) else phoneUserAgent(userAgentString)
+                allowFileAccess = false
+                allowContentAccess = false
+                setSupportMultipleWindows(false) // a link meant for a new window comes to shouldOverrideUrlLoading instead
             }
             webViewClient = Client()
             webChromeClient = object : WebChromeClient() {
@@ -67,35 +98,80 @@ class MainActivity : Activity() {
                 override fun getDefaultVideoPoster(): Bitmap = Bitmap.createBitmap(1, 1, Bitmap.Config.ARGB_8888)
             }
         }
-        offline = TextView(this).apply {
-            setBackgroundColor(Color.rgb(0x14, 0x11, 0x1c))
-            setTextColor(Color.rgb(0xf6, 0xef, 0xe3))
-            textSize = 22f
-            gravity = Gravity.CENTER
-            setLineSpacing(0f, 1.3f)
-            text = getString(R.string.offline)
-            visibility = View.GONE
-        }
-        // The opening plays natively over the page while it loads (see IntroView)
-        intro = IntroView(this, onIris = { js("window.ogtv&&ogtv.introGlitch&&ogtv.introGlitch()") }) { introDone() }
-        setContentView(FrameLayout(this).apply {
-            setBackgroundColor(Color.BLACK)
+        offline = OfflineView(this, tv) { retry() }
+        // The opening plays natively over the page while it loads (see IntroView): always on a TV, on a phone unless it is
+        // turned off in Help; upright on a phone, its own upright cut
+        val portrait = !tv && resources.configuration.orientation != Configuration.ORIENTATION_LANDSCAPE
+        val opening = tv || getSharedPreferences("ogtv", MODE_PRIVATE).getBoolean("opening", true)
+        if (opening) intro = IntroView(this, portrait, tappable = !tv, onIris = { js("window.ogtv&&ogtv.introGlitch&&ogtv.introGlitch()") }) { introDone() }
+        root = FrameLayout(this).apply {
+            setBackgroundColor(if (tv) Color.BLACK else Phone.GROUND)
             addView(web)
-            addView(intro)
+            intro?.let { addView(it) }
             addView(offline)
-        })
-        introTick.postDelayed(pollPage, 1000)
-        // YouTube shows its touch-screen overlay (title, centre pause, More videos) to a TV's browser, which reports no
-        // hover, and that overlay waits for a tap a remote never gives: a style inside YouTube's frame keeps it hidden
+        }
+        setContentView(root)
+        if (intro != null) introTick.postDelayed(pollPage, 1000) else introDone()
+
+        val origins = setOf(site)
         if (WebViewFeature.isFeatureSupported(WebViewFeature.DOCUMENT_START_SCRIPT)) {
-            WebViewCompat.addDocumentStartJavaScript(web, YT_STYLE, setOf("https://www.youtube.com", "https://www.youtube-nocookie.com"))
-            // The page's TV look from its very first frame: app.js sets it too, but only once its scripts have loaded,
-            // and switching mid-intro restarted the intro (OGTV appeared twice)
-            WebViewCompat.addDocumentStartJavaScript(web, TV_CLASS, setOf("https://$SITE_HOST"))
+            if (tv) {
+                // YouTube shows its touch-screen overlay (title, centre pause, More videos) to a TV's browser, which reports no
+                // hover, and that overlay waits for a tap a remote never gives: a style inside YouTube's frame keeps it hidden.
+                // It changes YouTube's player, which its policies don't allow, so only the home build (personal devices) has it
+                if (BuildConfig.HOME) WebViewCompat.addDocumentStartJavaScript(web, YT_STYLE, setOf("https://www.youtube.com", "https://www.youtube-nocookie.com"))
+                // The page's TV look from its very first frame: app.js sets it too, but only once its scripts have loaded,
+                // and switching mid-intro restarted the intro (OGTV appeared twice)
+                WebViewCompat.addDocumentStartJavaScript(web, TV_CLASS, origins)
+            } else {
+                WebViewCompat.addDocumentStartJavaScript(web, PHONE_CLASS, origins)
+                // The home build plays on with the screen off. YouTube's player pauses itself whenever its frame is hidden
+                // (seen on the A35, 10 Dec 2026: the screen went off, the frame's visibilityState went "hidden", the video
+                // paused, and played again when the screen came back), so its frame is told it is always in view, as Brave
+                // does for YouTube. The store build never does this: it pauses out of sight, as YouTube's policies ask
+                if (BuildConfig.HOME) WebViewCompat.addDocumentStartJavaScript(web, KEEP_PLAYING, setOf("https://www.youtube.com", "https://www.youtube-nocookie.com"))
+            }
+        }
+        if (!tv) phone = Phone(this, web, origins, root)
+        if (Build.VERSION.SDK_INT >= 33) {
+            // Back (the gesture, or a remote's key) comes here from Android 13: for apps targeting Android 16 the back
+            // gesture no longer arrives as KEYCODE_BACK at all
+            val cb = android.window.OnBackInvokedCallback { back() }
+            onBackInvokedDispatcher.registerOnBackInvokedCallback(android.window.OnBackInvokedDispatcher.PRIORITY_DEFAULT, cb)
+            backCallback = cb
         }
         web.requestFocus()
-        web.loadUrl(START_URL)
+        web.loadUrl(startUrl(intent))
         warnOldWebView()
+    }
+
+    // A TV: Android TV and Google TV say so in their UI mode, Fire TV in its features
+    private fun onTv(): Boolean {
+        val ui = getSystemService(UI_MODE_SERVICE) as UiModeManager
+        if (ui.currentModeType == Configuration.UI_MODE_TYPE_TELEVISION) return true
+        return packageManager.hasSystemFeature(PackageManager.FEATURE_LEANBACK) || packageManager.hasSystemFeature("amazon.hardware.fire_tv")
+    }
+
+    // Where the page opens: the TV app's own address; on a phone the home page, or a channel's page when the app was opened
+    // from a link to it (https://ogtv.co.in/<channel>/, a shared link or one of the app's shortcuts)
+    private fun startUrl(i: Intent?): String {
+        if (tv) return "$site/?app=tv"
+        val slug = channelSlug(i?.data)
+        return if (slug != null) "$site/$slug/?app=phone" else "$site/?app=phone"
+    }
+
+    private fun channelSlug(u: Uri?): String? {
+        if (u == null || !isSite(u)) return null
+        val p = (u.path ?: "").trim('/')
+        return p.takeIf { it.matches(Regex("[a-z0-9-]{2,40}")) && it !in NOT_CHANNELS }
+    }
+
+    private fun isSite(u: Uri) = u.host == SITE_HOST || "${u.scheme}://${u.encodedAuthority}" == site
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        if (!tv && channelSlug(intent.data) != null) web.loadUrl(startUrl(intent)) // a channel's link while OGTV is open: that channel
     }
 
     // ---------- The opening ----------
@@ -114,13 +190,14 @@ class MainActivity : Activity() {
         }
     }
 
-    // The opening is over: the page starts the channel's sound. Said until the page answers: an opening cut short (the
-    // screensaver came on, or Home) can end before the page has loaded, and a page never told stayed on its static, silent
+    // The opening is over (or there is none): the page starts the channel's sound. Said until the page answers: an opening
+    // cut short (the screensaver came on, or Home) can end before the page has loaded, and a page never told stayed on its
+    // static, silent
     private fun introDone() {
-        val i = intro ?: return
+        val i = intro
         intro = null
         introTick.removeCallbacksAndMessages(null)
-        (i.parent as? FrameLayout)?.removeView(i)
+        if (i != null) (i.parent as? FrameLayout)?.removeView(i)
         web.requestFocus()
         introTick.post(tellPage)
     }
@@ -131,18 +208,20 @@ class MainActivity : Activity() {
         }
     }
 
-    // ---------- The remote ----------
+    // ---------- Keys ----------
 
     override fun dispatchKeyEvent(event: KeyEvent): Boolean {
+        if (!tv) return phoneKey(event)
         // The TV's own volume-up key brings OGTV's sound back too, so turning the TV up is never met with silence
         if (event.keyCode == KeyEvent.KEYCODE_VOLUME_UP && event.action == KeyEvent.ACTION_DOWN) js("window.ogtv&&ogtv.remote('unmute')")
         val name = KEYS[event.keyCode] ?: return super.dispatchKeyEvent(event) // volume, home etc. stay with the system
+        if (name == "back" && Build.VERSION.SDK_INT >= 33) return super.dispatchKeyEvent(event) // Back is the system's callback (back())
         if (event.action != KeyEvent.ACTION_DOWN) return true
         if (name == "back") {
             if (event.repeatCount == 0) back()
             return true
         }
-        if (failed) { // the "no internet" screen: OK tries again now
+        if (failed) { // the "no signal" screen: OK tries again now
             if (name == "ok") retry()
             return true
         }
@@ -156,6 +235,16 @@ class MainActivity : Activity() {
         return true
     }
 
+    // A phone: its volume keys stay the phone's (the page's knob follows them), and its media keys go to the media session.
+    // Back is handled here only before Android 13; a keyboard's arrows, digits and Enter reach the page as on a computer
+    private fun phoneKey(event: KeyEvent): Boolean {
+        if (event.keyCode == KeyEvent.KEYCODE_BACK && Build.VERSION.SDK_INT < 33) {
+            if (event.action == KeyEvent.ACTION_DOWN && event.repeatCount == 0) back()
+            return true
+        }
+        return super.dispatchKeyEvent(event)
+    }
+
     // Up and down on the D-pad set the volume (where the page doesn't use them, see dispatchKeyEvent). Where the TV lets apps move its own volume (most smart TVs), that
     // volume moves, with the TV's own volume bar, and turning it up also brings OGTV's sound back if it was off.
     // Where the volume is fixed (a stick whose TV or soundbar sets the level over HDMI), OGTV's own volume moves.
@@ -166,11 +255,15 @@ class MainActivity : Activity() {
         if (up) js("window.ogtv&&ogtv.remote('unmute')")
     }
 
-    // The page closes what is open (the channel strip); with nothing open, Back twice leaves the app
+    // The page closes what is open (the channel list, Help); with nothing open a TV leaves on a second Back, and a phone
+    // comes back upright from full screen, or steps aside (into its picture-in-picture window while a picture plays)
     private fun back() {
-        if (failed) return exitOnSecondBack()
+        if (failed) return if (tv) exitOnSecondBack() else { moveTaskToBack(true); Unit }
+        intro?.let { if (!tv) { it.skip(); return } }
         web.evaluateJavascript("window.ogtv?ogtv.remote('back'):false") { handled ->
-            if (handled != "true") exitOnSecondBack()
+            if (handled == "true") return@evaluateJavascript
+            val p = phone
+            if (p == null) exitOnSecondBack() else p.back()
         }
     }
 
@@ -187,41 +280,82 @@ class MainActivity : Activity() {
 
     override fun onPause() {
         super.onPause()
-        intro?.skip()
+        val inPip = Build.VERSION.SDK_INT >= 24 && isInPictureInPictureMode
+        if (!inPip) intro?.skip()
+        if (tv) pausePage() // a phone decides in onStop: its picture-in-picture window keeps playing
+    }
+
+    override fun onResume() {
+        super.onResume()
+        if (tv) resumePage()
+    }
+
+    override fun onStart() {
+        super.onStart()
+        phone?.onStart()
+    }
+
+    override fun onStop() {
+        super.onStop()
+        phone?.onStop()
+    }
+
+    /** The app went out of sight: the programme pauses (and the page's work), to rejoin it live on return (resumePage). */
+    fun pausePage() {
+        if (paused) return
         paused = true
         js("window.ogtv&&ogtv.pause()")
         web.onPause()
     }
 
-    override fun onResume() {
-        super.onResume()
+    fun resumePage() {
         web.onResume()
         if (paused) js("window.ogtv&&ogtv.resume()") // rejoin the programme where it is now, as on TV
         paused = false
     }
 
+    override fun onUserLeaveHint() {
+        super.onUserLeaveHint()
+        phone?.onUserLeaveHint()
+    }
+
+    override fun onPictureInPictureModeChanged(inPip: Boolean, newConfig: Configuration) {
+        super.onPictureInPictureModeChanged(inPip, newConfig)
+        phone?.onPip(inPip)
+    }
+
+    override fun onConfigurationChanged(newConfig: Configuration) {
+        super.onConfigurationChanged(newConfig)
+        if (!tv) intro?.let { if (it.portrait != (newConfig.orientation != Configuration.ORIENTATION_LANDSCAPE)) it.skip() } // turned mid-opening
+        phone?.onConfig()
+    }
+
     override fun onDestroy() {
         main.removeCallbacksAndMessages(null)
         introTick.removeCallbacksAndMessages(null)
+        if (Build.VERSION.SDK_INT >= 33) (backCallback as? android.window.OnBackInvokedCallback)?.let { onBackInvokedDispatcher.unregisterOnBackInvokedCallback(it) }
+        phone?.destroy()
         web.destroy()
         super.onDestroy()
     }
 
-    // ---------- Loading, and no internet ----------
+    // ---------- Loading, and no signal ----------
 
     private inner class Client : WebViewClient() {
-        // The site stays in the app; any other page (a link out to YouTube, say) is not opened, as a TV has no browser
         @Deprecated("Fire OS 5 (API 22) calls this one")
-        override fun shouldOverrideUrlLoading(view: WebView, url: String) = !allowed(Uri.parse(url))
+        override fun shouldOverrideUrlLoading(view: WebView, url: String) = leave(Uri.parse(url))
 
-        override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest) =
-            request.isForMainFrame && !allowed(request.url)
+        override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest) = request.isForMainFrame && leave(request.url)
 
         override fun onPageFinished(view: WebView, url: String) {
             if (!failed) {
-                offline.visibility = View.GONE
+                offline.show(false)
                 retryMs = RETRY_FIRST
             }
+            // A page loaded after the opening (Try again after a lost connection, a channel's link): it is told the opening
+            // is over, or it would wait on its static for one that has already played
+            if (intro == null) { introTick.removeCallbacks(tellPage); introTick.post(tellPage) }
+            phone?.pageLoaded()
         }
 
         @Deprecated("Fire OS 5 (API 22) calls this one")
@@ -240,12 +374,27 @@ class MainActivity : Activity() {
         }
     }
 
-    private fun allowed(u: Uri) = u.host == SITE_HOST || u.scheme == "about"
+    // Whether a page the WebView was about to open is kept from it. The TV stays on OGTV: anything else isn't opened, as a TV
+    // has no browser. A phone opens a channel's page as OGTV on that channel, and anything else (the Terms, a credit's link)
+    // in the browser, so the programme plays on
+    private fun leave(u: Uri): Boolean {
+        if (u.scheme == "about") return false
+        if (tv) return !isSite(u)
+        if (isSite(u) && u.getQueryParameter("app") == "phone") return false
+        val slug = channelSlug(u)
+        if (slug != null) { web.loadUrl("$site/$slug/?app=phone"); return true }
+        try {
+            startActivity(Intent(Intent.ACTION_VIEW, u).addCategory(Intent.CATEGORY_BROWSABLE))
+        } catch (e: Exception) {
+            Toast.makeText(this, u.toString(), Toast.LENGTH_LONG).show()
+        }
+        return true
+    }
 
     private fun offlineNow() {
         intro?.skip()
         failed = true
-        offline.visibility = View.VISIBLE
+        offline.show(true)
         offline.requestFocus()
         main.removeCallbacksAndMessages(null)
         main.postDelayed(::retry, retryMs)
@@ -255,13 +404,14 @@ class MainActivity : Activity() {
     private fun retry() {
         main.removeCallbacksAndMessages(null)
         failed = false
+        offline.show(false)
         web.requestFocus()
-        web.loadUrl(START_URL)
+        web.loadUrl(startUrl(intent))
     }
 
     // ---------- Helpers ----------
 
-    private fun js(code: String) = web.evaluateJavascript(code, null)
+    fun js(code: String) = web.evaluateJavascript(code, null)
 
     // A desktop browser's user agent (with this WebView's Chrome version and the OGTV-AndroidTV tag the page looks
     // for, and OGTV-NativeIntro: this app plays the opening itself). With Android's own user agent YouTube serves its touch-screen player, whose pause and skip buttons wait
@@ -271,29 +421,44 @@ class MainActivity : Activity() {
         return "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/$chrome Safari/537.36 OGTV-AndroidTV/${version()} OGTV-NativeIntro/1"
     }
 
-    private fun version() = try {
+    // A phone keeps its WebView's own user agent, so the page and YouTube treat it as Chrome on Android (which the page is
+    // made for), tagged for the page: OGTV-Android (the phone app) and OGTV-NativeIntro (the app plays the opening)
+    private fun phoneUserAgent(webViewAgent: String) = "$webViewAgent OGTV-Android/${version()} OGTV-NativeIntro/1"
+
+    fun version() = try {
         packageManager.getPackageInfo(packageName, 0).versionName ?: "1"
     } catch (e: Exception) {
         "1"
     }
 
-    // YouTube's player needs a recent WebView. Old boxes that never updated it get a one-line hint.
+    // YouTube's player needs a recent WebView. Old devices that never updated it get a one-line hint.
     private fun warnOldWebView() {
         val chrome = Regex("Chrome/(\\d+)").find(web.settings.userAgentString)?.groupValues?.get(1)?.toIntOrNull() ?: return
-        if (chrome < MIN_CHROME) Toast.makeText(this, R.string.old_webview, Toast.LENGTH_LONG).show()
+        if (chrome < MIN_CHROME) Toast.makeText(this, if (tv) R.string.old_webview else R.string.old_webview_phone, Toast.LENGTH_LONG).show()
     }
 
     companion object {
         const val SITE_HOST = "ogtv.co.in"
-        const val START_URL = "https://$SITE_HOST/?app=tv"
         const val RETRY_FIRST = 3_000L
         const val RETRY_MAX = 60_000L
         const val MIN_CHROME = 80
+        // Pages of the site that aren't a channel (a link to one opens in the browser)
+        val NOT_CHANNELS = setOf("privacy", "terms", "app", "link", "for", "tv", "js", "css", "img", "audio", "fonts", "desc", "worker")
 
         // Runs at the start of the OGTV page: marks it as the TV app, which plays the opening itself (IntroView),
         // before anything is drawn
         const val TV_CLASS = """(function(){var a=function(){document.documentElement.classList.add("tv-app","native-intro")};""" +
             """if(document.documentElement)a();else document.addEventListener("readystatechange",a,{once:true})})();"""
+
+        // The same for the phone app (app.js sets the rest of its looks once its scripts have run)
+        const val PHONE_CLASS = """(function(){var a=function(){document.documentElement.classList.add("phone-app","app","native-intro")};""" +
+            """if(document.documentElement)a();else document.addEventListener("readystatechange",a,{once:true})})();"""
+
+        // Runs at the start of every YouTube frame in the home build's phone mode: the frame always reads as in view (hidden
+        // false, visibilityState "visible"), and its visibility and freeze events stop before YouTube's own listeners hear them
+        const val KEEP_PLAYING = """(function(){try{var d=document,p=function(k,v){try{Object.defineProperty(d,k,{get:function(){return v},configurable:true})}catch(e){}};""" +
+            """p("hidden",false);p("webkitHidden",false);p("visibilityState","visible");p("webkitVisibilityState","visible");""" +
+            """var s=function(e){e.stopImmediatePropagation()};["visibilitychange","webkitvisibilitychange","freeze"].forEach(function(t){window.addEventListener(t,s,true)})}catch(e){}})();"""
 
         // Runs at the start of every YouTube frame: hides the player's own overlay (OGTV drives the player itself)
         const val YT_STYLE = """(function(){var css="ytm-watch-player-controls,.player-controls-content,.player-controls-background,""" +
@@ -328,5 +493,21 @@ class MainActivity : Activity() {
             put(KeyEvent.KEYCODE_PROG_YELLOW, "list"); put(KeyEvent.KEYCODE_PROG_BLUE, "info")
         }
         val REPEATS = setOf("volup", "voldown", "left", "right", "chup", "chdown", "ff", "rew")
+    }
+}
+
+/**
+ * The page's WebView. Out of sight (the screen off, another app in front) Android tells a WebView its window is hidden, and
+ * Chromium then pauses the video playing in it: YouTube's programme stopped the moment the phone's screen went off (seen on
+ * the A35, 10 Dec 2026), even with YouTube's own frame told it was in view. The home build, which plays on with the screen
+ * off, keeps it as if in view (keepInView); everything else is as Android says. The store build never does this: YouTube's
+ * policies don't allow its player to play unseen.
+ */
+@SuppressLint("ViewConstructor")
+class PageView(context: android.content.Context) : WebView(context) {
+    var keepInView = false
+
+    override fun onWindowVisibilityChanged(visibility: Int) {
+        super.onWindowVisibilityChanged(if (keepInView) View.VISIBLE else visibility)
     }
 }

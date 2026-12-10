@@ -1,0 +1,5 @@
+# GitHub Pages builds this site with Jekyll, which leaves out folders starting with a dot. The Android app's link proof
+# (/.well-known/assetlinks.json: links to a channel open the OGTV app) must be published, so it is included. Nothing else
+# is changed from Jekyll's defaults.
+include:
+  - .well-known

@@ -1,7 +1,14 @@
 import java.util.Properties
 
-// OGTV for Android TV and Fire TV: one full-screen WebView on the live site (https://ogtv.co.in/?app=tv).
-// One small library (androidx.webkit, no Google Play services), so the same APK runs on Fire OS and Android TV.
+// OGTV for TVs (Android TV, Fire TV) and phones: one WebView on the live site (https://ogtv.co.in/?app=tv on a TV,
+// ?app=phone on a phone or tablet), chosen at start. One small library (androidx.webkit, no Google Play services), so the
+// same APK runs on Fire OS, Android TV and phones.
+//
+// Two builds (flavours):
+//   store  the one that is distributed (Play, Amazon, the site's APK): YouTube's player is never changed and never plays
+//          unseen (the phone pauses when out of sight; leaving it while a picture plays opens a picture-in-picture window)
+//   home   the owner's own devices only, never distributed: YouTube's touch overlay hidden on a TV (MainActivity.YT_STYLE),
+//          and on a phone music plays on with the screen off (PlaybackService)
 plugins {
     id("com.android.application")
 }
@@ -21,8 +28,25 @@ android {
         applicationId = "si.thebharat.ogtv"
         minSdk = 22 // Fire OS 5 (Fire TV Stick 1st gen) and up
         targetSdk = 36
-        versionCode = 9
-        versionName = "1.8"
+        versionCode = 20
+        versionName = "2.0"
+    }
+
+    buildFeatures {
+        buildConfig = true
+    }
+
+    flavorDimensions += "dist"
+    productFlavors {
+        create("store") {
+            dimension = "dist"
+            buildConfigField("boolean", "HOME", "false")
+        }
+        create("home") {
+            dimension = "dist"
+            buildConfigField("boolean", "HOME", "true")
+            versionNameSuffix = "-home"
+        }
     }
 
     signingConfigs {
@@ -48,5 +72,5 @@ android {
 }
 
 dependencies {
-    implementation("androidx.webkit:webkit:1.12.1") // a style inside YouTube's frame (MainActivity.YT_STYLE)
+    implementation("androidx.webkit:webkit:1.12.1") // document-start scripts and the page's bridge (addWebMessageListener)
 }
