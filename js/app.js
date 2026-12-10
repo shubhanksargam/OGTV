@@ -19,7 +19,7 @@ const PHONE_APP=!TV_APP&&(/[?&]app=phone\b/.test(location.search)||/OGTV-Android
 if(PHONE_APP) document.documentElement.classList.add("phone-app");
 if(APP) document.documentElement.classList.add("app");
 function toApp(m){try{if(PHONE_APP&&window.ogtvApp) ogtvApp.postMessage(JSON.stringify(m))}catch(e){}}
-function appHaptic(k){let q=false; try{q=muted}catch(e){} toApp({t:"haptic",k,quiet:q})} // a knob's click, a notch of the record ("notch") and a disc picked ("select"), which also sound in the app unless OGTV is muted, a channel tuned: felt in the hand
+function appHaptic(k){let q=k==="select"; try{q=q||muted}catch(e){} toApp({t:"haptic",k,quiet:q})} // a knob's click, a notch of the record ("notch", which also ticks in the app unless OGTV is muted), a video picked ("select"), a channel tuned: felt in the hand. A pick makes no sound (by request, 11 Dec 2026: its intro-like chime taken out; quiet, so apps already installed keep silent too)
 // The TV app from 1.5 plays the opening itself, natively (it marks the page before it draws): the page shows no intro of
 // its own (the app says so in its user agent), tells the app when its picture is up (ogtv.ready), and starts the channel's sound when the app's iris has
 // opened (ogtv.introDone)

@@ -84,11 +84,11 @@ class Phone(private val a: MainActivity, private val web: WebView, origins: Set<
     private var lastVol = -1
     private var forced = 0 // the full-screen button holds the phone sideways (1) or, leaving it, upright (2) until the phone itself is turned
     val session = MediaSession(a, "OGTV")
-    // The record's two small sounds (scripts/render-app-sounds.mjs), on the media volume, mixed over the programme
+    // The record's small sound (scripts/render-app-sounds.mjs), on the media volume, mixed over the programme. A disc or video
+    // picked had a chime of its own (rec_select), taken out by request (11 Dec 2026): a pick is felt, not heard
     private val sounds: SoundPool = SoundPool.Builder().setMaxStreams(3)
         .setAudioAttributes(AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION).build()).build()
     private val soundTick = sounds.load(a, R.raw.rec_tick, 1)
-    private val soundSelect = sounds.load(a, R.raw.rec_select, 1)
     private var selectedAt = 0L
 
     fun remote(k: String) = a.js("window.ogtv&&ogtv.remote('$k')")
@@ -117,10 +117,9 @@ class Phone(private val a: MainActivity, private val web: WebView, origins: Set<
                     "tune", "select" -> if (Build.VERSION.SDK_INT >= 30) HapticFeedbackConstants.CONFIRM else HapticFeedbackConstants.VIRTUAL_KEY
                     else -> if (Build.VERSION.SDK_INT >= 34) HapticFeedbackConstants.SEGMENT_FREQUENT_TICK else HapticFeedbackConstants.CLOCK_TICK
                 })
-                // The record's sounds: a soft tick per disc as it turns, a small tock as a disc is picked. Not while OGTV is muted,
-                // nor with the phone on silent or vibrate
-                if ((k == "notch" || k == "select") && !o.optBoolean("quiet") && audio.ringerMode == AudioManager.RINGER_MODE_NORMAL)
-                    if (k == "notch") sounds.play(soundTick, .32f, .32f, 1, 0, 1f) else sounds.play(soundSelect, .6f, .6f, 2, 0, 1f)
+                // The record's sound: a soft tick per disc as it turns. Not while OGTV is muted, nor with the phone on silent or vibrate
+                if (k == "notch" && !o.optBoolean("quiet") && audio.ringerMode == AudioManager.RINGER_MODE_NORMAL)
+                    sounds.play(soundTick, .32f, .32f, 1, 0, 1f)
             }
             "full" -> full(o.optBoolean("on"))
             "share" -> share(o.optString("url"), o.optString("title"))
