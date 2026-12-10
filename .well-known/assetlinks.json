@@ -4,7 +4,8 @@
     "namespace": "android_app",
     "package_name": "si.thebharat.ogtv",
     "sha256_cert_fingerprints": [
-      "4B:94:42:64:85:28:5E:79:41:3F:92:99:67:7C:90:A8:8B:EC:BE:09:AF:2E:ED:FA:80:F9:79:02:40:6F:99:9E"
+      "4B:94:42:64:85:28:5E:79:41:3F:92:99:67:7C:90:A8:8B:EC:BE:09:AF:2E:ED:FA:80:F9:79:02:40:6F:99:9E",
+      "04:3E:1D:10:65:22:DC:AD:C7:C3:61:3B:85:90:42:C7:F1:7F:8A:77:79:BE:CC:E3:64:D7:4F:A6:DF:8E:D5:1A"
     ]
   }
 }]
