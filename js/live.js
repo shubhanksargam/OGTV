@@ -2,58 +2,65 @@
 const LIVE = {
  "news": [
   {
-   "id": "VYtEIRSNSfo",
-   "t": "Aaj Tak LIVE TV: PM Modi Foreign Tour | Canada | Israel PM | Netanyahu | Laljit Bhullar |H",
-   "since": "2026-12-11T01:01:30Z",
+   "id": "FC4yAnmev08",
+   "t": "Black & White with Anjana Om Kashyap LIVE: UP Election 2027 | Iran Network | Pakistan | Ma",
+   "since": "2026-12-11T15:26:05Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "HKK6SzKqCck",
-   "t": "Akhilesh Yadav Ayodhya Shuddhikaran News LIVE: ayodhya men ye kya huaa? | Ram Mandir | UP ",
-   "since": "2026-12-11T01:42:19Z",
+   "id": "9LMJhx_DxCo",
+   "t": "Sandeep Chaudhary LIVE: BJP ke 20,000...SP ke 40,000...jhelo karje ki mar? | UP Election 2",
+   "since": "2026-12-11T13:27:58Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "Komcy-ktP0A",
-   "t": "Aaj Ki Taaza Khabar LIVE : 11 December 2026 | Akhilesh Yadav | Khan Sir | Gold Price Today",
-   "since": "2026-12-11T00:35:10Z",
+   "id": "RP5GlskUo34",
+   "t": "Bharat Ki Baat Batata Hoon LIVE |shahrukh ki patni ke restorent par hantar!| Mathura | Rah",
+   "since": "2026-12-11T15:19:21Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "79g-ANhmZhk",
-   "t": "Aaj Ki Badi Khabar LIVE: PM Modi 4 Country Visit | Prag | Gadi Eisenkot | Rahul Gandhi | U",
-   "since": "2026-12-11T01:05:29Z",
+   "id": "8N5N49kxjxE",
+   "t": "Aaj Ki Baat LIVE | Rajat Sharma: yogi mahilaon ko denge 20 hajar, kitna phayda? | CM Kamal",
+   "since": "2026-12-11T15:00:25Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "j5tPzJ0aWZQ",
-   "t": "Aaj Ki Taaza Khabar LIVE: Rahul Gandhi | PM Modi | UP Election | War | israel New PM | Zee",
-   "since": "2026-12-11T00:26:56Z",
+   "id": "fCDqi2YRXg0",
+   "t": "Israel New PM LIVE: rat 10 bajte hi ijrayal se aaee bari khabar, takhtaplat shuru ?LIVE",
+   "since": "2026-12-11T16:48:47Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "dOHY97gBFvA",
-   "t": "Aaj Ki Badi Khabar LIVE: PM Modi | India Bloc | Rahul Gandhi | Akhilesh Yadav Ayodhya Visi",
-   "since": "2026-12-10T23:22:29Z",
+   "id": "mAlRhOX8QE8",
+   "t": "Aman Chopra Debate Live: Rahul Gandhi Banke Bihari Visit | Akhilesh Yadav | UP Election | ",
+   "since": "2026-12-11T16:25:37Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "Fb95aY5yMpk",
-   "t": "NDTV LIVE: Israel's New PM | Gadi Eisenkot | India-US Deal | Vandalur Tiger Search | PM Mo",
-   "since": "2026-12-11T01:23:10Z",
+   "id": "Ewlnu6EN9XU",
+   "t": "LIVE Samachar on PM Modi’s Visit to the Canada | DD News",
+   "since": "2026-12-11T19:01:54Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "9SgNDFRycRA",
+   "t": "Vandalur Tiger | Tiger 'Kumar': The Elusive Big Cat | The Southern View",
+   "since": "2026-12-11T16:14:01Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "mU8-tmN6Np4",
-   "t": "India Today LIVE: Israel Gets New PM, PM Modi's Czech Visit, Rahul Gandhi, Akhilesh, Yogi ",
-   "since": "2026-12-11T01:44:12Z",
+   "id": "H-xP4WRyqFk",
+   "t": "Rajdeep Sardesai Show Live: Do Cash Transfers To Women Win polls? Yogi | Akhilesh | Rahul ",
+   "since": "2026-12-11T15:30:46Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -65,48 +72,55 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Ss8kY1vK2Ic",
-   "t": "Marco Rubio Live: 'Iranians Hitting Us Everywhere', Rubio's Big Nuclear Declaration On Ira",
-   "since": "2026-12-11T02:59:00Z",
+   "id": "bXZogqwwDl8",
+   "t": "Watch LIVE: President Trump Delivers Urgent Iran War Update, Slams NATO in Cabinet Meeting",
+   "since": "2026-12-11T18:10:13Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "wNqPy25T1kU",
-   "t": "US House LIVE: Trump Impeachment Push! Al Green Launches Showdown Over Iran Military Actio",
-   "since": "2026-12-11T02:23:14Z",
+   "id": "e8x-dtvOJAE",
+   "t": "US SENATE SHUTDOWN VOTE LIVE: Will America Avert A Government Shutdown? High-Stakes Showdo",
+   "since": "2026-12-11T16:05:13Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "i2WCZ7F6WN0",
-   "t": "Khan Sir Car Accident Live Updates : khan sar ke eksident par achanak chaunkane vala apdet",
-   "since": "2026-12-11T02:44:29Z",
+   "id": "kQUjYawfxmk",
+   "t": "Khan Sir Car Accident Updates : kar ke ure parkhachche, khan sar ka chehra tak pahchanna m",
+   "since": "2026-12-11T17:58:40Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "6yl_kuu-6RA",
-   "t": "Khan Sir ki gari ka bihta-aara rod par Accident, aaee bhaykanr chot... tasviren dardanak !",
-   "since": "2026-12-10T08:34:12Z",
+   "id": "o7jDq8t5hXg",
+   "t": "Khan Sir Accident: hadse ke bad khan sar par bari khabar, patna se dilli shipht hue khan s",
+   "since": "2026-12-11T09:14:44Z",
    "src": "ABP Bihar",
+   "lang": "hi"
+  },
+  {
+   "id": "_L2b1aMVn6Y",
+   "t": "Shiksha vibhag ke ACS C K anil ka bara phaisla, letar bhi nikala, shikshak se lekar adhika",
+   "since": "2026-12-11T15:38:41Z",
+   "src": "Kashish News",
    "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "N_-OOgcJ93E",
-   "t": "The Palki Sharma Show | December 10, 2026 | IGR | India Global Review",
-   "since": "2026-12-10T15:29:22Z",
+   "id": "-iJWvpaQFM8",
+   "t": "The Palki Sharma Show | December 11, 2026 | IGR | India Global Review",
+   "since": "2026-12-11T15:29:02Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "HKVLMB2GV8c",
-   "t": "'Game Over You M**s': Bukele Deploys New Military Tactics, Haiti Gangs Reeling With No Esc",
-   "since": "2026-12-11T01:12:13Z",
+   "id": "i0DzyG9f5yw",
+   "t": "LIVE: Maldives Hit by Cyclone After 150 Years! India, Sri Lanka Monitor Threat | Firstpost",
+   "since": "2026-12-11T09:29:46Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -118,9 +132,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "NkGiX62R-lk",
-   "t": "WATCH LIVE: White House Hosts Congressional Ball! Trump And First Lady Melania Welcome Gue",
-   "since": "2026-12-11T02:07:06Z",
+   "id": "Ag-uBSHyY-U",
+   "t": "LIVE: 'IMPEACH TRUMP NOW!' Democrat Triggers Shock House Move With 26 Articles Against Pre",
+   "since": "2026-12-11T17:14:48Z",
    "src": "Mint",
    "lang": "en"
   },
