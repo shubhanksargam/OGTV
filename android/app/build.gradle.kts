@@ -62,6 +62,12 @@ android {
     }
 
     buildTypes {
+        // A debug build is an app of its own ("OGTV debug", si.thebharat.ogtv.debug), so it sits beside the normal one on the
+        // same phone (by request, 11 Dec 2026), each with its own data
+        debug {
+            applicationIdSuffix = ".debug"
+            versionNameSuffix = "-debug"
+        }
         release {
             isMinifyEnabled = true
             isShrinkResources = true

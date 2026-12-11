@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Debug builds only: they can be pointed at the site served from the laptop (adb reverse tcp:8123 tcp:8123, then am start with
-     the extra "site" set to http://localhost:8123), which is plain http -->
+     the extra "site" set to http://localhost:8123), which is plain http. Named "OGTV debug", as an app of its own beside the
+     normal OGTV (applicationIdSuffix .debug in build.gradle.kts) -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
     <application
+        android:label="OGTV debug"
         android:usesCleartextTraffic="true"
-        tools:replace="android:usesCleartextTraffic" />
+        tools:replace="android:usesCleartextTraffic,android:label" />
 </manifest>
