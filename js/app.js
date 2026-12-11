@@ -1025,7 +1025,7 @@ const closeHelp=()=>{try{help.close()}catch(e){help.removeAttribute("open")}};
 ["helpBtn","helpFs","keyHelp"].forEach(id=>$(id).addEventListener("click",openHelp)); // the header, beside Retro mode in full screen, the TV set
 $("helpClose").addEventListener("click",closeHelp);
 help.addEventListener("click",e=>{if(e.target===help) closeHelp()}); // a click on the dimmed page around it
-help.querySelector(".help-toc").addEventListener("click",e=>{const a=e.target.closest("a"); if(!a) return; e.preventDefault();
+help.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest('a[href^="#"]'); if(!a) return; e.preventDefault(); // every jump within Help (its contents and the links in its text): the page's <base href="/"> made "#h-latest" a link to the home page, which reloaded the website and opened the phone app's links in the browser (11 Dec 2026)
   const t=help.querySelector(a.getAttribute("href")); if(t) help.scrollTo({top:t.offsetTop-help.querySelector(".help-top").offsetHeight-6,behavior:smooth()})});
 /* Subtitles: the CC button didn't reliably work, so it's off the page for now -- always off, reapplied as each video
    starts in case YouTube or the browser tries to turn its captions on by itself. */
