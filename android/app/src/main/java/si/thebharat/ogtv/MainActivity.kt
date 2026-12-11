@@ -365,11 +365,11 @@ class MainActivity : Activity() {
 
         @Deprecated("Fire OS 5 (API 22) calls this one")
         override fun onReceivedError(view: WebView, errorCode: Int, description: String?, failingUrl: String?) {
-            if (Build.VERSION.SDK_INT < 23) offlineNow()
+            if (Build.VERSION.SDK_INT < 23 && !localGone()) offlineNow()
         }
 
         override fun onReceivedError(view: WebView, request: WebResourceRequest, error: WebResourceError) {
-            if (request.isForMainFrame) offlineNow()
+            if (request.isForMainFrame && !localGone()) offlineNow()
         }
 
         // The page's renderer crashed or was killed for memory: start again rather than close
@@ -377,6 +377,17 @@ class MainActivity : Activity() {
             recreate()
             return true
         }
+    }
+
+    // A debug build pointed at a laptop's copy of the site (debugSite) that can't be reached, the phone being away from the
+    // laptop or adb's reverse gone, forgets it and opens the live site again, rather than show "no signal" with the internet
+    // there (seen 11 Dec 2026 on the A35). Release builds only ever have the live site
+    private fun localGone(): Boolean {
+        if (site == "https://$SITE_HOST") return false
+        getSharedPreferences("ogtv", MODE_PRIVATE).edit().remove("debugSite").apply()
+        intent.removeExtra("site")
+        web.post { recreate() }
+        return true
     }
 
     // Whether a page the WebView was about to open is kept from it. The TV stays on OGTV: anything else isn't opened, as a TV

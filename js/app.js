@@ -1557,11 +1557,11 @@ if(PHONE_APP) setInterval(()=>{heroUpdate(); appState()},1000);
 // modes. Sideways on a phone, the TV app's full screen with every mode (Retro, Radio, the Mode knob), as they were last left
 // there. And the picture-in-picture window: the picture alone. A tablet (600 px and more both ways) keeps the console
 function phoneWide(){return matchMedia("(orientation:landscape) and (max-height:599px)").matches}
-var lookNow, fullRetro; // vars with no value: autoFull (above) calls phoneLook before this line runs (a value here would undo it)
+var lookNow, fullRetro; // vars with no value: autoFull (above) calls phoneLook before this line runs (a value here would undo it). fullRetro: the full screen's look, retro until the plain look is chosen there (by request, 11 Dec 2026: the full screen opened plain until OGTV's logo had once been tapped)
 function phoneLook(){if(!PHONE_APP) return; const h=document.documentElement, look=h.classList.contains("pip")?"pip":phoneWide()?"full":"console";
   if(look===lookNow) return; if(lookNow==="full") fullRetro=retro; lookNow=look; if(look!=="console") closeAbout(); // About is the console's
   $("room").classList.toggle("pseudo-fs",look!=="console"); h.classList.toggle("phone-console",look==="console");
-  const want=look==="full"&&!!fullRetro; radioAuto=true; try{if(retro!==want) setRetro(want); radioFor(cur)}finally{radioAuto=false}
+  const want=look==="full"&&fullRetro!==false; radioAuto=true; try{if(retro!==want) setRetro(want); radioFor(cur)}finally{radioAuto=false}
   onFullscreenChange(); heroUpdate(true); appState()}
 // The console's words over the fading picture: the channel, what's on, its times and maker, and what's next. They rise in as a
 // channel comes in (after its static), the record turning with them; after 6 s the lesser lines fade, leaving more of the

@@ -321,7 +321,7 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(
    plays on (the retro set showed no picture, 29 Nov 2026). So the tube's rounded corners are a mask over the picture (the
    glass, above the strip and the banner too), and the tape's warm colour is a see-through wash over the video alone
    (under the static and the Coming up next card, as the filter was) */
-:is(.tv-app,.phone-app) .screen #yt{filter:none}
+.tv-app .screen #yt,.phone-app .screen:not(.retro) #yt{filter:none} /* the phone app (by request, 11 Dec 2026: its Tinted "not as good as the website's"): the website's own tape colour on the retro set, in full screen too (a phone draws a filtered video, as Radio's black and white shows); none on the console, the plain look or the small window */
 :is(.tv-app,.phone-app) .set.on .screen:not(.pseudo-fs){border-radius:0}
 :is(.tv-app,.phone-app) .set.on .screen:not(.pseudo-fs):not(:fullscreen) .crt-glass{z-index:9;border-radius:6% / 9%;box-shadow:0 0 0 40px #050404}
 :is(.tv-app,.phone-app) .set.on .screen.retro:not(.fx-clean):not(.pseudo-fs):not(:fullscreen)::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:rgba(255,140,50,.09)}
