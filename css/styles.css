@@ -958,15 +958,23 @@ html:has(.pseudo-fs){overflow:hidden} /* filling the window: no page scrollbar o
 .room:is(:fullscreen,.pseudo-fs) .set.on .set-panel{justify-content:space-evenly} /* no speaker grille: the controls spread down the panel */
 /* Radio (renderRadio in app.js): the screen is a radio's face in the interlude's style, and YouTube's picture keeps playing
    in a 200 x 200 window on it (the smallest YouTube allows), above everything else on the screen so nothing ever covers it.
-   The window keeps one place (by request, 29 Nov 2026: the full-screen strip and banner used to lift it): in full screen
-   that place is clear of the channel strip, and the window sits above the banner. The place follows the screen's own shape,
+   The window keeps one place (by request, 29 Nov 2026: the full-screen strip and banner used to lift it), in the middle of
+   the screen's height, and sits above the banner. The place follows the screen's own shape,
    not the phone's (the screen is a size container: in full screen on an upright phone the set lies on its side, so the
    screen is wide though the phone is narrow, and the phone-width layout had put the window over the words). A wide screen:
    the words on the left, their middle level with the window's on the right. A screen taller than wide: the window on top,
    centred, the words under it, like a music player; in the page that screen grows to hold both. */
 .radio-screen{display:none}
 #screen.radio{container-type:size;--rd-top:max(16px,calc(50cqh - 100px))} /* by id, over the page's own inline-size container rule */
-.room:is(:fullscreen,.pseudo-fs) #screen.radio,#screen.radio:is(.pseudo-fs,:fullscreen){--rd-top:max(16px,min(calc(50cqh - 100px),calc(100cqh - 5vh - 336px)))} /* full screen: the window's foot stays above the strip's cards (5vh + 126 px up) */
+/* Full screen too: the window and the words in the middle of the screen (by request, 11 Dec 2026: on a short screen, a phone
+   sideways, the window was kept up clear of the channel strip, leaving the foot of the screen blank; the retro set, which has
+   no strip, did the same). A wide screen too short for the strip to pass under the window: the strip stops short of the
+   window, and the buttons on the right keep their place under it while the strip is up */
+@container (orientation:landscape) and (max-height:524px){
+  .screen.radio .strip{right:calc(200px + clamp(16px,4%,56px) + 12px)}
+  .screen.radio.strip-on :is(.pause-fs,.sound){bottom:14px}
+  .screen.radio .radio-screen>*{transition:opacity .3s ease}
+  .screen.radio.strip-on .radio-screen>*{opacity:.15}} /* the words step back under the strip and its buttons */
 .screen.radio .radio-screen{position:absolute;inset:0;z-index:0;display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;
   --rd-h:min(calc(var(--rd-top) + 84px),calc(100cqh - var(--rd-top) - 116px)); /* half the room round the window's middle, as far as it reaches both ways (16 px from the edges) */
   gap:clamp(8px,1.6vh,16px);padding:max(16px,calc(var(--rd-top) + 100px - var(--rd-h))) calc(200px + clamp(36px,8%,110px)) max(16px,calc(100cqh - var(--rd-top) - 100px - var(--rd-h))) clamp(20px,6%,72px); /* the words centred on the window's middle */
@@ -1176,7 +1184,8 @@ html.terms-lock,html.terms-lock body{overflow:hidden}
 .hero{display:none}
 .phone-console,.phone-console body{background:#08070b}
 .phone-console body{padding:0;margin:0}
-.phone-console :is(header.top,#nowPanel,.guide,.lxs){display:none!important}
+.phone-console :is(header.top,.guide,.lxs){display:none!important}
+.phone-console .wrap>:not(.main){display:none!important} /* the website under its TV (the channel list, its uses, questions, About): the app has its own pages for those */
 .phone-console :is(.wrap,.main,.tv){max-width:none;padding:0;margin:0;gap:0}
 .phone-console .room{margin:0;position:relative;z-index:1}
 .phone-console .screen{border-radius:0;box-shadow:none}
@@ -1238,10 +1247,13 @@ html.terms-lock,html.terms-lock body{overflow:hidden}
 /* OGTV's logo at the foot of the console, on the right (by request, 10 Dec 2026): the console fills the screen's height and
    the logo takes the room left under the record */
 .cbrand{display:none}
-/* The console is exactly one screen, never scrolled (by request): the picture, the words and the strip keep their size, and
-   the record gives way first (its faded top shrinks, down to what its discs need) when the words run long */
-html.phone-console,.phone-console body{height:100%;overflow:hidden}
-.phone-console .tv{height:100svh;overflow:hidden}
+/* The console is exactly one screen (by request): the picture, the words and the strip keep their size, and the record gives
+   way first (its faded top shrinks, down to what its discs need) when the words run long. Scrolled, the card under it (by
+   request, 11 Dec 2026); the page settles on the one or the other. Nothing scrolls behind About, the guide
+   or the Terms */
+html.phone-console{overflow-x:hidden;overflow-y:auto;overscroll-behavior-y:none;scroll-snap-type:y mandatory}
+html.phone-console:is(.about-open,.terms-lock){overflow:hidden}
+.phone-console .tv{height:100svh;overflow:hidden;scroll-snap-align:start}
 .phone-console :is(.room,.hero,.mthread-a,.cbrand){flex:none}
 .phone-console .cbrand{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;margin-top:auto;padding:16px 22px 20px;font-size:1.4rem} /* about. | the logo, in the middle | guide. (by request). No safe-area padding: the app keeps the page clear of the bars itself, and the WebView still reports them */
 .phone-console .cbrand .cb-about{justify-self:start}
@@ -1288,7 +1300,7 @@ html.phone-console,.phone-console body{height:100%;overflow:hidden}
 /* The programme guide's page (the phone app): the site's own guide, open, in About's dark page, the picture in the small window */
 .guide-page .ab-top{justify-content:flex-start;gap:6px}
 .gp-h{margin:0;font:700 1.3rem/1.2 "Mukta",system-ui,sans-serif;color:#fff}
-.phone-console #guidePage .guide{display:block!important; /* by id: the console's rule hiding the site's guide counts an id (#nowPanel) */margin:4px 12px 0;content-visibility:visible;background:#121017;border-color:rgba(255,255,255,.06)}
+.phone-console #guidePage .guide{display:block!important; /* by id, over the console's rule hiding the site's guide */margin:4px 12px 0;content-visibility:visible;background:#121017;border-color:rgba(255,255,255,.06)}
 .guide-page .guide-head h4,.phone-app .ghint{display:none}
 .guide-page .guide-head{padding:0 16px 10px}
 /* Latest Mix's thread (js/app.js mixThread): a hairline arc, parallel to the record's rim, strung with small frames of the
@@ -1310,10 +1322,27 @@ html.phone-console,.phone-console body{height:100%;overflow:hidden}
 .mt-f.c{opacity:1;box-shadow:0 0 0 1px var(--marigold),0 4px 12px rgba(0,0,0,.6);z-index:1}
 .mt-f.c img{filter:none}
 .mt-f.on::after{content:"";position:absolute;right:2px;top:2px;width:4px;height:4px;border-radius:50%;background:#e5483a;box-shadow:0 0 0 1px rgba(0,0,0,.5)}
+/* The card under the console (js/app.js, by request, 11 Dec 2026): the website's panel under the TV, in the console's dark,
+   the channel first, then what's on, what's next and the rest of its day; the whole programme guide a tap away at its foot */
+.ccard{display:none}
+.phone-console .ccard{display:block;min-height:100svh;box-sizing:border-box;padding:16px 12px 28px;scroll-snap-align:start} /* a screen of its own: the console scrolls away whole */
+.ccard .now{display:flex;flex-direction:column;align-items:stretch;gap:12px;background:#121017;border-color:rgba(255,255,255,.06);padding:18px 18px 16px}
+.ccard :is(.now-main,.now-side){display:contents}
+.ccard .bar{height:4px;background:rgba(255,255,255,.12)}
+.ccard #nowCh{order:-1;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.06)}
+.ccard #next{padding-top:12px;border-top:1px solid rgba(255,255,255,.06)}
+.cc-guide{display:flex;align-items:center;justify-content:space-between;width:100%;margin-top:10px;padding:16px 18px;border:1px solid rgba(255,255,255,.06);border-radius:14px;background:#121017;color:#e9e1d4;
+  font:600 .72rem/1 "Unbounded",system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;text-align:left;-webkit-tap-highlight-color:transparent}
+.cc-guide svg{color:var(--marigold)}
+.cc-guide:active{background:#1a1720}
 @keyframes mini-in{from{opacity:0;transform:translateY(24px) scale(.96)}}
 /* The console's entrance as the app's opening dissolves (js/app.js phoneReveal): dark until the page starts (html.intro-wait,
    set by the app before anything is drawn), the picture under a dark layer of its own (over the static and the full screen's
    words too), which then fades, the rest coming up after it */
+/* The phone app's turn to full screen and back from its buttons (js/app.js appTurn): dark while the phone turns, then the new
+   look comes up out of it */
+.turn-cover{position:fixed;inset:0;z-index:2147483000;background:#000;opacity:0;pointer-events:none;transition:opacity .3s ease}
+.turning .turn-cover{opacity:1;transition:none}
 .rvb{display:none}
 .phone-app .rvb{display:block;position:absolute;inset:0;z-index:50;background:#08070b;opacity:0;pointer-events:none}
 .phone-app.intro-wait .rvb{opacity:1}

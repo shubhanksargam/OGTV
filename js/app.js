@@ -804,7 +804,7 @@ $("sound").addEventListener("click",toggleSound);
 // screen fills it (as .pseudo-fs) with the channel strip and banner. Turning retro on or off while full
 // screen just swaps the two looks. Without element full screen (iPhone) the room fills the window instead.
 function toggleFullscreen(){
-  if(PHONE_APP&&window.ogtvApp){toApp({t:"full",on:!roomFull()}); return} // the phone app turns the phone: sideways is full screen (phoneLook)
+  if(PHONE_APP&&window.ogtvApp){appTurn(!roomFull()); return} // the phone app turns the phone: sideways is full screen (phoneLook)
   const room=$("room"), fsEl=document.fullscreenElement||document.webkitFullscreenElement;
   if(fsEl){(document.exitFullscreen||document.webkitExitFullscreen).call(document);return}
   if(room.classList.contains("pseudo-fs")){room.classList.remove("pseudo-fs"); onFullscreenChange(); return}
@@ -814,6 +814,17 @@ function toggleFullscreen(){
   else {room.classList.add("pseudo-fs"); onFullscreenChange()}
   track("fullscreen","Full screen");
 }
+// The phone app's full-screen button (by request, 11 Dec 2026: the plain look showed for a moment before the retro set). While
+// the phone turns, Android stretches the page's last picture (the console's, its picture edge to edge) over the new shape until
+// the page draws again. So a dark cover goes over first, the turn is asked for once the cover is drawn, and it lifts once the
+// new look is in and the turn's sizes have settled (or after 1.6 s, never left dark)
+let turnT=0;
+function appTurn(on){const h=document.documentElement, was=lookNow; if(h.classList.contains("turning")) return;
+  if(!$("turnCover")){const c=document.createElement("div"); c.className="turn-cover"; c.id="turnCover"; c.setAttribute("aria-hidden","true"); document.body.append(c)}
+  const done=()=>{clearTimeout(turnT); removeEventListener("resize",seen); h.classList.remove("turning")};
+  const seen=()=>{if(lookNow===was) return; clearTimeout(turnT); turnT=setTimeout(done,220)}; // after phoneLook's own resize listener
+  h.classList.add("turning"); addEventListener("resize",seen); clearTimeout(turnT); turnT=setTimeout(done,1600);
+  requestAnimationFrame(()=>requestAnimationFrame(()=>toApp({t:"full",on})))}
 $("fs").addEventListener("click",toggleFullscreen);
 $("maximize").addEventListener("click",toggleFullscreen);
 
@@ -1020,13 +1031,18 @@ $("retro").addEventListener("click",()=>{setRetro(!retro); if(retro) track("retr
 $("retroFs").addEventListener("click",()=>{setRetro(!retro); if(retro) track("retro-on","Retro mode on"); wakeUI(false)});
 /* Help: everything about using OGTV, in a dialog from the button beside Retro mode (or H). Its topics jump within it */
 const help=$("help");
-function openHelp(){if(help.open) return; try{help.showModal()}catch(e){help.setAttribute("open","")} help.scrollTop=0; track("help","Help opened")}
+function openHelp(){if(help.open) return; helpLinks(); try{help.showModal()}catch(e){help.setAttribute("open","")} help.scrollTop=0; track("help","Help opened")}
+// Help's jumps point at this very page (its address now, the channel's), not "#h-…" alone, which the page's <base href="/">
+// made the home page: should a tap ever get past the handler below, it only moves within the page, never reloads it or, in
+// the phone app, opens the browser (by request, 11 Dec 2026)
+function helpLinks(){const here=location.pathname+location.search;
+  help.querySelectorAll('a[href^="#"],a[data-jump]').forEach(a=>{if(!a.dataset.jump) a.dataset.jump=a.getAttribute("href"); a.setAttribute("href",here+a.dataset.jump)})}
 const closeHelp=()=>{try{help.close()}catch(e){help.removeAttribute("open")}};
 ["helpBtn","helpFs","keyHelp"].forEach(id=>$(id).addEventListener("click",openHelp)); // the header, beside Retro mode in full screen, the TV set
 $("helpClose").addEventListener("click",closeHelp);
 help.addEventListener("click",e=>{if(e.target===help) closeHelp()}); // a click on the dimmed page around it
-help.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest('a[href^="#"]'); if(!a) return; e.preventDefault(); // every jump within Help (its contents and the links in its text): the page's <base href="/"> made "#h-latest" a link to the home page, which reloaded the website and opened the phone app's links in the browser (11 Dec 2026)
-  const t=help.querySelector(a.getAttribute("href")); if(t) help.scrollTo({top:t.offsetTop-help.querySelector(".help-top").offsetHeight-6,behavior:smooth()})});
+help.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest("a[data-jump]"); if(!a) return; e.preventDefault(); // every jump within Help (its contents and the links in its text): the page's <base href="/"> made "#h-latest" a link to the home page, which reloaded the website and opened the phone app's links in the browser (11 Dec 2026)
+  const t=help.querySelector(a.dataset.jump); if(t) help.scrollTo({top:t.offsetTop-help.querySelector(".help-top").offsetHeight-6,behavior:smooth()})});
 /* Subtitles: the CC button didn't reliably work, so it's off the page for now -- always off, reapplied as each video
    starts in case YouTube or the browser tries to turn its captions on by itself. */
 function applySubs(){if(MODE!=="yt"||!player)return;
@@ -1565,7 +1581,7 @@ if(PHONE_APP) setInterval(()=>{heroUpdate(); appState()},1000);
 function phoneWide(){return matchMedia("(orientation:landscape) and (max-height:599px)").matches}
 var lookNow, fullRetro; // vars with no value: autoFull (above) calls phoneLook before this line runs (a value here would undo it). fullRetro: the full screen's look, retro until the plain look is chosen there (by request, 11 Dec 2026: the full screen opened plain until OGTV's logo had once been tapped)
 function phoneLook(){if(!PHONE_APP) return; const h=document.documentElement, look=h.classList.contains("pip")?"pip":phoneWide()?"full":"console";
-  if(look===lookNow) return; if(lookNow==="full") fullRetro=retro; lookNow=look; if(look!=="console") closeAbout(); // About is the console's
+  if(look===lookNow) return; if(lookNow==="full") fullRetro=retro; lookNow=look; if(look!=="console") closeAbout(); else scrollTo(0,0); // About is the console's; upright again, the console from its top (not the card under it)
   $("room").classList.toggle("pseudo-fs",look!=="console"); h.classList.toggle("phone-console",look==="console");
   const want=look==="full"&&fullRetro!==false; radioAuto=true; try{if(retro!==want) setRetro(want); radioFor(cur)}finally{radioAuto=false}
   onFullscreenChange(); heroUpdate(true); appState()}
@@ -1754,6 +1770,13 @@ if(PHONE_APP){
   $("guideBtn").addEventListener("click",()=>{appHaptic("tick"); openAbout("guidePage")});
   $("guideBack").addEventListener("click",closeAbout);
   gp.addEventListener("click",e=>{if(e.target.closest(".lwatch,.lhead,.lstart")){appHaptic("select"); setTimeout(closeAbout,0)}}); // Watch (or From start): it tunes (the guide's own handler), and the console comes back
+  // The card under the console (by request, 11 Dec 2026): scrolled to, below the console's one screen, the website's panel under
+  // the TV: the channel, what's on (its times, its YouTube channel and description, why it's on), what's next and the rest of
+  // its day, then the whole programme guide a tap away. The panel itself is moved here, so it is the one the website keeps up
+  const cc=document.createElement("section"); cc.className="ccard"; cc.id="ccard"; cc.setAttribute("aria-label","What's on, in full");
+  cc.innerHTML='<button type="button" class="cc-guide" id="ccGuide">Programme guide<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg></button>';
+  cc.prepend($("nowPanel")); $("main-tv").after(cc);
+  $("ccGuide").addEventListener("click",()=>{appHaptic("tick"); openAbout("guidePage")});
   $("setOpening").addEventListener("change",e=>toApp({t:"set",k:"opening",v:e.target.checked}));
   $("setBg").addEventListener("change",e=>toApp({t:"set",k:"bg",v:e.target.checked}));
   $("aboutBtn").addEventListener("click",()=>{appHaptic("tick"); openAbout()});
