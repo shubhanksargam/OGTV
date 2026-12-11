@@ -387,6 +387,7 @@ class Phone(private val a: MainActivity, private val web: WebView, origins: Set<
     // Set up last: the receivers and the observer it registers are made above
     init {
         current = this
+        if (!PlaybackService.running) PlaybackService.clear(a) // a notification left at the top by a copy of OGTV that closed or was ended
         // The bridge: the page's messages (JSON). Only ogtv.co.in's own page, never a frame inside it
         if (WebViewFeature.isFeatureSupported(WebViewFeature.WEB_MESSAGE_LISTENER)) {
             WebViewCompat.addWebMessageListener(web, "ogtvApp", origins) { _, message, _, isMainFrame, _ ->

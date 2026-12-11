@@ -41,8 +41,10 @@ class PlaybackService : Service() {
     // Swiped away from the recent apps: OGTV closes for good, programme, page and notification, instead of playing on unseen
     // in the background (by request, 10 Dec 2026). Android calls this because stopWithTask is left false (the manifest)
     override fun onTaskRemoved(rootIntent: Intent?) {
+        running = false // first: the page's last word as it pauses (Phone.publish) mustn't post the notification again (see stop)
         Phone.current?.close()
         if (Build.VERSION.SDK_INT >= 24) stopForeground(STOP_FOREGROUND_REMOVE) else @Suppress("DEPRECATION") stopForeground(true)
+        clear(this)
         stopSelf()
         super.onTaskRemoved(rootIntent)
     }
@@ -79,8 +81,20 @@ class PlaybackService : Service() {
             (ctx.getSystemService(NOTIFICATION_SERVICE) as NotificationManager).notify(ID, p.notification(ctx))
         }
 
+        // Stopping counts as stopped at once (by request, 11 Dec 2026: the notification stayed at the top after OGTV closed).
+        // Closing pauses the page, and the page's answer (a state message, Phone.publish → refresh) could come after the
+        // service had let its notification go but before it was gone: posted again, the notification belonged to no service,
+        // so it outlived the app, ongoing and not to be swiped away. Now nothing posts it once stopping has begun, and it is
+        // cleared outright
         fun stop(ctx: Context) {
-            if (running) ctx.stopService(Intent(ctx, PlaybackService::class.java))
+            if (running) { running = false; ctx.stopService(Intent(ctx, PlaybackService::class.java)) }
+            clear(ctx)
+        }
+
+        // The notification gone (also one left behind by an earlier copy of the app that closed or was ended: Phone clears it
+        // when OGTV starts with nothing playing out of sight)
+        fun clear(ctx: Context) {
+            try { (ctx.getSystemService(NOTIFICATION_SERVICE) as NotificationManager).cancel(ID) } catch (e: Exception) {}
         }
     }
 }
