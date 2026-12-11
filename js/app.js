@@ -904,21 +904,27 @@ $("fsCatch").addEventListener("mousemove",e=>{const r=$("screen").getBoundingCli
   wakeUI(now&&!inBottom); inBottom=now});
 function closeStrip(){const sc=$("screen"); sc.classList.remove("strip-on"); browse=cur; inBottom=true; wakeUI(false)}
 // Swipes on phones and tablets, across the picture (in full screen or in the page) or the retro TV's tube: left is the
-// next channel, right the one before; short movements stay taps. Sideways changes channel; in full screen, up or down sets the volume (up is louder), like the keyboard's and the TV
-// remote's arrows, each showing what changed (the set's readout in retro, as its knobs do). Timed by the touches
-// themselves: just after a switch the page is busy and a quick swipe can reach these handlers late.
-function swipeSurf(el){if(!el)return; let x0=0,y0=0,t0=0;
-  el.addEventListener("touchstart",e=>{const t=e.touches[0]; x0=t.clientX; y0=t.clientY; t0=e.timeStamp},{passive:true});
+// next channel, right the one before; short movements stay taps. In full screen, sliding up or down sets the volume as the
+// finger moves, as a video player's does (by request, 11 Dec 2026: the old up/down swipe, one jump of 10 per swipe, felt
+// erratic: on a phone's 15 notches it moved one notch or two, a slow slide did nothing and a slanted one changed channel).
+// Up is louder, three quarters of the picture's height is the whole range, and the level shows as it changes (the set's
+// readout in retro, as its knobs do). Which way a touch goes is settled once, at its first 14 px. Channel swipes are timed
+// by the touches themselves: just after a switch the page is busy and a quick swipe can reach these handlers late.
+function swipeSurf(el){if(!el)return; let x0=0,y0=0,t0=0,axis=null,v0=0,vTick=null;
+  const full=()=>roomFull()||$("room").classList.contains("pseudo-fs");
+  const turned=()=>full()&&retro&&matchMedia("(orientation:portrait)").matches; // the set lies on its side (rotated 90°): read the swipe along it
+  const along=t=>{const dx=t.clientX-x0, dy=t.clientY-y0; return turned()?[dy,-dx]:[dx,dy]};
+  el.addEventListener("touchstart",e=>{const t=e.touches[0]; x0=t.clientX; y0=t.clientY; t0=e.timeStamp; axis=null; v0=muted?0:vlev(); vTick=null},{passive:true});
+  el.addEventListener("touchmove",e=>{if(e.touches.length>1||(e.target.closest&&e.target.closest("#lxStrip"))) return; const [dx,dy]=along(e.touches[0]);
+    if(!axis){if(Math.max(Math.abs(dx),Math.abs(dy))<14) return; axis=Math.abs(dx)>Math.abs(dy)?"across":full()?"vol":"page"} // in the page, up and down scroll it
+    if(axis!=="vol") return; e.preventDefault();
+    const r=el.getBoundingClientRect(), span=(turned()?r.width:r.height)*.75||300, v=Math.max(0,Math.min(100,Math.round(v0-dy/span*100)));
+    if(v===Math.round(muted?0:vlev())) return; const n=Math.round(v/10); if(vTick!==null&&n!==vTick) appHaptic("tick"); vTick=n; setVol(v)},{passive:false}); // setVol shows the level, as the Volume knob does
   el.addEventListener("touchend",e=>{if(e.target.closest&&e.target.closest("#lxStrip")) return; // a swipe along Latest Mix's carousel scrolls it, not the channel
-    const t=e.changedTouches[0]; let dx=t.clientX-x0, dy=t.clientY-y0;
-    if(e.timeStamp-t0>800||Math.max(Math.abs(dx),Math.abs(dy))<45) return;
-    const full=roomFull()||$("room").classList.contains("pseudo-fs");
-    if(full&&retro&&matchMedia("(orientation:portrait)").matches) [dx,dy]=[dy,-dx]; // the set lies on its side (rotated 90°): read the swipe along it
-    const across=Math.abs(dx)>Math.abs(dy);
-    if(!across&&!full) return; // in the page, up and down scroll it
-    e.preventDefault();
-    if(across){tune(cur+(dx<0?1:-1)); if(retro) osdChannel(cur); else showBanner()}
-    else setVol((muted?0:vol)+(dy<0?10:-10))},{passive:false})} // setVol shows the level, as the Volume knob does
+    if(axis==="vol"){e.preventDefault(); return} // the volume followed the finger
+    const [dx,dy]=along(e.changedTouches[0]); if(e.timeStamp-t0>800||Math.max(Math.abs(dx),Math.abs(dy))<45) return;
+    if(Math.abs(dx)>Math.abs(dy)){e.preventDefault(); tune(cur+(dx<0?1:-1)); if(retro) osdChannel(cur); else showBanner()}
+    else if(!axis&&full()){e.preventDefault(); setVol((muted?0:vlev())+(dy<0?10:-10))}},{passive:false})} // a flick too quick for any move between: a step, as before
 // Also on .static and .card: both sit above fsCatch/tapCatch while a glitch or "Coming up next" is showing, so without
 // their own listener a swipe during either would be swallowed instead of changing channel.
 swipeSurf($("fsCatch")); swipeSurf(document.querySelector(".crt-glass")); swipeSurf($("tapCatch")); swipeSurf($("static")); swipeSurf($("card"));
