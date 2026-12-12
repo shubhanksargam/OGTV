@@ -14,6 +14,7 @@ import android.content.pm.PackageManager
 import android.content.pm.ShortcutInfo
 import android.content.pm.ShortcutManager
 import android.content.res.Configuration
+import android.content.res.Resources
 import android.database.ContentObserver
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
@@ -137,6 +138,7 @@ class Phone(private val a: MainActivity, private val web: WebView, origins: Set<
         val info = JSONObject().put("ver", a.version()).put("home", BuildConfig.HOME).put("opening", prefs.getBoolean("opening", true))
             .put("bg", prefs.getBoolean("bg", true)).put("vol", volume())
         a.js("window.ogtv&&ogtv.app&&ogtv.app($info)")
+        if (edgesJs.isNotEmpty()) a.js("window.ogtv&&ogtv.edges&&ogtv.edges($edgesJs)") // a new page knows nothing yet
     }
 
     // ---------- The media session (and the home build's notification) ----------
@@ -234,8 +236,20 @@ class Phone(private val a: MainActivity, private val web: WebView, origins: Set<
     fun onPip(on: Boolean) {
         pip = on
         if (!on) leftPipAt = SystemClock.uptimeMillis()
+        // The window opened out with its Maximize (closing it stops the app first: onStop): the picture full screen, sideways, in
+        // the plain look, a music channel as its Radio (by request, 12 Dec 2026), not the console. A tablet keeps its console
+        val max = !on && visible && !a.isFinishing && phoneScreen()
+        if (max) a.js("window.ogtv&&ogtv.maximize&&ogtv.maximize()")
         a.js("window.ogtv&&ogtv.pip&&ogtv.pip($on)")
+        if (max) full(true)
         bars(); publish()
+    }
+
+    // A phone, not a tablet, by the screen itself (in the window, the app's own configuration is the window's)
+    private fun phoneScreen(): Boolean {
+        val dm = Resources.getSystem().displayMetrics
+        val short = if (Build.VERSION.SDK_INT >= 30) a.windowManager.maximumWindowMetrics.bounds.let { minOf(it.width(), it.height()) } else minOf(dm.widthPixels, dm.heightPixels)
+        return short / dm.density < 600
     }
 
     // ---------- In sight, out of sight ----------
@@ -294,12 +308,17 @@ class Phone(private val a: MainActivity, private val web: WebView, origins: Set<
 
     fun onConfig() = bars()
 
+    // Full screen (a phone sideways) or the picture-in-picture window
+    private fun wide(): Boolean {
+        val c = a.resources.configuration
+        return pip || c.orientation == Configuration.ORIENTATION_LANDSCAPE && c.smallestScreenWidthDp < 600
+    }
+
     // Upright, the status and navigation bars show over the console's dark ground; sideways on a phone (full screen) and in
     // the picture-in-picture window, they hide, and a swipe from the edge brings them back for a moment
     @Suppress("DEPRECATION")
     private fun bars() {
-        val c = a.resources.configuration
-        val wide = pip || c.orientation == Configuration.ORIENTATION_LANDSCAPE && c.smallestScreenWidthDp < 600
+        val wide = wide()
         val w = a.window
         root.setBackgroundColor(if (wide) Color.BLACK else GROUND)
         if (wide) w.addFlags(WindowManager.LayoutParams.FLAG_FULLSCREEN) else w.clearFlags(WindowManager.LayoutParams.FLAG_FULLSCREEN)
@@ -317,11 +336,27 @@ class Phone(private val a: MainActivity, private val web: WebView, origins: Set<
         root.requestApplyInsets()
     }
 
-    // Edge to edge (Android 11 on; enforced from 15): the page keeps clear of the bars and the camera's cut-out
+    // Edge to edge (Android 11 on; enforced from 15). Upright, the page keeps clear of the bars and the camera's cut-out. Full
+    // screen and the picture-in-picture window have the whole screen, the cut-out's side too, as a browser's full screen does (by
+    // request, 12 Dec 2026: the app's left a black bar by the camera where Brave's reached it)
     private fun pad(v: View, insets: WindowInsets) {
         if (Build.VERSION.SDK_INT < 30) return
-        val i = insets.getInsets(WindowInsets.Type.systemBars() or WindowInsets.Type.displayCutout())
-        v.setPadding(i.left, i.top, i.right, i.bottom)
+        if (wide()) v.setPadding(0, 0, 0, 0)
+        else insets.getInsets(WindowInsets.Type.systemBars() or WindowInsets.Type.displayCutout()).let { v.setPadding(it.left, it.top, it.right, it.bottom) }
+        edges(insets)
+    }
+
+    // Where the hidden bars come back from in full screen, and how deep (at least the 24 dp from the edge in which Android takes a
+    // swipe for them), in CSS px, for the page (ogtv.edges): Android passes that swipe on to the page too, which changed the channel
+    // (by report, 12 Dec 2026). Held sideways, the navigation bar is at the phone's foot: the screen's right or left edge
+    private var edgesJs = ""
+    private fun edges(insets: WindowInsets) {
+        if (Build.VERSION.SDK_INT < 30) return
+        val d = a.resources.displayMetrics.density
+        val b = if (wide() && !pip) insets.getInsetsIgnoringVisibility(WindowInsets.Type.systemBars()) else android.graphics.Insets.NONE
+        fun dp(px: Int) = if (px > 0) maxOf(24f, px / d).roundToInt() else 0
+        val s = "{l:${dp(b.left)},t:${dp(b.top)},r:${dp(b.right)},b:${dp(b.bottom)}}"
+        if (s != edgesJs) { edgesJs = s; a.js("window.ogtv&&ogtv.edges&&ogtv.edges($s)") }
     }
 
     // ---------- Volume, sharing, shortcuts ----------
@@ -414,6 +449,10 @@ class Phone(private val a: MainActivity, private val web: WebView, origins: Set<
         // The phone's volume keys turn the page's Volume knob
         a.contentResolver.registerContentObserver(Settings.System.CONTENT_URI, true, volumeWatch)
         if (BuildConfig.HOME && Build.VERSION.SDK_INT >= 26) web.setRendererPriorityPolicy(WebView.RENDERER_PRIORITY_IMPORTANT, false) // kept going out of sight
+        // Full screen reaches under the camera's cut-out (see pad): Android 15 on lets every app's window there; before, it is asked
+        if (Build.VERSION.SDK_INT >= 28) a.window.attributes = a.window.attributes.apply {
+            layoutInDisplayCutoutMode = if (Build.VERSION.SDK_INT >= 30) WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS else WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES
+        }
         bars()
         root.setOnApplyWindowInsetsListener { v, insets -> pad(v, insets); insets }
     }

@@ -410,17 +410,19 @@ class MainActivity : Activity() {
     private fun offlineNow() {
         intro?.skip()
         failed = true
-        offline.show(true)
+        offline.show(true, retryMs) // it counts down to the next try
         offline.requestFocus()
         main.removeCallbacksAndMessages(null)
         main.postDelayed(::retry, retryMs)
         retryMs = (retryMs * 2).coerceAtMost(RETRY_MAX)
     }
 
+    // A try: the no-signal screen stays up meanwhile, saying so (the page coming in takes it away: onPageFinished), so a try that
+    // fails again doesn't flicker the page's empty frame between two of them
     private fun retry() {
         main.removeCallbacksAndMessages(null)
         failed = false
-        offline.show(false)
+        if (offline.visibility == View.VISIBLE) offline.trying()
         web.requestFocus()
         web.loadUrl(startUrl(intent))
     }

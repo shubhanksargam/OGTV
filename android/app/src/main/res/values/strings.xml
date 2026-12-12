@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="no_signal">NO SIGNAL</string>
-    <string name="offline">OGTV needs the internet\n\nTrying again by itself. Press OK to try now.</string>
-    <string name="offline_phone">OGTV needs the internet. Trying again by itself.</string>
+    <string name="offline_title">You’re offline</string>
+    <string name="offline_note">OGTV tunes back in by itself as soon as you’re online</string>
+    <string name="offline_in">Trying again in %1$d s</string>
+    <string name="offline_trying">Trying again…</string>
+    <string name="offline_ok">Press OK to try now</string>
     <string name="try_again">Try again</string>
     <string name="back_again">Press Back again to leave OGTV</string>
     <string name="old_webview">For smooth playback, update Android System WebView in your TV\'s app store</string>
