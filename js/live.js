@@ -2,96 +2,96 @@
 const LIVE = {
  "news": [
   {
-   "id": "FC4yAnmev08",
-   "t": "Black & White with Anjana Om Kashyap LIVE: UP Election 2027 | Iran Network | Pakistan | Ma",
-   "since": "2026-12-11T15:26:05Z",
+   "id": "D9GJbKW9egE",
+   "t": "Aaj Tak LIVE TV: PM Modi Foreign Tour | G20 | Canada | Rahul Gandhi | Pakistan | UP Electi",
+   "since": "2026-12-12T01:06:39Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "9LMJhx_DxCo",
-   "t": "Sandeep Chaudhary LIVE: BJP ke 20,000...SP ke 40,000...jhelo karje ki mar? | UP Election 2",
-   "since": "2026-12-11T13:27:58Z",
+   "id": "wu4YurgozWc",
+   "t": "Congress Big Move In UP Election LIVE: rahul ka bara kadam! | Akhilesh Yadav | Seat Sharin",
+   "since": "2026-12-12T08:30:30Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "RP5GlskUo34",
-   "t": "Bharat Ki Baat Batata Hoon LIVE |shahrukh ki patni ke restorent par hantar!| Mathura | Rah",
-   "since": "2026-12-11T15:19:21Z",
+   "id": "folccESj-_g",
+   "t": "Dimple Yadav:muslim karyakarta ki pitaee par hosh urane vala khulasa!|Akhilesh Yadav Ayodh",
+   "since": "2026-12-12T08:04:00Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "8N5N49kxjxE",
-   "t": "Aaj Ki Baat LIVE | Rajat Sharma: yogi mahilaon ko denge 20 hajar, kitna phayda? | CM Kamal",
-   "since": "2026-12-11T15:00:25Z",
+   "id": "uIOdX-nJvag",
+   "t": "Kahani Kursi Ki Live : bhir ne bola dhava..daymand harbar men kya huaa? Attack On Abhishek",
+   "since": "2026-12-12T07:28:55Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "j-5Bt23AndE",
-   "t": "Israel New PM LIVE Updates: ijrayal men takhtaplat shuru? satta men musalman ? puri duniya",
-   "since": "2026-12-11T16:32:29Z",
+   "id": "x70_49Tqctw",
+   "t": "Aaj Ki Taaza Khabar LIVE: PM Modi In Canada |Supriya Sule | UP Election | israel New PM | ",
+   "since": "2026-12-12T06:46:58Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "mAlRhOX8QE8",
-   "t": "Aman Chopra Debate Live: Rahul Gandhi Banke Bihari Visit | Akhilesh Yadav | UP Election | ",
-   "since": "2026-12-11T16:25:37Z",
+   "id": "b4Ocb2hhF8g",
+   "t": "Ujjain Khade Hanuman Ji Live: ujjain khare hanuman ji ki dusri jagah sthapna LIVE | MP New",
+   "since": "2026-12-12T09:54:37Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "Ewlnu6EN9XU",
-   "t": "LIVE Samachar on PM Modi’s Visit to the Canada | DD News",
-   "since": "2026-12-11T19:01:54Z",
-   "src": "DD News",
-   "lang": "hi"
-  },
-  {
-   "id": "9SgNDFRycRA",
-   "t": "Vandalur Tiger | Tiger 'Kumar': The Elusive Big Cat | The Southern View",
-   "since": "2026-12-11T16:14:01Z",
+   "id": "WxjoSOhAu_g",
+   "t": "PM Modi Canada Visit LIVE | PM Modi Addresses Indian Diaspora In Toronto, Canada | PM Modi",
+   "since": "2026-12-12T09:26:44Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "H-xP4WRyqFk",
-   "t": "Rajdeep Sardesai Show Live: Do Cash Transfers To Women Win polls? Yogi | Akhilesh | Rahul ",
-   "since": "2026-12-11T15:30:46Z",
+   "id": "qxygDO6dXp4",
+   "t": "LIVE: BJYM Holds Nationwide Protests Outside Congress Offices Over Jinnah Remark | India T",
+   "since": "2026-12-12T09:42:16Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "yCw70clF-1o",
-   "t": "Russia-Ukraine War LIVE: Putin Destroys Major Kyiv Bridge As Attack On Ukrainian Capital C",
-   "since": "2026-12-11T01:35:24Z",
+   "id": "Uy9vJfEP_h0",
+   "t": "Russia-Ukraine War LIVE: Russian Strikes Pound Kyiv, Explosions Rock Ukraine | WION",
+   "since": "2026-12-12T01:19:11Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "3EqocIwqoYw",
-   "t": "World News LIVE: US Declares Nuclear Emergency? | America On High Alert | Trump LIVE | US ",
-   "since": "2026-12-11T20:34:52Z",
+   "id": "pu576-aoorA",
+   "t": "Trump LIVE: Nuclear Move Against Iran? Trump's Latest Warning | Iran Crisis | US News",
+   "since": "2026-12-12T08:01:06Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "e8x-dtvOJAE",
-   "t": "US SENATE SHUTDOWN VOTE LIVE: Will America Avert A Government Shutdown? High-Stakes Showdo",
-   "since": "2026-12-11T16:05:13Z",
+   "id": "eHotjpUM0Ws",
+   "t": "LIVE: Senator Jon Ossoff Challenges Pete Hegseth Over Iran War, Demands Direct Answers | N",
+   "since": "2026-12-12T08:53:06Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "_11clI0dCAc",
-   "t": "Iran America War LIVE: eeran amerika yuddh ka bara apdet!| Netanyahu | Trump | Houthis Sau",
-   "since": "2026-12-11T15:55:35Z",
+   "id": "er8w8HTzRCU",
+   "t": "Amit Sha in Bihar Live : bihar daure par grih mantri amit shah, mithila ko bari saugat !| ",
+   "since": "2026-12-12T09:31:18Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "CFTKHwlR3Y0",
+   "t": "Amit shah Visit Bihar : darbhanga men amit shah de rahen hain bari saugat |LIVE",
+   "since": "2026-12-12T08:56:10Z",
+   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -100,41 +100,34 @@ const LIVE = {
    "since": "2026-12-11T09:14:44Z",
    "src": "ABP Bihar",
    "lang": "hi"
-  },
-  {
-   "id": "_L2b1aMVn6Y",
-   "t": "Shiksha vibhag ke ACS C K anil ka bara phaisla, letar bhi nikala, shikshak se lekar adhika",
-   "since": "2026-12-11T15:38:41Z",
-   "src": "Kashish News",
-   "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "6MVW6H7UapQ",
-   "t": "PM Modi Canada Visit LIVE: PM Modi Arrives in Toronto Ahead of Talks with Mark Carney | IG",
-   "since": "2026-12-11T19:34:04Z",
+   "id": "KgK74Omx0-g",
+   "t": "The Palki Sharma Show LIVE: Trump’s H-1B Crackdown | India vs Pakistan at UNSC | 'End the ",
+   "since": "2026-12-12T02:32:53Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "OiENMApphXY",
-   "t": "LIVE: Trade Deal & Diplomatic Reset in Focus as PM Modi Lands in Canada | Vantage from Mia",
-   "since": "2026-12-11T15:27:11Z",
+   "id": "TCpWlQIv1FM",
+   "t": "UKRAINE WAR LIVE: Putin, Trump Agree to Christmas & New Year Truce | 3,404 Prisoners Set F",
+   "since": "2026-12-12T09:10:25Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "yCw70clF-1o",
-   "t": "Russia-Ukraine War LIVE: Putin Destroys Major Kyiv Bridge As Attack On Ukrainian Capital C",
-   "since": "2026-12-11T01:35:24Z",
+   "id": "Uy9vJfEP_h0",
+   "t": "Russia-Ukraine War LIVE: Russian Strikes Pound Kyiv, Explosions Rock Ukraine | WION",
+   "since": "2026-12-12T01:19:11Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "Ag-uBSHyY-U",
-   "t": "LIVE: 'IMPEACH TRUMP NOW!' Democrat Triggers Shock House Move With 26 Articles Against Pre",
-   "since": "2026-12-11T17:14:48Z",
+   "id": "r8sZh6l6lwg",
+   "t": "LIVE | 'This Is Outrageous': Dems Go Nuclear Over Trump GOP's Social Security 'Shut It Dow",
+   "since": "2026-12-12T09:55:21Z",
    "src": "Mint",
    "lang": "en"
   },
