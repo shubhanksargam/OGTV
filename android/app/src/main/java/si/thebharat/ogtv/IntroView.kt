@@ -218,7 +218,9 @@ class IntroView(
         if (jumped || finished) return
         jumped = true
         val p = player ?: return
-        try { p.seekTo(STILL_TO_MS.toLong(), MediaPlayer.SEEK_CLOSEST) } catch (e: IllegalStateException) {}
+        try { // seeking to a moment exactly is Android 8's; before it (5 to 7) that call crashed the app, so the plain seek, to the key frame the render script puts there
+            if (Build.VERSION.SDK_INT >= 26) p.seekTo(STILL_TO_MS.toLong(), MediaPlayer.SEEK_CLOSEST) else p.seekTo(STILL_TO_MS)
+        } catch (e: IllegalStateException) {}
     }
 
     // The iris, as the website's: a hole with a soft edge (FEATHER) opening from just above the middle (IRIS_Y) to 66% of the
