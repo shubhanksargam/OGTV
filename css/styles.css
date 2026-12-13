@@ -989,13 +989,27 @@ html:has(.pseudo-fs){overflow:hidden} /* filling the window: no page scrollbar o
 #screen.radio{container-type:size;--rd-top:max(16px,calc(50cqh - 100px))} /* by id, over the page's own inline-size container rule */
 /* Full screen too: the window and the words in the middle of the screen (by request, 11 Dec 2026: on a short screen, a phone
    sideways, the window was kept up clear of the channel strip, leaving the foot of the screen blank; the retro set, which has
-   no strip, did the same). A wide screen too short for the strip to pass under the window: the strip stops short of the
-   window, and the buttons on the right keep their place under it while the strip is up */
+   no strip, did the same). On a wide screen too short for the strip as it is to pass under the window, a slimmer one does, the full
+   width (by report, 13 Dec 2026: "navigation patch is not visible below video": it stopped short of the window, with nothing under
+   the picture). The window never moves; the buttons go in one row over the strip, left of the window */
 @container (orientation:landscape) and (max-height:524px){
-  .screen.radio .strip{right:calc(200px + clamp(16px,4%,56px) + 12px)}
-  .screen.radio.strip-on :is(.pause-fs,.sound){bottom:14px}
+  .screen.radio>*{--sc-h:clamp(40px,calc(50cqh - 120px),68px)} /* a card: the room under the window, less its edge and a little air */
+  .screen.radio .strip{padding:34px 4vw 10px;align-items:flex-end;gap:10px;background:linear-gradient(transparent,rgba(8,7,12,.94) 34px)}
+  .screen.radio .sc{height:var(--sc-h);width:220px;box-sizing:border-box;padding:0 14px;gap:0 11px;align-content:center;border-radius:13px}
+  .screen.radio .sc-n{font-size:1.5rem}
+  .screen.radio .sc-name{font-size:.95rem;line-height:1.3;align-self:end}
+  .screen.radio .sc-now{font-size:.78rem;line-height:1.3}
+  .screen.radio .sc-bar{height:3px;margin-top:6px}
+  .screen.radio .sc.focus,.screen.radio .sc:hover{transform:none}
+  .screen.radio.strip-on :is(.fs,.retro-fs,.help-fs,.radio-fs,.start-fs,.share-fs,.sound,.pause-fs){bottom:calc(var(--sc-h) + 24px)}
+  .screen.radio.strip-on .sound{left:362px;right:auto}.screen.radio.strip-on .pause-fs{left:420px;right:auto}
+  .screen.radio.strip-on:has(#startFs[hidden]) .sound{left:304px}.screen.radio.strip-on:has(#startFs[hidden]) .pause-fs{left:362px}
   .screen.radio .radio-screen>*{transition:opacity .3s ease}
-  .screen.radio.strip-on .radio-screen>*{opacity:.15}} /* the words step back under the strip and its buttons */
+  .screen.radio #yt{transition:opacity .3s ease}
+  .screen.radio.strip-on :is(.radio-screen>*,#yt){opacity:.15}} /* the words step back under the strip and its buttons, and the picture with them (by request, 13 Dec 2026: "the video is not blurred accordingly") */
+@container (orientation:landscape) and (max-height:340px){.screen.radio .sc-bar{display:none}}
+@container (orientation:landscape) and (max-height:524px) and (max-width:700px){ /* no room for them all beside the window: Sound and Pause over it */
+  .screen.radio.strip-on .sound{left:auto;right:72px;bottom:auto;top:14px}.screen.radio.strip-on .pause-fs{left:auto;right:14px;bottom:auto;top:14px}}
 .screen.radio .radio-screen{position:absolute;inset:0;z-index:0;display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;
   --rd-h:min(calc(var(--rd-top) + 84px),calc(100cqh - var(--rd-top) - 116px)); /* half the room round the window's middle, as far as it reaches both ways (16 px from the edges) */
   gap:clamp(8px,1.6vh,16px);padding:max(16px,calc(var(--rd-top) + 100px - var(--rd-h))) calc(200px + clamp(36px,8%,110px)) max(16px,calc(100cqh - var(--rd-top) - 100px - var(--rd-h))) clamp(20px,6%,72px); /* the words centred on the window's middle */
