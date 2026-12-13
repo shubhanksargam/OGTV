@@ -638,7 +638,7 @@ $("start").addEventListener("click",pressPlay); addEventListener("keydown",press
    glint and a hall tail. A context made now tells us whether sound is allowed yet ("running"). */
 const AC=window.AudioContext||window.webkitAudioContext;
 let bloomed=false, identAc=null; try{identAc=AC&&!APP?new AC():null}catch(e){} // the TV app plays its chime as a clip (below)
-primed=APP||!!identAc&&identAc.state==="running"; // sound allowed: the channel opens silently and fades up after the ident
+primed=APP&&!(PHONE_APP&&!RESUME)||!!identAc&&identAc.state==="running"; // sound allowed: the channel opens silently and fades up after the ident. The phone app opens muted, every time (by request, 13 Dec 2026): its speaker button, or the volume in full screen, turns the sound on; a refresh (RESUME) keeps it as it was
 function unlock(){if(started||!identAc)return; primed=true; identAc.resume().catch(()=>{}); // a gesture during the ident
   if(MODE==="yt"&&player&&!needTap){player.setVolume(0); player.unMute()}} // allowed now; fades up after the ident
 ["pointerup","click","keydown"].forEach(ev=>addEventListener(ev,unlock,true)); // (taps count on release)
@@ -811,7 +811,7 @@ addEventListener("blur",()=>setTimeout(()=>{const f=player&&player.getIframe&&pl
 let soundTapAt=0;
 // (Sound controls and the M key are left to toggle it themselves; turning it on here as well switched it straight off)
 const SOUND_CONTROLS="#sound,#keyMute,#knobVol";
-["pointerdown","keydown"].forEach(ev=>addEventListener(ev,e=>{if(!started||soundTapped)return;
+["pointerdown","keydown"].forEach(ev=>addEventListener(ev,e=>{if(!started||soundTapped||PHONE_APP)return; // the phone app is muted because it opens so, not because sound was refused: no other tap turns it on
   if(e.key==="m"||e.key==="M"||(e.target.closest&&e.target.closest(SOUND_CONTROLS)))return;
   soundTapped=true; if(muted){soundTapAt=Date.now(); setSound(true)}},true));
 $("sound").addEventListener("click",toggleSound);
@@ -1146,8 +1146,8 @@ function fromStart(){const s=slotAt(CHANNELS[cur],tvNow()); if(MODE!=="yt"||!s||
   playingKey=null; tick(); showBanner(); if(retro) tvOsd("<b>FROM START</b>"); if(guideBuilt) renderGuide()}
 function goLive(){if(!soOn()) return; startOver=null; playingKey=null; tick(); showBanner(); if(retro) tvOsd("<b>LIVE</b>"); if(guideBuilt) renderGuide()}
 const toggleStart=()=>CHANNELS[cur].menu?toggleMix():soOn()?goLive():fromStart(); // on Latest Mix, the carousel of the mix
-function startBtns(){const pk=pickOn(), on=soOn(), s=on||pk?null:slotAt(CHANNELS[cur],tvNow()), can=pk||on||MODE==="yt"&&!!s&&!s.live&&!s.pending&&!s.menu, k=pk+"|"+on+"|"+can+"|"+(pk&&mixPinned); if(k===startShown) return; startShown=k;
-  for(const [id,w] of [["startBtn",20],["startFs",22]]){const b=$(id); b.setAttribute("aria-pressed",on||pk&&mixPinned); b.disabled=!can;
+function startBtns(){const pk=pickOn(), on=soOn(), s=on||pk?null:slotAt(CHANNELS[cur],tvNow()), can=pk||on||MODE==="yt"&&!!s&&!s.live&&!s.pending&&!s.menu, live=!!(s&&s.live), k=pk+"|"+on+"|"+can+"|"+live+"|"+(pk&&mixPinned); if(k===startShown) return; startShown=k; // live: a telecast has no start to go to, so the button goes rather than stand there greyed (by report, 13 Dec 2026)
+  for(const [id,w] of [["startBtn",20],["startFs",22]]){const b=$(id); b.setAttribute("aria-pressed",on||pk&&mixPinned); b.disabled=!can; b.hidden=live;
     b.innerHTML=(pk?LIST_ICON:on?LIVE_ICON:RESTART_ICON).replace(/width="20" height="20"/,`width="${w}" height="${w}"`);
     b.setAttribute("aria-label",pk?"The mix":on?"Back to live":"From start"); b.title=pk?"The mix: the videos to pick from (B)":on?"Back to live (B)":"From start: this programme from its beginning (B)"}
   const kb=$("keyStart"); kb.setAttribute("aria-pressed",on||pk); kb.disabled=!can; kb.textContent=pk?"The mix":on?"Go live":"From start"}
@@ -1799,7 +1799,7 @@ if(PHONE_APP){
     <li><b>Programme guide:</b> guide, at the foot of the screen: what's on every channel, now or at any hour today. Watch tunes to it.</li>
     <li><b>Full screen:</b> turn the phone sideways, or the full-screen button. There you have the channel list (tap the picture) and every look: Retro with its knobs, Radio and the rest. Turn the phone upright again for the console.</li>
     <li><b>From the start:</b> the circular arrow plays the programme on now from its beginning; it turns gold while you are behind, and a tap goes back to live.</li>
-    <li><b>Volume:</b> the phone's volume keys (in full screen, the retro TV's Volume knob is the same volume). The speaker button silences OGTV alone.</li>
+    <li><b>Volume:</b> the phone's volume keys (in full screen, the retro TV's Volume knob is the same volume). OGTV opens muted: the speaker button turns its sound on, and silences it again.</li>
     <li class="h-store"><b>Leaving the app:</b> the picture carries on in a small window over your other apps, with previous, pause and next. Close the window to stop. With the screen off, OGTV pauses, and picks up live when you come back.</li>
     <li class="h-home" hidden><b>Leaving the app:</b> a channel with a picture carries on in a small window; music carries on as sound, with the screen off too. The notification pauses it and changes channel.</li>
     <li><b>Headphones and Bluetooth:</b> play and pause, and next and previous change channel.</li>
@@ -1842,24 +1842,39 @@ if(PHONE_APP){
   cc.innerHTML='<button type="button" class="cc-guide" id="ccGuide">Programme guide<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg></button>'
     +'<p class="cc-by">by Shubhank Sargam</p>'; // at the card's foot (by request, 12 Dec 2026)
   cc.prepend($("nowPanel")); $("main-tv").after(cc);
-  // Pull to refresh (by request, 12 Dec 2026: "refresh the app if one swipes from the top like browser"): in the console, at its
-  // top, a pull down brings a round refresh mark down from under the status bar, turning as it comes; pulled far enough it turns
-  // gold, and let go there OGTV loads again, on the channel it was on (resumeMark). Not in full screen (a slide down there is the
-  // volume), nor over About, the guide, Help or the Terms; a sideways start (the record, the thread) is never a pull
-  {let y0=null, x0=0, d=0, el=null, going=false; const FAR=120;
+  // Pull to refresh (by request, 12 Dec 2026: "refresh the app if one swipes from the top like browser"; made anew 13 Dec 2026, the
+  // first, a round arrow, "does not look premium ... it should feel premium too"): in the console, at its top, the whole console
+  // comes down under the finger, giving less the further it goes, and in the room it leaves one of OGTV's records turns with the
+  // pull while a hairline of gold closes round it. Closed, it is felt (a tick in the hand) and lit; let go there, the record spins
+  // on, the console and its sound fade into the dark, and OGTV loads again on the channel it was on (resumeMark), coming up as it
+  // does when it opens (phoneReveal). Let go sooner, all of it glides back. Not in full screen (a slide down there is the volume),
+  // nor over About, the guide, Help or the Terms; a sideways start (the record, the thread) is never a pull
+  {const FAR=130, SLOP=8, R=28, tv=$("main-tv"), GLIDE="cubic-bezier(.22,1,.36,1)"; let y0=null, x0=0, d=0, raf=0, armed=false, going=false; const el=$("ptr"), root=document.documentElement;
     const can=()=>lookNow==="console"&&!aboutOpen()&&!$("help").open&&!$("termsVeil")&&scrollY<=0&&!going;
-    const mark=()=>{if(!el){el=document.createElement("div"); el.className="ptr"; el.setAttribute("aria-hidden","true");
-      el.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19.2 12a7.2 7.2 0 1 1-2.1-5.1"/><path d="M19.4 4.4v3.8h-3.8"/></svg>'; document.body.append(el)} return el};
-    const set=v=>{const m=mark(); m.classList.remove("back"); m.style.transform=`translate(-50%,${(Math.min(v*.55,96)-48).toFixed(1)}px) rotate(${(Math.min(1,v/FAR)*300).toFixed(0)}deg)`; m.style.opacity=Math.min(1,v/40).toFixed(2); m.classList.toggle("go",v>=FAR)};
-    const away=()=>{if(!el) return; el.classList.add("back"); el.classList.remove("go"); el.style.transform="translate(-50%,-48px)"; el.style.opacity="0"};
-    addEventListener("touchstart",e=>{d=0; y0=e.touches.length===1&&can()?e.touches[0].clientY:null; if(y0!==null) x0=e.touches[0].clientX},{passive:true});
+    const give=v=>150*(1-Math.exp(-v/190)); // how far the console comes down for a pull of v: 74 px when the ring closes, never past 150
+    const place=(o,p)=>{if(!REDUCED) tv.style.transform=o?`translate3d(0,${o.toFixed(1)}px,0)`:""; el.style.transform=`translate3d(-50%,${(o/2-R).toFixed(1)}px,0) scale(${(.72+.28*p).toFixed(3)})`};
+    const draw=()=>{raf=0; if(y0===null) return; const p=Math.min(1,d/FAR); place(give(d),p); el.style.opacity=Math.max(0,Math.min(1,(d-16)/60)).toFixed(2);
+      el.style.setProperty("--p",(p*100).toFixed(1)); el.lastChild.style.transform=`rotate(${(d*1.7).toFixed(1)}deg)`;
+      if(p>=1!==armed){armed=p>=1; el.classList.toggle("go",armed); appHaptic(armed?"tune":"tick")}};
+    const ease=ms=>{const t=`transform ${ms}ms ${GLIDE}`; tv.style.transition=`${t},opacity .42s ease`; el.style.transition=`${t},opacity ${Math.round(ms*.6)}ms ease`};
+    const still=()=>{tv.style.transition=""; el.style.transition=""; el.classList.remove("spin")}; // .pulling (css): the page snaps to the console, and would follow it down
+    const back=()=>{y0=null; cancelAnimationFrame(raf); raf=0; armed=false; if(!d) return; d=0; ease(560); el.classList.remove("go"); place(0,0); el.style.opacity="0"; setTimeout(()=>{if(y0===null&&!going){still(); root.classList.remove("pulling")}},580)};
+    const refresh=()=>{going=true; y0=null; cancelAnimationFrame(raf); resumeMark(); ease(420); place(96,1); el.style.opacity="1"; el.classList.add("spin"); appHaptic("tick");
+      setTimeout(()=>{root.classList.add("refreshing"); if(!muted&&player){let v=10; const t=setInterval(()=>{try{player.setVolume(Math.max(0,--v)*10)}catch(e){} if(v<=0) clearInterval(t)},36)}},560);
+      setTimeout(()=>location.reload(),1040)};
+    addEventListener("touchstart",e=>{if(y0!==null){back(); return} if(e.touches.length!==1||!can()) return; y0=e.touches[0].clientY; x0=e.touches[0].clientX; d=0},{passive:true});
     addEventListener("touchmove",e=>{if(y0===null) return; const t=e.touches[0], dy=t.clientY-y0, dx=t.clientX-x0;
-      if(!d&&(dy<=8||Math.abs(dx)>dy)){if(dy<0||Math.abs(dx)>12) y0=null; return} // up, or sideways: not a pull
-      if(scrollY>0){y0=null; away(); return}
-      d=Math.max(0,dy); set(d)},{passive:true});
-    addEventListener("touchend",()=>{if(y0===null) return; y0=null;
-      if(d>=FAR){going=true; mark().classList.add("spin"); appHaptic("tick"); resumeMark(); setTimeout(()=>location.reload(),350)} else away(); d=0},{passive:true});
-    addEventListener("touchcancel",()=>{y0=null; d=0; away()},{passive:true})}
+      if(!d&&(dy<=SLOP||Math.abs(dx)>dy)){if(dy<0||Math.abs(dx)>12) y0=null; return} // up, or sideways: not a pull
+      if(scrollY>0){back(); return}
+      if(!d){still(); root.classList.add("pulling")} d=Math.max(.1,dy-SLOP); if(!raf) raf=requestAnimationFrame(draw)},{passive:true});
+    addEventListener("touchend",()=>{if(y0===null) return; d>=FAR?refresh():back()},{passive:true});
+    addEventListener("touchcancel",back,{passive:true});
+    // At its top the console scrolls only down, so a pull, and a pull taken back, is the finger's alone (css: .down)
+    addEventListener("scroll",()=>root.classList.toggle("down",scrollY>1),{passive:true});
+    // The page starts dark but for the record, spinning on where the last one left it (index.html, css .phone-on: the plain page
+    // showed for a moment before this script ran). Back from a refresh it fades as the console comes up; otherwise it goes at once
+    const gone=()=>{still(); el.style.cssText=""}; root.classList.add("phone-on");
+    if(RESUME){el.style.transition="opacity .7s ease .15s"; requestAnimationFrame(()=>requestAnimationFrame(()=>{el.style.opacity="0"})); setTimeout(()=>{if(y0===null&&!going) gone()},950)} else gone()}
   $("ccGuide").addEventListener("click",()=>{appHaptic("tick"); openAbout("guidePage")});
   $("setOpening").addEventListener("change",e=>toApp({t:"set",k:"opening",v:e.target.checked}));
   $("setBg").addEventListener("change",e=>toApp({t:"set",k:"bg",v:e.target.checked}));

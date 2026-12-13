@@ -132,7 +132,7 @@ class MainActivity : Activity() {
                 // (seen on the A35, 10 Dec 2026: the screen went off, the frame's visibilityState went "hidden", the video
                 // paused, and played again when the screen came back), so its frame is told it is always in view, as Brave
                 // does for YouTube. The store build never does this: it pauses out of sight, as YouTube's policies ask
-                if (BuildConfig.HOME) WebViewCompat.addDocumentStartJavaScript(web, KEEP_PLAYING, setOf("https://www.youtube.com", "https://www.youtube-nocookie.com"))
+                if (BuildConfig.HOME) WebViewCompat.addDocumentStartJavaScript(web, KEEP_PLAYING + KEEP_QUALITY, setOf("https://www.youtube.com", "https://www.youtube-nocookie.com"))
             }
         }
         if (!tv) phone = Phone(this, web, origins, root)
@@ -478,6 +478,22 @@ class MainActivity : Activity() {
         const val KEEP_PLAYING = """(function(){try{var d=document,p=function(k,v){try{Object.defineProperty(d,k,{get:function(){return v},configurable:true})}catch(e){}};""" +
             """p("hidden",false);p("webkitHidden",false);p("visibilityState","visible");p("webkitVisibilityState","visible");""" +
             """var s=function(e){e.stopImmediatePropagation()};["visibilitychange","webkitvisibilitychange","freeze"].forEach(function(t){window.addEventListener(t,s,true)})}catch(e){}})();"""
+
+        // With KEEP_PLAYING, in the same frames: playing on unseen (the screen off, another app in front), none of the picture is
+        // drawn, and YouTube, told it was in view, took every frame as dropped, judged the phone too slow and kept that for 30 days
+        // (yt-player-performance-cap: {"9":359}): 240p in this app alone, while OGTV debug, Brave and the TV had 1080p (by report,
+        // 13 Dec 2026). The frames go in the four seconds or so after OGTV leaves the screen: all of them, then none. So a cap kept
+        // from before goes as the frame starts, and the drops of a second in which every frame was dropped, or hardly anything was
+        // drawn (under five animation frames in 300 ms), aren't reported, nor those of the four seconds before it; the number
+        // given runs that much late. A phone that really can't keep up in view, and drops some of its frames, is still spared
+        const val KEEP_QUALITY = """(function(){try{["yt-player-performance-cap","yt-player-performance-cap-active-set"].forEach(function(k){localStorage.removeItem(k)})}catch(e){}""" +
+            """try{var P=HTMLVideoElement.prototype,real=P.getVideoPlaybackQuality,raf=requestAnimationFrame,seen=new WeakMap();if(!real)return;""" +
+            """var of=function(v){var s=seen.get(v);if(!s){s={d:0,t:0,good:0,wait:[],away:true};seen.set(v,s)}return s};""" +
+            """P.getVideoPlaybackQuality=function(){var q=real.call(this);return{creationTime:q.creationTime,totalVideoFrames:q.totalVideoFrames,""" +
+            """corruptedVideoFrames:q.corruptedVideoFrames||0,droppedVideoFrames:Math.min(q.droppedVideoFrames,of(this).good)}};""" +
+            """setInterval(function(){var v=document.querySelector("video");if(!v)return;var n=0;raf(function f(){if(++n<5)raf(f)});setTimeout(function(){""" +
+            """var q=real.call(v),s=of(v),d=q.droppedVideoFrames,t=q.totalVideoFrames;if(t<s.t)s.d=s.t=s.good=0,s.wait=[];var dd=d-s.d,away=n<5||dd>4&&dd>=t-s.t-1;""" +
+            """if(away||s.away)s.wait=[];else{s.wait.push(dd);if(s.wait.length>4)s.good+=s.wait.shift()}s.away=away;s.d=d;s.t=t},300)},1000)}catch(e){}})();"""
 
         // Runs at the start of every YouTube frame: hides the player's own overlay (OGTV drives the player itself)
         const val YT_STYLE = """(function(){var css="ytm-watch-player-controls,.player-controls-content,.player-controls-background,""" +

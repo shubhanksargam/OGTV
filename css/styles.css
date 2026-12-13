@@ -389,6 +389,10 @@ html.phone-app:not(.pip) .room.pseudo-fs .screen.retro:not(.fx-clean) #yt{filter
 @media (max-width:359px){.screen .start-fs{left:14px;bottom:72px}.screen.strip-on .start-fs{bottom:calc(5vh + 184px)}} /* the narrowest phones: above Full screen */
 /* nothing to start over (a live broadcast): the button rests, dimmed */
 :is(#startBtn,#startFs,#keyStart):disabled{opacity:.38;cursor:default}
+/* A live telecast has no start to go to: the button isn't there at all, and Share takes its place in full screen (the retro set's
+   key stays on its panel, greyed) */
+:is(#startBtn,#startFs)[hidden]{display:none!important}
+@media (min-width:360px){.screen:has(#startFs[hidden]) .share-fs{left:246px}}
 /* Share in full screen, beside From start (the header has its own): the channel's address, in the browser's share sheet or
    copied (js/app.js shareNow). Not on a TV, which has nowhere to share to */
 .share-fs{display:none;position:absolute;left:304px;bottom:14px;z-index:6;width:48px;height:48px;padding:0;place-items:center;border-radius:999px;border:0;cursor:pointer;
@@ -1369,15 +1373,33 @@ html.phone-console:is(.about-open,.terms-lock){overflow:hidden}
 /* The card's foot: by Shubhank Sargam (by request, 12 Dec 2026), at the bottom of the card's screen, in the console's foot lettering */
 .phone-console .ccard{display:flex;flex-direction:column}
 .cc-by{margin:auto 0 0;padding-top:30px;text-align:center;font:300 .78rem/1 "Unbounded",system-ui,sans-serif;letter-spacing:.06em;color:#8f8679}
-/* Pull to refresh in the console (js/app.js): a round mark coming down from under the status bar, turning as it is pulled, gold
-   when letting go would refresh, spinning while OGTV loads again */
-.ptr{position:fixed;left:50%;top:0;z-index:2147482000;width:40px;height:40px;display:grid;place-items:center;border-radius:50%;
-  background:rgba(18,16,23,.94);border:1px solid rgba(255,255,255,.12);color:#e9e1d4;box-shadow:0 6px 18px rgba(0,0,0,.45);
-  opacity:0;transform:translate(-50%,-48px);pointer-events:none}
-.ptr.go{color:var(--marigold);border-color:var(--marigold)}
-.ptr.back{transition:transform .25s ease,opacity .25s ease}
-.ptr.spin svg{animation:ptr-spin .7s linear infinite}
-@keyframes ptr-spin{to{transform:rotate(360deg)}}
+/* Pull to refresh in the console (js/app.js): one of OGTV's records in the room the console leaves as it comes down, a hairline of
+   gold closing round it (--p, 0 to 100) and lit when closed; then it spins while the console fades into the dark (.refreshing) */
+html.phone-console:not(.down) body{touch-action:pan-down}
+html.phone-console.pulling{scroll-snap-type:none}
+/* Until js/app.js has made the console, the app's page is dark but for the record, spinning as a refresh left it (shown after 12 s
+   all the same, should the script never come) */
+.phone-app:not(.phone-on),.phone-app:not(.phone-on) body{background:#08070b}
+.phone-app:not(.phone-on) body>:not(.ptr){animation:boot-show .01s 12s both}
+@keyframes boot-show{from{visibility:hidden}to{visibility:visible}}
+.ptr{display:none}
+.phone-app .ptr{position:fixed;left:50%;top:0;z-index:2147482000;width:56px;height:56px;display:grid;place-items:center;opacity:0;transform:translate3d(-50%,-28px,0) scale(.72);pointer-events:none;will-change:transform,opacity}
+.ptr::before{content:"";position:absolute;inset:-34px;border-radius:50%;background:radial-gradient(circle,rgba(242,160,61,.2),rgba(242,160,61,.06) 45%,transparent 68%);opacity:0;transition:opacity .35s ease}
+.ptr.go::before,.ptr.spin::before{opacity:1}
+.ptr svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.ptr-track{stroke:rgba(244,241,236,.1);stroke-width:1}
+.ptr-ring{stroke:var(--marigold);stroke-width:1.4;stroke-linecap:round;stroke-dasharray:var(--p,0) 100;opacity:.7;transition:opacity .25s ease}
+.ptr.go .ptr-ring{opacity:1}
+.ptr .vinyl{width:40px;height:40px;box-shadow:0 6px 14px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.3)}
+.ptr .vinyl :is(.vinyl-grooves,.vinyl-sweep){inset:2.5px}
+.phone-app .ptr.spin{opacity:1;transform:translate3d(-50%,20px,0)}
+.ptr.spin svg{animation:ptr-run 1.15s linear infinite}
+.ptr.spin .ptr-ring{stroke-dasharray:26 100;opacity:1;transition:stroke-dasharray .4s cubic-bezier(.22,1,.36,1)}
+.ptr.spin .vinyl{animation:ptr-disc 1.5s linear infinite}
+@media (prefers-reduced-motion:reduce){.ptr.spin :is(svg,.vinyl){animation:none}}
+@keyframes ptr-run{from{transform:rotate(-90deg)}to{transform:rotate(270deg)}}
+@keyframes ptr-disc{to{rotate:360deg}}
+.refreshing #main-tv{opacity:0}
 @keyframes mini-in{from{opacity:0;transform:translateY(24px) scale(.96)}}
 /* The console's entrance as the app's opening dissolves (js/app.js phoneReveal): dark until the page starts (html.intro-wait,
    set by the app before anything is drawn), the picture under a dark layer of its own (over the static and the full screen's
