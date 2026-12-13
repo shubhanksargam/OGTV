@@ -154,17 +154,38 @@ async function detailsFromApi(ids) {
 // "Main title | #tags | Channel" -> "Main title". Sources: "strip" takes a leading credit off (a regex), "suffix" is added
 // to every title (an album's bare track names: " (Interstellar) · Hans Zimmer")
 function cleanTitle(t) {
-  t = t.replace(/#\S+/g, "").replace(/[\[(](?:hindi|english|full video|official video|4k|hd)[\])]/gi, "").replace(/\s+/g, " ").trim();
+  t = t.replace(/#\S+/g, "").replace(/[\[(](?:hindi|english|full video|official video|4k|hd)[\])]/gi, "").replace(/\s+/g, " ").replace(/(\s*[|｜]\s*)+$/, "").trim();
   // "Coke Studio | Season 14 | Pasoori | Ali Sethi x Shae Gill" → "Pasoori · Ali Sethi x Shae Gill": the show's name isn't the title
   const segs = t.split(/\s*[|｜]\s*/).filter(Boolean), song = segs.filter(x => !/^(coke studio\b.*|season \d+)$/i.test(x));
   const first = t.split(/\s[|｜]\s/)[0].trim();
+  // "Highlights | West Indies v Pakistan | 2nd T20" → all of it: a first part that only says what kind of video it is names no match
+  if (segs.length > 1 && /^((full |extended |match )*highlights|day \d+( highlights)?|(match|game) \d+( highlights)?|\d+(st|nd|rd|th) (test|odi|t20i?)( highlights)?)$/i.test(first)) return short(segs.join(" · "));
   // "Inception Official Soundtrack | Half Remembered Dream - Hans Zimmer | WaterTower" → "Half Remembered Dream (Inception) · Hans Zimmer"
   const ost = segs.length >= 2 && segs[0].match(/^(.+?)\s+(?:official\s+)?soundtrack$/i), piece = ost && segs[1].match(/^(.+?)\s+[-–]\s+([^-–]+)$/);
   if (piece) return `${piece[1]} (${ost[1]}) · ${piece[2]}`.slice(0, 90);
   if (song.length && segs.some(x => /^coke studio/i.test(x)) && song.length < segs.length) t = song.slice(0, 2).join(" · ");
   else if (first.length >= 8) t = first;
-  return t.length > 90 ? t.slice(0, 87).trimEnd() + "…" : t;
+  return short(t);
 }
+const short = t => t.length > 90 ? t.slice(0, 87).trimEnd() + "…" : t;
+// The title shown, for a source with a filter: when the shortened one no longer says what the filter asks for ("Australia v New
+// Zealand 2026-27 | First Test | Day Four Highlights" → "Australia v New Zealand 2026-27"), its next parts are kept until it does
+function titleFor(f, full, match) {
+  const t = f.strip ? full.replace(new RegExp(f.strip, "i"), "") : full, c = cleanTitle(t);
+  if (!match || match.test(c)) return c;
+  const segs = t.replace(/#\S+/g, "").replace(/\s+/g, " ").split(/\s*[|｜]\s*/).map(x => x.trim()).filter(Boolean);
+  const upTo = k => segs.slice(0, k).join(" · "), MORE = /^(day|match|game|round|only|first|second|third|fourth|fifth|final|semi|\d+(st|nd|rd|th))\b|highlights/i;
+  for (let k = 2; k <= segs.length && upTo(k).length <= 90; k++) if (match.test(upTo(k))) {
+    while (k < segs.length && MORE.test(segs[k]) && upTo(k + 1).length <= 90) k++; // and the day or the match's number, so two days of a Test are told apart
+    return upTo(k);
+  }
+  return c;
+}
+// A source's filter, as a short mark. A video let in by its full title carries it (ok, kept in scripts/feeds-state.json), so the
+// final check below doesn't turn it away for what its shortened title no longer says: that lost Cricket more than half its
+// matches, the Australia v New Zealand Test among them (found 13 Dec 2026, when Big Bash didn't show). A changed filter has another
+// mark, and asks again
+const ruleOf = f => { let h = 5381; for (const c of (f.match || "") + "\n" + (f.skip || "")) h = (h * 33 ^ c.codePointAt(0)) >>> 0; return h.toString(36) };
 
 // Which source each video came from ("<id>|<cat>": source key) lives here, not in js/feeds.js: only this script needs
 // it, and leaving it out of the site's file saves every viewer ~600 KB of script to parse
@@ -173,7 +194,11 @@ async function previous() {
   try {
     const src = await readFile(OUT, "utf8");
     const from = await readFile(STATE, "utf8").then(JSON.parse).catch(() => ({}));
-    return JSON.parse(src.slice(src.indexOf("["), src.lastIndexOf("]") + 1)).map(v => v.feed ? v : {...v, feed: from[v.id + "|" + v.cat]});
+    return JSON.parse(src.slice(src.indexOf("["), src.lastIndexOf("]") + 1)).map(v => {
+      if (v.feed) return v;
+      const [feed, ok] = (from[v.id + "|" + v.cat] || "").split("\t"); // the source, and the filter's mark when its short title alone wouldn't pass
+      return {...v, feed: feed || undefined, ...(ok && {ok})};
+    });
   } catch { return []; }
 }
 
@@ -209,7 +234,7 @@ async function fetchFeed(f, old) {
       // f.tagAudio: an audio-only upload ("Audio Jukebox", "(Audio)" in its full title, which the cleaned one may drop) is
       // tagged audio, for a channel to prefer (90s Hits, by request)
       const tag = f.tag || (f.tagAudio && /\baudio\b/i.test(d.title) ? "audio" : "");
-      items.push({id: e.id, t: f.retitle ? `${f.retitle} · ${items.length + 1}` : cleanTitle(f.strip ? d.title.replace(new RegExp(f.strip, "i"), "") : d.title) + (f.suffix || ""), cat: f.cat, lang: f.lang, ...(tag && {tag}), min, src: f.src, pub: e.pub || d.pub, feed: keyOf(f)});
+      items.push({id: e.id, t: f.retitle ? `${f.retitle} · ${items.length + 1}` : titleFor(f, d.title, match) + (f.suffix || ""), cat: f.cat, lang: f.lang, ...(tag && {tag}), min, src: f.src, pub: e.pub || d.pub, feed: keyOf(f), ok: ruleOf(f)});
     }
     // Rate-limited (HTTP 429): half or more unread means this run tells us little, so keep last run's list.
     // A few unread: keep their previous entries rather than silently dropping them.
@@ -305,7 +330,7 @@ await Promise.all(Array.from({length: +process.env.FEEDS_PARALLEL || 6}, async (
     if (!skipNow && f.keepDays) { // e.g. trailers: keep earlier finds for a while so the channel builds up
       const since = new Date(Date.now() - f.keepDays * DAY).toISOString().slice(0, 10);
       const m = f.match && new RegExp(f.match, "i"), k = f.skip && new RegExp(f.skip, "i"); // earlier finds still have to pass today's filters
-      results[i].push(...kept.filter(v => (v.pub || "") >= since && !results[i].some(x => x.id === v.id) && (!m || m.test(v.t)) && !(k && k.test(v.t))));
+      results[i].push(...kept.filter(v => (v.pub || "") >= since && !results[i].some(x => x.id === v.id) && (v.ok === ruleOf(f) || (!m || m.test(v.t)) && !(k && k.test(v.t)))));
     }
     if (!skipNow && f.route) results[i] = await routeAll(results[i], f, kept);
   }
@@ -332,11 +357,12 @@ if (process.env.GOATCOUNTER_CODE && process.env.GOATCOUNTER_TOKEN) {
 for (const [id, d] of Object.entries(refused)) if ((Date.parse(refusedToday) - Date.parse(d)) / 864e5 > REFUSED_DAYS) delete refused[id];
 await writeFile(REFUSED_FILE, "{\n" + Object.keys(refused).sort().map(id => JSON.stringify(id) + ": " + JSON.stringify(refused[id])).join(",\n") + "\n}\n");
 const BLOCKED_IDS = new Set([...blockVideos, ...Object.keys(refused)]);
+const fitsShort = (f, v) => (!f.match || new RegExp(f.match, "i").test(v.t)) && !(f.skip && new RegExp(f.skip, "i").test(v.t)); // by the title as shown
 const passes = v => { if (BLOCKED_IDS.has(v.id) || (NO_MUSLIM_DEVOTIONAL.has(v.cat) && MUSLIM_DEVOTIONAL.test(v.t)) || (NO_SOUTH.has(v.cat) && SOUTH_TITLE.test(v.t)) || (NO_BHOJPURI.has(v.cat) && BHOJPURI.test(v.t)) || (STRICT_BHOJPURI.has(v.cat) && BIHAR_FOLK.test(v.t))) return false;
   if (v.cat !== "trailers" && /\b(official )?(trailer|teaser)\b/i.test(v.t)) return false; // trailers play only on Trailers
   const f = bySource.get(v.feed); if (!f) return true;
   if (v.min < (f.minMin ?? 3) || v.min > maxOf(f)) return false; // kept videos meet today's length rules too
-  return (!f.match || new RegExp(f.match, "i").test(v.t)) && !(f.skip && new RegExp(f.skip, "i").test(v.t)) && !(NO_SOUTH.has(v.cat) && SOUTH_TITLE.test(v.t)) && !(NO_BHOJPURI.has(v.cat) && BHOJPURI.test(v.t))
+  return (v.ok === ruleOf(f) || fitsShort(f, v)) && !(NO_SOUTH.has(v.cat) && SOUTH_TITLE.test(v.t)) && !(NO_BHOJPURI.has(v.cat) && BHOJPURI.test(v.t))
     && !(f.maxDays && !((v.pub || "") >= sinceDays(f.maxDays))); };
 // Movie channels: the same film from two studios (e.g. HD and 4K uploads) plays once; the earlier source wins
 const filmKey = v => v.t.toLowerCase().replace(/\(.*?\)|\[.*?\]|\{.*?\}/g, "").split(/full|hindi|movie|film|\||-|4k|hd|comedy|action|horror|drama|romantic|thriller|superhit|blockbuster/)[0].replace(/[^a-z0-9]/g, "");
@@ -369,7 +395,7 @@ const withTrack = v => { const t = tracks[v.id]; return t?.a ? {...v, a: t.a, am
 const catAt = new Map(); for (const v of items) if (!catAt.has(v.cat)) catAt.set(v.cat, catAt.size);
 const grouped = items.map((v, i) => [v, i]).sort((x, y) => catAt.get(x[0].cat) - catAt.get(y[0].cat) || x[1] - y[1]).map(x => x[0]);
 const body = "/* Generated by scripts/fetch-feeds.mjs from scripts/feeds.json. Do not edit by hand. */\n"
-  + "const FEED = [\n" + grouped.map(({feed, a: _a, am: _am, an: _an, ...v}) => JSON.stringify(withTrack(v))).join(",\n") + "\n];\n"
+  + "const FEED = [\n" + grouped.map(({feed, ok: _ok, a: _a, am: _am, an: _an, ...v}) => JSON.stringify(withTrack(v))).join(",\n") + "\n];\n"
   // a hand-picked js/catalog.js entry stands in for the feed's copy in its own category only (Select shares songs with Drive)
   + "(have => CATALOG.push(...FEED.filter(f => !have.has(f.id + \"|\" + f.cat))))(new Set(CATALOG.map(c => c.id + \"|\" + c.cat)));\n"
   // videos viewers were refused (scripts/refused.json): never scheduled (the page has them from js/feedmap.js, which
@@ -377,7 +403,7 @@ const body = "/* Generated by scripts/fetch-feeds.mjs from scripts/feeds.json. D
   + "const REFUSED = " + JSON.stringify(Object.keys(refused).sort().join(" ")) + ";\n";
 await writeFile(OUT, body);
 await writeFile(REELS_FILE, JSON.stringify(reelSeen) + "\n");
-await writeFile(STATE, "{\n" + items.map(v => JSON.stringify(v.id + "|" + v.cat) + ": " + JSON.stringify(v.feed)).join(",\n") + "\n}\n");
+await writeFile(STATE, "{\n" + items.map(v => { const f = bySource.get(v.feed); return JSON.stringify(v.id + "|" + v.cat) + ": " + JSON.stringify(v.feed && v.ok && f && v.ok === ruleOf(f) && !fitsShort(f, v) ? v.feed + "\t" + v.ok : v.feed) }).join(",\n") + "\n}\n");
 const onRouted = new Set(ordered.filter(v => bySource.get(v.feed)?.route).map(v => v.id)); // songs off every routed list are forgotten
 await writeFile(HOMES, `{"rules": ${HOME_RULES}, "videos": {\n` + Object.keys(homes.videos).filter(id => onRouted.has(id)).sort()
   .map(id => JSON.stringify(id) + ": " + JSON.stringify(homes.videos[id])).join(",\n") + "\n}}\n");
