@@ -240,13 +240,16 @@ class MainActivity : Activity() {
         return true
     }
 
-    // A phone: its volume keys stay the phone's (the page's knob follows them), and its media keys go to the media session.
+    // A phone: its volume keys stay the phone's (the page's knob follows them; up also ends a mute), and its media keys go to the media session.
     // Back is handled here only before Android 13; a keyboard's arrows, digits and Enter reach the page as on a computer
     private fun phoneKey(event: KeyEvent): Boolean {
         if (event.keyCode == KeyEvent.KEYCODE_BACK && Build.VERSION.SDK_INT < 33) {
             if (event.action == KeyEvent.ACTION_DOWN && event.repeatCount == 0) back()
             return true
         }
+        // Volume up brings OGTV's sound on when it is muted (by request, 13 Dec 2026), at once, and with the phone's volume already
+        // full too (then nothing changes for the page to hear of: Phone's volumeWatch). The key goes on to the phone as ever
+        if (event.keyCode == KeyEvent.KEYCODE_VOLUME_UP && event.action == KeyEvent.ACTION_DOWN && event.repeatCount == 0) js("window.ogtv&&ogtv.remote('unmute')")
         return super.dispatchKeyEvent(event)
     }
 

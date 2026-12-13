@@ -20,6 +20,7 @@ final class Phone {
     private var volumeView: MPVolumeView?
     private var volumeWatch: NSKeyValueObservation?
     private var volumeHide: DispatchWorkItem?
+    private var outputChangedAt = Date.distantPast
 
     init(_ root: RootViewController) {
         self.root = root
@@ -27,10 +28,22 @@ final class Phone {
         // The opening's chime mixes with whatever is playing, and is quiet when the iPhone is on silent. The channel's own sound is
         // WebKit's, which asks for the speaker itself once the sound is turned on
         sessionOn()
-        volumeWatch = AVAudioSession.sharedInstance().observe(\.outputVolume, options: [.new]) { [weak self] _, c in
-            guard let v = c.newValue else { return }
-            DispatchQueue.main.async { self?.root.js("window.ogtv&&ogtv.sysVol&&ogtv.sysVol(\(Int((v * 100).rounded())))") }
+        // The page's knob follows the iPhone's volume, and turned up it ends a mute, unless (quiet) OGTV is out of sight, or the number
+        // changed by itself as headphones or a speaker came or went, each with a volume of its own. Told a moment later, so that
+        // such a change of output is known by then
+        volumeWatch = AVAudioSession.sharedInstance().observe(\.outputVolume, options: [.new]) { [weak self] _, _ in
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.15) { self?.tellVolume() }
         }
+        NotificationCenter.default.addObserver(forName: AVAudioSession.routeChangeNotification, object: nil, queue: .main) { [weak self] n in
+            let why = (n.userInfo?[AVAudioSessionRouteChangeReasonKey] as? UInt).flatMap(AVAudioSession.RouteChangeReason.init)
+            if why == .newDeviceAvailable || why == .oldDeviceUnavailable { self?.outputChangedAt = Date() }
+        }
+    }
+
+    private func tellVolume() {
+        let v = Int((AVAudioSession.sharedInstance().outputVolume * 100).rounded())
+        let quiet = UIApplication.shared.applicationState == .background || Date().timeIntervalSince(outputChangedAt) < 1.5
+        root.js("window.ogtv&&ogtv.sysVol&&ogtv.sysVol(\(v),\(quiet))")
     }
 
     private func sessionOn() {
