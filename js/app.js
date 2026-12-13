@@ -10,12 +10,12 @@ const ESC={"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}, esc=t=>S
 // there, the app is already full screen, and the remote reaches the page through window.ogtv (end of this file).
 const TV_APP=/[?&]app=tv\b/.test(location.search)||/OGTV-AndroidTV/.test(navigator.userAgent);
 if(TV_APP) document.documentElement.classList.add("tv-app");
-// Inside the OGTV phone app (Android phones and tablets, app 2.0): the app passes ?app=phone and tags its user agent. Like the
+// Inside the OGTV phone app (Android phones and tablets, and iPhones (IOS), app 2.0): the app passes ?app=phone and tags its user agent. Like the
 // TV app it plays the opening itself and has sound from the start (APP: either app). Unlike it, the page is a console while the
 // phone is upright (the picture fading into what's on, over the record of channels; no modes) and becomes the TV app's full
 // screen, with every mode, when the phone is turned sideways (phoneLook). The app's media session, picture-in-picture window and
 // volume follow the page through its bridge (toApp, appState), which the app offers to ogtv.co.in only.
-const PHONE_APP=!TV_APP&&(/[?&]app=phone\b/.test(location.search)||/OGTV-Android\//.test(navigator.userAgent)), APP=TV_APP||PHONE_APP;
+const PHONE_APP=!TV_APP&&(/[?&]app=phone\b/.test(location.search)||/OGTV-(Android|iOS)\//.test(navigator.userAgent)), APP=TV_APP||PHONE_APP, IOS=PHONE_APP&&/OGTV-iOS\//.test(navigator.userAgent);
 if(PHONE_APP) document.documentElement.classList.add("phone-app");
 if(APP) document.documentElement.classList.add("app");
 function toApp(m){try{if(PHONE_APP&&window.ogtvApp) ogtvApp.postMessage(JSON.stringify(m))}catch(e){}}
@@ -970,7 +970,7 @@ function swipeSurf(el){if(!el)return; let x0=0,y0=0,t0=0,axis=null,v0=0,vTick=nu
 // their own listener a swipe during either would be swallowed instead of changing channel.
 swipeSurf($("fsCatch")); swipeSurf(document.querySelector(".crt-glass")); swipeSurf($("tapCatch")); swipeSurf($("static")); swipeSurf($("card"));
 // iPhone Safari can't put a page in true full screen; once per visit, say how: add OGTV to the Home Screen
-if(/iPhone|iPod/.test(navigator.userAgent)&&!(navigator.standalone||matchMedia("(display-mode: standalone)").matches)){
+if(!APP&&/iPhone|iPod/.test(navigator.userAgent)&&!(navigator.standalone||matchMedia("(display-mode: standalone)").matches)){
   let shown=false; try{shown=sessionStorage.getItem("ogtv-ios-tip")==="1"}catch(e){}
   if(!shown) setTimeout(()=>{const tip=document.createElement("button"); tip.className="ios-tip"; tip.type="button";
     tip.innerHTML="For true full screen, tap <b>Share</b> then <b>Add to Home Screen</b>. Swipe to change channel.";
@@ -1619,7 +1619,7 @@ if(PHONE_APP) track("app-phone-start","Phone app opened");
 // What the app's media session, notification and picture-in-picture window show: sent whenever it changes
 var appLast; // var with no value: autoFull (above) calls phoneLook, and so appState, before this line runs (a value here would undo it)
 function appState(){if(!PHONE_APP||!CHANNELS[cur]) return; const c=CHANNELS[cur];
-  const m={t:"state",n:c.n,name:c.name,slug:chSlug(c),title:$("nowTitle").textContent||"",id:playingId||"",playing:started&&tvPlaying(),radio,retro,full:roomFull(),started,music:radioKind(cur)==="music",look:lookNow};
+  const m={t:"state",n:c.n,name:c.name,slug:chSlug(c),title:$("nowTitle").textContent||"",id:playingId||"",playing:started&&tvPlaying(),radio,retro,full:roomFull(),started,music:radioKind(cur)==="music",look:lookNow,...(IOS?{muted}:{})}; // muted: an iPhone lets an app go on out of sight only while it can be heard
   const s=JSON.stringify(m); if(s!==appLast){appLast=s; toApp(m); heroUpdate()}}
 if(PHONE_APP) setInterval(()=>{heroUpdate(); appState()},1000);
 // The phone app's three looks (by request, 10 Dec 2026). Upright, the console: the picture across the top, fading into the dark
@@ -1804,9 +1804,12 @@ if(PHONE_APP){
     <li><b>Full screen:</b> turn the phone sideways, or the full-screen button. There you have the channel list (tap the picture) and every look: Retro with its knobs, Radio and the rest. Turn the phone upright again for the console.</li>
     <li><b>From the start:</b> the circular arrow plays the programme on now from its beginning; it turns gold while you are behind, and a tap goes back to live.</li>
     <li><b>Volume:</b> the phone's volume keys (in full screen, the retro TV's Volume knob is the same volume). OGTV opens muted: turn the volume up, or tap the speaker button, for its sound. The speaker button silences it again.</li>
-    <li class="h-store"><b>Leaving the app:</b> the picture carries on in a small window over your other apps, with previous, pause and next. Close the window to stop. With the screen off, OGTV pauses, and picks up live when you come back.</li>
+    ${IOS?`<li class="h-store"><b>Leaving the app:</b> OGTV pauses when you open another app or lock the iPhone, and picks up live when you come back.</li>
+    <li class="h-home" hidden><b>Leaving the app:</b> with its sound on, OGTV carries on as sound over your other apps and with the iPhone locked. The lock screen pauses it and changes channel.</li>
+    <li><b>Headphones and Bluetooth:</b> play and pause.</li>`
+    :`<li class="h-store"><b>Leaving the app:</b> the picture carries on in a small window over your other apps, with previous, pause and next. Close the window to stop. With the screen off, OGTV pauses, and picks up live when you come back.</li>
     <li class="h-home" hidden><b>Leaving the app:</b> a channel with a picture carries on in a small window; music carries on as sound, with the screen off too. The notification pauses it and changes channel.</li>
-    <li><b>Headphones and Bluetooth:</b> play and pause, and next and previous change channel.</li>
+    <li><b>Headphones and Bluetooth:</b> play and pause, and next and previous change channel.</li>`}
     <li><b>Share:</b> sends the channel's address; it opens the app on that channel, or the website.</li></ul>`;
   const hs=document.createElement("section"); hs.className="h-phone"; hs.id="h-phone";
   hs.innerHTML=`<h3>The OGTV app</h3><p>Every channel is always on, so you join each programme where it is, like real TV.</p>${GUIDE}<p>The app's settings, the channels, the Terms of Use and the Privacy Policy are in About, at the foot of the screen.</p>`;
@@ -1823,8 +1826,8 @@ if(PHONE_APP){
       <p>OGTV is free TV made from official YouTube uploads: 47 channels of news, knowledge, sports, lifestyle, entertainment and music, in Hindi and English. Every channel runs to a schedule, so everyone watching sees the same moment and you join each programme where it is, like real TV. There is nothing to sign up for.</p>
       <p>It opens on Latest Mix: the last two days' trending videos from every channel, one after another.</p>
       <h3>The app</h3>
-      <p>Held upright, the picture, what's on, the record of channels, and the programme guide a tap away. Turned sideways, full screen, with the channel list and the retro TV with its knobs. Leave the app and the picture plays on in a small window.</p>
-      <div class="h-set"><label><input type="checkbox" id="setOpening"> Play the opening when OGTV starts</label><label id="setBgRow" hidden><input type="checkbox" id="setBg"> Keep playing with the screen off</label></div>
+      <p>Held upright, the picture, what's on, the record of channels, and the programme guide a tap away. Turned sideways, full screen, with the channel list and the retro TV with its knobs.${IOS?"":" Leave the app and the picture plays on in a small window."}</p>
+      <div class="h-set"><label><input type="checkbox" id="setOpening"> Play the opening when OGTV starts</label><label id="setBgRow" hidden><input type="checkbox" id="setBg"> Keep playing with the ${IOS?"iPhone locked (from the next start)":"screen off"}</label></div>
       <p class="h-about" id="appAbout"></p></section>
     <section class="ab-sec" id="ab-guide"><h2>Guide</h2>${GUIDE}</section>
     <section class="ab-sec" id="ab-channels"><h2>Channels</h2><p class="ab-note">What's on now. Tap one to watch it.</p><div id="abChannels"></div></section>
