@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "nJfyI4bhrMo",
-   "t": "Sandeep Chaudhary LIVE: BJP ke lie bhi kathin hai dagar gathbandhan ki |SP-Congress | UP E",
-   "since": "2026-12-13T13:28:33Z",
+   "id": "fylSY_vwa7E",
+   "t": "Nitish Kumar Resigns Breaking News LIVE Update: nitish par bari khabar | Bihar | JDU Presi",
+   "since": "2026-12-13T15:04:36Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "NO47R_eYfQA",
-   "t": "Kya khatre se bahar hain khan sar? | Khan Sir Accident News Live | Khan Sir Health | Bihar",
-   "since": "2026-12-13T16:57:59Z",
+   "id": "zMrn8CCDa0E",
+   "t": "Akhilesh Yadav Ram Mandir Visit: akhilesh daura badla matdataon ka man?! | Ayodhya News | ",
+   "since": "2026-12-13T16:16:56Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -44,46 +44,53 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "u5QBOAQ82Ns",
-   "t": "Vandalur Tiger News LIVE | How Was Man-Eating Tiger Caught After 9 Days | Chennai Tiger Ne",
-   "since": "2026-12-13T16:33:58Z",
+   "id": "uBKoJpRfQJg",
+   "t": "LIVE Special Programme | India-US Relation | PM Modi’s Visit to the USA | DD News",
+   "since": "2026-12-13T20:31:11Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "Sr-FaNLhM5Y",
+   "t": "BENGAL COAL MINE BLAST LIVE: Worker Killed, 60 Others Feared Trapped After Coal Mine Blast",
+   "since": "2026-12-13T17:30:55Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "IsS-Q69pStA",
-   "t": "Live: Trump Confirms Bilateral With Modi At G20; India-US Trade Deal Breakthrough Likely? ",
-   "since": "2026-12-13T16:25:57Z",
+   "id": "lyotGpfFAoo",
+   "t": "LIVE: Prashant Kishor Exclusive With Rajdeep On Delimitation, Modi, Rahul Gandhi, Congress",
+   "since": "2026-12-13T18:34:41Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "Uy9vJfEP_h0",
-   "t": "Russia-Ukraine War LIVE: Russian Strikes Pound Kyiv, Explosions Rock Ukraine | WION",
-   "since": "2026-12-12T01:19:11Z",
+   "id": "EgWt2V8VsCY",
+   "t": "Russia-Ukraine War LIVE: Drone Storm Targets Moscow as Russia Fires Back | WION Live",
+   "since": "2026-12-13T18:06:36Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "hzXYWs9BzpU",
-   "t": "Donald Trump LIVE: Trump's Stunning Announcement | Trump Latest News LIVE | US News | Whit",
-   "since": "2026-12-13T17:01:50Z",
+   "id": "M76Mdk10jyE",
+   "t": "Watch LIVE: Nuclear Emergency Declared In US? | Leaves America in Panic! | Trump | US News",
+   "since": "2026-12-13T19:10:58Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "a-spjHTNMYo",
-   "t": "LIVE: Is America Spying On You? Congress Grills Experts Over Government Surveillance And P",
-   "since": "2026-12-13T15:56:42Z",
+   "id": "0OpXNn8IYHs",
+   "t": "US IRAN WAR LIVE: Trump's Big Announcement On Military Action Against Iran | Hormuz War | ",
+   "since": "2026-12-13T20:15:52Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "x1X29Ab-5K8",
-   "t": "Khan Sir Health Latest Updates : sarjari ke bad khan sar ko dekhkar bhavuk ho jaenge! | Me",
-   "since": "2026-12-13T11:42:47Z",
+   "id": "OYrTOTJORNQ",
+   "t": "RJD-Congress Alliance : RJD-kangres gathbandhan tut gaya ? bihar ki siyasat men harkanp! |",
+   "since": "2026-12-13T18:01:46Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -104,16 +111,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "zMlneHBzfOA",
-   "t": "LIVE: 'Americans Are Paying For Trump's...': Shri Thanedar At Firstpost's G20 Dialogues In",
-   "since": "2026-12-13T17:25:17Z",
+   "id": "7yEHOT56P1Y",
+   "t": "LIVE: Houthis Unleash Suicide Drones in Yemen's Aden Coastguard HQ | Is Saudi Arabia's Riy",
+   "since": "2026-12-13T10:40:46Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "t7TwdXhrcms",
-   "t": "Serbia Blast HORROR LIVE: Explosions Rip Through Factory, Massive Casualties Reported | WI",
-   "since": "2026-12-13T13:33:59Z",
+   "id": "EgWt2V8VsCY",
+   "t": "Russia-Ukraine War LIVE: Drone Storm Targets Moscow as Russia Fires Back | WION Live",
+   "since": "2026-12-13T18:06:36Z",
    "src": "WION",
    "lang": "en"
   },
