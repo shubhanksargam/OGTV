@@ -163,6 +163,11 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(
   .grille{display:none;min-height:28px;min-width:40px;background:repeating-linear-gradient(90deg,#2b2016 0 3px,transparent 3px 7px),linear-gradient(#a58c62,#8c7450)}
 }
 #yt,#yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.screen.fill #yt{transform:translateY(var(--fill-y)) scale(var(--fill-z));transition:transform .28s cubic-bezier(.22,1,.36,1);will-change:transform} /* full screen, two fingers spread: the picture covers the screen (js/app.js fillPicture) */
+.screen.fill.pinching #yt{transition:none}
+.fill-note{position:absolute;left:50%;top:clamp(16px,5%,40px);z-index:7;transform:translateX(-50%);padding:8px 16px;border-radius:999px;background:rgba(8,7,12,.72);color:#f4f1ec;font:500 .84rem/1.2 var(--body);letter-spacing:.02em;white-space:nowrap;opacity:0;pointer-events:none}
+.fill-note.on{animation:fill-note 1.5s ease both}
+@keyframes fill-note{0%{opacity:0}12%,70%{opacity:1}100%{opacity:0}}
 /* Opening ident, futuristic: out of black a hairline horizon and a faint grid rise, holographic HUD rings boot
    around the logo, O G T V resolve one by one with a brief chromatic shimmer, then an iris of light opens from
    the centre onto the live channel */

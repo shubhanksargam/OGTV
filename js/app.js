@@ -255,7 +255,7 @@ let lastCh=null; // the channel before this one, for the TV app remote's last-ch
 function tune(i){tuneFlip=false; const to=(i+CHANNELS.length)%CHANNELS.length;
   if(startOver&&to!==cur){if(startOver.ch===cur&&soOn()) startOver.leftAt=Date.now(); // leaving its From start: kept 2 minutes
     else if(startOver.ch===to){if(soFor(to)){delete startOver.leftAt; startOver.at=Date.now()} else startOver=null}} // back in time: it carries on
-  if(TV_APP&&to!==cur) lastCh=cur; if(to!==cur) appHaptic("tune"); cur=to; radioFor(cur);
+  if(TV_APP&&to!==cur) lastCh=cur; if(to!==cur) appHaptic("tune"); cur=to; radioFor(cur); fillPicture();
   countChannel(); browse=cur; clearDigits(); markGuide();
   showAddress(); aboutChannel();
   playingKey=null; tick(); showBanner(); if($("screen").classList.contains("strip-on")) renderStrip(); knobs(); vfd();
@@ -985,7 +985,33 @@ if(!APP&&/iPhone|iPod/.test(navigator.userAgent)&&!(navigator.standalone||matchM
     tip.innerHTML="For true full screen, tap <b>Share</b> then <b>Add to Home Screen</b>. Swipe to change channel.";
     tip.addEventListener("click",()=>tip.remove()); document.body.appendChild(tip); setTimeout(()=>tip.remove(),9000);
     try{sessionStorage.setItem("ogtv-ios-tip","1")}catch(e){}},6500)}
-function onFullscreenChange(){const sc=$("screen"); document.documentElement.classList.toggle("room-full",roomFull()); setOn(); if(retro) vfd(); // the page beneath the full-window TV isn't drawn (css: .room-full). The set's readout measured again at its new size (vfd)
+// Full screen shows the whole programme, 16:9, with black at the sides of a wider screen (a phone) or over and under it on a taller
+// one. Two fingers spread on the picture enlarge it until it covers the screen, and pinched bring it back, as in YouTube's own app (by
+// request, 13 Dec 2026: "make default video as default and make it true full screen if someone glides it as youtube does it"), in the
+// plain look and the retro set; on a computer, the trackpad's pinch, or Ctrl and the wheel. The picture follows the fingers. It holds
+// over channel changes until full screen is left, so each full screen starts with the whole picture. Enlarged, a phone loses about a
+// tenth off the top and the foot (which also takes off the black strips many programmes have of their own); sport loses it all at the
+// top, its score being at the foot.
+// Nothing to enlarge where the shapes already match, in Radio, or on a screen so long or square that a quarter of the picture would go
+let filled=false, pinch=null;
+function fillScale(){const sc=$("screen"), k=sc.clientWidth/sc.clientHeight/(16/9); return roomFull()&&!radio&&k>.8&&k<1.36&&Math.abs(k-1)>.008?Math.max(k,1/k):1}
+function fillPicture(z){if(!roomFull()) filled=false; const sc=$("screen"), max=fillScale(), at=z===undefined?(filled?max:1):z, on=max>1&&(filled||z!==undefined);
+  sc.classList.toggle("fill",on); if(!on) return; const low=CHANNELS[cur]&&CHANNELS[cur].group==="Sports"?.5:0; // how far the trim moves from the foot to the top
+  sc.style.setProperty("--fill-z",at.toFixed(4)); sc.style.setProperty("--fill-y",sc.clientWidth/sc.clientHeight>16/9?(-low*(at-1)*100).toFixed(2)+"%":"0%")}
+function setFilled(on){const was=filled; filled=on&&fillScale()>1; fillPicture(filled?undefined:1); if(!filled) setTimeout(()=>{if(!filled&&!pinch) fillPicture()},320); // it settles back to its own size first, then lets go
+  if(was===filled) return; appHaptic("tune"); let n=$("fillNote"); if(!n){n=document.createElement("div"); n.className="fill-note"; n.id="fillNote"; n.setAttribute("role","status"); $("screen").append(n)}
+  n.textContent=filled?"Filling the screen":"Whole picture"; n.classList.remove("on"); void n.offsetWidth; n.classList.add("on")}
+{const gap=e=>Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY), rm=$("room"), on={capture:true,passive:false};
+  rm.addEventListener("touchstart",e=>{if(e.touches.length===2&&roomFull()&&!pinch) pinch={d:Math.max(20,gap(e)),max:fillScale(),from:filled,z:0}},{capture:true,passive:true});
+  rm.addEventListener("touchmove",e=>{if(!pinch) return; e.preventDefault(); e.stopPropagation(); if(e.touches.length<2||pinch.max<=1) return; // two fingers are never a swipe, a volume slide or a refresh
+    const r=gap(e)/pinch.d, lo=1, hi=pinch.max, raw=(pinch.from?hi:lo)*r; pinch.z=raw>hi?hi+(Math.min(raw,hi*2)-hi)*.06:raw<lo?lo-(lo-Math.max(raw,.4))*.06:raw;
+    $("screen").classList.add("pinching"); fillPicture(pinch.z)},on);
+  const end=e=>{if(!pinch) return; e.stopPropagation(); if(e.cancelable) e.preventDefault(); if(e.touches.length) return; const p=pinch; pinch=null; $("screen").classList.remove("pinching"); if(!p.z) return;
+    const part=(p.z-1)/(p.max-1); setFilled(p.from?part>.7:part>.3)}; // a third of the way is enough, either way
+  rm.addEventListener("touchend",end,on); rm.addEventListener("touchcancel",end,on);
+  let w=0, wT=0; rm.addEventListener("wheel",e=>{if(!e.ctrlKey||!roomFull()) return; e.preventDefault(); clearTimeout(wT); wT=setTimeout(()=>w=0,250); w-=e.deltaY; if(Math.abs(w)>18&&w>0!==filled){setFilled(w>0); w=0}},{passive:false})}
+if(window.ResizeObserver) new ResizeObserver(()=>{if(!pinch) fillPicture()}).observe($("screen"));
+function onFullscreenChange(){const sc=$("screen"); fillPicture(); document.documentElement.classList.toggle("room-full",roomFull()); setOn(); if(retro) vfd(); // the page beneath the full-window TV isn't drawn (css: .room-full). The set's readout measured again at its new size (vfd)
   $("keyFs").textContent=roomFull()?"Exit full screen":"Full screen";
   sc.classList.toggle("pseudo-fs",roomFull()&&!retro); // plain look: the bare screen fills the room
   if(!roomFull()) try{screen.orientation&&screen.orientation.unlock&&screen.orientation.unlock()}catch(e){}
@@ -1136,7 +1162,7 @@ function renderRadio(){if(!radio) return; const ch=CHANNELS[cur], now=chNow(), s
   $("screen").classList.toggle("rd-art",!s.pending&&!s.live&&(!!ch.audio||!!s.v.heard||/ - Topic$/i.test(by))); // a song's audio track ("… - Topic"): its cover is square (css, full screen)
   if(el._h!==h){el._h=h; el.innerHTML=h} // rewritten only when it changes
   const b=$("rdBar"); if(b) b.style.width=s.live?"100%":s.pending||s.menu?"0%":Math.max(0,Math.min(100,(now-s.start)/(s.end-s.start)*100)).toFixed(1)+"%"}
-function applyRadio(on){radio=on; $("screen").classList.toggle("radio",on); ["radio","radioFs"].forEach(id=>$(id).setAttribute("aria-pressed",on));
+function applyRadio(on){radio=on; $("screen").classList.toggle("radio",on); fillPicture(); ["radio","radioFs"].forEach(id=>$(id).setAttribute("aria-pressed",on));
   if(!radioAuto) radioChoice[radioKind(cur)]=on; // turned on or off by hand: that holds for this kind of channel for the rest of the visit
   if(on){renderRadio(); track("radio-on","Radio on")}}
 function setRadio(on){if(retro) setFx(on?FX_RADIO:FX_START,true); else applyRadio(on)} // on the retro TV the Mode knob turns: to Radio, or back to where it starts, Tinted (by request)
@@ -1444,7 +1470,7 @@ function swapFeed(){if(DATA.apply()){cache.clear(); renderGuide()}}
 const reloadNow=()=>newCode&&(TV_APP||Date.now()-lastTouch>30*MIN&&(muted||!started));
 // The reloaded page comes straight back to this channel, playing (RESUME, near the top): a note in this tab's session
 // storage. A viewer still on the intro gets the intro again.
-function resumeMark(){if(!started)return; try{sessionStorage.setItem("ogtv-resume",JSON.stringify({at:Date.now(),ch:chSlug(CHANNELS[cur]),sound:!muted,...(PHONE_APP&&{radio:radioChoice}),...(PHONE_APP&&lookNow==="full"&&{full:{retro,by:fullBy,max:maxRetro}})}))}catch(e){}}
+function resumeMark(){if(!started)return; try{sessionStorage.setItem("ogtv-resume",JSON.stringify({at:Date.now(),ch:chSlug(CHANNELS[cur]),sound:!muted,...(PHONE_APP&&{radio:radioChoice}),...(PHONE_APP&&lookNow==="full"&&{full:{retro,by:fullBy,max:maxRetro,filled}})}))}catch(e){}}
 // The server's clock (the Date header) is the reference: a device more than 3 s off plays on the corrected clock
 async function syncClock(){
   try{const t0=Date.now(), r=await fetch("robots.txt?t="+t0,{method:"HEAD",cache:"no-store"}), t1=Date.now(), d=Date.parse(r.headers.get("date"));
@@ -1650,7 +1676,7 @@ function phoneLook(){if(!PHONE_APP) return; const h=document.documentElement, lo
   if(look===lookNow) return; const first=!lookNow; if(lookNow==="full"&&retro!==fullIn&&fullBy==="max") maxRetro=retro; lookNow=look; if(look!=="console") closeAbout(); else scrollTo(0,0); // About is the console's; upright again, the console from its top (not the card under it)
   $("room").classList.toggle("pseudo-fs",look!=="console"); h.classList.toggle("phone-console",look==="console");
   const once=look==="full"?fullOnce:null; if(once){fullOnce=null; clearTimeout(fullOnceT)} if(look==="full") fullBy=once?fullVia:"turn";
-  const want=look==="full"&&once==="retro"; if(look==="full") fullIn=want;
+  const want=look==="full"&&once==="retro"; if(look==="full"){fullIn=want; if(RESUME&&first&&RESUME.full) filled=!!RESUME.full.filled} // a refresh keeps the picture enlarged too
   if(look==="full"&&!(RESUME&&first)) radioChoice={}; // each full screen starts afresh: a music channel as its Radio, however it was opened (by request, 12 and 13 Dec 2026), any other as its picture. Radio turned off (or on) by hand holds for that full screen; kept for the visit, as on the website, it was off for days, the app staying open. A refresh keeps it
   radioAuto=true; try{if(retro!==want) setRetro(want); radioFor(cur)}finally{radioAuto=false}
   onFullscreenChange(); heroUpdate(true); appState()}
@@ -1814,6 +1840,7 @@ if(PHONE_APP){
     <li><b>Change channel:</b> swipe across the picture, or turn the record under it and tap a disc or Watch. Tap the channel's number for a number pad.</li>
     <li><b>Programme guide:</b> guide, at the foot of the screen: what's on every channel, now or at any hour today. Watch tunes to it.</li>
     <li><b>Full screen:</b> turn the phone sideways, or the full-screen button. There you have the channel list (tap the picture) and every look: Retro with its knobs, Radio and the rest. Turn the phone upright again for the console.</li>
+    <li><b>Fill the screen:</b> in full screen, spread two fingers on the picture and it covers the whole screen. Pinch them together for the whole picture again.</li>
     <li><b>Refresh:</b> glide down from the top of the picture, upright or in full screen, until the gold ring closes. In full screen, the same slide lower down is the volume.</li>
     <li><b>From the start:</b> the circular arrow plays the programme on now from its beginning; it turns gold while you are behind, and a tap goes back to live.</li>
     <li><b>Volume:</b> the phone's volume keys (in full screen, the retro TV's Volume knob is the same volume). OGTV opens muted: turn the volume up, or tap the speaker button, for its sound. The speaker button silences it again.</li>
