@@ -22,6 +22,15 @@ enum Scripts {
     }
 
     #if HOME
+    /// OGTV Home only, in YouTube's frame: its labels over the picture (the title and channel, share, More videos, its logo) are
+    /// hidden, as in the Android home build. YouTube's policies don't allow it: the App Store's OGTV has none of it
+    static let noLabels = """
+        (function(){if(!/(^|\\.)youtube(-nocookie)?\\.com$/.test(location.hostname)) return;
+          var css=".ytPlayerControlsContainerHost,.player-controls-background-container,.fullscreen-controls,.ytp-watermark,.ytp-chrome-top,.ytp-chrome-bottom,.ytp-gradient-top,.ytp-pause-overlay,.ytp-unmute,ytm-watch-player-controls,.player-controls-content,.player-controls-background{display:none!important}";
+          var add=function(){var s=document.createElement("style"); s.textContent=css; (document.head||document.documentElement).appendChild(s)};
+          if(document.documentElement) add(); else document.addEventListener("readystatechange",add,{once:true})})();
+        """
+
     /// OGTV Home only, in YouTube's frame: the sound plays on with the iPhone locked or another app in front. The frame is told it
     /// is always in view (its player pauses itself otherwise), and when iOS pauses the video as OGTV leaves the screen, it is
     /// started again; a pause OGTV or the lock screen asks for stays a pause. The lock screen's next and previous change channel.

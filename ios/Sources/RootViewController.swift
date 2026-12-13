@@ -44,6 +44,7 @@ final class RootViewController: UIViewController, WKNavigationDelegate, WKUIDele
         c.userContentController.addUserScript(WKUserScript(source: Scripts.page, injectionTime: .atDocumentStart, forMainFrameOnly: true))
         c.userContentController.add(self, name: "ogtv")
         #if HOME
+        c.userContentController.addUserScript(WKUserScript(source: Scripts.noLabels, injectionTime: .atDocumentStart, forMainFrameOnly: false))
         if OGTV.background { c.userContentController.addUserScript(WKUserScript(source: Scripts.keepPlaying, injectionTime: .atDocumentStart, forMainFrameOnly: false)) }
         c.userContentController.add(self, name: "ogtvMedia")
         #endif
