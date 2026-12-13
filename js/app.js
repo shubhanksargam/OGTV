@@ -1888,7 +1888,7 @@ if(PHONE_APP){
       tv=$(lookNow==="full"?"room":"main-tv"); FAR=lookNow==="full"&&e.touches[0].clientY<appEdges.t?Math.max(130,innerHeight*.5):130; y0=e.touches[0].clientY; x0=e.touches[0].clientX; d=0},how);
     on.addEventListener("touchmove",e=>{window.__plog&&(window.__mv=(window.__mv||0)+1)<60&&!root.classList.contains("pulling")&&__plog("H move y0="+y0+" y="+Math.round(e.touches[0].clientY)+" x="+Math.round(e.touches[0].clientX)+" x0="+x0+" d="+d); if(y0===null) return; const t=e.touches[0], dy=t.clientY-y0, dx=t.clientX-x0;
       if(IOS&&e.cancelable&&(d||dy>0&&dy>=Math.abs(dx))) e.preventDefault();
-      if(!d&&(dy<=SLOP||Math.abs(dx)>dy)){if(dy<0||Math.abs(dx)>12) y0=null; return} // up, or sideways: not a pull
+      if(!d&&(dy<=SLOP||Math.abs(dx)>dy)){if(dy<-SLOP||Math.abs(dx)>12) y0=null; return} // up, or sideways: not a pull. Up by more than a tremble: a finger's first move, a third of a pixel up, ended the pull on iPhones (Android's browser keeps such moves to itself; found 13 Dec 2026)
       if(lookNow==="console"&&scrollY>0){back(); return}
       if(!d){still(); root.classList.add("pulling")} d=Math.max(.1,dy-SLOP); if(!raf) raf=requestAnimationFrame(draw)},how);
     on.addEventListener("touchend",()=>{if(y0===null) return; d>=FAR?refresh():back()},{passive:true});
