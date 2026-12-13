@@ -1005,7 +1005,8 @@ html:has(.pseudo-fs){overflow:hidden} /* filling the window: no page scrollbar o
   .screen.radio.strip-on .sound{left:362px;right:auto}.screen.radio.strip-on .pause-fs{left:420px;right:auto}
   .screen.radio.strip-on:has(#startFs[hidden]) .sound{left:304px}.screen.radio.strip-on:has(#startFs[hidden]) .pause-fs{left:362px}
   .screen.radio .radio-screen>*{transition:opacity .3s ease}
-  .screen.radio.strip-on .radio-screen>*{opacity:.15}} /* the words step back under the strip and its buttons */
+  .screen.radio #yt{transition:opacity .3s ease}
+  .screen.radio.strip-on :is(.radio-screen>*,#yt){opacity:.15}} /* the words step back under the strip and its buttons, and the picture with them (by request, 13 Dec 2026: "the video is not blurred accordingly") */
 @container (orientation:landscape) and (max-height:340px){.screen.radio .sc-bar{display:none}}
 @container (orientation:landscape) and (max-height:524px) and (max-width:700px){ /* no room for them all beside the window: Sound and Pause over it */
   .screen.radio.strip-on .sound{left:auto;right:72px;bottom:auto;top:14px}.screen.radio.strip-on .pause-fs{left:auto;right:14px;bottom:auto;top:14px}}
