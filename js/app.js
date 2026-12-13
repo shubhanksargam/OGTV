@@ -1881,14 +1881,18 @@ if(PHONE_APP){
     const refresh=()=>{going=true; y0=null; cancelAnimationFrame(raf); resumeMark(); ease(420); place(96,1); el.style.opacity="1"; el.classList.add("spin"); appHaptic("tick");
       setTimeout(()=>{root.classList.add("refreshing"); if(!muted&&player){let v=10; const t=setInterval(()=>{try{player.setVolume(Math.max(0,--v)*10)}catch(e){} if(v<=0) clearInterval(t)},36)}},560);
       setTimeout(()=>location.reload(),1040)};
-    addEventListener("touchstart",e=>{if(y0!==null){back(); return} if(e.touches.length!==1||!can(e.touches[0])) return;
-      tv=$(lookNow==="full"?"room":"main-tv"); FAR=lookNow==="full"&&e.touches[0].clientY<appEdges.t?Math.max(130,innerHeight*.5):130; y0=e.touches[0].clientY; x0=e.touches[0].clientX; d=0},{passive:true});
-    addEventListener("touchmove",e=>{if(y0===null) return; const t=e.touches[0], dy=t.clientY-y0, dx=t.clientX-x0;
+    // An iPhone's own scrolling takes a finger for itself within a moment, and the page is then told no more of it (a pull was lost
+    // so now and then, 13 Dec 2026): there the console claims a pull down at its first move (not passive)
+    const on=IOS?$("main-tv"):window, how={passive:!IOS};
+    on.addEventListener("touchstart",e=>{if(y0!==null){back(); return} if(e.touches.length!==1||!can(e.touches[0])) return;
+      tv=$(lookNow==="full"?"room":"main-tv"); FAR=lookNow==="full"&&e.touches[0].clientY<appEdges.t?Math.max(130,innerHeight*.5):130; y0=e.touches[0].clientY; x0=e.touches[0].clientX; d=0},how);
+    on.addEventListener("touchmove",e=>{if(y0===null) return; const t=e.touches[0], dy=t.clientY-y0, dx=t.clientX-x0;
+      if(IOS&&e.cancelable&&(d||dy>0&&dy>=Math.abs(dx))) e.preventDefault();
       if(!d&&(dy<=SLOP||Math.abs(dx)>dy)){if(dy<0||Math.abs(dx)>12) y0=null; return} // up, or sideways: not a pull
       if(lookNow==="console"&&scrollY>0){back(); return}
-      if(!d){still(); root.classList.add("pulling")} d=Math.max(.1,dy-SLOP); if(!raf) raf=requestAnimationFrame(draw)},{passive:true});
-    addEventListener("touchend",()=>{if(y0===null) return; d>=FAR?refresh():back()},{passive:true});
-    addEventListener("touchcancel",back,{passive:true});
+      if(!d){still(); root.classList.add("pulling")} d=Math.max(.1,dy-SLOP); if(!raf) raf=requestAnimationFrame(draw)},how);
+    on.addEventListener("touchend",()=>{if(y0===null) return; d>=FAR?refresh():back()},{passive:true});
+    on.addEventListener("touchcancel",back,{passive:true});
     // At its top the console scrolls only down, so a pull, and a pull taken back, is the finger's alone (css: .down)
     addEventListener("scroll",()=>root.classList.toggle("down",scrollY>1),{passive:true});
     // The page starts dark but for the record, spinning on where the last one left it (index.html, css .phone-on: the plain page
