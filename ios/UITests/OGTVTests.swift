@@ -45,8 +45,9 @@ final class OGTVTests: XCTestCase {
     func test1Opening() {
         launch(opening: true)
         for i in 1...9 { shot("opening-\(i)"); Thread.sleep(forTimeInterval: 0.7) }
-        XCTAssertTrue(wait(90) { $0["started"] as? Bool == true }, "the console comes up after the opening: \(state())")
-        shot("console-first")
+        let up = wait(90) { $0["started"] as? Bool == true }
+        for i in 1...6 { shot("opening-iris-\(i)") }
+        XCTAssertTrue(up, "the console comes up after the opening: \(state())")
         Thread.sleep(forTimeInterval: 6)
         shot("console")
         let s = state()
@@ -62,7 +63,8 @@ final class OGTVTests: XCTestCase {
         XCTAssertTrue(wait(90) { $0["started"] as? Bool == true })
         Thread.sleep(forTimeInterval: 5)
         let plays = wait(25, playing)
-        note(plays ? "YouTube plays here: \(state())" : "YouTube does not play here: \(state())")
+        note(plays ? "YouTube plays here" : "YouTube does not play here")
+        for _ in 0..<4 { note("YouTube says: \((state()["youtube"] as? [String: Any] ?? [:]).map { "\($0.key)=\($0.value)" }.sorted().joined(separator: " | "))"); Thread.sleep(forTimeInterval: 3) }
         shot(plays ? "playing" : "not-playing")
         // the refresh: a short pull glides back, a full one loads OGTV again
         let from = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.22))
