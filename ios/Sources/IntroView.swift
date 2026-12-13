@@ -44,7 +44,7 @@ final class IntroView: UIView {
         stage.layer.addSublayer(clip)
         addGestureRecognizer(UITapGestureRecognizer(target: self, action: #selector(hurry)))
         if let u = Bundle.main.url(forResource: "ogtv_chime", withExtension: "m4a") { chime = try? AVAudioPlayer(contentsOf: u); chime?.prepareToPlay() }
-        guard let p = player else { return DispatchQueue.main.async { self.finish() } }
+        guard let p = player else { DispatchQueue.main.async { self.finish() }; return }
         p.isMuted = true // the clip has no sound of its own; the iPhone's other sound plays on
         p.preventsDisplaySleepDuringVideoPlayback = true
         p.actionAtItemEnd = .pause

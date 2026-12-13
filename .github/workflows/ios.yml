@@ -22,11 +22,13 @@ jobs:
       - run: cd ios && xcodegen
       - name: Both apps, for an iPhone
         run: |
-          cd ios
+          cd ios && mkdir -p build
           for s in OGTV OGTVHome; do
+            code=0
             xcodebuild -project OGTV.xcodeproj -scheme $s -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' \
-              -derivedDataPath build/dd CODE_SIGNING_ALLOWED=NO CODE_SIGN_IDENTITY="" build | grep -E "error:|warning:|BUILD" | sort -u || true
-            test -d build/dd/Build/Products/Release-iphoneos/$s.app
+              -derivedDataPath build/dd CODE_SIGNING_ALLOWED=NO CODE_SIGN_IDENTITY="" build > build/$s.txt 2>&1 || code=$?
+            grep -E "error:|warning:|\*\* BUILD" build/$s.txt | sort -u | cut -c1-400 || true
+            [ $code = 0 ] || exit $code
           done
           mkdir -p build/out
           pack(){ rm -rf build/p && mkdir -p build/p/Payload && cp -R "build/dd/Build/Products/Release-iphoneos/$1.app" build/p/Payload/ && (cd build/p && zip -qr "../out/$2" Payload); }
