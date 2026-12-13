@@ -2,102 +2,102 @@
 const LIVE = {
  "news": [
   {
-   "id": "ctMcDydV0C0",
-   "t": "Aaj Tak LIVE: PM Modi Foreign Tour | G20 | Canada | Rahul Gandhi | Mamata Banerjee | UP El",
-   "since": "2026-12-13T01:17:10Z",
+   "id": "EasQi3ukoZo",
+   "t": "BJP's New National Executive News LIVE: BJP ki naee rashtriy karyakarini ki ghoshna | Niti",
+   "since": "2026-12-13T08:36:57Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "nhJNDI1h8wA",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 13 December",
-   "since": "2026-12-13T01:11:11Z",
+   "id": "GdpimccinS8",
+   "t": "Big Breaking on SP Breaks Rank LIVE: tutegi sapa? | Delimitation Bill | Akhilesh | UP Elec",
+   "since": "2026-12-13T09:29:42Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "7wS4-pyOqnU",
-   "t": "Today Breaking News LIVE | PM Modi | Israel | Raja Bhaiya | Gold Rate | Yogi | Donald Trum",
-   "since": "2026-12-13T00:34:59Z",
+   "id": "Z6uF8i8ebsA",
+   "t": "Israel Protest LIVE : ijrayal men halat hue bekabu? LIVE | Netanyahu | Gadi Eisenkot | Tel",
+   "since": "2026-12-13T07:01:56Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "CpKX7fOln40",
-   "t": "Aaj Ka Rashifal, 13 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
-   "since": "2026-12-13T01:53:16Z",
+   "id": "SHMD1T87JFs",
+   "t": "Kahani Kursi Ki LIVE | Saurav Sharma: sansad hamle ke shahidon ko naman, sarkar ko rahul k",
+   "since": "2026-12-13T07:31:56Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "ugnpzYOrIDw",
-   "t": "Aaj Ki Taaza Khabar LIVE: PM Modi In Canada |Supriya Sule | UP Election | israel New PM | ",
-   "since": "2026-12-13T00:40:41Z",
+   "id": "NtRJpERgUQg",
+   "t": "Israel New PM LIVE: abhi-abhi netenyahu ko lekar aa gaee hila dene vali khabar | Breaking ",
+   "since": "2026-12-13T06:50:28Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "K9rgBhANiBk",
-   "t": "Breaking News LIVE: PM Modi Foreign Visit | PM Modi Ottawa Live | Rahul Gandhi | UP Electi",
-   "since": "2026-12-13T00:07:29Z",
+   "id": "mmFcq6QOGUw",
+   "t": "Israel Protest LIVE: Tel Aviv men Gadi Eisenkot sarkar ke khilaph bhari pradarshan | Benja",
+   "since": "2026-12-13T09:40:05Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "rxUs2HzYUjs",
-   "t": "Naya Savera LIVE: India-Canada rishton ki naee shuruaat | rannitik sajhedari par phokas | ",
-   "since": "2026-12-13T02:28:35Z",
+   "id": "iAUO5e31bZM",
+   "t": "Nation 2 Nation LIVE: G-20 men namo mantr! | PM Modi | India AtG20 | India Diplomacy | Glo",
+   "since": "2026-12-13T09:30:52Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "lHNU9wweW7g",
-   "t": "NDTV LIVE: India-Canada Trade Deal | Vandalur Tiger News | PM Canada Visit | India-US Deal",
-   "since": "2026-12-13T01:32:32Z",
+   "id": "dg-LudyHkJ0",
+   "t": "Chennai Tiger News | How Man-Eater Tiger 'T-37' Was Captured Alive After 9-Days Of Search ",
+   "since": "2026-12-13T09:19:38Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "R_CJQaOmYWo",
-   "t": "India Today LIVE: India-Canada Trade Deal | PM Modi | G20 Summit | Rahul Gandhi | Chennai ",
-   "since": "2026-12-13T01:46:03Z",
+   "id": "sbA2jJ_Dhug",
+   "t": "LIVE: Escaped Tiger Captured Alive In Chennai, Metal Barricades Installed To Prevent Anoth",
+   "since": "2026-12-13T09:16:38Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "ab4e1-j16nU",
-   "t": "Saudi-Houthi War LIVE: 55 Dead, Dozens Injured in Devastating Yemen Strike | WION",
-   "since": "2026-12-13T01:39:23Z",
+   "id": "Uy9vJfEP_h0",
+   "t": "Russia-Ukraine War LIVE: Russian Strikes Pound Kyiv, Explosions Rock Ukraine | WION",
+   "since": "2026-12-12T01:19:11Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "RNBybIg-GP8",
-   "t": "World News LIVE: US Declares Nuclear Emergency? | America On High Alert | Trump LIVE | US ",
-   "since": "2026-12-13T01:47:28Z",
+   "id": "skhH-ppLR2U",
+   "t": "US-Iran War LIVE: US Fires Nuclear-Capable ICBM In Major Deterrence Signal | World News | ",
+   "since": "2026-12-13T03:59:21Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "mICv6b1zKrQ",
+   "id": "vAuRhjr-7YQ",
    "t": "LIVE: Pro-Netanyahu Protesters Block Ayalon Highway in Tel Aviv | Anti-Eisenkot Demonstrat",
-   "since": "2026-12-12T20:48:06Z",
+   "since": "2026-12-13T08:39:49Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "K9sGDn7IX1g",
-   "t": "LIVE : Anant Singh ki beti Shivangi Singh ne talak ki bat kyon ki? | Rishikesh Kumar | Bre",
-   "since": "2026-12-13T02:45:01Z",
+   "id": "0MV-hu6IY08",
+   "t": "Nitish Kumar: nitish yug ka ant ya mastaraplan? JDU ki siyasat men bare badlav ke sanket |",
+   "since": "2026-12-13T09:25:12Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "o7jDq8t5hXg",
-   "t": "Khan Sir Accident: hadse ke bad khan sar par bari khabar, patna se dilli shipht hue khan s",
-   "since": "2026-12-11T09:14:44Z",
+   "id": "cUARzMaAp-c",
+   "t": "Parisiman bil ke paksh men kiya vot? Pappu Yadav ne bataee khud vajah Live | ABP Bihar New",
+   "since": "2026-12-13T06:58:51Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -111,23 +111,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Sd3bkHP2LI4",
-   "t": "‘GLOBALISM IS OVER!’ JD Vance Unveils Trump's America First Economic Revolution at G20 | L",
-   "since": "2026-12-13T02:16:46Z",
+   "id": "vrSOUHYpysk",
+   "t": "LIVE PM Modi in Canada: Mega Rally FOR Indian Diaspora Ahead of Meeting with Mark Carney |",
+   "since": "2026-12-12T14:29:52Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "ab4e1-j16nU",
-   "t": "Saudi-Houthi War LIVE: 55 Dead, Dozens Injured in Devastating Yemen Strike | WION",
-   "since": "2026-12-13T01:39:23Z",
+   "id": "Uy9vJfEP_h0",
+   "t": "Russia-Ukraine War LIVE: Russian Strikes Pound Kyiv, Explosions Rock Ukraine | WION",
+   "since": "2026-12-12T01:19:11Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "6eo4CESzNI8",
-   "t": "PM Modi LIVE: PM Narendra Modi Meets Canada's Mark Carney In Ottawa For High-Level Talks",
-   "since": "2026-12-13T01:34:22Z",
+   "id": "t93cnZrnnno",
+   "t": "Eisenkot Unveils Israel's Next Move! Hamas, Gaza And Trump's 20-point Plan | Netanyahu | L",
+   "since": "2026-12-12T18:06:23Z",
    "src": "Mint",
    "lang": "en"
   },
