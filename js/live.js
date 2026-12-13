@@ -2,95 +2,88 @@
 const LIVE = {
  "news": [
   {
-   "id": "EasQi3ukoZo",
-   "t": "BJP's New National Executive News LIVE: BJP ki naee rashtriy karyakarini ki ghoshna | Niti",
-   "since": "2026-12-13T08:36:57Z",
+   "id": "fXb9Y9BmfLU",
+   "t": "Amit Shah Exclusive : aajtak par amit shah LIVE | BJP | UP Election 2027 | Congress | Anja",
+   "since": "2026-12-13T15:31:16Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "GdpimccinS8",
-   "t": "Big Breaking on SP Breaks Rank LIVE: tutegi sapa? | Delimitation Bill | Akhilesh | UP Elec",
-   "since": "2026-12-13T09:29:42Z",
+   "id": "nJfyI4bhrMo",
+   "t": "Sandeep Chaudhary LIVE: BJP ke lie bhi kathin hai dagar gathbandhan ki |SP-Congress | UP E",
+   "since": "2026-12-13T13:28:33Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "Z6uF8i8ebsA",
-   "t": "Israel Protest LIVE : ijrayal men halat hue bekabu? LIVE | Netanyahu | Gadi Eisenkot | Tel",
-   "since": "2026-12-13T07:01:56Z",
+   "id": "zMrn8CCDa0E",
+   "t": "Akhilesh Yadav Ram Mandir Visit: akhilesh daura badla matdataon ka man?! | Ayodhya News | ",
+   "since": "2026-12-13T16:16:56Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "SHMD1T87JFs",
-   "t": "Kahani Kursi Ki LIVE | Saurav Sharma: sansad hamle ke shahidon ko naman, sarkar ko rahul k",
-   "since": "2026-12-13T07:31:56Z",
+   "id": "RfwQi5yQPS0",
+   "t": "Rahul Gandhi Akhilesh Yadav Alliance Update LIVE : rahul ki vajah se bura phansa akhilesh ",
+   "since": "2026-12-13T03:43:55Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "NtRJpERgUQg",
-   "t": "Israel New PM LIVE: abhi-abhi netenyahu ko lekar aa gaee hila dene vali khabar | Breaking ",
-   "since": "2026-12-13T06:50:28Z",
+   "id": "rBXG9rpkxLk",
+   "t": "Muslim Attack On Hindu LIVE: udaypur men hindu ki hatya karne vale muslimon ko pulis ne th",
+   "since": "2026-12-13T15:58:45Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "mmFcq6QOGUw",
-   "t": "Israel Protest LIVE: Tel Aviv men Gadi Eisenkot sarkar ke khilaph bhari pradarshan | Benja",
-   "since": "2026-12-13T09:40:05Z",
+   "id": "Eu3qFPDLEns",
+   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala EP 177 | PM Modi Canada Vis",
+   "since": "2026-12-13T15:31:20Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "iAUO5e31bZM",
-   "t": "Nation 2 Nation LIVE: G-20 men namo mantr! | PM Modi | India AtG20 | India Diplomacy | Glo",
-   "since": "2026-12-13T09:30:52Z",
-   "src": "DD News",
-   "lang": "hi"
-  },
-  {
-   "id": "dg-LudyHkJ0",
-   "t": "Chennai Tiger News | How Man-Eater Tiger 'T-37' Was Captured Alive After 9-Days Of Search ",
-   "since": "2026-12-13T09:19:38Z",
+   "id": "qJuYqKdAWZM",
+   "t": "Delimitation Bill Fallout: Congress-DMK Rift Shows No Signs Of Healing | NDTV Chai Stop",
+   "since": "2026-12-13T15:53:56Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "sbA2jJ_Dhug",
-   "t": "LIVE: Escaped Tiger Captured Alive In Chennai, Metal Barricades Installed To Prevent Anoth",
-   "since": "2026-12-13T09:16:38Z",
+   "id": "XGTOQhIQdhM",
+   "t": "Live: PM Modi's US Visit, Trump Confirms Bilateral At G20; India-US Trade Deal Breakthroug",
+   "since": "2026-12-13T15:44:38Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "Uy9vJfEP_h0",
-   "t": "Russia-Ukraine War LIVE: Russian Strikes Pound Kyiv, Explosions Rock Ukraine | WION",
-   "since": "2026-12-12T01:19:11Z",
+   "id": "t7TwdXhrcms",
+   "t": "Serbia Blast HORROR LIVE: Explosions Rip Through Factory, Massive Casualties Reported | WI",
+   "since": "2026-12-13T13:33:59Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "skhH-ppLR2U",
-   "t": "US-Iran War LIVE: US Fires Nuclear-Capable ICBM In Major Deterrence Signal | World News | ",
-   "since": "2026-12-13T03:59:21Z",
+   "id": "s3KqdHghC2c",
+   "t": "Trump Nuclear Warning LIVE: “Within Hours” Deadline? Iran Tensions Escalate | US News LIVE",
+   "since": "2026-12-13T14:53:33Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "vAuRhjr-7YQ",
-   "t": "LIVE: Pro-Netanyahu Protesters Block Ayalon Highway in Tel Aviv | Anti-Eisenkot Demonstrat",
-   "since": "2026-12-13T08:39:49Z",
+   "id": "cqEf5L7vNcw",
+   "t": "LIVE: ISRAEL ERUPTS! Netanyahu Backers Clash With Police as Eisenkot Supporters Rally IN T",
+   "since": "2026-12-13T15:52:08Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "0MV-hu6IY08",
-   "t": "Nitish Kumar: nitish yug ka ant ya mastaraplan? JDU ki siyasat men bare badlav ke sanket |",
-   "since": "2026-12-13T09:25:12Z",
+   "id": "x1X29Ab-5K8",
+   "t": "Khan Sir Health Latest Updates : sarjari ke bad khan sar ko dekhkar bhavuk ho jaenge! | Me",
+   "since": "2026-12-13T11:42:47Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -111,23 +104,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "vrSOUHYpysk",
-   "t": "LIVE PM Modi in Canada: Mega Rally FOR Indian Diaspora Ahead of Meeting with Mark Carney |",
-   "since": "2026-12-12T14:29:52Z",
+   "id": "7yEHOT56P1Y",
+   "t": "LIVE: Houthis Unleash Suicide Drones in Yemen's Aden Coastguard HQ | Is Saudi Arabia's Riy",
+   "since": "2026-12-13T10:40:46Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "Uy9vJfEP_h0",
-   "t": "Russia-Ukraine War LIVE: Russian Strikes Pound Kyiv, Explosions Rock Ukraine | WION",
-   "since": "2026-12-12T01:19:11Z",
+   "id": "t7TwdXhrcms",
+   "t": "Serbia Blast HORROR LIVE: Explosions Rip Through Factory, Massive Casualties Reported | WI",
+   "since": "2026-12-13T13:33:59Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "t93cnZrnnno",
-   "t": "Eisenkot Unveils Israel's Next Move! Hamas, Gaza And Trump's 20-point Plan | Netanyahu | L",
-   "since": "2026-12-12T18:06:23Z",
+   "id": "hgQ7YsM7UrM",
+   "t": "G20 Summit LIVE: World Leaders Arrive In Miami For High-Stakes Meeting| Carney In Miami | ",
+   "since": "2026-12-13T13:21:15Z",
    "src": "Mint",
    "lang": "en"
   },
