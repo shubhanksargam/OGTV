@@ -23,6 +23,8 @@ OGTV opens on Latest Mix, the last two days' trending videos from every channel,
 
 https://ogtv.co.in/latest-mix/ · Latest Mix on OGTV: the last two days' trending videos from every OGTV channel, ranked by how fast they are being watched and updated every hour. They play one after another, and any of them can be picked on the screen, free, with no sign-up.
 
+Logo: https://ogtv.co.in/img/logos/latest-mix.png · Picture: https://ogtv.co.in/img/share/latest-mix.png
+
 Good for: What's trending on YouTube in India today; The latest videos from Indian YouTube channels, the last two days; A home page of trending videos, news, cricket, comedy and tech, to pick from.
 
 No schedule: what is trending, the last two days (updated every hour), plays one after another; any can be picked. Now: BBL IN CHENNAI 🇮🇳 Melbourne Renegades v Perth Scorchers | Match 1 Highlights | (The Big Bash); Australia v New Zealand | First Test | Day Five Highlights (cricket.com.au); Avengers Doomsday with Ashish Chanchlani Ft. Chris Evans & Kevin Feige | Marvel Studios (ashish chanchlani vines); Australia v New Zealand 2026-27 | First Test | Day Four Highlights (cricket.com.au); Khan Sir Health Update: Patna ke 12 tanke hate, Medanta men mathe par lage 35 nae tanke (The Lallantop); WARRIORS at CAVALIERS | FULL GAME HIGHLIGHTS | December 12, 2026 (NBA); Captain Bhavika's Match-Winning 86 | IND W vs PAK W |Highlights | DP World Women's U19 Asia Cup 2026 (Sony Sports Network); Soda Shop par Hui Bhide aur Jetha ki nok-jhonk ! | FULL MOVIE | Taarak Mehta Ka Ooltah Chashmah (Taarak Mehta Ka Ooltah Chashmah); Costco Knows Something I Don't (Linus Tech Tips); Inside the POLAR BEAR Capital of the World 🇨🇦 (Travel with AK); The Best Way To Use Creatine (NEW Research) (Jeremy Ethier); Away in a Manger - SNL (Saturday Night Live).
@@ -31,6 +33,8 @@ No schedule: what is trending, the last two days (updated every hour), plays one
 
 https://ogtv.co.in/just-news/ · Just News on OGTV: 24x7 news, free and always on. Live streams from Aaj Tak, ABP News, NDTV India and India TV.
 
+Logo: https://ogtv.co.in/img/logos/just-news.png · Picture: https://ogtv.co.in/img/share/just-news.png
+
 Good for: Live news, 24x7; Live news streams from Indian news channels; News to keep on in the background.
 
 Live streams, around the clock.
@@ -38,6 +42,8 @@ Live streams, around the clock.
 ## 3 · Khabar (News)
 
 https://ogtv.co.in/khabar/ · Khabar on OGTV: Hindi news & analysis, free and always on. Videos from BBC News Hindi, The Lallantop, Khabargaon and Newslaundry Hindi.
+
+Logo: https://ogtv.co.in/img/logos/khabar.png · Picture: https://ogtv.co.in/img/share/khabar.png
 
 Good for: Hindi news and analysis; Hindi news online, all day.
 
@@ -66,6 +72,8 @@ Playing this week: Kyon dubi Sahara India Company? (Khabargaon); Supriya Sule ko
 
 https://ogtv.co.in/magadh-times/ · Magadh Times on OGTV: bihar & Jharkhand news: bulletins, the day's roundups, ground reports & analysis, only the last two days, free and always on.
 
+Logo: https://ogtv.co.in/img/logos/magadh-times.png · Picture: https://ogtv.co.in/img/share/magadh-times.png
+
 Good for: Bihar and Jharkhand news; Bihar news roundups and analysis.
 
 Today:
@@ -93,6 +101,8 @@ Playing this week: Top News: phataphat dekhen aaj ki bari khabar |Delimitation B
 
 https://ogtv.co.in/newsroom/ · Newsroom on OGTV: vantage with Palki Sharma, IGR, Firstpost, WION, Mint, Bloomberg & Zerodha: only the last two days, free and always on.
 
+Logo: https://ogtv.co.in/img/logos/newsroom.png · Picture: https://ogtv.co.in/img/share/newsroom.png
+
 Good for: Vantage with Palki Sharma; World news from an Indian point of view: WION, Firstpost and India Global Review; The last two days of world affairs, with Mint and Bloomberg.
 
 Live streams, around the clock.
@@ -100,6 +110,8 @@ Live streams, around the clock.
 ## 6 · Gyaan (Knowledge)
 
 https://ogtv.co.in/gyaan/ · Gyaan on OGTV: history, space & explainers: Tarikh, HISTORY TV18, ISRO, Timeline, free and always on. Videos from Tarikh and Mohak Mangal.
+
+Logo: https://ogtv.co.in/img/logos/gyaan.png · Picture: https://ogtv.co.in/img/share/gyaan.png
 
 Good for: Indian history: Lallantop's Tarikh and HISTORY TV18; World history documentaries; Space and India explainers; General knowledge videos; The PMO's and the Indian Army's videos.
 
@@ -121,6 +133,8 @@ Playing this week: All China's dynasties explained in 7 minutes (5,000 years of 
 
 https://ogtv.co.in/discover/ · Discover on OGTV: science, free and always on. Videos from Binocs Ki Duniya, Science ABC, Animal Planet India and Infinity Stream.
 
+Logo: https://ogtv.co.in/img/logos/discover.png · Picture: https://ogtv.co.in/img/share/discover.png
+
 Good for: Science videos and experiments.
 
 Today:
@@ -132,6 +146,8 @@ Playing this week: When Cats Turn Aggressive, Jackson Galaxy Steps In (Animal Pl
 
 https://ogtv.co.in/curious/ · Curious on OGTV: science & maths explainers, free and always on. Videos from Numberphile, minutephysics, CGP Grey and Steve Mould.
 
+Logo: https://ogtv.co.in/img/logos/curious.png · Picture: https://ogtv.co.in/img/share/curious.png
+
 Good for: Science and maths explainers.
 
 Today:
@@ -142,6 +158,8 @@ Playing this week: The Insane Engineering of the F-14 Tomcat (Real Engineering);
 ## 9 · India in Data (Knowledge)
 
 https://ogtv.co.in/india-in-data/ · India in Data on OGTV: maps, data, infrastructure & explainers: Khan Sir, Life on Wheels, Think School, free and always on. Videos from Khan Sir.
+
+Logo: https://ogtv.co.in/img/logos/india-in-data.png · Picture: https://ogtv.co.in/img/share/india-in-data.png
 
 Good for: Maps, charts and data stories about India; Khan Sir's GS explainers; India's infrastructure: highways, bridges, metros and mega projects; Business case studies about India.
 
@@ -157,6 +175,8 @@ Playing this week: Everything You Know About Indian E-Commerce Is Wrong (Breakdo
 ## 10 · Classroom (Knowledge)
 
 https://ogtv.co.in/classroom/ · Classroom on OGTV: data & AI engineering, UPSC & lectures, free and always on. Videos from NPTEL IIT Kharagpur, MIT OpenCourseWare, Stanford Online and NPTEL.
+
+Logo: https://ogtv.co.in/img/logos/classroom.png · Picture: https://ogtv.co.in/img/share/classroom.png
 
 Good for: UPSC lectures and current affairs; NPTEL, MIT and Stanford lectures; AI and data engineering lectures, including data engineering in Hindi.
 
@@ -182,6 +202,8 @@ Playing this week: Lecture -18 : Quadratic bar elements, quadrilateral elements 
 
 https://ogtv.co.in/digital-system-design/ · Digital System Design on OGTV: IIT Madras's course from its BS in Electronic Systems, all 62 lectures in order on a loop that goes on and on, from what a digital system is and Verilog to FPGAs, memory, CPUs and SoCs. Free, with no sign-up.
 
+Logo: https://ogtv.co.in/img/logos/digital-system-design.png · Picture: https://ogtv.co.in/img/share/digital-system-design.png
+
 Good for: IIT Madras's Digital System Design lectures; Verilog, FPGA and digital design lectures, in order; How a CPU and an SoC are designed, lecture by lecture.
 
 Today:
@@ -192,6 +214,8 @@ Playing this week: L51: SoC: architecture fundamentals (IIT Madras: Digital Syst
 ## 12 · Tech (Knowledge)
 
 https://ogtv.co.in/tech/ · Tech on OGTV: gadgets, explainers, cars & bikes, free and always on. Videos from Technical Guruji, Tech Burner, Beebom and C4ETech.
+
+Logo: https://ogtv.co.in/img/logos/tech.png · Picture: https://ogtv.co.in/img/share/tech.png
 
 Good for: Gadget reviews and tech explainers; Car and bike reviews.
 
@@ -211,6 +235,8 @@ Playing this week: Turbo V8 LS-swap Nissan 200SX v BMW M2: DRAG RACE (carwow); I
 ## 13 · Paisa (Knowledge)
 
 https://ogtv.co.in/paisa/ · Paisa on OGTV: money: The Daily Brief, Markets by Zerodha & investing, free and always on. Videos from Ankur Warikoo, Zero1 by Zerodha and CA Rachana Ranade.
+
+Logo: https://ogtv.co.in/img/logos/paisa.png · Picture: https://ogtv.co.in/img/share/paisa.png
 
 Good for: The Daily Brief and Markets by Zerodha; Stock market and investing basics.
 
@@ -234,6 +260,8 @@ Playing this week: Atomberg goes public, still only-fan company (Markets by Zero
 
 https://ogtv.co.in/baatcheet/ · Baatcheet on OGTV: podcasts & long interviews: Raj Shamani, Neelesh Misra's Slow Interview, Lallantop's GITN, free and always on. Videos from Raj Shamani.
 
+Logo: https://ogtv.co.in/img/logos/baatcheet.png · Picture: https://ogtv.co.in/img/share/baatcheet.png
+
 Good for: The Slow Interview with Neelesh Misra; The Lallantop's Guest in the Newsroom (GITN) long interviews; Indian podcasts: Raj Shamani, BeerBiceps and Nikhil Kamath.
 
 Today:
@@ -244,6 +272,8 @@ Playing this week: Sarthak Goswami EXPOSES the CJP, DESTROYS Journalism, and Fak
 ## 15 · Niche (Knowledge)
 
 https://ogtv.co.in/niche/ · Niche on OGTV: rare, offbeat & curious, free and always on. Videos from Primitive Technology, Tom Scott, Half as Interesting and Wendover Productions.
+
+Logo: https://ogtv.co.in/img/logos/niche.png · Picture: https://ogtv.co.in/img/share/niche.png
 
 Good for: Rare, offbeat and curious videos.
 
@@ -259,6 +289,8 @@ Playing this week: Ek prem katha ( Ek Prem Katha ) · 28 Nov 2026 (Prasar Bharat
 ## 16 · Cricket (Sports)
 
 https://ogtv.co.in/cricket/ · Cricket on OGTV: today's highlights from every major match, India & IPL first, free and always on. Videos from First Sports with Rupha Ramani (Firstpost).
+
+Logo: https://ogtv.co.in/img/logos/cricket.png · Picture: https://ogtv.co.in/img/share/cricket.png
 
 Good for: Today's cricket highlights; India and IPL highlights.
 
@@ -282,6 +314,8 @@ Playing this week: Day 01 Highlights · 2nd Test, Sri Lanka vs India 2026 (Sri L
 
 https://ogtv.co.in/khel/ · Khel on OGTV: Olympics, Asian Games & Indian sport, free and always on. Videos from ChessBase India and First Sports with Rupha Ramani (Firstpost).
 
+Logo: https://ogtv.co.in/img/logos/khel.png · Picture: https://ogtv.co.in/img/share/khel.png
+
 Good for: Olympics and Asian Games videos; Indian sport.
 
 Today:
@@ -303,6 +337,8 @@ Playing this week: The very first game between Vishy Anand and Praggnanandhaa (C
 
 https://ogtv.co.in/cricket-classics/ · Cricket Classics on OGTV: world Cups & great finishes, free and always on. Videos from New Zealand Cricket and Sony Sports Network.
 
+Logo: https://ogtv.co.in/img/logos/cricket-classics.png · Picture: https://ogtv.co.in/img/share/cricket-classics.png
+
 Good for: Cricket World Cup classics and great finishes; Old cricket matches.
 
 Today:
@@ -313,6 +349,8 @@ Playing this week: Niall O'Brien's fighting performance against Pakistan (ICC: B
 ## 19 · Football (Sports)
 
 https://ogtv.co.in/football/ · Football on OGTV: this week's matches: Premier League, LaLiga, UCL, ISL & more, free and always on. Videos from UEFA, Premier League and Indian Super League.
+
+Logo: https://ogtv.co.in/img/logos/football.png · Picture: https://ogtv.co.in/img/share/football.png
 
 Good for: Football highlights: Premier League, LaLiga, Champions League and ISL.
 
@@ -331,6 +369,8 @@ Playing this week: Aakhiri palon men gogau ne chhina point! (Indian Super League
 ## 20 · International Sports (Sports)
 
 https://ogtv.co.in/international-sports/ · International Sports on OGTV: Olympics, F1, tennis, NBA & world sport, free and always on. Videos from ChessBase India, ATP Tour, FIBA Basketball and WTA.
+
+Logo: https://ogtv.co.in/img/logos/international-sports.png · Picture: https://ogtv.co.in/img/share/international-sports.png
 
 Good for: F1, tennis and NBA highlights; World sport.
 
@@ -352,6 +392,8 @@ Playing this week: Izan Guevara: "I grew up watching my future rivals on TV" �
 ## 21 · Sehat (Lifestyle)
 
 https://ogtv.co.in/sehat/ · Sehat on OGTV: sports fitness, army & Soviet-style training, yoga & FitTuber, free and always on. Videos from Fit Tuber and Fit Tuber Hindi.
+
+Logo: https://ogtv.co.in/img/logos/sehat.png · Picture: https://ogtv.co.in/img/share/sehat.png
 
 Good for: Home workouts, yoga and fitness training; Army and sports fitness training; FitTuber's health and diet tips.
 
@@ -376,6 +418,8 @@ Playing this week: Yoga for Constipation, Gas & Acidity (Satvic Yoga); The Pract
 
 https://ogtv.co.in/rasoi/ · Rasoi on OGTV: cooking, free and always on. Videos from Kabita's Kitchen, Nisha Madhulika, Hebbars Kitchen Hindi and Masala Kitchen.
 
+Logo: https://ogtv.co.in/img/logos/rasoi.png · Picture: https://ogtv.co.in/img/share/rasoi.png
+
 Good for: Indian recipes and cooking videos.
 
 Today:
@@ -386,6 +430,8 @@ Playing this week: Veg Crispy Honey Chilli Noodles Recipe (Your Food Lab); Jhatp
 ## 23 · Safar (Lifestyle)
 
 https://ogtv.co.in/safar/ · Safar on OGTV: travel, India & the world, free and always on. Videos from Beautiful Destinations, Nomad Shubham, Visa2explore and Travelling Mantra.
+
+Logo: https://ogtv.co.in/img/logos/safar.png · Picture: https://ogtv.co.in/img/share/safar.png
 
 Good for: Travel videos from India and the world.
 
@@ -404,6 +450,8 @@ Playing this week: Extreme Gobi Desert Challenge in Mongolia 🇲🇳 (Nomad Shu
 
 https://ogtv.co.in/bachche/ · Bachche on OGTV: kids, free and always on. Videos from Binocs Ki Duniya, Science ABC, Animal Planet India and Infinity Stream.
 
+Logo: https://ogtv.co.in/img/logos/bachche.png · Picture: https://ogtv.co.in/img/share/bachche.png
+
 Good for: Stories and rhymes for children; Science for kids.
 
 Today:
@@ -416,6 +464,8 @@ Playing this week: If Gravity in Space Is 90% as Strong as on Earth, Why Do Astr
 ## 25 · Aangan (Entertainment)
 
 https://ogtv.co.in/aangan/ · Aangan on OGTV: the family TV of an Indian home, in Hindi. Aarti, Doordarshan classics, kahaniyan, kavi sammelan, wildlife, Taarak Mehta, KBC and old songs.
+
+Logo: https://ogtv.co.in/img/logos/aangan.png · Picture: https://ogtv.co.in/img/share/aangan.png
 
 Good for: Family TV: Taarak Mehta, Doordarshan classics and kavi sammelan; Morning aarti and kahaniyan.
 
@@ -445,6 +495,8 @@ Playing this week: Shrimaan Shrimati Phir Se - Ep 14 - Full Episode - 30th March
 
 https://ogtv.co.in/comedy/ · Comedy on OGTV: stand-up, sketches & shows, free and always on. Videos from Whose Line Is It Anyway?, Saturday Night Live and Brooklyn Nine-Nine.
 
+Logo: https://ogtv.co.in/img/logos/comedy.png · Picture: https://ogtv.co.in/img/share/comedy.png
+
 Good for: Stand-up comedy and sketches.
 
 Today:
@@ -455,6 +507,8 @@ Playing this week: Brooklyn 99 but It’s The Squad Flexing Their Brains (Brookl
 ## 27 · Purvaiya (Entertainment)
 
 https://ogtv.co.in/purvaiya/ · Purvaiya on OGTV: regional news, legends, travel & vlogs, free and always on. Live streams from News18 Bihar Jharkhand, Zee Bihar Jharkhand and ABP Bihar.
+
+Logo: https://ogtv.co.in/img/logos/purvaiya.png · Picture: https://ogtv.co.in/img/share/purvaiya.png
 
 Good for: Bihar and Jharkhand: regional news, legends, travel and vlogs; Bihar and Jharkhand entertainment: Chhath and festivals, Sharda Sinha, food and village vlogs.
 
@@ -482,6 +536,8 @@ Playing this week: Manoj Tiwari on Lalu Yadav: lalu yadav ko bharat ratn dene ki
 
 https://ogtv.co.in/fiction/ · Fiction on OGTV: web series, short films & DD classics, free and always on. Videos from Chanakya (1991), Ramayan (Tilak) and Upanishad Ganga (Chinmaya).
 
+Logo: https://ogtv.co.in/img/logos/fiction.png · Picture: https://ogtv.co.in/img/share/fiction.png
+
 Good for: Web series and short films; Doordarshan classic serials.
 
 Today:
@@ -500,6 +556,8 @@ Playing this week: The Side of Jaideep Ahlawat You’ve Never Seen Before (Royal
 
 https://ogtv.co.in/retro-movies/ · Retro Movies on OGTV: Classic Hindi films, free and always on. Videos from Goldmines Bollywood, Ultra Movie Parlour, Rajshri and Shemaroo Movies.
 
+Logo: https://ogtv.co.in/img/logos/retro-movies.png · Picture: https://ogtv.co.in/img/share/retro-movies.png
+
 Good for: Old Hindi movies.
 
 Today:
@@ -514,6 +572,8 @@ Playing this week: Paap Ki Kamaee (1990) Hindi Full Movie Mithun Chakraborty & K
 ## 30 · Classics (Entertainment)
 
 https://ogtv.co.in/classics/ · Classics on OGTV: great films from India & the world, free and always on. Videos from Mosfilm, Shemaroo 4K Premium and Indian parallel cinema.
+
+Logo: https://ogtv.co.in/img/logos/classics.png · Picture: https://ogtv.co.in/img/share/classics.png
 
 Good for: Great films from India and the world.
 
@@ -531,6 +591,8 @@ Playing this week: Ajay {HD} Hindi Full Movie - Sunny Deol - Karisma Kapoor - Su
 
 https://ogtv.co.in/south-gems/ · South Gems on OGTV: critically acclaimed South Indian films, in Hindi, free and always on. Videos from .
 
+Logo: https://ogtv.co.in/img/logos/south-gems.png · Picture: https://ogtv.co.in/img/share/south-gems.png
+
 Good for: South Indian movies in Hindi; Hindi-dubbed South films such as Drishyam, Kaithi, Vikram Vedha and 96.
 
 Today:
@@ -542,6 +604,8 @@ Playing this week: Vikram Vedha (Tamil, 2017) (Goldmines); Agent Sai Srinivasa A
 
 https://ogtv.co.in/select/ · Select on OGTV: favourites, free and always on. Indie, Bollywood and global hits, Dhurandhar, Saiyaara, the F1 film's songs, Diljit Dosanjh, Karan Aujla and Mirzapur.
 
+Logo: https://ogtv.co.in/img/logos/select.png · Picture: https://ogtv.co.in/img/share/select.png
+
 Good for: Favourite songs: Indian and global hits, Dhurandhar, Saiyaara, Diljit Dosanjh and Karan Aujla.
 
 Today:
@@ -552,6 +616,8 @@ Playing this week: Hero · Martin Garrix, JVKE (Martin Garrix); Kana Yaari · Ka
 ## 33 · Desi Pop (Music)
 
 https://ogtv.co.in/desi-pop/ · Desi Pop on OGTV: arijit, Shreya Ghoshal, this week's trending songs, trending on Reels & India's OG artists, free and always on. Videos from Seedhe Maut.
+
+Logo: https://ogtv.co.in/img/logos/desi-pop.png · Picture: https://ogtv.co.in/img/share/desi-pop.png
 
 Good for: The songs trending on Instagram Reels and YouTube Shorts in India; This week's trending Hindi songs; Arijit Singh and Shreya Ghoshal songs.
 
@@ -580,6 +646,8 @@ Playing this week: Sar Aankhon Pe Mere (Zee Music: best of Arijit Singh); O Soni
 
 https://ogtv.co.in/drive/ · Drive on OGTV: road-trip songs, free and always on. Videos from Road trip songs everyone knows, Classic rock road trip and Top 100 Bollywood travel songs.
 
+Logo: https://ogtv.co.in/img/logos/drive.png · Picture: https://ogtv.co.in/img/share/drive.png
+
 Good for: Road-trip songs; A driving playlist.
 
 Today:
@@ -590,6 +658,8 @@ Playing this week: Wo Ajnabee (Road Trip Bollywood); Aaj Kal Zindagi Full Video 
 ## 35 · Vibe (Music)
 
 https://ogtv.co.in/vibe/ · Vibe on OGTV: dance and concert bangers, free and always on. Bollywood dance anthems, Punjabi bangers, the world's party hits from Gangnam Style to Despacito, and a concert hour of stadium anthems.
+
+Logo: https://ogtv.co.in/img/logos/vibe.png · Picture: https://ogtv.co.in/img/share/vibe.png
 
 Good for: Dance and party songs, desi and international; Bollywood dance anthems and Punjabi bangers; Concert and stadium anthems.
 
@@ -607,6 +677,8 @@ Playing this week: Gentleman · PSY (Psy - Topic); Arabic Kuthu · Anirudh Ravic
 
 https://ogtv.co.in/2010s-hits/ · 2010s Hits on OGTV: Bollywood 2010-2019, and KK, free and always on. Videos from Bollywood 2010-2015 and Bollywood nostalgia 2007-2016.
 
+Logo: https://ogtv.co.in/img/logos/2010s-hits.png · Picture: https://ogtv.co.in/img/share/2010s-hits.png
+
 Good for: Bollywood songs from 2010 to 2019.
 
 Today:
@@ -619,6 +691,8 @@ Playing this week: Paisa Paisa Full Video Song (Bollywood nostalgia 2007-2016); 
 ## 37 · 2000s Hits (Music)
 
 https://ogtv.co.in/2000s-hits/ · 2000s Hits on OGTV: Bollywood 2000-2009, and KK, free and always on. Videos from Hindi 2000s Hits, All Out 00s Hindi and Bollywood in the 00s.
+
+Logo: https://ogtv.co.in/img/logos/2000s-hits.png · Picture: https://ogtv.co.in/img/share/2000s-hits.png
 
 Good for: Bollywood songs from 2000 to 2009.
 
@@ -633,6 +707,8 @@ Playing this week: Bani Bani - Main Prem Ki Diwani Hoon - Kareena Kapoor, Hrithi
 
 https://ogtv.co.in/90s-hits/ · 90s Hits on OGTV: Bollywood 1990-1999, free and always on. Videos from Indian songs of 1995 and Kumar Sanu hits.
 
+Logo: https://ogtv.co.in/img/logos/90s-hits.png · Picture: https://ogtv.co.in/img/share/90s-hits.png
+
 Good for: 90s Bollywood songs; Kumar Sanu and Alka Yagnik songs, and 90s audio jukeboxes.
 
 Today:
@@ -643,6 +719,8 @@ Playing this week: Tere Joban Ka Main (Indian songs of 1995); Tere Liye Janam (S
 ## 39 · Deccan Chargers (Music)
 
 https://ogtv.co.in/deccan-chargers/ · Deccan Chargers on OGTV: anirudh, A. R. Rahman, Ilaiyaraaja, Keeravaani & South Indian bangers, free and always on. Videos from Kannada banger songs.
+
+Logo: https://ogtv.co.in/img/logos/deccan-chargers.png · Picture: https://ogtv.co.in/img/share/deccan-chargers.png
 
 Good for: Telugu, Tamil, Malayalam and Kannada songs; Anirudh and A. R. Rahman songs.
 
@@ -674,6 +752,8 @@ Playing this week: Guru (Tamil) - Aaruyirae Video (Sony Music South: best of A.R
 
 https://ogtv.co.in/anthems/ · Anthems on OGTV: Coldplay & friends, free and always on. Videos from Coldplay, Imagine Dragons, OneRepublic mix and Coldplay official videos.
 
+Logo: https://ogtv.co.in/img/logos/anthems.png · Picture: https://ogtv.co.in/img/share/anthems.png
+
 Good for: Coldplay and stadium anthems.
 
 Today:
@@ -684,6 +764,8 @@ Playing this week: Imagine Dragons - On Top Of The World (Official Music Video) 
 ## 41 · Global Hits (Music)
 
 https://ogtv.co.in/global-hits/ · Global Hits on OGTV: the world's top international hits, and an hour of Ed Sheeran, free and always on. Videos from Best music videos of all time.
+
+Logo: https://ogtv.co.in/img/logos/global-hits.png · Picture: https://ogtv.co.in/img/share/global-hits.png
 
 Good for: The world's top hits, in English and every language; Ed Sheeran's songs, an hour of them every evening.
 
@@ -704,6 +786,8 @@ Playing this week: Timbaland - Apologize ft. OneRepublic (YouTube Charts: Top 10
 
 https://ogtv.co.in/gym/ · Gym on OGTV: Punjabi, desi hip-hop, rap, rock & phonk bangers, free and always on. Videos from Greatest rock workout songs and Hyped Punjabi gym songs.
 
+Logo: https://ogtv.co.in/img/logos/gym.png · Picture: https://ogtv.co.in/img/share/gym.png
+
 Good for: Workout music: Punjabi gym songs, desi hip-hop, rap, rock and phonk.
 
 Today:
@@ -723,6 +807,8 @@ Playing this week: KORDHELL - FATALITY (Aggressive gym phonk); DARK LADY (Aggres
 ## 43 · Punjabi (Music)
 
 https://ogtv.co.in/punjabi/ · Punjabi on OGTV: karan Aujla, Diljit, Shubh, Sidhu Moose Wala & Punjabi bangers, free and always on. Videos from Sidhu Moose Wala and Iconic Punjabi Hits.
+
+Logo: https://ogtv.co.in/img/logos/punjabi.png · Picture: https://ogtv.co.in/img/share/punjabi.png
 
 Good for: Punjabi songs: Karan Aujla, Diljit Dosanjh and Shubh.
 
@@ -747,6 +833,8 @@ Playing this week: Red Eyes (Karan Aujla: official music videos); It's Okay God 
 
 https://ogtv.co.in/raag/ · Raag on OGTV: sitar, santoor, classical voices & Coke Studio, free and always on. Videos from Coke Studio Pakistan, Anoushka Shankar and Coke Studio India.
 
+Logo: https://ogtv.co.in/img/logos/raag.png · Picture: https://ogtv.co.in/img/share/raag.png
+
 Good for: Indian classical music: sitar, santoor and classical voices; Coke Studio; Calm music to study or work to.
 
 Today:
@@ -764,6 +852,8 @@ Playing this week: Tu Kuja Man Kuja · Shiraz Uppal & Rafaqat Ali Khan (Coke Stu
 ## 45 · Sadabahar (Music)
 
 https://ogtv.co.in/sadabahar/ · Sadabahar on OGTV: evergreen hits of the 60s, 70s & 80s: Kishore, Lata, Rafi & Mukesh, free and always on. Videos from Shemaroo Filmi Gaane.
+
+Logo: https://ogtv.co.in/img/logos/sadabahar.png · Picture: https://ogtv.co.in/img/share/sadabahar.png
 
 Good for: Old Hindi songs non-stop; Evergreen hits of Kishore Kumar, Lata Mangeshkar, Mohammed Rafi and Mukesh; 60s, 70s and 80s Bollywood songs.
 
@@ -788,6 +878,8 @@ Playing this week: Aaj Humaare Dil Mein (Bollywood Classics: Lata Mangeshkar hit
 
 https://ogtv.co.in/bhakti/ · Bhakti on OGTV: devotional, today's trending bhajans, and the coming festival's bhajans, free and always on. Videos from T-Series Bhakti Sagar.
 
+Logo: https://ogtv.co.in/img/logos/bhakti.png · Picture: https://ogtv.co.in/img/share/bhakti.png
+
 Good for: Bhajans non-stop; Hanuman Chalisa and morning aarti; The coming festival's bhajans.
 
 Today:
@@ -807,6 +899,8 @@ Playing this week: Somvar Special shiv bhajan I Duniya Hai Shankar Ki Maya I ANU
 ## 47 · Sargam (Music)
 
 https://ogtv.co.in/sargam/ · Sargam on OGTV: background scores without vocals, free and always on. Hans Zimmer, the Batman, Spider-Man and Marvel themes, Game of Thrones and other series' themes, lofi, sitar, santoor and flute, and rain, zen and calming music for the night.
+
+Logo: https://ogtv.co.in/img/logos/sargam.png · Picture: https://ogtv.co.in/img/share/sargam.png
 
 Good for: Hans Zimmer's scores and film themes: Batman, Spider-Man, Marvel, Game of Thrones; Instrumental music without vocals: lofi, sitar, santoor and flute; Calming music: rain sounds, zen, Buddhist and cortisol reset music.
 

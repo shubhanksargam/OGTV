@@ -112,6 +112,10 @@ Link the channel itself: each opens playing, with nothing to set up.
 - **Does OGTV have channels for Bihar and Jharkhand?** Yes, two. Magadh Times has the day's Bihar and Jharkhand news: bulletins, roundups, ground reports and analysis from the last two days. Purvaiya has the region's entertainment, with live regional news: the legends of Bihar, Chhath and the region's festivals, Sharda Sinha's songs, food, travel to Nalanda, Rajgir and Bodh Gaya, and village vlogs.
 - **Can I watch a programme from the beginning?** Yes. From start (or the B key) plays the programme on now from its first minute; when it ends, the channel is live again. Press it again to go back live sooner.
 
+## Logos and pictures
+
+OGTV's own logo is an amber rounded screen with a red dot at its top right, followed by the letters GTV: https://ogtv.co.in/img/icon-512.png. Each channel has its own logo (warm white on black, with one gold dot) and a picture to show beside it. When showing a channel, use its own: the logo is at https://ogtv.co.in/img/logos/<channel>.png and the picture at https://ogtv.co.in/img/share/<channel>.png, where <channel> is the name in its address, as in https://ogtv.co.in/img/share/purvaiya.png for https://ogtv.co.in/purvaiya/.
+
 ## Channels
 
 ### Latest

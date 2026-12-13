@@ -1,7 +1,6 @@
 /* ---------- The channel record (by request) ----------
    Above the panel under the TV (what's on now) is a record, of which only the bottom segment shows: black vinyl with its grooves and
-   a gold rim, and every channel round its rim, all 360 degrees of it, each a small disc with the cover of what's on it
-   now. The channel you're on sits at the bottom centre; its neighbours rise away along the rim on either side, smaller
+   a gold rim, and every channel round its rim, all 360 degrees of it, each a small disc with the channel's logo. The channel you're on sits at the bottom centre; its neighbours rise away along the rim on either side, smaller
    the further they are. Turning the record (drag or swipe across it, a trackpad's sideways scroll, or ← → once it has
    focus) browses the channels: the one at the centre shows what's on it, as the full-screen strip does, with Watch.
    A tap on a channel's disc watches it, and the record turns to it. Left alone for 15 s, it turns back to the channel
@@ -25,21 +24,17 @@ const tc=document.createElement("canvas"); tc.className="dial-record dial-tint";
 const TINT={Latest:"214,174,96",News:"229,72,58",Knowledge:"63,184,168",Sports:"70,180,90",Lifestyle:"242,160,61",Entertainment:"79,124,240",Music:"163,92,240"};
 let geo=null, tintAt=null;
 window.dialGeo=()=>geo&&W?{W,H,R:geo.R,cy:geo.cy}:null; // the record's circle (its centre, above the record, and its rim), for Latest Mix's thread in the phone app, which runs parallel to the rim
-// Each channel's own cover (by request, 29 Nov 2026): a real black-and-white photo of something that stands for it (a cricket
-// ball, a sitar, a diya lamp...), each free to use (CC0 or public domain, img/covers/sources.json), about 4 KB, fetched only
-// for the discs that come into sight. It shows first; the programme's own YouTube picture comes once the TV's picture plays
-// (dialGo) and fades in over it when loaded (one that won't load leaves the cover be).
-const coverOf=i=>`url("img/covers/${encodeURIComponent(chSlug(CHANNELS[i]))}.jpg?v=1")`; // named after the channel, as its page is: img/covers/international-sports.jpg
+// Each disc carries its channel's logo (by request, 14 Dec 2026; before that, the picture of what was on, in black and white),
+// 1 to 3 KB, fetched only for the discs that come into sight. It stays upright while the record turns
+const logoOf=i=>`url("img/logos/${encodeURIComponent(chSlug(CHANNELS[i]))}.svg?v=1")`; // named after the channel, as its page is (scripts/render-share-art.mjs draws them)
 dial.insertAdjacentHTML("beforeend",`<div class="dial-load" aria-hidden="true"><span class="vinyl dial-spin"><i class="vinyl-grooves"></i><i class="vinyl-sweep"></i><i class="vinyl-label"></i><i class="dk-hole"></i></span><span>Tuning in</span></div>`);
 
 const items=CHANNELS.map((c,i)=>{const b=document.createElement("button");
   b.type="button"; b.className="dk"+(c.name.length>13?" long":""); b.dataset.i=i; b.tabIndex=-1; b.setAttribute("aria-label",`Watch ${c.n} ${c.name}`); // long: its name needs room on a phone (css)
-  b.innerHTML=`<span class="dk-disc"><i class="dk-art"></i><img alt="" decoding="async" draggable="false"><i class="dk-gloss"></i><i class="dk-hole"></i></span>`
+  b.innerHTML=`<span class="dk-disc"><i class="dk-logo"></i><i class="dk-gloss"></i></span>`
     +`<span class="dk-n">${c.n}</span><span class="dk-name">${esc(c.name)}</span>`;
   b.style.visibility="hidden"; // hidden until placed (render): a disc first seen where it belongs, never moved into place
-  const img=b.querySelector("img"); img.addEventListener("load",()=>{img.classList.add("in"); nearCheck()}); // the programme's picture over the channel's own cover
-  img.addEventListener("error",()=>{img.classList.remove("in"); img.removeAttribute("src"); nearCheck()}); // won't load: the channel's cover stays
-  ring.appendChild(b); return {b, img, art:b.querySelector(".dk-art"), id:"", vis:false}});
+  ring.appendChild(b); return {b, logo:b.querySelector(".dk-logo"), vis:false}});
 
 // Sizes: the discs' circle is wide enough that neighbours don't overlap; the record's rim is the panel's foot
 function measure(){W=dial.clientWidth; H=dial.clientHeight; if(!W) return false;
@@ -75,34 +70,26 @@ function drawTint(){if(!geo||tintAt===pos) return; tintAt=pos;
   g.save(); g.beginPath(); g.arc(cx,cy,R,0,Math.PI*2); g.clip(); g.fillStyle=sweep; g.fillRect(0,0,W,H);
   const fade=g.createRadialGradient(cx,cy,Math.max(0,-cy-10),cx,cy,R); fade.addColorStop(0,"rgba(0,0,0,.25)"); fade.addColorStop(1,"rgba(0,0,0,1)");
   g.globalCompositeOperation="destination-in"; g.fillStyle=fade; g.fillRect(0,0,W,H); g.restore()}
-// The cover of what's on a channel now (the programme's YouTube picture), fetched once the disc first comes round
-function art(i){if(!artOn) return; const s=onNow(i), it=items[i]; if(!s||s.pending) return; // pending: its videos are on their way (js/data.js)
-  const id=s.menu?((latestItems()[0]||{}).id||""):s.v.id; if(!id||it.id===id) return; // Latest Mix: its list's first video
-  it.id=id; it.img.setAttribute("fetchpriority",Math.abs(wrapD(i-pos))<=3?"high":"low"); it.img.src=`https://i.ytimg.com/vi/${encodeURIComponent(id)}/mqdefault.jpg`}
 // The order things come in on opening (by request, 29 Nov 2026): the TV's picture first; once it plays (dialGo, from js/app.js;
-// or at once if YouTube can't be reached, or after 60 s at most) the covers in sight, nearest first; once those are in, the other channels' lists (far)
-let artOn=false, farWait=true;
-window.dialGo=()=>{if(artOn) return; artOn=true; setTimeout(farGo,10e3);
-  if(!busy) items.map((it,i)=>i).filter(i=>items[i].vis).sort((a,b)=>Math.abs(wrapD(a-pos))-Math.abs(wrapD(b-pos))).forEach(art);
-  nearCheck()};
+// or at once if YouTube can't be reached, or after 60 s at most) and the discs in sight have their programmes, the other channels' lists (far)
+let gone=false, farWait=true;
+window.dialGo=()=>{if(gone) return; gone=true; setTimeout(farGo,10e3); nearCheck()};
 setTimeout(()=>window.dialGo(),60e3);
 function farGo(){if(!farWait) return; farWait=false; if(typeof OGTV_DATA!=="undefined"&&OGTV_DATA&&OGTV_DATA.far) OGTV_DATA.far()}
-function nearCheck(){if(!farWait||!artOn) return; // every disc in sight has its programme and its picture is in (or has failed)
-  for(let i=0;i<N;i++){const it=items[i]; if(!it.vis) continue; const s=onNow(i); if(!s||s.pending||it.id&&!it.img.complete) return}
+function nearCheck(){if(!farWait||!gone) return; // every disc in sight has its programme
+  for(let i=0;i<N;i++){if(!items[i].vis) continue; const s=onNow(i); if(!s||s.pending) return}
   farGo()}
 function render(){if(!W) return; // not measured yet (or out of sight): the observer places it all when it is laid out
   const cx=W/2, cy=H-D/2-LIFT-r, mid=at(pos);
   for(let i=0;i<N;i++){const it=items[i], d=wrapD(i-pos), a=d*STEP, ad=Math.abs(d), x=r*Math.sin(a);
     const vis=ad<5.5&&Math.abs(x)<W/2+D;
-    if(vis!==it.vis){it.b.style.visibility=vis?"":"hidden"; it.vis=vis}
+    if(vis!==it.vis){it.b.style.visibility=vis?"":"hidden"; it.vis=vis; if(!vis) it.b.classList.remove("near","mid")} // out of sight, it is no longer the centre: a long name left so marked kept its successors' neighbours unnamed on a phone
     if(!vis) continue;
-    if(!it.art.style.backgroundImage) it.art.style.backgroundImage=coverOf(i);
-    if(!it.id) art(i);
+    if(!it.logo.style.backgroundImage) it.logo.style.backgroundImage=logoOf(i);
     const s=Math.max(.5,1-.13*ad);
     it.b.style.transform=`translate3d(${(cx+x).toFixed(1)}px,${(cy+r*Math.cos(a)).toFixed(1)}px,0) scale(${s.toFixed(3)})`;
     it.b.style.opacity=ad<3.5?"":Math.max(0,(5.5-ad)/2).toFixed(2);
     it.b.style.zIndex=100-Math.round(ad*10);
-    it.img.style.transform=it.art.style.transform=`rotate(${(-a*180/Math.PI).toFixed(1)}deg)`; // the cover turns with the record
     it.b.classList.toggle("near",ad<1.5); it.b.classList.toggle("mid",i===mid)}
   if(mid!==shown) showInfo(mid);
   drawTint(); nearCheck()}
@@ -136,7 +123,7 @@ window.dialTo=i=>{if(busy){pending=i; return} turnToChannel(i)};
 // already turned to the channel.
 window.dialBusy=on=>{if(on===busy) return; busy=on;
   if(on){dial.classList.add("loading"); return}
-  items.forEach((it,i)=>{if(it.id) art(i)}); shown=-1;
+  shown=-1;
   if(pending!==null){const i=pending, base=Math.round(target); pending=null; cancelAnimationFrame(raf); raf=0;
     items.forEach((it,k)=>it.b.classList.toggle("cur",k===cur)); pos=target=base+wrapD(i-base)} // no turn to watch: it was away
   render(); dial.classList.remove("loading"); warmThen()};
@@ -173,15 +160,15 @@ dial.addEventListener("keydown",e=>{ // with the record in focus, ← → turn i
 items[cur].b.classList.add("cur");
 new ResizeObserver(()=>{if(W&&dial.clientWidth===W&&dial.clientHeight===H) return;
   for(let k=0;k<3&&measure();k++){render(); if(dial.clientWidth===W&&dial.clientHeight===H) break}}).observe(dial);
-// Real time, as the programme guide: the covers and the centre change the moment a programme ends on any channel (the
+// Real time, as the programme guide: the centre changes the moment a programme ends on any channel (the
 // soonest end of all, looked up again after each change; tick() calls this too, so a skipped programme doesn't linger),
 // and the centre's progress bar moves every second. Nothing changes while a channel tunes in.
-window.dialRefresh=()=>{if(busy) return; items.forEach((it,i)=>{if(it.id||CHANNELS[i].menu) art(i)}); const i=at(pos); if(!drag&&info._k!==infoKey(i)) showInfo(i)};
+window.dialRefresh=()=>{if(busy) return; const i=at(pos); if(!drag&&info._k!==infoKey(i)) showInfo(i)};
 function nextChange(){clearTimeout(changeT); const now=tvNow(); let soon=now+60e3;
   for(const c of CHANNELS){const s=slotAt(c,now); if(s&&!s.live&&!s.pending&&!s.menu&&s.end>now&&s.end<soon) soon=s.end}
   changeT=setTimeout(()=>{dialRefresh(); warmThen()},soon-now+100)}
 // Every channel's day is worked out a channel or two at a time while the page is idle (each takes a few milliseconds on
-// a phone; all 44 at once held the page up for most of a second), then the covers come round and the next change is
+// a phone; all 44 at once held the page up for most of a second), then the centre is brought up to date and the next change is
 // looked up: at start-up, as more channels' videos come in (js/data.js), after a tune-in and at each change
 const whenIdle=window.requestIdleCallback?f=>requestIdleCallback(f,{timeout:3000}):f=>setTimeout(()=>{const end=performance.now()+12; f({timeRemaining:()=>Math.max(0,end-performance.now())})},60);
 let warming=false, again=false;

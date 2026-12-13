@@ -6,6 +6,7 @@ import {readFileSync, readdirSync, existsSync} from "node:fs";
 import {spawnSync, execFileSync} from "node:child_process";
 import {fileURLToPath} from "node:url";
 import {splitFeeds} from "./split-feeds.mjs";
+import {LOGOS} from "./channel-logos.mjs";
 
 const ROOT = new URL("..", import.meta.url);
 const read = p => readFileSync(new URL(p, ROOT), "utf8");
@@ -193,6 +194,12 @@ else try {
 // 14. The sharing picture names the number of channels: the count is also written inside the file (scripts/render-share-art.mjs)
 { const said = (readFileSync(new URL("img/og.png", ROOT)).subarray(0, 200).toString("latin1").match(/ogtv-channels=(\d+);/) || [])[1];
   if (+said !== S.CHANNELS.length) warn(`img/og.png says ${said || "an unknown number of"} channels and there are ${S.CHANNELS.length}: run node scripts/render-share-art.mjs`); }
+
+// 15. Every channel has its logo and sharing picture (scripts/channel-logos.mjs, drawn by scripts/render-share-art.mjs), and its page shows them
+for (const c of S.CHANNELS) { const s = S.chSlug(c), has = f => { try { return readFileSync(new URL(f, ROOT)).length > 200; } catch { return false; } };
+  const no = [`img/logos/${s}.svg`, `img/logos/${s}.png`, `img/share/${s}.png`].filter(f => !has(f));
+  if (!LOGOS[c.name] || no.length) warn(`${c.name} has no logo of its own (${LOGOS[c.name] ? no.join(", ") : "scripts/channel-logos.mjs"}): run node scripts/render-share-art.mjs channels`);
+  else { const page = read(`${s}/index.html`); if (!page.includes(`og:image" content="https://ogtv.co.in/img/share/${s}.png"`) || !page.includes(`src="/img/logos/${s}.png"`)) fail(`${s}/index.html doesn't show its own pictures: run node scripts/build-pages.mjs`); } }
 
 // 9. Programme descriptions for the guide (desc/<id>.json, from scripts/fetch-descriptions.mjs): valid, plain text
 {

@@ -75,8 +75,9 @@ function aboutChannel(){const k=chSlug(CHANNELS[cur]);
     .then(a=>{const t=a[k]; if(!t||chSlug(CHANNELS[cur])!==k) return; // a newer change has come since
       let sec=document.querySelector(".seo-intro");
       if(!sec){const dir=document.querySelector(".directory"); if(!dir) return; // the home page has none: it gets one
-        sec=document.createElement("section"); sec.className="seo-intro"; sec.innerHTML="<h2></h2><p></p><p class=\"good-for\"><b>Good for:</b> <span></span></p>"; dir.before(sec)}
+        sec=document.createElement("section"); sec.className="seo-intro"; sec.innerHTML="<img class=\"ch-logo\" width=\"88\" height=\"88\" decoding=\"async\"><h2></h2><p></p><p class=\"good-for\"><b>Good for:</b> <span></span></p>"; dir.before(sec)}
       sec.querySelector("h2").textContent=t.h; sec.querySelector("p").textContent=t.p; document.title=t.title;
+      const lg=sec.querySelector(".ch-logo"); if(lg){lg.hidden=!t.a; if(t.a){lg.alt=t.a; lg.src="/img/logos/"+k+".png"}}
       const g=sec.querySelector(".good-for span"); if(g) g.textContent=t.g||""; sec.querySelectorAll(".ch-faq,.ch-extra").forEach(e=>e.remove())})} // what it is good for follows; the page's own channel's questions go
 // A page that reloaded itself for new code (resumeMark) comes straight back to the channel it was playing, with no
 // intro: the note it left in this tab is read once, and only within a minute

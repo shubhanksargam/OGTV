@@ -600,7 +600,7 @@ html.phone-app:not(.pip) .room.pseudo-fs .screen.retro:not(.fx-clean) #yt{filter
 .now.tuning{opacity:0;visibility:hidden;transition:none}
 @media (prefers-reduced-motion:reduce){.now{transition:none}}
 /* The channel record (js/dial.js): the bottom segment of a vinyl record in a panel of its own, above this one (by request), every channel
-   round its rim as a small disc (gold ring, the cover of what's on, a gloss and a spindle hole), the one at the centre
+   round its rim as a small disc (gold ring, the channel's logo on black, a gloss), the one at the centre
    described above it. Only the discs move, by transform; the record, its grooves and its light are painted once. */
 .dial{--d:100px;position:relative;isolation:isolate;flex:none;height:330px;overflow:hidden;
   border:1px solid var(--line);border-radius:14px;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab;outline:none;
@@ -616,14 +616,10 @@ html.phone-app:not(.pip) .room.pseudo-fs .screen.retro:not(.fx-clean) #yt{filter
 .dk-disc{position:relative;flex:none;width:var(--d);height:var(--d);border-radius:50%;
   background:conic-gradient(from 20deg,#f7e9cb,#a07743 18%,#fdf3de 33%,#7f5b30 52%,#f1dcb0 70%,#9d7442 86%,#f7e9cb); /* a brushed-gold ring */
   box-shadow:0 12px 22px rgba(0,0,0,.6),0 3px 5px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.35)}
-.dk-disc img{position:absolute;inset:5px;width:calc(100% - 10px);height:calc(100% - 10px);border-radius:50%;object-fit:cover;background:#191520;pointer-events:none;
-  filter:grayscale(1) contrast(1.15) brightness(1.04);opacity:0;transition:opacity .45s ease} /* every disc's picture in black and white (by request, 23 Nov 2026) */
-.dk-disc img.in{opacity:1} /* the programme's picture fades in over the channel's own cover once it has loaded (js/dial.js) */
-.dk-art{position:absolute;inset:5px;border-radius:50%;overflow:hidden;pointer-events:none;background:#ebe8e2 center/cover no-repeat} /* each channel's own cover, a black-and-white photo (js/dial.js), on a light ground while it comes */
-.dk-gloss{position:absolute;inset:5px;border-radius:50%;pointer-events:none;
-  background:radial-gradient(circle,transparent 0 31%,rgba(0,0,0,.35) 32%,transparent 34% 63%,rgba(0,0,0,.2) 64%,transparent 67%),
-    conic-gradient(from 300deg,transparent,rgba(255,255,255,.3) 40deg,transparent 80deg 190deg,rgba(255,255,255,.14) 225deg,transparent 260deg);
-  box-shadow:inset 0 0 0 1px rgba(0,0,0,.5),inset 0 -10px 18px rgba(0,0,0,.4)}
+.dk-logo{position:absolute;inset:5px;border-radius:50%;pointer-events:none;background:#0b0a0e center/100% no-repeat} /* the channel's logo on a black label (by request, 14 Dec 2026; js/dial.js) */
+.dk-gloss{position:absolute;inset:5px;border-radius:50%;pointer-events:none; /* a faint light across the black */
+  background:conic-gradient(from 300deg,transparent,rgba(255,255,255,.1) 40deg,transparent 80deg 190deg,rgba(255,255,255,.06) 225deg,transparent 260deg);
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,.6)}
 .dk-hole{position:absolute;left:50%;top:50%;width:18%;height:18%;transform:translate(-50%,-50%);border-radius:50%;
   background:radial-gradient(circle,#0b090e 0 38%,#e9d6ae 42% 58%,#8a6a3c 63%);box-shadow:0 1px 3px rgba(0,0,0,.7)}
 .dk-n{font:700 .78rem/1 "Unbounded",var(--body);letter-spacing:.06em;color:var(--muted);font-variant-numeric:tabular-nums}
@@ -669,7 +665,7 @@ html.phone-app:not(.pip) .room.pseudo-fs .screen.retro:not(.fx-clean) #yt{filter
 @keyframes dial-spin{to{transform:rotate(1turn)}}
 @media (prefers-reduced-motion:reduce){.dial.loading .dial-spin .vinyl-sweep{animation:none}.dial-ring,.dial-info{transition:none}}
 @media (max-width:560px){.dial{height:300px}.di-title{font-size:1.02rem}.di-bar{width:80px}}
-@media (prefers-reduced-motion:reduce){.dk-name,.dk-disc img{transition:none}}
+@media (prefers-reduced-motion:reduce){.dk-name{transition:none}}
 .now-main>:empty,.now-side>:empty{display:none}
 .now-side{align-self:stretch;padding-left:22px;border-left:1px solid var(--line)}
 .now-yt .lby{margin-top:0}
@@ -1119,6 +1115,7 @@ html:has(.pseudo-fs){overflow:hidden} /* filling the window: no page scrollbar o
 .for-intro details p{margin:8px 0 0}
 .uses h3 a{color:inherit;text-decoration:none}
 /* A channel page: what it's good for, and its questions (scripts/channel-asks.mjs) */
+.seo-intro .ch-logo{float:left;width:88px;height:88px;margin:2px 20px 10px 0;border-radius:20px;background:#0b0a0e}.seo-intro .ch-logo[hidden]{display:none}@media (min-width:600px){.seo-intro .ch-logo:not([hidden])~*{margin-left:108px}}@media (max-width:599px){.seo-intro .ch-logo{width:64px;height:64px;margin:2px 16px 8px 0;border-radius:15px}.seo-intro .ch-logo~.ch-faq{clear:left}} /* the channel's logo beside its few lines */
 .seo-intro .good-for{margin-top:10px}
 .seo-intro .good-for b{color:var(--ink)}
 .ch-faq{margin-top:12px;max-width:75ch}
