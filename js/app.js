@@ -1647,11 +1647,12 @@ var lookNow, fullIn, fullOnce, fullOnceT, fullVia, fullBy, maxRetro; // vars wit
 // plain when the plain look is chosen there again (a change made in one the logo opened leaves Maximize as it was)
 function fullNext(look,via){fullOnce=look; fullVia=via; clearTimeout(fullOnceT); fullOnceT=setTimeout(()=>{fullOnce=null},5000)}
 function phoneLook(){if(!PHONE_APP) return; const h=document.documentElement, look=h.classList.contains("pip")?"pip":phoneWide()?"full":"console";
-  if(look===lookNow) return; if(lookNow==="full"&&retro!==fullIn&&fullBy==="max") maxRetro=retro; lookNow=look; if(look!=="console") closeAbout(); else scrollTo(0,0); // About is the console's; upright again, the console from its top (not the card under it)
+  if(look===lookNow) return; const first=!lookNow; if(lookNow==="full"&&retro!==fullIn&&fullBy==="max") maxRetro=retro; lookNow=look; if(look!=="console") closeAbout(); else scrollTo(0,0); // About is the console's; upright again, the console from its top (not the card under it)
   $("room").classList.toggle("pseudo-fs",look!=="console"); h.classList.toggle("phone-console",look==="console");
   const once=look==="full"?fullOnce:null; if(once){fullOnce=null; clearTimeout(fullOnceT)} if(look==="full") fullBy=once?fullVia:"turn";
   const want=look==="full"&&once==="retro"; if(look==="full") fullIn=want;
-  radioAuto=true; try{if(retro!==want) setRetro(want); if(once==="plain"&&radioKind(cur)==="music"){if(!radio) applyRadio(true)} else radioFor(cur)}finally{radioAuto=false} // maximized on a music channel: its Radio, in the plain look (by request, 12 Dec 2026)
+  if(look==="full"&&!(RESUME&&first)) radioChoice={}; // each full screen starts afresh: a music channel as its Radio, however it was opened (by request, 12 and 13 Dec 2026), any other as its picture. Radio turned off (or on) by hand holds for that full screen; kept for the visit, as on the website, it was off for days, the app staying open. A refresh keeps it
+  radioAuto=true; try{if(retro!==want) setRetro(want); radioFor(cur)}finally{radioAuto=false}
   onFullscreenChange(); heroUpdate(true); appState()}
 // The console's words over the fading picture: the channel, what's on, its times and maker, and what's next. They rise in as a
 // channel comes in (after its static), the record turning with them; after 6 s the lesser lines fade, leaving more of the

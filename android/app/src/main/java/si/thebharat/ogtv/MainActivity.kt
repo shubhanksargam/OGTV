@@ -133,6 +133,9 @@ class MainActivity : Activity() {
                 // paused, and played again when the screen came back), so its frame is told it is always in view, as Brave
                 // does for YouTube. The store build never does this: it pauses out of sight, as YouTube's policies ask
                 if (BuildConfig.HOME) WebViewCompat.addDocumentStartJavaScript(web, KEEP_PLAYING + KEEP_QUALITY, setOf("https://www.youtube.com", "https://www.youtube-nocookie.com"))
+                // And YouTube's labels over the picture (the title and channel, share, More videos, its logo) are hidden, as on the
+                // home build's TV (by request, 13 Dec 2026). YouTube's policies don't allow it: never in the store build
+                if (BuildConfig.HOME) WebViewCompat.addDocumentStartJavaScript(web, YT_STYLE, setOf("https://www.youtube.com", "https://www.youtube-nocookie.com"))
             }
         }
         if (!tv) phone = Phone(this, web, origins, root)
@@ -499,7 +502,7 @@ class MainActivity : Activity() {
             """if(away||s.away)s.wait=[];else{s.wait.push(dd);if(s.wait.length>4)s.good+=s.wait.shift()}s.away=away;s.d=d;s.t=t},300)},1000)}catch(e){}})();"""
 
         // Runs at the start of every YouTube frame: hides the player's own overlay (OGTV drives the player itself)
-        const val YT_STYLE = """(function(){var css="ytm-watch-player-controls,.player-controls-content,.player-controls-background,""" +
+        const val YT_STYLE = """(function(){var css=".ytPlayerControlsContainerHost,.player-controls-background-container,.fullscreen-controls,.ytp-watermark,.ytp-chrome-bottom,.ytp-unmute,ytm-watch-player-controls,.player-controls-content,.player-controls-background,""" +
             """player-top-controls,player-middle-controls,player-bottom-controls,.ytp-pause-overlay,.ytp-chrome-top,.ytp-gradient-top""" +
             """{display:none!important}";function add(){var s=document.createElement("style");s.textContent=css;""" +
             """(document.head||document.documentElement).appendChild(s)}if(document.documentElement)add();""" +
