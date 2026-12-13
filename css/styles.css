@@ -1377,6 +1377,7 @@ html.phone-console:is(.about-open,.terms-lock){overflow:hidden}
    gold closing round it (--p, 0 to 100) and lit when closed; then it spins while the console fades into the dark (.refreshing) */
 html.phone-console:not(.down) body{touch-action:pan-down}
 html.phone-console.pulling{scroll-snap-type:none}
+.phone-app.pulling,.phone-app.pulling body{background:#08070b}
 /* Until js/app.js has made the console, the app's page is dark but for the record, spinning as a refresh left it (shown after 12 s
    all the same, should the script never come) */
 .phone-app:not(.phone-on),.phone-app:not(.phone-on) body{background:#08070b}
@@ -1399,7 +1400,7 @@ html.phone-console.pulling{scroll-snap-type:none}
 @media (prefers-reduced-motion:reduce){.ptr.spin :is(svg,.vinyl){animation:none}}
 @keyframes ptr-run{from{transform:rotate(-90deg)}to{transform:rotate(270deg)}}
 @keyframes ptr-disc{to{rotate:360deg}}
-.refreshing #main-tv{opacity:0}
+.refreshing:is(.phone-console) #main-tv,.refreshing #room.pseudo-fs{opacity:0}
 @keyframes mini-in{from{opacity:0;transform:translateY(24px) scale(.96)}}
 /* The console's entrance as the app's opening dissolves (js/app.js phoneReveal): dark until the page starts (html.intro-wait,
    set by the app before anything is drawn), the picture under a dark layer of its own (over the static and the full screen's
