@@ -1,0 +1,121 @@
+# The iPhone apps (XcodeGen makes OGTV.xcodeproj from this: `xcodegen` in this folder, on a Mac; .github/workflows/ios.yml does it
+# on GitHub's). Two apps from the same code, as on Android:
+#  - OGTV, for the App Store and TestFlight: it pauses whenever it can't be seen, and leaves YouTube's player as it is;
+#  - OGTV Home, for the owner's own iPhones only (never shared, never in a store): its sound plays on with the iPhone locked.
+name: OGTV
+options:
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    MARKETING_VERSION: "2.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    ENABLE_USER_SCRIPT_SANDBOXING: true
+    DEVELOPMENT_TEAM: $(OGTV_TEAM) # none in the project: set when signing (xcodebuild OGTV_TEAM=…)
+targetTemplates:
+  App:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+      - path: Resources
+      # The same opening and no-signal pictures as the Android app, from its own folders: one copy of each
+      - path: ../android/app/src/main/res/raw/ogtv_intro_portrait.mp4
+        buildPhase: resources
+      - path: ../android/app/src/main/res/raw/ogtv_intro.mp4
+        buildPhase: resources
+      - path: ../android/app/src/main/res/raw/rec_tick.wav
+        buildPhase: resources
+      - path: ../android/app/src/main/res/drawable-nodpi/offline_set.webp
+        buildPhase: resources
+      - path: ../android/app/src/main/res/drawable-nodpi/offline_ident.png
+        buildPhase: resources
+    info:
+      path: Generated/${target_name}-Info.plist
+      properties:
+        CFBundleDisplayName: OGTV
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.entertainment
+        ITSAppUsesNonExemptEncryption: false
+        UILaunchScreen:
+          UIColorName: Ground
+        UIUserInterfaceStyle: Dark
+        UIStatusBarStyle: UIStatusBarStyleLightContent
+        UIViewControllerBasedStatusBarAppearance: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+          UISceneConfigurations:
+            UIWindowSceneSessionRoleApplication:
+              - UISceneConfigurationName: Main
+                UISceneDelegateClassName: $(PRODUCT_MODULE_NAME).SceneDelegate
+        # A long press on the app's icon; the channel watched last is added by the app (Phone.swift)
+        UIApplicationShortcutItems:
+          - UIApplicationShortcutItemType: latest-mix
+            UIApplicationShortcutItemTitle: Latest Mix
+            UIApplicationShortcutItemIconSymbolName: play.rectangle.on.rectangle
+          - UIApplicationShortcutItemType: just-news
+            UIApplicationShortcutItemTitle: Just News
+            UIApplicationShortcutItemIconSymbolName: newspaper
+targets:
+  OGTV:
+    templates: [App]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: si.thebharat.ogtv
+        PRODUCT_NAME: OGTV
+        PRODUCT_MODULE_NAME: OGTVApp
+  OGTVHome:
+    templates: [App]
+    info:
+      properties:
+        CFBundleDisplayName: OGTV Home
+        UIBackgroundModes: [audio]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: si.thebharat.ogtv.home
+        PRODUCT_NAME: OGTVHome
+        PRODUCT_MODULE_NAME: OGTVApp
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: $(inherited) HOME
+  OGTVTests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: OGTV
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: si.thebharat.ogtv.tests
+        GENERATE_INFOPLIST_FILE: true
+        TEST_TARGET_NAME: OGTV
+  OGTVHomeTests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: OGTVHome
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: si.thebharat.ogtv.home.tests
+        GENERATE_INFOPLIST_FILE: true
+        TEST_TARGET_NAME: OGTVHome
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: $(inherited) HOME
+schemes:
+  OGTV:
+    build:
+      targets: {OGTV: all, OGTVTests: [test]}
+    test:
+      targets: [OGTVTests]
+  OGTVHome:
+    build:
+      targets: {OGTVHome: all, OGTVHomeTests: [test]}
+    test:
+      targets: [OGTVHomeTests]

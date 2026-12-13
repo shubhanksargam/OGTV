@@ -1,0 +1,68 @@
+# The iPhone apps (ios/): both built on GitHub's Mac, tried on a simulated iPhone against this branch's copy of the site, and put
+# out as app files with no signature (each is signed with the installer's own Apple ID: ios/README.md). Runs when the iPhone app or
+# the page's script changes on the ios-app branch, or by hand. It publishes nothing: the files stay with the run, for 30 days.
+name: iPhone apps
+on:
+  push:
+    branches: [ios-app]
+    paths: ["ios/**", "js/app.js", "css/styles.css", ".github/workflows/ios.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - run: command -v xcodegen || brew install xcodegen
+      - run: cd ios && xcodegen
+      - name: Both apps, for an iPhone
+        run: |
+          cd ios
+          for s in OGTV OGTVHome; do
+            xcodebuild -project OGTV.xcodeproj -scheme $s -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' \
+              -derivedDataPath build/dd CODE_SIGNING_ALLOWED=NO CODE_SIGN_IDENTITY="" build | grep -E "error:|warning:|BUILD" | sort -u || true
+            test -d build/dd/Build/Products/Release-iphoneos/$s.app
+          done
+          mkdir -p build/out
+          pack(){ rm -rf build/p && mkdir -p build/p/Payload && cp -R "build/dd/Build/Products/Release-iphoneos/$1.app" build/p/Payload/ && (cd build/p && zip -qr "../out/$2" Payload); }
+          pack OGTV OGTV-iPhone-2.0.ipa
+          pack OGTVHome OGTV-iPhone-2.0-HOME-own-phones-only.ipa
+          ls -la build/out
+          for s in OGTV OGTVHome; do echo "== $s"; plutil -p build/dd/Build/Products/Release-iphoneos/$s.app/Info.plist | grep -E "CFBundleIdentifier|DisplayName|ShortVersion|MinimumOS|UIBackgroundModes|\"audio\"" ; strings -a build/dd/Build/Products/Release-iphoneos/$s.app/$s | grep -c -E "yt-player-performance-cap|ogtvMedia" || true; done
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with: {name: apps, path: ios/build/out, retention-days: 30}
+  test:
+    runs-on: macos-26
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix: {app: [OGTV, OGTVHome]}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - run: command -v xcodegen || brew install xcodegen
+      - name: The project, with the Mac's own copy of the site allowed (tests only)
+        run: |
+          cd ios && xcodegen
+          plutil -insert NSAppTransportSecurity -json '{"NSAllowsLocalNetworking":true}' Generated/${{ matrix.app }}-Info.plist
+      - run: python3 -m http.server 8123 --bind 127.0.0.1 >/dev/null 2>&1 &
+      - name: On a simulated iPhone
+        run: |
+          cd ios
+          xcrun simctl list devices available | grep -E "iPhone" | head
+          DEV=$(xcrun simctl list devices available | grep -E "iPhone 17 \(" | tail -1 | grep -oE "[0-9A-F-]{36}")
+          xcrun simctl boot "$DEV"; xcrun simctl bootstatus "$DEV" -b >/dev/null
+          set +e
+          xcodebuild -project OGTV.xcodeproj -scheme ${{ matrix.app }} -destination "id=$DEV" -derivedDataPath build/dd -resultBundlePath build/r.xcresult test > build-log.txt 2>&1
+          code=$?
+          grep -E "error:|OGTV-NOTE|Test Case.*(passed|failed|skipped)|\*\* TEST" build-log.txt | sort -u | cut -c1-1500
+          mkdir -p shots && xcrun xcresulttool export attachments --path build/r.xcresult --output-path shots >/dev/null 2>&1
+          ls shots | head -60
+          exit $code
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with: {name: "pictures-${{ matrix.app }}", path: "ios/shots\nios/build-log.txt", retention-days: 14}

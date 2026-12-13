@@ -1,0 +1,49 @@
+#if DEBUG
+import UIKit
+import WebKit
+
+/// For the tests only (debug builds, launch argument -probe 1): what the page and its player are doing, read twice a second into a
+/// label the tests can read, going on out of sight for as long as iOS lets the app run. -consent 1 accepts the Terms on a copy of
+/// the site on the Mac, as the tests open it afresh each time.
+enum Probe {
+    private static var on: Bool { UserDefaults.standard.bool(forKey: "probe") }
+    private static let label = UILabel()
+    private static var away: [String] = []
+
+    static func prepare(_ c: WKUserContentController) {
+        guard on, UserDefaults.standard.bool(forKey: "consent") else { return }
+        c.addUserScript(WKUserScript(source: """
+            if(location.hostname==="localhost") try{localStorage.setItem("ogtv-terms",JSON.stringify({v:"1.0",at:new Date().toISOString()}))}catch(e){}
+            window.__errs=[]; addEventListener("error",function(e){__errs.push(String(e.message).slice(0,120))}); addEventListener("unhandledrejection",function(e){__errs.push("promise: "+String(e.reason).slice(0,120))});
+            """, injectionTime: .atDocumentStart, forMainFrameOnly: true))
+    }
+
+    static func show(in root: RootViewController) {
+        guard on else { return }
+        label.frame = CGRect(x: 0, y: 60, width: 4, height: 4)
+        label.textColor = .clear
+        label.isUserInteractionEnabled = false
+        label.accessibilityIdentifier = "probe"
+        root.view.addSubview(label)
+        Timer.scheduledTimer(withTimeInterval: 0.5, repeats: true) { [weak root] _ in
+            guard let root else { return }
+            root.view.bringSubviewToFront(label)
+            root.web.evaluateJavaScript("""
+                (function(){try{var p=typeof player!=="undefined"&&player&&MODE==="yt"?player:null, m=new DOMMatrix(getComputedStyle($("main-tv")).transform);
+                return JSON.stringify({started:started,muted:muted,look:lookNow,retro:retro,ch:CHANNELS[cur].name,n:cur,state:p&&p.getPlayerState?p.getPlayerState():null,t:p&&p.getCurrentTime?Math.round(p.getCurrentTime()*10)/10:null,
+                pm:p&&p.isMuted?p.isMuted():null,q:p&&p.getPlaybackQuality?p.getPlaybackQuality():null,size:innerWidth+"x"+innerHeight,pull:Math.round(m.m42),y:scrollY,mark:window.__m||0,v:[].slice.call(document.scripts).map(function(s){return s.src}).filter(function(s){return /app\\.js/.test(s)})[0]||"",
+                tip:!!document.querySelector(".ios-tip"),errs:window.__errs||[]})}catch(e){return JSON.stringify({wait:String(e).slice(0,80)})}})()
+                """) { r, _ in
+                let s = r as? String ?? "{}"
+                let state = UIApplication.shared.applicationState
+                if state == .background, let d = s.data(using: .utf8), let o = (try? JSONSerialization.jsonObject(with: d)) as? [String: Any] {
+                    away.append("\(o["state"] ?? "-")@\(o["t"] ?? "-")")
+                }
+                label.text = s
+                label.accessibilityLabel = s
+                label.accessibilityValue = away.suffix(40).joined(separator: " ")
+            }
+        }
+    }
+}
+#endif
