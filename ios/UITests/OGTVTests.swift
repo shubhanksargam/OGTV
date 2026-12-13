@@ -127,6 +127,23 @@ final class OGTVTests: XCTestCase {
         }
     }
 
+    /// The sideways glide alone, quickly
+    func test2Sideways() {
+        launch()
+        XCTAssertTrue(wait(90) { $0["started"] as? Bool == true })
+        XCUIDevice.shared.orientation = .landscapeLeft
+        XCTAssertTrue(wait(30) { $0["look"] as? String == "full" })
+        for i in 1...3 {
+            Thread.sleep(forTimeInterval: 3)
+            let load = state()["load"] as? Double ?? 0
+            app.coordinate(withNormalizedOffset: CGVector(dx: 0.4, dy: 0.2)).press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.4, dy: 0.75)), withVelocity: 600, thenHoldForDuration: 0.5)
+            let ok = wait(20) { ($0["load"] as? Double ?? load) > load }
+            note("sideways \(i): \(ok ? "refreshed" : "NOT refreshed") LOG \(state()["log"] ?? "-")")
+            XCTAssertTrue(ok)
+        }
+        shot("refresh-sideways")
+    }
+
     /// Turned back and forth: the look follows every time
     func test3SidewaysAgain() {
         launch()
