@@ -248,6 +248,12 @@ final class RootViewController: UIViewController, WKNavigationDelegate, WKUIDele
         setNeedsStatusBarAppearanceUpdate()
         setNeedsUpdateOfHomeIndicatorAutoHidden()
         setNeedsUpdateOfScreenEdgesDeferringSystemGestures()
+        // The page changes its look on "resize", which WebKit can send while the turn is still under way, before the page has its new
+        // shape, and not again: it then stayed the upright console, sideways (seen in the tests, 13 Dec 2026). So it is told again
+        // once the turn is over, and a moment later; with nothing changed, the page does nothing
+        coordinator.animate(alongsideTransition: nil) { [weak self] _ in
+            for t in [0, 0.35, 1.2] { DispatchQueue.main.asyncAfter(deadline: .now() + t) { self?.js("window.dispatchEvent(new Event('resize'))") } }
+        }
     }
 
     override var prefersStatusBarHidden: Bool { intro != nil || wide }

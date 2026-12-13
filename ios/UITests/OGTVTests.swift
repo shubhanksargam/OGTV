@@ -110,6 +110,18 @@ final class OGTVTests: XCTestCase {
         shot("button-fullscreen")
     }
 
+    /// Turned back and forth: the look follows every time
+    func test3SidewaysAgain() {
+        launch()
+        XCTAssertTrue(wait(90) { $0["started"] as? Bool == true })
+        for i in 1...5 {
+            XCUIDevice.shared.orientation = .landscapeLeft
+            XCTAssertTrue(wait(30) { $0["look"] as? String == "full" }, "turn \(i), sideways: \(state()["look"] ?? "-") \(state()["size"] ?? "-")")
+            XCUIDevice.shared.orientation = .portrait
+            XCTAssertTrue(wait(30) { $0["look"] as? String == "console" }, "turn \(i), upright: \(state()["look"] ?? "-") \(state()["size"] ?? "-")")
+        }
+    }
+
     /// Out of sight, with a player of our own standing in for YouTube's (UITests/standin), which pauses itself as YouTube's does
     /// when its page is hidden: OGTV is paused by then and plays again on return; OGTV Home plays on
     func test4OutOfSight() {
