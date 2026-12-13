@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "Sr-FaNLhM5Y",
-   "t": "BENGAL COAL MINE BLAST LIVE: Worker Killed, 60 Others Feared Trapped After Coal Mine Blast",
-   "since": "2026-12-13T17:30:55Z",
+   "id": "u5QBOAQ82Ns",
+   "t": "Vandalur Tiger News LIVE | How Was Man-Eating Tiger Caught After 9 Days | Chennai Tiger Ne",
+   "since": "2026-12-13T16:33:58Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -95,9 +95,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "cUARzMaAp-c",
-   "t": "Parisiman bil ke paksh men kiya vot? Pappu Yadav ne bataee khud vajah Live | ABP Bihar New",
-   "since": "2026-12-13T06:58:51Z",
+   "id": "7pxQ9av2QLY",
+   "t": "Breaking News: Sanjay Jha bane JDU ke nae adhyaksh Live | Nitish Kumar Resigns Live Update",
+   "since": "2026-12-13T10:58:26Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
