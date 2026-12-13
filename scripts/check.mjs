@@ -206,6 +206,9 @@ for (const c of S.CHANNELS) { const s = S.chSlug(c), has = f => { try { return r
   const dir = new URL("desc/", ROOT), files = (() => { try { return readdirSync(dir).filter(f => f.endsWith(".json")); } catch { return []; } })();
   const broken = files.filter(f => { try { const j = JSON.parse(read("desc/" + f)); return typeof j.a !== "string" || typeof j.d !== "string" || /[<>]/.test(j.a + j.d); } catch { return true; } });
   if (broken.length) fail(`${broken.length} description file(s) in desc/ are broken: ${broken.slice(0, 5).join(", ")}`);
+  // GitHub Pages leaves out names starting with "_" unless _config.yml includes them (matched on the name alone)
+  const under = files.filter(f => f.startsWith("_")).length;
+  if (under && !/^\s*-\s*"_\*\.json"\s*$/m.test(read("_config.yml"))) fail(`_config.yml: without "_*.json" in its include list, ${under} description file(s) whose names start with "_" are not published`);
 }
 
 for (const w of warnings) console.log((process.env.GITHUB_ACTIONS ? "::warning::" : "warning: ") + w);

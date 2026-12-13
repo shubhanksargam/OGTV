@@ -1,9 +1,9 @@
-# Newsroom's shows (Vantage with Palki Sharma, Firstpost, IGR) every hour, so today's episodes air today:
+# Newsroom's shows (Vantage with Palki Sharma, Firstpost, IGR) every two hours, so today's episodes air today:
 # refreshes only the news category of js/feeds.js and redeploys when an episode is new.
 name: Refresh news shows and sports highlights
 on:
   schedule:
-    - cron: "20 * * * *"
+    - cron: "20 * * * *"   # GitHub starts only 2 to 4 of these a day; pace.yml starts it every second hour
   workflow_dispatch:
 permissions:
   contents: write
@@ -23,8 +23,7 @@ jobs:
       - run: node scripts/fetch-feeds.mjs news,cricket,football,khel,world,paisa,magadh
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
-      # the live streams too: GitHub runs the 30-minute live job only a few times a day, so this hourly run also catches
-      # a news channel's new broadcast
+      # the live streams too: pace.yml starts this run and the live one in turn, so the streams are looked up every hour
       - run: node scripts/fetch-live.mjs
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
