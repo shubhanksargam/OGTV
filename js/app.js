@@ -1589,8 +1589,9 @@ window.ogtv={
   pip(on){document.documentElement.classList.toggle("pip",!!on); if(on){if(help.open) closeHelp(); numpad(false); if(stripOn()) closeStrip()} phoneLook(); appState(); return true},
   // Turned up while OGTV is muted, its sound comes on (by request, 13 Dec 2026: "if someone increases the volume button from
   // phone, that should unmute the app"). Not when the number went up by itself (quiet: headphones or a speaker came or went, each
-  // with a volume of its own, or OGTV is out of sight), and turning it down leaves OGTV muted
-  sysVol(v,quiet){const was=appVol; appVol=Math.max(0,Math.min(100,Math.round(+v||0))); if(!quiet&&was!==null&&appVol>was&&muted&&started&&!document.hidden) setSound(true); knobs(); return true},
+  // with a volume of its own, or OGTV is out of sight) nor in the small window over another app, whose volume it then is. Turning it
+  // down leaves OGTV muted
+  sysVol(v,quiet){const was=appVol; appVol=Math.max(0,Math.min(100,Math.round(+v||0))); if(!quiet&&was!==null&&appVol>was&&muted&&started&&!document.hidden&&lookNow!=="pip") setSound(true); knobs(); return true},
   app(info){appInfo(info||{}); return true},
   // The picture-in-picture window opened out with its Maximize (by request, 12 Dec 2026): the app turns the phone sideways, and the
   // picture comes up in Maximize's look (fullNext: the plain look, a music channel as its Radio, unless the retro set was chosen in
