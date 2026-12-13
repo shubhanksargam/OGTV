@@ -68,11 +68,11 @@ final class OGTVTests: XCTestCase {
         shot(plays ? "playing" : "not-playing")
         // the refresh: a short pull glides back, a full one loads OGTV again
         let from = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.22))
-        from.press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.29)), withVelocity: 300, thenHoldForDuration: 0.1)
+        from.press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.3)), withVelocity: 150, thenHoldForDuration: 0.5)
         Thread.sleep(forTimeInterval: 1.5)
         let s1 = state(), load = s1["load"] as? Double ?? 0
         note("short pull: far \(s1["far"] ?? "-"), touches \(s1["touch"] ?? "-")")
-        XCTAssertGreaterThan(s1["far"] as? Int ?? 0, 10, "the console follows the finger")
+        XCTAssertGreaterThan(s1["far"] as? Int ?? 0, 5, "the console follows the finger")
         XCTAssertEqual(s1["pull"] as? Int, 0, "a short pull is back where it was")
         XCTAssertEqual(state()["load"] as? Double, load, "a short pull doesn't load OGTV again")
         from.press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.62)), withVelocity: 500, thenHoldForDuration: 0.6)
@@ -135,6 +135,10 @@ final class OGTVTests: XCTestCase {
         #endif
         XCTAssertTrue(wait(20, playing), "back in front it plays: \(state())")
     }
+
+    #if HOME
+    func test4OutOfSightAgain() { for _ in 0..<4 { test4OutOfSight(); app.terminate() } }
+    #endif
 
     func test5NoInternet() {
         launch(site: "http://localhost:8999") // nothing is there

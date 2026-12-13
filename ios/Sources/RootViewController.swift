@@ -104,9 +104,12 @@ final class RootViewController: UIViewController, WKNavigationDelegate, WKUIDele
             // Only ogtv.co.in's own page, never a frame inside it
             guard message.frameInfo.isMainFrame, let u = message.frameInfo.request.url, OGTV.isSite(u) else { return }
             phone.message(body)
-        } else if message.name == "ogtvMedia", OGTV.home, ["chup", "chdown"].contains(body) {
-            js("window.ogtv&&ogtv.remote('\(body)')") // the lock screen's next and previous, from YouTube's frame
+            return
         }
+        #if HOME
+        if body == "here" { playerFrame = message.frameInfo } // YouTube's frame has loaded
+        if ["chup", "chdown"].contains(body) { js("window.ogtv&&ogtv.remote('\(body)')") } // the lock screen's next and previous
+        #endif
     }
 
     // ---------- The opening ----------
@@ -144,11 +147,28 @@ final class RootViewController: UIViewController, WKNavigationDelegate, WKUIDele
     /// Another app in front, or the iPhone locked. OGTV pauses; OGTV Home plays on while it has sound to play
     func outOfSight() {
         intro?.skip()
-        if OGTV.background && phone.playing && !phone.muted { return }
+        #if HOME
+        if OGTV.background && phone.playing && !phone.muted {
+            // iOS pauses the video now; its frame starts it again (Scripts.keepPlaying), and is asked to from here too, while iOS
+            // still lets the app run
+            let task = UIApplication.shared.beginBackgroundTask()
+            for t in [0.3, 0.8, 1.6, 3, 5, 7] { DispatchQueue.main.asyncAfter(deadline: .now() + t) { [weak self] in self?.keepOn() } }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 9) { UIApplication.shared.endBackgroundTask(task) }
+            return
+        }
+        #endif
         paused = true
         let task = UIApplication.shared.beginBackgroundTask()
         web.evaluateJavaScript("window.ogtv&&ogtv.pause()") { _, _ in UIApplication.shared.endBackgroundTask(task) }
     }
+
+    #if HOME
+    private var playerFrame: WKFrameInfo? // OGTV Home: YouTube's frame, as it said when it loaded
+    private func keepOn() {
+        guard UIApplication.shared.applicationState == .background, let f = playerFrame else { return }
+        web.evaluateJavaScript("window.ogtvOn&&ogtvOn()", in: f, in: .page, completionHandler: nil)
+    }
+    #endif
 
     /// Back: the programme is rejoined where it is now, as on TV
     func inSight() {

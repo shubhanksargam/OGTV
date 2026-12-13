@@ -14,7 +14,7 @@ enum Probe {
         guard on, UserDefaults.standard.bool(forKey: "consent") else { return }
         c.addUserScript(WKUserScript(source: """
             if(location.hostname==="localhost") try{localStorage.setItem("ogtv-terms",JSON.stringify({v:"1.0",at:new Date().toISOString()}))}catch(e){}
-            window.__load=Date.now(); window.__far=0; window.__touch={}; ["touchstart","touchmove","touchend","touchcancel"].forEach(function(t){addEventListener(t,function(){__touch[t]=(__touch[t]||0)+1; var e=document.getElementById("main-tv"); if(e&&t==="touchmove") requestAnimationFrame(function(){window.__far=Math.max(window.__far,Math.round(new DOMMatrix(getComputedStyle(e).transform).m42))})},{passive:true,capture:true})});
+            window.__load=Date.now(); window.__far=0; window.__touch={}; ["touchstart","touchmove","touchend","touchcancel"].forEach(function(t){addEventListener(t,function(){__touch[t]=(__touch[t]||0)+1; var e=document.getElementById("main-tv"); if(e&&t==="touchmove") requestAnimationFrame(function(){requestAnimationFrame(function(){window.__far=Math.max(window.__far,Math.round(new DOMMatrix(getComputedStyle(e).transform).m42))})})},{passive:true,capture:true})});
             window.__errs=[]; addEventListener("error",function(e){__errs.push(String(e.message).slice(0,120))}); addEventListener("unhandledrejection",function(e){__errs.push("promise: "+String(e.reason).slice(0,120))});
             addEventListener("message",function(e){if(e.data&&e.data.ogtvYt) window.__yt=e.data.ogtvYt});
             """, injectionTime: .atDocumentStart, forMainFrameOnly: true))
