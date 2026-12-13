@@ -110,6 +110,22 @@ final class OGTVTests: XCTestCase {
         shot("button-fullscreen")
     }
 
+    /// The glide down from the top refreshes: five times upright, then sideways in full screen, which it comes back to
+    func test2RefreshAgain() {
+        launch()
+        XCTAssertTrue(wait(90) { $0["started"] as? Bool == true })
+        for i in 1...6 {
+            if i == 6 { XCUIDevice.shared.orientation = .landscapeLeft; XCTAssertTrue(wait(30) { $0["look"] as? String == "full" }) }
+            Thread.sleep(forTimeInterval: 2.5)
+            let load = state()["load"] as? Double ?? 0, full = i == 6
+            app.coordinate(withNormalizedOffset: CGVector(dx: 0.4, dy: full ? 0.2 : 0.22)).press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.4, dy: full ? 0.75 : 0.6)), withVelocity: 600, thenHoldForDuration: 0.5)
+            if full { shot("refresh-sideways") }
+            XCTAssertTrue(wait(30) { ($0["load"] as? Double ?? load) > load }, "pull \(i): touches \(state()["touch"] ?? "-"), far \(state()["far"] ?? "-")")
+            XCTAssertTrue(wait(60) { $0["started"] as? Bool == true })
+            if full { XCTAssertEqual(state()["look"] as? String, "full"); shot("refresh-sideways-after") }
+        }
+    }
+
     /// Turned back and forth: the look follows every time
     func test3SidewaysAgain() {
         launch()
