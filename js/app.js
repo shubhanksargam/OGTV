@@ -84,7 +84,7 @@ const RESUME=(()=>{try{const r=JSON.parse(sessionStorage.getItem("ogtv-resume")|
 if(RESUME){const i=chFind(RESUME.ch); if(i>=0) cur=i}
 // Refreshed in the phone app's full screen: it comes back in the look it was in (phoneLook's fullOnce), and the looks remembered
 // for next time with it. These are vars declared further down with no value, so what is set here stays
-if(RESUME&&RESUME.full){fullOnce=RESUME.full.retro?"retro":"as it was"; fullVia=RESUME.full.by; fullRetro=RESUME.full.turn; maxRetro=RESUME.full.max}
+if(RESUME&&RESUME.full){fullOnce=RESUME.full.retro?"retro":"as it was"; fullVia=RESUME.full.by; maxRetro=RESUME.full.max}
 // The videos come a category at a time (js/data.js): this channel's first, then the rest round the record from it
 const DATA=typeof OGTV_DATA==="undefined"?null:OGTV_DATA; // null: js/catalog.js's videos alone
 if(DATA) DATA.start(cur);
@@ -1124,7 +1124,7 @@ setFx(fxLevel);
 /* ---------- Radio (by request) ----------
    The sound of whatever is on, with the TV's screen as a radio's face in the interlude's style: the channel, the song or
    programme, who made it, its time and what's next, and a turning record. YouTube's player keeps playing in a
-   200 x 200 window on it, the smallest YouTube allows, with nothing on the screen ever over it: YouTube's rules don't
+   window on it: in full screen, large, on the left (13 Dec 2026); in the page 200 x 200, the smallest YouTube allows: YouTube's rules don't
    allow hiding the picture or covering the player (the user chose this over hiding it, 21 Nov). On the retro TV, Radio
    is a setting of the Mode knob, between Quiet and Normal. Every visit starts with it off (by request). */
 function renderRadio(){if(!radio) return; const ch=CHANNELS[cur], now=chNow(), s=onNow(); if(!s) return; const nx=s.pending?null:upNext();
@@ -1133,6 +1133,7 @@ function renderRadio(){if(!radio) return; const ch=CHANNELS[cur], now=chNow(), s
     +`<p class="rd-by">${esc(/^YouTube Charts/.test(by)?ch.en:by)}${by?" · ":""}${s.pending||s.menu?"":s.live?"Live":fmt(s.start)+" – "+fmt(s.end)}</p>`
     +`<span class="rd-play"><span class="vinyl rd-disc" aria-hidden="true"><i class="vinyl-grooves"></i><i class="vinyl-sweep"></i><i class="vinyl-label"></i><i class="dk-hole"></i></span><i class="rd-bar"><i id="rdBar"></i></i></span>`
     +(nx?`<p class="rd-next">${soOn()?"Then live":"Next at "+fmt(nx.start)} · ${esc(onAir(nx))}</p>`:"");
+  $("screen").classList.toggle("rd-art",!s.pending&&!s.live&&(!!ch.audio||!!s.v.heard||/ - Topic$/i.test(by))); // a song's audio track ("… - Topic"): its cover is square (css, full screen)
   if(el._h!==h){el._h=h; el.innerHTML=h} // rewritten only when it changes
   const b=$("rdBar"); if(b) b.style.width=s.live?"100%":s.pending||s.menu?"0%":Math.max(0,Math.min(100,(now-s.start)/(s.end-s.start)*100)).toFixed(1)+"%"}
 function applyRadio(on){radio=on; $("screen").classList.toggle("radio",on); ["radio","radioFs"].forEach(id=>$(id).setAttribute("aria-pressed",on));
@@ -1443,7 +1444,7 @@ function swapFeed(){if(DATA.apply()){cache.clear(); renderGuide()}}
 const reloadNow=()=>newCode&&(TV_APP||Date.now()-lastTouch>30*MIN&&(muted||!started));
 // The reloaded page comes straight back to this channel, playing (RESUME, near the top): a note in this tab's session
 // storage. A viewer still on the intro gets the intro again.
-function resumeMark(){if(!started)return; try{sessionStorage.setItem("ogtv-resume",JSON.stringify({at:Date.now(),ch:chSlug(CHANNELS[cur]),sound:!muted,...(PHONE_APP&&{radio:radioChoice}),...(PHONE_APP&&lookNow==="full"&&{full:{retro,by:fullBy,turn:fullRetro,max:maxRetro}})}))}catch(e){}}
+function resumeMark(){if(!started)return; try{sessionStorage.setItem("ogtv-resume",JSON.stringify({at:Date.now(),ch:chSlug(CHANNELS[cur]),sound:!muted,...(PHONE_APP&&{radio:radioChoice}),...(PHONE_APP&&lookNow==="full"&&{full:{retro,by:fullBy,max:maxRetro}})}))}catch(e){}}
 // The server's clock (the Date header) is the reference: a device more than 3 s off plays on the corrected clock
 async function syncClock(){
   try{const t0=Date.now(), r=await fetch("robots.txt?t="+t0,{method:"HEAD",cache:"no-store"}), t1=Date.now(), d=Date.parse(r.headers.get("date"));
@@ -1630,7 +1631,7 @@ var appLast; // var with no value: autoFull (above) calls phoneLook, and so appS
 function appState(){if(!PHONE_APP||!CHANNELS[cur]) return; const c=CHANNELS[cur];
   const m={t:"state",n:c.n,name:c.name,slug:chSlug(c),title:$("nowTitle").textContent||"",id:playingId||"",playing:started&&tvPlaying(),radio,retro,full:roomFull(),started,music:radioKind(cur)==="music",look:lookNow,...(IOS?{muted}:{})}; // muted: an iPhone lets an app go on out of sight only while it can be heard
   const s=JSON.stringify(m); if(s!==appLast){appLast=s; toApp(m); heroUpdate()}}
-if(PHONE_APP) setInterval(()=>{heroUpdate(); appState()},1000);
+if(PHONE_APP) setInterval(()=>{if(started) phoneReveal(); heroUpdate(); appState()},1000); // phoneReveal: the app can mark the page (intro-wait) a moment after OGTV has started, on a refresh; its dark cover never stays over a channel that is on
 // The phone app's three looks (by request, 10 Dec 2026). Upright, the console: the picture across the top, fading into the dark
 // under the channel and what's on, Netflix-like, with the record of channels coming up below it; no retro set, no knobs, no
 // modes. Sideways on a phone, the TV app's full screen with every mode (Retro, Radio, the Mode knob), as they were last left
@@ -1638,18 +1639,20 @@ if(PHONE_APP) setInterval(()=>{heroUpdate(); appState()},1000);
 // Sideways on a phone; never a window too small for it (leaving picture-in-picture, the page keeps the window's small size for a
 // moment, which read as a phone sideways)
 function phoneWide(){return matchMedia("(orientation:landscape) and (max-height:599px) and (min-width:480px)").matches}
-var lookNow, fullRetro, fullIn, fullOnce, fullOnceT, fullVia, fullBy, maxRetro; // vars with no value: autoFull (above) calls phoneLook before this line runs (a value here would undo it). fullRetro: the look a turn of the phone opens full screen in, retro until another is chosen there (by request, 11 Dec 2026: the full screen opened plain until OGTV's logo had once been tapped). fullIn: the look this full screen opened in (only a look chosen there is remembered). fullOnce/fullVia: the look the next full screen opens in, that time only, and what asked for it (fullNext); fullBy: what opened this one. maxRetro: Maximize's look (see fullNext)
-// Which look full screen opens in depends on what opened it (by request, 12 Dec 2026): OGTV's logo on the console, always the retro
-// set, whatever was chosen last; Maximize (the console's full-screen button, and the picture-in-picture window's), the plain look
-// until the retro set is chosen in a full screen Maximize opened, and back to plain when the plain look is chosen there again (a
-// change made in one the logo opened leaves Maximize as it was); turning the phone, the look last chosen in full screen
+var lookNow, fullIn, fullOnce, fullOnceT, fullVia, fullBy, maxRetro; // vars with no value: autoFull (above) calls phoneLook before this line runs (a value here would undo it). fullIn: the look this full screen opened in (only a look chosen there is remembered). fullOnce/fullVia: the look the next full screen opens in, that time only, and what asked for it (fullNext); fullBy: what opened this one. maxRetro: Maximize's look (see fullNext)
+// Which look full screen opens in depends on what opened it: turning the phone, always the plain look (by request, 13 Dec 2026: "if
+// autorotate is on in app, it switches to retro in landscape. it should switch to normal full screen"; a music channel as its Radio);
+// OGTV's logo on the console, always the retro set (12 Dec 2026), whatever was chosen last; Maximize (the console's full-screen button,
+// and the picture-in-picture window's), the plain look until the retro set is chosen in a full screen Maximize opened, and back to
+// plain when the plain look is chosen there again (a change made in one the logo opened leaves Maximize as it was)
 function fullNext(look,via){fullOnce=look; fullVia=via; clearTimeout(fullOnceT); fullOnceT=setTimeout(()=>{fullOnce=null},5000)}
 function phoneLook(){if(!PHONE_APP) return; const h=document.documentElement, look=h.classList.contains("pip")?"pip":phoneWide()?"full":"console";
-  if(look===lookNow) return; if(lookNow==="full"&&retro!==fullIn){fullRetro=retro; if(fullBy==="max") maxRetro=retro} lookNow=look; if(look!=="console") closeAbout(); else scrollTo(0,0); // About is the console's; upright again, the console from its top (not the card under it)
+  if(look===lookNow) return; const first=!lookNow; if(lookNow==="full"&&retro!==fullIn&&fullBy==="max") maxRetro=retro; lookNow=look; if(look!=="console") closeAbout(); else scrollTo(0,0); // About is the console's; upright again, the console from its top (not the card under it)
   $("room").classList.toggle("pseudo-fs",look!=="console"); h.classList.toggle("phone-console",look==="console");
   const once=look==="full"?fullOnce:null; if(once){fullOnce=null; clearTimeout(fullOnceT)} if(look==="full") fullBy=once?fullVia:"turn";
-  const want=look==="full"&&(once?once==="retro":fullRetro!==false); if(look==="full") fullIn=want;
-  radioAuto=true; try{if(retro!==want) setRetro(want); if(once==="plain"&&radioKind(cur)==="music"){if(!radio) applyRadio(true)} else radioFor(cur)}finally{radioAuto=false} // maximized on a music channel: its Radio, in the plain look (by request, 12 Dec 2026)
+  const want=look==="full"&&once==="retro"; if(look==="full") fullIn=want;
+  if(look==="full"&&!(RESUME&&first)) radioChoice={}; // each full screen starts afresh: a music channel as its Radio, however it was opened (by request, 12 and 13 Dec 2026), any other as its picture. Radio turned off (or on) by hand holds for that full screen; kept for the visit, as on the website, it was off for days, the app staying open. A refresh keeps it
+  radioAuto=true; try{if(retro!==want) setRetro(want); radioFor(cur)}finally{radioAuto=false}
   onFullscreenChange(); heroUpdate(true); appState()}
 // The console's words over the fading picture: the channel, what's on, its times and maker, and what's next. They rise in as a
 // channel comes in (after its static), the record turning with them; after 6 s the lesser lines fade, leaving more of the

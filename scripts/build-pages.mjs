@@ -225,10 +225,11 @@ const CSP = ["default-src 'self'",
 
 function seoBlock({title, description, url, ch, video, chan, need}) {
   // name/alternateName/application-name: what Google shows as the site name (OGTV, not the domain)
+  // logo, and the app's image: the square icon, never the wide sharing picture (13 Dec 2026: ChatGPT showed another OGTV's logo)
   const site = {"@type": "WebSite", name: "OGTV", alternateName: ["OG TV", "OGTV India"], url: SITE + "/", description: HOME.description,
-    inLanguage: ["hi", "en"], publisher: {"@type": "Organization", name: "OGTV", url: SITE + "/", logo: SITE + "/img/og.png"}};
+    inLanguage: ["hi", "en"], publisher: {"@type": "Organization", name: "OGTV", url: SITE + "/", logo: SITE + "/img/icon-512.png"}};
   const app = {"@type": "WebApplication", name: "OGTV", url: SITE + "/", applicationCategory: "EntertainmentApplication", operatingSystem: "Android, iOS, Windows, macOS, Smart TV browsers",
-    offers: {"@type": "Offer", price: "0", priceCurrency: "INR"}, description: HOME.description, image: SITE + "/img/og.png"};
+    offers: {"@type": "Offer", price: "0", priceCurrency: "INR"}, description: HOME.description, image: SITE + "/img/icon-512.png"};
   const faq = {"@type": "FAQPage", mainEntity: FAQ.map(([q, a]) => ({"@type": "Question", name: q, acceptedAnswer: {"@type": "Answer", text: a}}))};
   const vo = video && {"@type": "VideoObject", name: video.t, description: `${video.t}, now on ${chan.name}, a free always-on channel on OGTV.`,
     thumbnailUrl: [`https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`], uploadDate: isoDate(video), duration: `PT${Math.max(1, Math.round(video.min))}M`,
@@ -261,7 +262,7 @@ function seoBlock({title, description, url, ch, video, chan, need}) {
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${SITE}/img/og.png?v=3">
+<meta property="og:image" content="${SITE}/img/og.png?v=4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
