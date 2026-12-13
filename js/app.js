@@ -1877,16 +1877,16 @@ if(PHONE_APP){
       if(p>=1!==armed){armed=p>=1; el.classList.toggle("go",armed); appHaptic(armed?"tune":"tick")}};
     const ease=ms=>{const t=`transform ${ms}ms ${GLIDE}`; tv.style.transition=`${t},opacity .42s ease`; el.style.transition=`${t},opacity ${Math.round(ms*.6)}ms ease`};
     const still=()=>{tv.style.transition=""; el.style.transition=""; el.classList.remove("spin")}; // .pulling (css): the page snaps to the console, and would follow it down
-    const back=()=>{window.__plog&&__plog("H back d="+d); y0=null; cancelAnimationFrame(raf); raf=0; armed=false; if(!d) return; d=0; ease(560); el.classList.remove("go"); place(0,0); el.style.opacity="0"; setTimeout(()=>{if(y0===null&&!going){still(); root.classList.remove("pulling")}},580)};
+    const back=()=>{y0=null; cancelAnimationFrame(raf); raf=0; armed=false; if(!d) return; d=0; ease(560); el.classList.remove("go"); place(0,0); el.style.opacity="0"; setTimeout(()=>{if(y0===null&&!going){still(); root.classList.remove("pulling")}},580)};
     const refresh=()=>{going=true; y0=null; cancelAnimationFrame(raf); resumeMark(); ease(420); place(96,1); el.style.opacity="1"; el.classList.add("spin"); appHaptic("tick");
       setTimeout(()=>{root.classList.add("refreshing"); if(!muted&&player){let v=10; const t=setInterval(()=>{try{player.setVolume(Math.max(0,--v)*10)}catch(e){} if(v<=0) clearInterval(t)},36)}},560);
       setTimeout(()=>location.reload(),1040)};
     // An iPhone's own scrolling takes a finger for itself within a moment, and the page is then told no more of it (a pull was lost
     // so now and then, 13 Dec 2026): there the console claims a pull down at its first move (not passive)
     const on=IOS?$("main-tv"):window, how={passive:!IOS};
-    on.addEventListener("touchstart",e=>{window.__plog&&__plog("H start y0="+y0+" n="+e.touches.length+" going="+going+" help="+$("help").open+" veil="+!!$("termsVeil")+" look="+lookNow+" zone="+pullZone(e.touches[0].clientY)+" pic="+!!(e.touches[0].target.closest&&e.touches[0].target.closest(PICTURE))+" can="+can(e.touches[0])+" d="+d); if(y0!==null){back(); return} if(e.touches.length!==1||!can(e.touches[0])) return;
+    on.addEventListener("touchstart",e=>{if(y0!==null){back(); return} if(e.touches.length!==1||!can(e.touches[0])) return;
       tv=$(lookNow==="full"?"room":"main-tv"); FAR=lookNow==="full"&&e.touches[0].clientY<appEdges.t?Math.max(130,innerHeight*.5):130; y0=e.touches[0].clientY; x0=e.touches[0].clientX; d=0},how);
-    on.addEventListener("touchmove",e=>{window.__plog&&(window.__mv=(window.__mv||0)+1)<60&&!root.classList.contains("pulling")&&__plog("H move y0="+y0+" y="+Math.round(e.touches[0].clientY)+" x="+Math.round(e.touches[0].clientX)+" x0="+x0+" d="+d); if(y0===null) return; const t=e.touches[0], dy=t.clientY-y0, dx=t.clientX-x0;
+    on.addEventListener("touchmove",e=>{if(y0===null) return; const t=e.touches[0], dy=t.clientY-y0, dx=t.clientX-x0;
       if(IOS&&e.cancelable&&(d||dy>0&&dy>=Math.abs(dx))) e.preventDefault();
       if(!d&&(dy<=SLOP||Math.abs(dx)>dy)){if(dy<-SLOP||Math.abs(dx)>12) y0=null; return} // up, or sideways: not a pull. Up by more than a tremble: a finger's first move, a third of a pixel up, ended the pull on iPhones (Android's browser keeps such moves to itself; found 13 Dec 2026)
       if(lookNow==="console"&&scrollY>0){back(); return}
