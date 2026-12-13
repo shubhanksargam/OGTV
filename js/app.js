@@ -1124,7 +1124,7 @@ setFx(fxLevel);
 /* ---------- Radio (by request) ----------
    The sound of whatever is on, with the TV's screen as a radio's face in the interlude's style: the channel, the song or
    programme, who made it, its time and what's next, and a turning record. YouTube's player keeps playing in a
-   200 x 200 window on it, the smallest YouTube allows, with nothing on the screen ever over it: YouTube's rules don't
+   window on it: in full screen, large, on the left (13 Dec 2026); in the page 200 x 200, the smallest YouTube allows: YouTube's rules don't
    allow hiding the picture or covering the player (the user chose this over hiding it, 21 Nov). On the retro TV, Radio
    is a setting of the Mode knob, between Quiet and Normal. Every visit starts with it off (by request). */
 function renderRadio(){if(!radio) return; const ch=CHANNELS[cur], now=chNow(), s=onNow(); if(!s) return; const nx=s.pending?null:upNext();
@@ -1133,6 +1133,7 @@ function renderRadio(){if(!radio) return; const ch=CHANNELS[cur], now=chNow(), s
     +`<p class="rd-by">${esc(/^YouTube Charts/.test(by)?ch.en:by)}${by?" · ":""}${s.pending||s.menu?"":s.live?"Live":fmt(s.start)+" – "+fmt(s.end)}</p>`
     +`<span class="rd-play"><span class="vinyl rd-disc" aria-hidden="true"><i class="vinyl-grooves"></i><i class="vinyl-sweep"></i><i class="vinyl-label"></i><i class="dk-hole"></i></span><i class="rd-bar"><i id="rdBar"></i></i></span>`
     +(nx?`<p class="rd-next">${soOn()?"Then live":"Next at "+fmt(nx.start)} · ${esc(onAir(nx))}</p>`:"");
+  $("screen").classList.toggle("rd-art",!s.pending&&!s.live&&(!!ch.audio||!!s.v.heard||/ - Topic$/i.test(by))); // a song's audio track ("… - Topic"): its cover is square (css, full screen)
   if(el._h!==h){el._h=h; el.innerHTML=h} // rewritten only when it changes
   const b=$("rdBar"); if(b) b.style.width=s.live?"100%":s.pending||s.menu?"0%":Math.max(0,Math.min(100,(now-s.start)/(s.end-s.start)*100)).toFixed(1)+"%"}
 function applyRadio(on){radio=on; $("screen").classList.toggle("radio",on); ["radio","radioFs"].forEach(id=>$(id).setAttribute("aria-pressed",on));
@@ -1630,7 +1631,7 @@ var appLast; // var with no value: autoFull (above) calls phoneLook, and so appS
 function appState(){if(!PHONE_APP||!CHANNELS[cur]) return; const c=CHANNELS[cur];
   const m={t:"state",n:c.n,name:c.name,slug:chSlug(c),title:$("nowTitle").textContent||"",id:playingId||"",playing:started&&tvPlaying(),radio,retro,full:roomFull(),started,music:radioKind(cur)==="music",look:lookNow,...(IOS?{muted}:{})}; // muted: an iPhone lets an app go on out of sight only while it can be heard
   const s=JSON.stringify(m); if(s!==appLast){appLast=s; toApp(m); heroUpdate()}}
-if(PHONE_APP) setInterval(()=>{heroUpdate(); appState()},1000);
+if(PHONE_APP) setInterval(()=>{if(started) phoneReveal(); heroUpdate(); appState()},1000); // phoneReveal: the app can mark the page (intro-wait) a moment after OGTV has started, on a refresh; its dark cover never stays over a channel that is on
 // The phone app's three looks (by request, 10 Dec 2026). Upright, the console: the picture across the top, fading into the dark
 // under the channel and what's on, Netflix-like, with the record of channels coming up below it; no retro set, no knobs, no
 // modes. Sideways on a phone, the TV app's full screen with every mode (Retro, Radio, the Mode knob), as they were last left

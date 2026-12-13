@@ -1053,6 +1053,34 @@ html:has(.pseudo-fs){overflow:hidden} /* filling the window: no page scrollbar o
   .screen.radio.pseudo-fs #yt{top:max(16px,env(safe-area-inset-top))} /* full screen on a phone, upright: clear of the status bar */
   .screen.radio.pseudo-fs .radio-screen{padding-top:calc(max(16px,env(safe-area-inset-top)) + 216px)}}
 @media (max-width:600px){.room:not(:fullscreen):not(.pseudo-fs) .screen.radio:not(.pseudo-fs):not(:fullscreen){aspect-ratio:auto;height:520px}} /* in the page, the screen grows to hold both */
+/* Full screen, on every device (by request, 13 Dec 2026: "picture/video in larger size on left and all the other details on right"):
+   the picture has the left of the screen, as large as it goes, and the words, the record and what's next are on its right, both in the
+   middle of the height. Square for a song's cover (an audio track, .rd-art), 16:9 for a video, never under YouTube's 200 px; the words
+   start at one place for both. It lies under the strip and the buttons, as the picture does outside Radio, and still never moves. On a
+   screen taller than wide the picture is on top, as wide as the screen, the words under it */
+#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *)>*{--rd-m:clamp(18px,4cqw,72px);--rd-col:46cqw;--rd-fit:64cqh; /* its margin, its column, its height at the most */
+  --rd-w:var(--rd-col);--rd-ph:max(200px,calc(var(--rd-w)*9/16))}
+#screen.radio.rd-art:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *)>*{--rd-w:max(200px,min(var(--rd-col),var(--rd-fit)));--rd-ph:var(--rd-w)}
+#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) #yt{left:calc(var(--rd-m) + (var(--rd-col) - var(--rd-w))/2);right:auto;top:calc(50cqh - var(--rd-ph)/2);margin:0;
+  width:var(--rd-w);height:var(--rd-ph);z-index:1;box-shadow:0 18px 50px rgba(0,0,0,.7)}
+#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .radio-screen{padding:20px var(--rd-m) 20px calc(var(--rd-m) + var(--rd-col) + clamp(18px,4cqw,72px));gap:clamp(9px,2.2cqh,20px)}
+#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .rd-title{font-size:clamp(1.02rem,2.45cqw,3.2rem);max-width:none} /* the words grow with the screen */
+#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .rd-kicker{font-size:clamp(.6rem,1.05cqw,1.15rem)}
+#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .rd-by{font-size:clamp(.58rem,.95cqw,1rem)}
+#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .rd-next{font-size:clamp(.8rem,1.25cqw,1.4rem)}
+#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .rd-disc{width:clamp(54px,6.4cqw,118px);height:clamp(54px,6.4cqw,118px)}
+#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .rd-play{gap:clamp(14px,1.8cqw,30px)}
+#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .rd-bar{width:clamp(110px,17cqw,330px)}
+#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) :is(#yt,.radio-screen>*){transition:opacity .3s ease}
+#screen.radio.strip-on:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) :is(#yt,.radio-screen>*){opacity:.3} /* both step back while the channel list is up, which passes over the picture's foot */
+@container (orientation:landscape) and (max-height:524px){ /* a phone sideways: nearly the whole height */
+  #screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *)>*{--rd-fit:calc(100cqh - 44px)}
+  #screen.radio.strip-on:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) :is(#yt,.radio-screen>*){opacity:.15}}
+@container (orientation:portrait){
+  #screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *)>*{--rd-m:18px;--rd-col:calc(100cqw - 36px);--rd-fit:52cqh;--rd-top2:max(18px,env(safe-area-inset-top),calc((100cqh - var(--rd-ph) - 300px)/2))}
+  #screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) #yt{top:var(--rd-top2)}
+  #screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .radio-screen{padding:calc(var(--rd-top2) + var(--rd-ph) + 26px) 18px 0}
+  #screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .rd-title{font-size:clamp(1.05rem,4.6cqw,1.7rem)}}
 /* The gold hover touches above apply only where there is a mouse or trackpad (hover:hover): on a phone a tapped button
    stays "hovered" until the next tap elsewhere, which left it framed in gold (by request) */
 /* The top bar's buttons are icons only, ultra minimal (by request): one round size, warm white lines, gold when on */
