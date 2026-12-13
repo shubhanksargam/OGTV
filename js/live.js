@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "fylSY_vwa7E",
-   "t": "Nitish Kumar Resigns Breaking News LIVE Update: nitish par bari khabar | Bihar | JDU Presi",
-   "since": "2026-12-13T15:04:36Z",
+   "id": "LwnKE5nhQ-E",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 14 December",
+   "since": "2026-12-13T22:19:41Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "u5QBOAQ82Ns",
-   "t": "Vandalur Tiger News LIVE | How Was Man-Eating Tiger Caught After 9 Days | Chennai Tiger Ne",
-   "since": "2026-12-13T16:33:58Z",
+   "id": "Sr-FaNLhM5Y",
+   "t": "BENGAL COAL MINE BLAST LIVE: Worker Killed, 60 Others Feared Trapped After Coal Mine Blast",
+   "since": "2026-12-13T17:30:55Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -65,16 +65,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "EgWt2V8VsCY",
-   "t": "Russia-Ukraine War LIVE: Drone Storm Targets Moscow as Russia Fires Back | WION Live",
-   "since": "2026-12-13T18:06:36Z",
+   "id": "Uy9vJfEP_h0",
+   "t": "Russia-Ukraine War LIVE: Russian Strikes Pound Kyiv, Explosions Rock Ukraine | WION",
+   "since": "2026-12-12T01:19:11Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "M76Mdk10jyE",
-   "t": "Watch LIVE: Nuclear Emergency Declared In US? | Leaves America in Panic! | Trump | US News",
-   "since": "2026-12-13T19:10:58Z",
+   "id": "m_XJ-tHH6ow",
+   "t": "LIVE: Marco Rubio WALKS OUT Mid-Briefing! Chaos Erupts at the White House | US NEWS Live",
+   "since": "2026-12-13T20:57:31Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "EgWt2V8VsCY",
-   "t": "Russia-Ukraine War LIVE: Drone Storm Targets Moscow as Russia Fires Back | WION Live",
-   "since": "2026-12-13T18:06:36Z",
+   "id": "Uy9vJfEP_h0",
+   "t": "Russia-Ukraine War LIVE: Russian Strikes Pound Kyiv, Explosions Rock Ukraine | WION",
+   "since": "2026-12-12T01:19:11Z",
    "src": "WION",
    "lang": "en"
   },
