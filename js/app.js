@@ -84,7 +84,7 @@ const RESUME=(()=>{try{const r=JSON.parse(sessionStorage.getItem("ogtv-resume")|
 if(RESUME){const i=chFind(RESUME.ch); if(i>=0) cur=i}
 // Refreshed in the phone app's full screen: it comes back in the look it was in (phoneLook's fullOnce), and the looks remembered
 // for next time with it. These are vars declared further down with no value, so what is set here stays
-if(RESUME&&RESUME.full){fullOnce=RESUME.full.retro?"retro":"as it was"; fullVia=RESUME.full.by; fullRetro=RESUME.full.turn; maxRetro=RESUME.full.max}
+if(RESUME&&RESUME.full){fullOnce=RESUME.full.retro?"retro":"as it was"; fullVia=RESUME.full.by; maxRetro=RESUME.full.max}
 // The videos come a category at a time (js/data.js): this channel's first, then the rest round the record from it
 const DATA=typeof OGTV_DATA==="undefined"?null:OGTV_DATA; // null: js/catalog.js's videos alone
 if(DATA) DATA.start(cur);
@@ -1444,7 +1444,7 @@ function swapFeed(){if(DATA.apply()){cache.clear(); renderGuide()}}
 const reloadNow=()=>newCode&&(TV_APP||Date.now()-lastTouch>30*MIN&&(muted||!started));
 // The reloaded page comes straight back to this channel, playing (RESUME, near the top): a note in this tab's session
 // storage. A viewer still on the intro gets the intro again.
-function resumeMark(){if(!started)return; try{sessionStorage.setItem("ogtv-resume",JSON.stringify({at:Date.now(),ch:chSlug(CHANNELS[cur]),sound:!muted,...(PHONE_APP&&{radio:radioChoice}),...(PHONE_APP&&lookNow==="full"&&{full:{retro,by:fullBy,turn:fullRetro,max:maxRetro}})}))}catch(e){}}
+function resumeMark(){if(!started)return; try{sessionStorage.setItem("ogtv-resume",JSON.stringify({at:Date.now(),ch:chSlug(CHANNELS[cur]),sound:!muted,...(PHONE_APP&&{radio:radioChoice}),...(PHONE_APP&&lookNow==="full"&&{full:{retro,by:fullBy,max:maxRetro}})}))}catch(e){}}
 // The server's clock (the Date header) is the reference: a device more than 3 s off plays on the corrected clock
 async function syncClock(){
   try{const t0=Date.now(), r=await fetch("robots.txt?t="+t0,{method:"HEAD",cache:"no-store"}), t1=Date.now(), d=Date.parse(r.headers.get("date"));
@@ -1639,17 +1639,18 @@ if(PHONE_APP) setInterval(()=>{if(started) phoneReveal(); heroUpdate(); appState
 // Sideways on a phone; never a window too small for it (leaving picture-in-picture, the page keeps the window's small size for a
 // moment, which read as a phone sideways)
 function phoneWide(){return matchMedia("(orientation:landscape) and (max-height:599px) and (min-width:480px)").matches}
-var lookNow, fullRetro, fullIn, fullOnce, fullOnceT, fullVia, fullBy, maxRetro; // vars with no value: autoFull (above) calls phoneLook before this line runs (a value here would undo it). fullRetro: the look a turn of the phone opens full screen in, retro until another is chosen there (by request, 11 Dec 2026: the full screen opened plain until OGTV's logo had once been tapped). fullIn: the look this full screen opened in (only a look chosen there is remembered). fullOnce/fullVia: the look the next full screen opens in, that time only, and what asked for it (fullNext); fullBy: what opened this one. maxRetro: Maximize's look (see fullNext)
-// Which look full screen opens in depends on what opened it (by request, 12 Dec 2026): OGTV's logo on the console, always the retro
-// set, whatever was chosen last; Maximize (the console's full-screen button, and the picture-in-picture window's), the plain look
-// until the retro set is chosen in a full screen Maximize opened, and back to plain when the plain look is chosen there again (a
-// change made in one the logo opened leaves Maximize as it was); turning the phone, the look last chosen in full screen
+var lookNow, fullIn, fullOnce, fullOnceT, fullVia, fullBy, maxRetro; // vars with no value: autoFull (above) calls phoneLook before this line runs (a value here would undo it). fullIn: the look this full screen opened in (only a look chosen there is remembered). fullOnce/fullVia: the look the next full screen opens in, that time only, and what asked for it (fullNext); fullBy: what opened this one. maxRetro: Maximize's look (see fullNext)
+// Which look full screen opens in depends on what opened it: turning the phone, always the plain look (by request, 13 Dec 2026: "if
+// autorotate is on in app, it switches to retro in landscape. it should switch to normal full screen"; a music channel as its Radio);
+// OGTV's logo on the console, always the retro set (12 Dec 2026), whatever was chosen last; Maximize (the console's full-screen button,
+// and the picture-in-picture window's), the plain look until the retro set is chosen in a full screen Maximize opened, and back to
+// plain when the plain look is chosen there again (a change made in one the logo opened leaves Maximize as it was)
 function fullNext(look,via){fullOnce=look; fullVia=via; clearTimeout(fullOnceT); fullOnceT=setTimeout(()=>{fullOnce=null},5000)}
 function phoneLook(){if(!PHONE_APP) return; const h=document.documentElement, look=h.classList.contains("pip")?"pip":phoneWide()?"full":"console";
-  if(look===lookNow) return; if(lookNow==="full"&&retro!==fullIn){fullRetro=retro; if(fullBy==="max") maxRetro=retro} lookNow=look; if(look!=="console") closeAbout(); else scrollTo(0,0); // About is the console's; upright again, the console from its top (not the card under it)
+  if(look===lookNow) return; if(lookNow==="full"&&retro!==fullIn&&fullBy==="max") maxRetro=retro; lookNow=look; if(look!=="console") closeAbout(); else scrollTo(0,0); // About is the console's; upright again, the console from its top (not the card under it)
   $("room").classList.toggle("pseudo-fs",look!=="console"); h.classList.toggle("phone-console",look==="console");
   const once=look==="full"?fullOnce:null; if(once){fullOnce=null; clearTimeout(fullOnceT)} if(look==="full") fullBy=once?fullVia:"turn";
-  const want=look==="full"&&(once?once==="retro":fullRetro!==false); if(look==="full") fullIn=want;
+  const want=look==="full"&&once==="retro"; if(look==="full") fullIn=want;
   radioAuto=true; try{if(retro!==want) setRetro(want); if(once==="plain"&&radioKind(cur)==="music"){if(!radio) applyRadio(true)} else radioFor(cur)}finally{radioAuto=false} // maximized on a music channel: its Radio, in the plain look (by request, 12 Dec 2026)
   onFullscreenChange(); heroUpdate(true); appState()}
 // The console's words over the fading picture: the channel, what's on, its times and maker, and what's next. They rise in as a
