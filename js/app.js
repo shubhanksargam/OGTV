@@ -1397,7 +1397,7 @@ function mixTo(b,focus){if(!b) return; if(focus) b.focus({preventScroll:true}); 
 // Up for a while (6 s, or as long as the keyboard or the pointer is in it); on Latest Mix only
 function showMix(ms=6000){if(!CHANNELS[cur].menu) return; const sc=$("screen"), was=mixOpen(); sc.classList.add("lxs-on");
   if(!was&&!inMix()){renderMix(true); mixTo($("lxStrip").querySelector(".lxs-c.on"))} startBtns(); // never rebuilt under the remote (it lost its place on a Fire Stick)
-  clearTimeout(mixTimer); mixTimer=setTimeout(function idle(){if(mixPinned||inMix()||inRow()||$("lxStrip").matches(":hover")){mixTimer=setTimeout(idle,2000); return} hideMix()},ms)} // up while the remote is on the buttons above it too
+  clearTimeout(mixTimer); mixTimer=setTimeout(function idle(){if(mixPinned||inMix()||inRow()||document.querySelector("#lxStrip:hover,.lxs-a:hover")){mixTimer=setTimeout(idle,2000); return} hideMix()},ms)} // up while the remote is on the buttons above it too
 function hideMix(byHand){clearTimeout(mixTimer); mixPinned=false; if(byHand) mixQuiet=true; if(inMix()) document.activeElement.blur(); $("screen").classList.remove("lxs-on"); startBtns()}
 function openMix(){mixQuiet=false; showMix(); mixTo($("lxStrip").querySelector(".lxs-c.on")||mixCards()[0],true)}
 // The button's press wakes the carousel before its click arrives (a tap's pointerdown, the mouse over the picture), so
@@ -1415,6 +1415,19 @@ $("lxStrip").addEventListener("keydown",e=>{const d={ArrowLeft:"left",ArrowRight
   else if(e.key==="Escape"){e.preventDefault(); e.stopPropagation(); hideMix(true)}
   else if((e.key==="Enter"||e.key===" ")&&inMix()){e.preventDefault(); e.stopPropagation(); document.activeElement.click()}});
 $("lxStrip").addEventListener("pointermove",()=>showMix(),{passive:true});
+// With a mouse (by report, 14 Dec 2026: on a laptop there was "no way to move through the latest mix videos": three or four of some
+// seventy show, and neither the wheel nor anything on the screen moved them): an arrow at each end, a screenful at a time; the wheel,
+// in full screen only (in the page it scrolls the page); or the row dragged along. Fingers and remotes have their own ways
+{const el=$("lxStrip"), end=()=>el.scrollWidth-el.clientWidth; let goal=0, goalT=0;
+  const by=(d,how)=>{const n=Date.now(), from=n-goalT<500?goal:el.scrollLeft; goal=Math.max(0,Math.min(end(),from+d)); goalT=n; el.scrollTo({left:goal,behavior:how})}; // quick presses add up, rather than start over from where the row has got to
+  const ends=()=>{$("lxPrev").disabled=el.scrollLeft<4; $("lxNext").disabled=el.scrollLeft>end()-4};
+  for(const [id,d] of [["lxPrev",-1],["lxNext",1]]){const b=$(id); b.addEventListener("mousedown",e=>e.preventDefault()); b.addEventListener("click",()=>{showMix(); by(d*Math.max(160,el.clientWidth-120),smooth())})} // the arrow keys stay the channels': a press doesn't take the focus
+  el.addEventListener("scroll",ends,{passive:true}); if(window.ResizeObserver) new ResizeObserver(ends).observe(el);
+  el.addEventListener("wheel",e=>{if(!roomFull()||e.ctrlKey||Math.abs(e.deltaX)>Math.abs(e.deltaY)) return; e.preventDefault(); showMix(); by(e.deltaY*(e.deltaMode===1?40:1)*1.8,Math.abs(e.deltaY)>60||e.deltaMode===1?smooth():"auto")},{passive:false});
+  let x0=null, s0=0, dragged=false; el.addEventListener("pointerdown",e=>{dragged=false; x0=e.pointerType==="mouse"&&e.button===0?e.clientX:null; s0=el.scrollLeft});
+  el.addEventListener("pointermove",e=>{if(x0===null) return; if(!(e.buttons&1)){x0=null; return} const dx=e.clientX-x0; if(!dragged){if(Math.abs(dx)<6) return; dragged=true; el.classList.add("drag"); el.setPointerCapture(e.pointerId)} goalT=0; el.scrollLeft=s0-dx});
+  const drop=()=>{x0=null; el.classList.remove("drag"); if(dragged&&inMix()) document.activeElement.blur()}; el.addEventListener("pointerup",drop); el.addEventListener("pointercancel",drop);
+  el.addEventListener("click",e=>{if(dragged){dragged=false; e.preventDefault(); e.stopPropagation()}},true)} // a drag picks nothing
 $("screen").addEventListener("mouseleave",()=>{mixQuiet=false}); // after wakeSmall's own mouseleave, so leaving doesn't bring it up
 // Enter (OK) opens it, at the one playing, when nothing else has the focus
 function latestKey(e){if(!CHANNELS[cur].menu||e.key!=="Enter"||inMix()||stripOn()) return false; // the channel list open: Enter tunes to the channel it shows (it opened the mix, so no channel could be chosen from Latest Mix)
