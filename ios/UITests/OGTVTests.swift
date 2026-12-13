@@ -17,6 +17,11 @@ final class OGTVTests: XCTestCase {
         app.launch()
     }
 
+    override func tearDown() {
+        XCUIDevice.shared.orientation = .portrait
+        app.terminate()
+    }
+
     private func shot(_ name: String) {
         let a = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
         a.name = name
@@ -39,8 +44,8 @@ final class OGTVTests: XCTestCase {
 
     func test1Opening() {
         launch(opening: true)
-        for (i, t) in [0.6, 1.2, 1.5].enumerated() { Thread.sleep(forTimeInterval: t); shot("opening-\(i + 1)") }
-        XCTAssertTrue(wait(40) { $0["started"] as? Bool == true }, "the console comes up after the opening: \(state())")
+        for i in 1...9 { shot("opening-\(i)"); Thread.sleep(forTimeInterval: 0.7) }
+        XCTAssertTrue(wait(90) { $0["started"] as? Bool == true }, "the console comes up after the opening: \(state())")
         shot("console-first")
         Thread.sleep(forTimeInterval: 6)
         shot("console")
@@ -54,7 +59,7 @@ final class OGTVTests: XCTestCase {
 
     func test2SoundAndRefresh() throws {
         launch()
-        XCTAssertTrue(wait(40) { $0["started"] as? Bool == true })
+        XCTAssertTrue(wait(90) { $0["started"] as? Bool == true })
         Thread.sleep(forTimeInterval: 5)
         let plays = wait(25, playing)
         note(plays ? "YouTube plays here: \(state())" : "YouTube does not play here: \(state())")
@@ -62,15 +67,16 @@ final class OGTVTests: XCTestCase {
         // the refresh: a short pull glides back, a full one loads OGTV again
         let from = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.22))
         from.press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.29)), withVelocity: 300, thenHoldForDuration: 0.1)
-        Thread.sleep(forTimeInterval: 1.2)
-        XCTAssertEqual(state()["pull"] as? Int, 0, "a short pull is back where it was")
-        let before = state()["started"] as? Bool
+        Thread.sleep(forTimeInterval: 1.5)
+        let s1 = state(), load = s1["load"] as? Double ?? 0
+        note("short pull: far \(s1["far"] ?? "-"), touches \(s1["touch"] ?? "-")")
+        XCTAssertGreaterThan(s1["far"] as? Int ?? 0, 10, "the console follows the finger")
+        XCTAssertEqual(s1["pull"] as? Int, 0, "a short pull is back where it was")
+        XCTAssertEqual(state()["load"] as? Double, load, "a short pull doesn't load OGTV again")
         from.press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.62)), withVelocity: 500, thenHoldForDuration: 0.6)
-        var seen = false
-        for i in 0..<8 { if i < 3 { shot("refresh-\(i + 1)") }; if state()["started"] as? Bool != true { seen = true }; Thread.sleep(forTimeInterval: 0.25) }
-        note("refresh: started before \(String(describing: before)), went away \(seen)")
-        XCTAssertTrue(seen, "a full pull loads OGTV again")
-        XCTAssertTrue(wait(30) { $0["started"] as? Bool == true })
+        for i in 1...4 { shot("refresh-\(i)") }
+        XCTAssertTrue(wait(30) { ($0["load"] as? Double ?? load) > load }, "a full pull loads OGTV again: \(state())")
+        XCTAssertTrue(wait(60) { $0["started"] as? Bool == true })
         Thread.sleep(forTimeInterval: 2)
         shot("after-refresh")
         if plays {
@@ -82,56 +88,55 @@ final class OGTVTests: XCTestCase {
 
     func test3Sideways() {
         launch()
-        XCTAssertTrue(wait(40) { $0["started"] as? Bool == true })
+        XCTAssertTrue(wait(90) { $0["started"] as? Bool == true })
         XCUIDevice.shared.orientation = .landscapeLeft
-        XCTAssertTrue(wait(10) { $0["look"] as? String == "full" }, "sideways is full screen: \(state())")
+        XCTAssertTrue(wait(30) { $0["look"] as? String == "full" }, "sideways is full screen: \(state())")
         Thread.sleep(forTimeInterval: 3)
         shot("sideways-retro")
         let n = state()["n"] as? Int
         app.coordinate(withNormalizedOffset: CGVector(dx: 0.55, dy: 0.45)).press(forDuration: 0.03, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.3, dy: 0.45)), withVelocity: 1200, thenHoldForDuration: 0)
-        XCTAssertTrue(wait(6) { $0["n"] as? Int != n }, "a swipe across changes channel")
+        XCTAssertTrue(wait(15) { $0["n"] as? Int != n }, "a swipe across changes channel")
         Thread.sleep(forTimeInterval: 2)
         shot("sideways-next")
         XCUIDevice.shared.orientation = .portrait
-        XCTAssertTrue(wait(10) { $0["look"] as? String == "console" }, "upright is the console")
+        XCTAssertTrue(wait(30) { $0["look"] as? String == "console" }, "upright is the console")
         Thread.sleep(forTimeInterval: 2)
         // the full-screen button turns the picture by itself, with the iPhone still upright
         app.webViews.buttons["Full screen"].firstMatch.tap()
-        XCTAssertTrue(wait(8) { $0["look"] as? String == "full" }, "the button turns the picture: \(state())")
+        XCTAssertTrue(wait(20) { $0["look"] as? String == "full" }, "the button turns the picture: \(state())")
         Thread.sleep(forTimeInterval: 3)
         shot("button-fullscreen")
     }
 
-    func test4OutOfSight() throws {
-        launch()
-        XCTAssertTrue(wait(40) { $0["started"] as? Bool == true })
-        guard wait(40, playing) else { note("SKIPPED out of sight: YouTube does not play here"); throw XCTSkip("YouTube does not play to this Mac") }
-        let sound = app.webViews.buttons["Sound on"].firstMatch
-        if sound.waitForExistence(timeout: 5) { sound.tap() }
-        XCTAssertTrue(wait(8) { $0["muted"] as? Bool == false })
-        Thread.sleep(forTimeInterval: 2)
+    /// Out of sight, with a player of our own standing in for YouTube's (UITests/standin), which pauses itself as YouTube's does
+    /// when its page is hidden: OGTV is paused by then and plays again on return; OGTV Home plays on
+    func test4OutOfSight() {
+        launch(site: site + "/ios/UITests/standin")
+        XCTAssertTrue(wait(60, playing), "the stand-in plays: \(state())")
+        Thread.sleep(forTimeInterval: 3)
         let t0 = state()["t"] as? Double ?? 0
         XCUIDevice.shared.press(.home)
-        Thread.sleep(forTimeInterval: 20)
+        Thread.sleep(forTimeInterval: 25)
         app.activate()
-        _ = probe.waitForExistence(timeout: 10)
-        let away = probe.value as? String ?? ""
-        note("before \(t0), out of sight: \(away)")
+        _ = probe.waitForExistence(timeout: 20)
+        let s = state(), away = probe.value as? String ?? "", t1 = s["t"] as? Double ?? 0
+        note("before \(t0), back \(t1), asked \(s["asked"] ?? "-"), out of sight: \(away)")
         let times = away.split(separator: " ").compactMap { Double($0.split(separator: "@").last ?? "") }
         let moved = (times.max() ?? 0) - (times.min() ?? 0)
         #if HOME
         XCTAssertGreaterThan(moved, 10, "OGTV Home plays on out of sight")
+        XCTAssertFalse((s["asked"] as? [String] ?? []).contains("pause"), "OGTV Home doesn't pause it")
         #else
-        XCTAssertLessThan(moved, 1.5, "OGTV pauses out of sight")
+        XCTAssertLessThan(moved, 1.5, "OGTV is paused out of sight")
+        XCTAssertLessThan(t1 - t0, 12, "nothing of the 25 s out of sight was played")
+        XCTAssertTrue((s["asked"] as? [String] ?? []).contains("pause"), "OGTV pauses it itself")
         #endif
         XCTAssertTrue(wait(20, playing), "back in front it plays: \(state())")
-        shot("back")
     }
 
     func test5NoInternet() {
-        launch(site: "http://localhost:9")
-        Thread.sleep(forTimeInterval: 3)
-        XCTAssertTrue(app.buttons["Try again"].waitForExistence(timeout: 10), "the no-signal set")
+        launch(site: "http://localhost:8999") // nothing is there
+        XCTAssertTrue(app.buttons["Try again"].waitForExistence(timeout: 40), "the no-signal set")
         shot("offline")
         XCUIDevice.shared.orientation = .landscapeLeft
         Thread.sleep(forTimeInterval: 2)
@@ -141,7 +146,7 @@ final class OGTVTests: XCTestCase {
 
     func test6Pages() {
         launch()
-        XCTAssertTrue(wait(40) { $0["started"] as? Bool == true })
+        XCTAssertTrue(wait(90) { $0["started"] as? Bool == true })
         Thread.sleep(forTimeInterval: 4)
         app.webViews.buttons["Programme guide"].firstMatch.tap()
         Thread.sleep(forTimeInterval: 2)

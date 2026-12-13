@@ -26,9 +26,15 @@ enum Scripts {
     /// is always in view (its player pauses itself otherwise), and when iOS pauses the video as OGTV leaves the screen, it is
     /// started again, once; a pause OGTV asks for, or a call, stays a pause. The lock screen's next and previous change channel.
     /// This changes YouTube's player, which its policies don't allow: the App Store's OGTV has none of it
-    static let keepPlaying = """
+    static var keepPlaying: String {
+        #if DEBUG
+        let standIn = "&&location.hostname!==\"127.0.0.1\"" // the tests' own player (UITests/standin)
+        #else
+        let standIn = ""
+        #endif
+        return """
         (function(){
-          if(!/(^|\\.)youtube(-nocookie)?\\.com$/.test(location.hostname)) return;
+          if(!/(^|\\.)youtube(-nocookie)?\\.com$/.test(location.hostname)\(standIn)) return;
           try{["yt-player-performance-cap","yt-player-performance-cap-active-set"].forEach(function(k){localStorage.removeItem(k)})}catch(e){}
           try{
             var d=document, real=Object.getOwnPropertyDescriptor(Document.prototype,"hidden").get, away=function(){return real.call(d)}, hidAt=0, asked=0;
@@ -46,5 +52,6 @@ enum Scripts {
           }catch(e){}
         })();
         """
+    }
     #endif
 }

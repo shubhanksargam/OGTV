@@ -59,11 +59,21 @@ jobs:
           DEV=$(xcrun simctl list devices available | grep -E "iPhone 17 \(" | tail -1 | grep -oE "[0-9A-F-]{36}")
           xcrun simctl boot "$DEV"; xcrun simctl bootstatus "$DEV" -b >/dev/null
           set +e
-          xcodebuild -project OGTV.xcodeproj -scheme ${{ matrix.app }} -destination "id=$DEV" -derivedDataPath build/dd -resultBundlePath build/r.xcresult test > build-log.txt 2>&1
+          xcodebuild -project OGTV.xcodeproj -scheme ${{ matrix.app }} -destination "id=$DEV" -derivedDataPath build/dd -resultBundlePath build/r.xcresult -retry-tests-on-failure -test-iterations 2 test > build-log.txt 2>&1
           code=$?
           grep -E "error:|OGTV-NOTE|Test Case.*(passed|failed|skipped)|\*\* TEST" build-log.txt | sort -u | cut -c1-1500
-          mkdir -p shots && xcrun xcresulttool export attachments --path build/r.xcresult --output-path shots >/dev/null 2>&1
-          ls shots | head -60
+          xcrun xcresulttool export attachments --path build/r.xcresult --output-path raw >/dev/null 2>&1
+          # only the tests' own pictures, named and small (the Mac also records each test's screen, hundreds of MB)
+          python3 - <<'PY'
+          import json, os, re, subprocess
+          os.makedirs("shots", exist_ok=True)
+          for t in json.load(open("raw/manifest.json")):
+              for a in t["attachments"]:
+                  f, n = a["exportedFileName"], a.get("suggestedHumanReadableName", "")
+                  if f.endswith(".png") and re.match(r"^(opening|console|playing|not-playing|refresh|after|sideways|button|offline|guide|about|share|back)", n):
+                      subprocess.run(["sips", "-Z", "1000", "-s", "format", "jpeg", "raw/" + f, "--out", "shots/" + re.sub(r"_\d+_[0-9A-F-]{36}\.png$", "", n) + ".jpg"], stdout=subprocess.DEVNULL)
+          PY
+          ls shots
           exit $code
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: always()

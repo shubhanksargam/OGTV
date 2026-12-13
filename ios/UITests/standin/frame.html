@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:#000"><video id="v" src="tone.m4v" autoplay playsinline loop style="width:100%"></video>
+<script>
+// Like YouTube's player, it pauses itself when it is told its page is hidden
+var v=document.getElementById("v"); addEventListener("message",function(e){e.data==="pause"?v.pause():v.play()});
+document.addEventListener("visibilitychange",function(){if(document.hidden) v.pause()});
+setInterval(function(){parent.postMessage({t:v.currentTime,paused:v.paused},"*")},250); v.play();
+</script>

@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Stand-in</title>
+<!-- For the iPhone app's tests only: stands in for OGTV's page, with a video of our own in a frame of another address where YouTube's
+     player is, as YouTube doesn't play to a Mac in a data centre. It answers what the app asks, and tells it that it plays, with sound -->
+<body style="background:#08070b;color:#fff;font:16px sans-serif;margin:0"><div id="main-tv">Stand-in<br><iframe id="f" src="http://127.0.0.1:8123/ios/UITests/standin/frame.html" allow="autoplay" style="width:320px;height:180px;border:0"></iframe></div>
+<script>
+var $=function(i){return document.getElementById(i)}, MODE="yt", started=true, muted=false, lookNow="console", retro=false, cur=0, CHANNELS=[{name:"Stand-in"}], at={t:0,paused:true}, asked=[];
+var say=function(k){$("f").contentWindow.postMessage(k,"*")};
+var player={getPlayerState:function(){return at.paused?2:1},getCurrentTime:function(){return at.t},isMuted:function(){return false},getPlaybackQuality:function(){return "stand-in"}};
+var ogtv={ready:function(){return true},introDone:function(){},app:function(){},edges:function(){},sysVol:function(){},remote:function(k){asked.push(k)},pause:function(){asked.push("pause"); say("pause")},resume:function(){asked.push("resume"); say("play")}};
+addEventListener("message",function(e){if(e.data&&"t" in e.data) at=e.data});
+setInterval(function(){if(window.ogtvApp) ogtvApp.postMessage(JSON.stringify({t:"state",started:true,playing:!at.paused,muted:false,slug:"stand-in",name:"Stand-in"}))},500);
+</script>
