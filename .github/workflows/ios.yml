@@ -53,13 +53,17 @@ jobs:
           plutil -insert NSAppTransportSecurity -json '{"NSAllowsLocalNetworking":true}' Generated/${{ matrix.app }}-Info.plist
       - run: python3 -m http.server 8123 --bind 127.0.0.1 >/dev/null 2>&1 &
       - name: On a simulated iPhone
+        env:
+          MESSAGE: ${{ github.event.head_commit.message }}
         run: |
           cd ios
           xcrun simctl list devices available | grep -E "iPhone" | head
           DEV=$(xcrun simctl list devices available | grep -E "iPhone 17 \(" | tail -1 | grep -oE "[0-9A-F-]{36}")
           xcrun simctl boot "$DEV"; xcrun simctl bootstatus "$DEV" -b >/dev/null
+          # "[only testName]" in the commit's message: that test alone
+          ONLY=$(echo "$MESSAGE" | grep -oE "\[only [A-Za-z0-9]+\]" | head -1 | sed -E "s#\[only (.*)\]#-only-testing:${{ matrix.app }}Tests/OGTVTests/\1#")
           set +e
-          xcodebuild -project OGTV.xcodeproj -scheme ${{ matrix.app }} -destination "id=$DEV" -derivedDataPath build/dd -resultBundlePath build/r.xcresult -retry-tests-on-failure -test-iterations 2 test > build-log.txt 2>&1
+          xcodebuild -project OGTV.xcodeproj -scheme ${{ matrix.app }} -destination "id=$DEV" -derivedDataPath build/dd -resultBundlePath build/r.xcresult $ONLY -retry-tests-on-failure -test-iterations 2 test > build-log.txt 2>&1
           code=$?
           grep -E "error:|OGTV-NOTE|Test Case.*(passed|failed|skipped)|\*\* TEST" build-log.txt | sort -u | cut -c1-1500
           xcrun xcresulttool export attachments --path build/r.xcresult --output-path raw >/dev/null 2>&1
