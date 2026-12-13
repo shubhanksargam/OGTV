@@ -82,6 +82,9 @@ function aboutChannel(){const k=chSlug(CHANNELS[cur]);
 // intro: the note it left in this tab is read once, and only within a minute
 const RESUME=(()=>{try{const r=JSON.parse(sessionStorage.getItem("ogtv-resume")||"null"); sessionStorage.removeItem("ogtv-resume"); return r&&Date.now()-r.at<60e3?r:null}catch(e){return null}})();
 if(RESUME){const i=chFind(RESUME.ch); if(i>=0) cur=i}
+// Refreshed in the phone app's full screen: it comes back in the look it was in (phoneLook's fullOnce), and the looks remembered
+// for next time with it. These are vars declared further down with no value, so what is set here stays
+if(RESUME&&RESUME.full){fullOnce=RESUME.full.retro?"retro":"as it was"; fullVia=RESUME.full.by; fullRetro=RESUME.full.turn; maxRetro=RESUME.full.max}
 // The videos come a category at a time (js/data.js): this channel's first, then the rest round the record from it
 const DATA=typeof OGTV_DATA==="undefined"?null:OGTV_DATA; // null: js/catalog.js's videos alone
 if(DATA) DATA.start(cur);
@@ -949,6 +952,10 @@ function closeStrip(){const sc=$("screen"); sc.classList.remove("strip-on"); bro
 var appEdges={l:28,t:28,r:28,b:28};
 function sysSwipe(x,y,dx,dy){if(!PHONE_APP||lookNow!=="full") return false; const e=appEdges;
   return Math.abs(dx)>=Math.abs(dy)?(dx>0&&x<e.l)||(dx<0&&x>innerWidth-e.r):(dy>0&&y<e.t)||(dy<0&&y>innerHeight-e.b)}
+// In the phone app's full screen a glide down from the top third refreshes OGTV, as a pull does in the console (by request, 13 Dec
+// 2026: "the full screen in app does not have the refresh feature enabled ... by gliding downwards"); lower down, or upwards, the
+// same slide is the volume
+const pullZone=y=>PHONE_APP&&lookNow==="full"&&y<innerHeight/3;
 function swipeSurf(el){if(!el)return; let x0=0,y0=0,t0=0,axis=null,v0=0,vTick=null;
   const full=()=>roomFull()||$("room").classList.contains("pseudo-fs");
   const turned=()=>full()&&retro&&matchMedia("(orientation:portrait)").matches; // the set lies on its side (rotated 90°): read the swipe along it
@@ -956,12 +963,14 @@ function swipeSurf(el){if(!el)return; let x0=0,y0=0,t0=0,axis=null,v0=0,vTick=nu
   const sys=t=>sysSwipe(x0,y0,t.clientX-x0,t.clientY-y0); // on the screen itself, whichever way the set lies
   el.addEventListener("touchstart",e=>{const t=e.touches[0]; x0=t.clientX; y0=t.clientY; t0=e.timeStamp; axis=null; v0=muted?0:vlev(); vTick=null},{passive:true});
   el.addEventListener("touchmove",e=>{if(e.touches.length>1||(e.target.closest&&e.target.closest("#lxStrip"))) return; const [dx,dy]=along(e.touches[0]);
-    if(!axis){if(Math.max(Math.abs(dx),Math.abs(dy))<14) return; axis=sys(e.touches[0])?"sys":Math.abs(dx)>Math.abs(dy)?"across":full()?"vol":"page"} // in the page, up and down scroll it; "sys": Android's bar coming back
+    if(!axis){if(Math.max(Math.abs(dx),Math.abs(dy))<14) return; axis=dy>0&&dy>=Math.abs(dx)&&pullZone(y0)?"pull":sys(e.touches[0])?"sys":Math.abs(dx)>Math.abs(dy)?"across":full()?"vol":"page"} // in the page, up and down scroll it; "sys": Android's bar coming back
+    if(axis==="pull"){e.preventDefault(); return} // the refresh has it (the phone app, below)
     if(axis!=="vol") return; e.preventDefault();
     const r=el.getBoundingClientRect(), span=(turned()?r.width:r.height)*.75||300, v=Math.max(0,Math.min(100,Math.round(v0-dy/span*100)));
     if(v===Math.round(muted?0:vlev())) return; const n=Math.round(v/10); if(vTick!==null&&n!==vTick) appHaptic("tick"); vTick=n; setVol(v)},{passive:false}); // setVol shows the level, as the Volume knob does
   el.addEventListener("touchend",e=>{if(e.target.closest&&e.target.closest("#lxStrip")) return; // a swipe along Latest Mix's carousel scrolls it, not the channel
     if(axis==="vol"){e.preventDefault(); return} // the volume followed the finger
+    if(axis==="pull"){e.preventDefault(); return}
     if(axis==="sys"||!axis&&sys(e.changedTouches[0])) return; // Android's bar came back: that is all the swipe did
     const [dx,dy]=along(e.changedTouches[0]); if(e.timeStamp-t0>800||Math.max(Math.abs(dx),Math.abs(dy))<45) return;
     if(Math.abs(dx)>Math.abs(dy)){e.preventDefault(); tune(cur+(dx<0?1:-1)); if(retro) osdChannel(cur); else showBanner()}
@@ -1093,7 +1102,7 @@ $("home").addEventListener("click",()=>{if(!roomFull()) toggleFullscreen()}); //
    (no static hiss on channel changes), Radio (Quiet, with the radio screen: see Radio below), Normal (retro off;
    in full screen that swaps to the plain full-screen look). Every visit and reload starts at Tinted. */
 const FX_NAMES=["Full","Steady","Tinted","Clean","Quiet","Radio","Normal"], FX_DEG=[-90,-60,-30,0,30,60,90], FX_OFF=6, FX_RADIO=5;
-let radio=false, radioAuto=false, radioChoice={}, fxBefore=null; // Radio mode (below), declared before the knob reads it; the rest: Radio on music channels by default (radioFor)
+let radio=false, radioAuto=false, radioChoice=RESUME&&RESUME.radio||{}, fxBefore=null; // Radio mode (below), declared before the knob reads it; the rest: Radio on music channels by default (radioFor)
 const FX_START=TV_APP?3:2; // Tinted on the website, Clean in the TV app (no effects on the picture, which a TV redraws slowly)
 let fxLevel=FX_START;
 function showFx(n){$("knobMode").title="Mode: "+FX_NAMES[n]; $("knobMode").style.setProperty("--rot",FX_DEG[n]+"deg")}
@@ -1434,7 +1443,7 @@ function swapFeed(){if(DATA.apply()){cache.clear(); renderGuide()}}
 const reloadNow=()=>newCode&&(TV_APP||Date.now()-lastTouch>30*MIN&&(muted||!started));
 // The reloaded page comes straight back to this channel, playing (RESUME, near the top): a note in this tab's session
 // storage. A viewer still on the intro gets the intro again.
-function resumeMark(){if(!started)return; try{sessionStorage.setItem("ogtv-resume",JSON.stringify({at:Date.now(),ch:chSlug(CHANNELS[cur]),sound:!muted}))}catch(e){}}
+function resumeMark(){if(!started)return; try{sessionStorage.setItem("ogtv-resume",JSON.stringify({at:Date.now(),ch:chSlug(CHANNELS[cur]),sound:!muted,...(PHONE_APP&&{radio:radioChoice}),...(PHONE_APP&&lookNow==="full"&&{full:{retro,by:fullBy,turn:fullRetro,max:maxRetro}})}))}catch(e){}}
 // The server's clock (the Date header) is the reference: a device more than 3 s off plays on the corrected clock
 async function syncClock(){
   try{const t0=Date.now(), r=await fetch("robots.txt?t="+t0,{method:"HEAD",cache:"no-store"}), t1=Date.now(), d=Date.parse(r.headers.get("date"));
@@ -1802,6 +1811,7 @@ if(PHONE_APP){
     <li><b>Change channel:</b> swipe across the picture, or turn the record under it and tap a disc or Watch. Tap the channel's number for a number pad.</li>
     <li><b>Programme guide:</b> guide, at the foot of the screen: what's on every channel, now or at any hour today. Watch tunes to it.</li>
     <li><b>Full screen:</b> turn the phone sideways, or the full-screen button. There you have the channel list (tap the picture) and every look: Retro with its knobs, Radio and the rest. Turn the phone upright again for the console.</li>
+    <li><b>Refresh:</b> glide down from the top of the picture, upright or in full screen, until the gold ring closes. In full screen, the same slide lower down is the volume.</li>
     <li><b>From the start:</b> the circular arrow plays the programme on now from its beginning; it turns gold while you are behind, and a tap goes back to live.</li>
     <li><b>Volume:</b> the phone's volume keys (in full screen, the retro TV's Volume knob is the same volume). OGTV opens muted: turn the volume up, or tap the speaker button, for its sound. The speaker button silences it again.</li>
     ${IOS?`<li class="h-store"><b>Leaving the app:</b> OGTV pauses when you open another app or lock the iPhone, and picks up live when you come back.</li>
@@ -1854,10 +1864,12 @@ if(PHONE_APP){
   // comes down under the finger, giving less the further it goes, and in the room it leaves one of OGTV's records turns with the
   // pull while a hairline of gold closes round it. Closed, it is felt (a tick in the hand) and lit; let go there, the record spins
   // on, the console and its sound fade into the dark, and OGTV loads again on the channel it was on (resumeMark), coming up as it
-  // does when it opens (phoneReveal). Let go sooner, all of it glides back. Not in full screen (a slide down there is the volume),
-  // nor over About, the guide, Help or the Terms; a sideways start (the record, the thread) is never a pull
-  {const FAR=130, SLOP=8, R=28, tv=$("main-tv"), GLIDE="cubic-bezier(.22,1,.36,1)"; let y0=null, x0=0, d=0, raf=0, armed=false, going=false; const el=$("ptr"), root=document.documentElement;
-    const can=()=>lookNow==="console"&&!aboutOpen()&&!$("help").open&&!$("termsVeil")&&scrollY<=0&&!going;
+  // does when it opens (phoneReveal). Let go sooner, all of it glides back. In full screen the same, from the top third of the
+  // picture (pullZone), the whole screen coming down; from the very edge, where Android's bars are brought back, only on a longer
+  // pull. Not over About, the guide, Help or the Terms; a sideways start (the record, the thread) is never a pull
+  {const SLOP=8, R=28, GLIDE="cubic-bezier(.22,1,.36,1)"; let FAR=130, tv=$("main-tv"), y0=null, x0=0, d=0, raf=0, armed=false, going=false; const el=$("ptr"), root=document.documentElement;
+    const PICTURE="#fsCatch,.crt-glass,#tapCatch,#static,#card"; // the surfaces a swipe changes channel on (swipeSurf)
+    const can=t=>!going&&!$("help").open&&!$("termsVeil")&&(lookNow==="console"?!aboutOpen()&&scrollY<=0:pullZone(t.clientY)&&!!t.target.closest&&!!t.target.closest(PICTURE));
     const give=v=>150*(1-Math.exp(-v/190)); // how far the console comes down for a pull of v: 74 px when the ring closes, never past 150
     const place=(o,p)=>{if(!REDUCED) tv.style.transform=o?`translate3d(0,${o.toFixed(1)}px,0)`:""; el.style.transform=`translate3d(-50%,${(o/2-R).toFixed(1)}px,0) scale(${(.72+.28*p).toFixed(3)})`};
     const draw=()=>{raf=0; if(y0===null) return; const p=Math.min(1,d/FAR); place(give(d),p); el.style.opacity=Math.max(0,Math.min(1,(d-16)/60)).toFixed(2);
@@ -1869,13 +1881,18 @@ if(PHONE_APP){
     const refresh=()=>{going=true; y0=null; cancelAnimationFrame(raf); resumeMark(); ease(420); place(96,1); el.style.opacity="1"; el.classList.add("spin"); appHaptic("tick");
       setTimeout(()=>{root.classList.add("refreshing"); if(!muted&&player){let v=10; const t=setInterval(()=>{try{player.setVolume(Math.max(0,--v)*10)}catch(e){} if(v<=0) clearInterval(t)},36)}},560);
       setTimeout(()=>location.reload(),1040)};
-    addEventListener("touchstart",e=>{if(y0!==null){back(); return} if(e.touches.length!==1||!can()) return; y0=e.touches[0].clientY; x0=e.touches[0].clientX; d=0},{passive:true});
-    addEventListener("touchmove",e=>{if(y0===null) return; const t=e.touches[0], dy=t.clientY-y0, dx=t.clientX-x0;
+    // An iPhone's own scrolling takes a finger for itself within a moment, and the page is then told no more of it (a pull was lost
+    // so now and then, 13 Dec 2026): there the console claims a pull down at its first move (not passive)
+    const on=IOS?$("main-tv"):window, how={passive:!IOS};
+    on.addEventListener("touchstart",e=>{if(y0!==null){back(); return} if(e.touches.length!==1||!can(e.touches[0])) return;
+      tv=$(lookNow==="full"?"room":"main-tv"); FAR=lookNow==="full"&&e.touches[0].clientY<appEdges.t?Math.max(130,innerHeight*.5):130; y0=e.touches[0].clientY; x0=e.touches[0].clientX; d=0},how);
+    on.addEventListener("touchmove",e=>{if(y0===null) return; const t=e.touches[0], dy=t.clientY-y0, dx=t.clientX-x0;
+      if(IOS&&e.cancelable&&(d||dy>0&&dy>=Math.abs(dx))) e.preventDefault();
       if(!d&&(dy<=SLOP||Math.abs(dx)>dy)){if(dy<0||Math.abs(dx)>12) y0=null; return} // up, or sideways: not a pull
-      if(scrollY>0){back(); return}
-      if(!d){still(); root.classList.add("pulling")} d=Math.max(.1,dy-SLOP); if(!raf) raf=requestAnimationFrame(draw)},{passive:true});
-    addEventListener("touchend",()=>{if(y0===null) return; d>=FAR?refresh():back()},{passive:true});
-    addEventListener("touchcancel",back,{passive:true});
+      if(lookNow==="console"&&scrollY>0){back(); return}
+      if(!d){still(); root.classList.add("pulling")} d=Math.max(.1,dy-SLOP); if(!raf) raf=requestAnimationFrame(draw)},how);
+    on.addEventListener("touchend",()=>{if(y0===null) return; d>=FAR?refresh():back()},{passive:true});
+    on.addEventListener("touchcancel",back,{passive:true});
     // At its top the console scrolls only down, so a pull, and a pull taken back, is the finger's alone (css: .down)
     addEventListener("scroll",()=>root.classList.toggle("down",scrollY>1),{passive:true});
     // The page starts dark but for the record, spinning on where the last one left it (index.html, css .phone-on: the plain page
