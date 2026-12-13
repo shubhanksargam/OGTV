@@ -255,7 +255,7 @@ let lastCh=null; // the channel before this one, for the TV app remote's last-ch
 function tune(i){tuneFlip=false; const to=(i+CHANNELS.length)%CHANNELS.length;
   if(startOver&&to!==cur){if(startOver.ch===cur&&soOn()) startOver.leftAt=Date.now(); // leaving its From start: kept 2 minutes
     else if(startOver.ch===to){if(soFor(to)){delete startOver.leftAt; startOver.at=Date.now()} else startOver=null}} // back in time: it carries on
-  if(TV_APP&&to!==cur) lastCh=cur; if(to!==cur) appHaptic("tune"); cur=to; radioFor(cur);
+  if(TV_APP&&to!==cur) lastCh=cur; if(to!==cur) appHaptic("tune"); cur=to; radioFor(cur); fillPicture();
   countChannel(); browse=cur; clearDigits(); markGuide();
   showAddress(); aboutChannel();
   playingKey=null; tick(); showBanner(); if($("screen").classList.contains("strip-on")) renderStrip(); knobs(); vfd();
@@ -985,7 +985,16 @@ if(!APP&&/iPhone|iPod/.test(navigator.userAgent)&&!(navigator.standalone||matchM
     tip.innerHTML="For true full screen, tap <b>Share</b> then <b>Add to Home Screen</b>. Swipe to change channel.";
     tip.addEventListener("click",()=>tip.remove()); document.body.appendChild(tip); setTimeout(()=>tip.remove(),9000);
     try{sessionStorage.setItem("ogtv-ios-tip","1")}catch(e){}},6500)}
-function onFullscreenChange(){const sc=$("screen"); document.documentElement.classList.toggle("room-full",roomFull()); setOn(); if(retro) vfd(); // the page beneath the full-window TV isn't drawn (css: .room-full). The set's readout measured again at its new size (vfd)
+// In full screen the picture covers the whole screen (by request, 13 Dec 2026: "it should fill entire screen", in the app and on the
+// website, plain and retro). YouTube shows the whole programme, 16:9, and leaves black at the sides of a screen that is wider (a phone)
+// or over and under it on a taller one; so the player is made larger than the screen, just enough to cover it, and the rest falls
+// outside. On a phone that is a tenth off the top and the foot; sport loses it all at the top, its score being
+// at the foot, and news most of it, for its ticker. Not for a screen so long or so square that a quarter of the picture would go, nor in Radio
+function fillPicture(){const sc=$("screen"), a=sc.clientWidth/sc.clientHeight, k=a/(16/9), on=roomFull()&&!radio&&k>.8&&k<1.36&&Math.abs(k-1)>.008;
+  sc.classList.toggle("fill",on); if(!on) return; const g=CHANNELS[cur]&&CHANNELS[cur].group;
+  sc.style.setProperty("--fill-w",(k<1?100/k:100).toFixed(2)+"%"); sc.style.setProperty("--fill-h",(k>1?100*k:100).toFixed(2)+"%"); sc.style.setProperty("--fill-y",g==="Sports"?"1":g==="News"?".78":".5")}
+if(window.ResizeObserver) new ResizeObserver(()=>fillPicture()).observe($("screen"));
+function onFullscreenChange(){const sc=$("screen"); fillPicture(); document.documentElement.classList.toggle("room-full",roomFull()); setOn(); if(retro) vfd(); // the page beneath the full-window TV isn't drawn (css: .room-full). The set's readout measured again at its new size (vfd)
   $("keyFs").textContent=roomFull()?"Exit full screen":"Full screen";
   sc.classList.toggle("pseudo-fs",roomFull()&&!retro); // plain look: the bare screen fills the room
   if(!roomFull()) try{screen.orientation&&screen.orientation.unlock&&screen.orientation.unlock()}catch(e){}
@@ -1136,7 +1145,7 @@ function renderRadio(){if(!radio) return; const ch=CHANNELS[cur], now=chNow(), s
   $("screen").classList.toggle("rd-art",!s.pending&&!s.live&&(!!ch.audio||!!s.v.heard||/ - Topic$/i.test(by))); // a song's audio track ("… - Topic"): its cover is square (css, full screen)
   if(el._h!==h){el._h=h; el.innerHTML=h} // rewritten only when it changes
   const b=$("rdBar"); if(b) b.style.width=s.live?"100%":s.pending||s.menu?"0%":Math.max(0,Math.min(100,(now-s.start)/(s.end-s.start)*100)).toFixed(1)+"%"}
-function applyRadio(on){radio=on; $("screen").classList.toggle("radio",on); ["radio","radioFs"].forEach(id=>$(id).setAttribute("aria-pressed",on));
+function applyRadio(on){radio=on; $("screen").classList.toggle("radio",on); fillPicture(); ["radio","radioFs"].forEach(id=>$(id).setAttribute("aria-pressed",on));
   if(!radioAuto) radioChoice[radioKind(cur)]=on; // turned on or off by hand: that holds for this kind of channel for the rest of the visit
   if(on){renderRadio(); track("radio-on","Radio on")}}
 function setRadio(on){if(retro) setFx(on?FX_RADIO:FX_START,true); else applyRadio(on)} // on the retro TV the Mode knob turns: to Radio, or back to where it starts, Tinted (by request)
