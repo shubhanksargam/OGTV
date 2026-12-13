@@ -9,7 +9,7 @@
 // Each channel's RSS feed (no API quota) lists its latest 15 uploads with their views; a feed that fails falls back to
 // the uploads list through the Data API (YT_API_KEY, at most API_BUDGET calls a run), else last run's videos stay.
 // Details come from the Data API (1 unit for 50 videos), else (no key, as on a computer) from each watch page.
-// Runs hourly (.github/workflows/refresh-news.yml). Usage: node scripts/fetch-latest.mjs
+// Runs every two hours (.github/workflows/refresh-news.yml, started by pace.yml). Usage: node scripts/fetch-latest.mjs
 import {readFile, writeFile} from "node:fs/promises";
 import {readFileSync} from "node:fs";
 import {roman} from "./roman.mjs";

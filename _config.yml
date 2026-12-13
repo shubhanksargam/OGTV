@@ -1,5 +1,8 @@
-# GitHub Pages builds this site with Jekyll, which leaves out folders starting with a dot. The Android app's link proof
-# (/.well-known/assetlinks.json: links to a channel open the OGTV app) must be published, so it is included. Nothing else
-# is changed from Jekyll's defaults.
+# GitHub Pages builds this site with Jekyll, which leaves out files and folders starting with a dot or an underscore. Two
+# must be published, so they are included: the Android app's link proof (/.well-known/assetlinks.json: links to a channel
+# open the OGTV app), and the programme descriptions of videos whose YouTube id starts with an underscore
+# (/desc/_-2CJhPX_VI.json: 310 of them answered 404 before). A pattern is matched against the file's name alone,
+# so "desc/_*.json" would match nothing. Nothing else is changed from Jekyll's defaults.
 include:
   - .well-known
+  - "_*.json"

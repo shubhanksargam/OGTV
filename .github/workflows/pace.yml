@@ -1,0 +1,50 @@
+# Keeps the refreshes to their hours. GitHub starts only 2 to 4 of a day's scheduled runs (the hourly news run and the
+# half-hourly live run alike), so this one starts them instead, and itself again for the next hour. The waiting is done by
+# GitHub, not by a machine kept running: the job's environment, "hourly", has a wait timer of 57 minutes (repository
+# Settings > Environments), and a job runs only once its environment's timer is over.
+# The turns alternate: "news" (news, sports, Latest Mix and the live streams: about 375 units of the YouTube API's 10,000 a
+# day) and "live" (the live streams alone: 48). With the nightly refresh that is about 6,600 a day; "news" every hour would
+# go past 10,000, and without the API the live channels find no streams.
+# The schedule below only starts the chain again if it was ever broken. To stop it: Actions tab > Hourly pace > Disable.
+name: Hourly pace
+on:
+  workflow_dispatch:
+    inputs:
+      turn:
+        description: What to refresh after the wait
+        type: choice
+        options: [news, live]
+        default: news
+  schedule:
+    - cron: "41 */4 * * *"
+permissions:
+  actions: write
+concurrency:   # one chain only: a second run waits its turn, and the newest replaces any other waiting
+  group: hourly-pace
+  cancel-in-progress: false
+jobs:
+  pace:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: hourly
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TURN: ${{ inputs.turn || 'news' }}
+    steps:
+      - name: The wait really happened
+        # without the environment's timer (never set, or removed) every run would start the next at once, without end
+        run: |
+          made=$(gh api "repos/$GH_REPO/actions/runs/$GITHUB_RUN_ID" --jq .created_at)
+          waited=$(( ($(date +%s) - $(date -d "$made" +%s)) / 60 ))
+          echo "waited $waited minutes"
+          if [ "$waited" -lt 30 ]; then echo "::error::The environment \"hourly\" has no wait timer: set one of 57 minutes in Settings > Environments"; exit 1; fi
+      - name: Start this hour's refresh
+        id: refresh
+        continue-on-error: true   # one hour missed, not the chain
+        run: gh workflow run "refresh-$TURN.yml"
+      - name: Start the next hour's wait
+        run: |
+          others=$(gh run list --workflow pace.yml --limit 20 --json databaseId,status --jq "[.[] | select(.status != \"completed\" and .databaseId != $GITHUB_RUN_ID)] | length")
+          if [ "$others" -gt 0 ]; then echo "The next one is already waiting"; exit 0; fi
+          gh workflow run pace.yml -f turn="$([ "$TURN" = news ] && echo live || echo news)"

@@ -1,9 +1,8 @@
-# Checks which news and sports channels in scripts/live.json are live, every 30 minutes,
-# and commits js/live.js only when that changes. Live channels on the site play these streams.
+# Checks which news and sports channels in scripts/live.json are live, and commits js/live.js only when that changes. Live channels on the site play these streams.
 name: Refresh live streams
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "*/30 * * * *"   # GitHub starts only 2 to 4 of these a day; pace.yml starts it every second hour
   workflow_dispatch:
 permissions:
   contents: write
