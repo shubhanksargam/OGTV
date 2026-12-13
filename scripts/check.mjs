@@ -190,6 +190,10 @@ else try {
   if (esc(`<img src=x onerror="a('b')">&`) !== "&lt;img src=x onerror=&quot;a(&#39;b&#39;)&quot;&gt;&amp;") fail("js/app.js: esc() no longer escapes HTML");
 } catch (e) { fail("js/app.js: the esc() helper does not run: " + e.message); }
 
+// 14. The sharing picture names the number of channels: the count is also written inside the file (scripts/render-share-art.mjs)
+{ const said = (readFileSync(new URL("img/og.png", ROOT)).subarray(0, 200).toString("latin1").match(/ogtv-channels=(\d+);/) || [])[1];
+  if (+said !== S.CHANNELS.length) warn(`img/og.png says ${said || "an unknown number of"} channels and there are ${S.CHANNELS.length}: run node scripts/render-share-art.mjs`); }
+
 // 9. Programme descriptions for the guide (desc/<id>.json, from scripts/fetch-descriptions.mjs): valid, plain text
 {
   const dir = new URL("desc/", ROOT), files = (() => { try { return readdirSync(dir).filter(f => f.endsWith(".json")); } catch { return []; } })();
