@@ -21,6 +21,8 @@ import android.graphics.BitmapFactory
 import android.graphics.Color
 import android.graphics.drawable.Icon
 import android.media.AudioAttributes
+import android.media.AudioDeviceCallback
+import android.media.AudioDeviceInfo
 import android.media.AudioManager
 import android.media.MediaMetadata
 import android.media.SoundPool
@@ -372,11 +374,22 @@ class Phone(private val a: MainActivity, private val web: WebView, origins: Set<
         lastVol = volume()
     }
 
-    private val volumeWatch = object : ContentObserver(main) {
-        override fun onChange(self: Boolean) {
-            val v = volume()
-            if (v != lastVol) { lastVol = v; a.js("window.ogtv&&ogtv.sysVol&&ogtv.sysVol($v)") }
+    // The phone's volume has changed: the page's knob follows, and turned up it ends a mute, unless (quiet) OGTV is out of sight, or
+    // the number changed by itself as headphones or a speaker came or went, each with a volume of its own
+    private val volumeWatch = object : ContentObserver(main) { override fun onChange(self: Boolean) = tellVolume(!visible) }
+    private var outputWatch: Any? = null // an AudioDeviceCallback, made only from Android 6, which brought it (watchOutputs)
+    private fun watchOutputs() {
+        if (Build.VERSION.SDK_INT < 23) return
+        val w = object : AudioDeviceCallback() {
+            override fun onAudioDevicesAdded(d: Array<out AudioDeviceInfo>) = tellVolume(true)
+            override fun onAudioDevicesRemoved(d: Array<out AudioDeviceInfo>) = tellVolume(true)
         }
+        outputWatch = w
+        audio.registerAudioDeviceCallback(w, main)
+    }
+    private fun tellVolume(quiet: Boolean) {
+        val v = volume()
+        if (v != lastVol) { lastVol = v; a.js("window.ogtv&&ogtv.sysVol&&ogtv.sysVol($v,$quiet)") }
     }
 
     private fun share(url: String, text: String) {
@@ -410,6 +423,7 @@ class Phone(private val a: MainActivity, private val web: WebView, origins: Set<
         try { a.unregisterReceiver(noisy) } catch (e: Exception) {}
         try { a.unregisterReceiver(pipButtons) } catch (e: Exception) {}
         a.contentResolver.unregisterContentObserver(volumeWatch)
+        if (Build.VERSION.SDK_INT >= 23) (outputWatch as? AudioDeviceCallback)?.let { audio.unregisterAudioDeviceCallback(it) }
         turn.disable()
         main.removeCallbacksAndMessages(null)
         io.shutdownNow()
@@ -447,7 +461,9 @@ class Phone(private val a: MainActivity, private val web: WebView, origins: Set<
         val f = IntentFilter(PIP_ACTION)
         if (Build.VERSION.SDK_INT >= 33) a.registerReceiver(pipButtons, f, Context.RECEIVER_NOT_EXPORTED) else @SuppressLint("UnspecifiedRegisterReceiverFlag") a.registerReceiver(pipButtons, f)
         // The phone's volume keys turn the page's Volume knob
+        lastVol = volume()
         a.contentResolver.registerContentObserver(Settings.System.CONTENT_URI, true, volumeWatch)
+        watchOutputs()
         if (BuildConfig.HOME && Build.VERSION.SDK_INT >= 26) web.setRendererPriorityPolicy(WebView.RENDERER_PRIORITY_IMPORTANT, false) // kept going out of sight
         // Full screen reaches under the camera's cut-out (see pad): Android 15 on lets every app's window there; before, it is asked
         if (Build.VERSION.SDK_INT >= 28) a.window.attributes = a.window.attributes.apply {

@@ -1587,7 +1587,10 @@ window.ogtv={
   // The phone app (2.0): its picture-in-picture window shows the picture alone (phoneLook); the phone's volume, as the
   // retro set's Volume knob shows it in full screen; and what the app is, for Help
   pip(on){document.documentElement.classList.toggle("pip",!!on); if(on){if(help.open) closeHelp(); numpad(false); if(stripOn()) closeStrip()} phoneLook(); appState(); return true},
-  sysVol(v){appVol=Math.max(0,Math.min(100,Math.round(+v||0))); knobs(); return true},
+  // Turned up while OGTV is muted, its sound comes on (by request, 13 Dec 2026: "if someone increases the volume button from
+  // phone, that should unmute the app"). Not when the number went up by itself (quiet: headphones or a speaker came or went, each
+  // with a volume of its own, or OGTV is out of sight), and turning it down leaves OGTV muted
+  sysVol(v,quiet){const was=appVol; appVol=Math.max(0,Math.min(100,Math.round(+v||0))); if(!quiet&&was!==null&&appVol>was&&muted&&started&&!document.hidden) setSound(true); knobs(); return true},
   app(info){appInfo(info||{}); return true},
   // The picture-in-picture window opened out with its Maximize (by request, 12 Dec 2026): the app turns the phone sideways, and the
   // picture comes up in Maximize's look (fullNext: the plain look, a music channel as its Radio, unless the retro set was chosen in
@@ -1799,7 +1802,7 @@ if(PHONE_APP){
     <li><b>Programme guide:</b> guide, at the foot of the screen: what's on every channel, now or at any hour today. Watch tunes to it.</li>
     <li><b>Full screen:</b> turn the phone sideways, or the full-screen button. There you have the channel list (tap the picture) and every look: Retro with its knobs, Radio and the rest. Turn the phone upright again for the console.</li>
     <li><b>From the start:</b> the circular arrow plays the programme on now from its beginning; it turns gold while you are behind, and a tap goes back to live.</li>
-    <li><b>Volume:</b> the phone's volume keys (in full screen, the retro TV's Volume knob is the same volume). OGTV opens muted: the speaker button turns its sound on, and silences it again.</li>
+    <li><b>Volume:</b> the phone's volume keys (in full screen, the retro TV's Volume knob is the same volume). OGTV opens muted: turn the volume up, or tap the speaker button, for its sound. The speaker button silences it again.</li>
     <li class="h-store"><b>Leaving the app:</b> the picture carries on in a small window over your other apps, with previous, pause and next. Close the window to stop. With the screen off, OGTV pauses, and picks up live when you come back.</li>
     <li class="h-home" hidden><b>Leaving the app:</b> a channel with a picture carries on in a small window; music carries on as sound, with the screen off too. The notification pauses it and changes channel.</li>
     <li><b>Headphones and Bluetooth:</b> play and pause, and next and previous change channel.</li>
