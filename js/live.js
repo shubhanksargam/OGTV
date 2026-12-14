@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "LwnKE5nhQ-E",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 14 December",
-   "since": "2026-12-13T22:19:41Z",
+   "id": "b9_T6RLjQa8",
+   "t": "Congress-SP News LIVE: lo akele laregi kangres?,tuta bara gathbandhan?| UP Assembly Electi",
+   "since": "2026-12-14T01:51:28Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -23,16 +23,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "lBEW6o1S_LQ",
-   "t": "Aaj Ki Badi Khabar LIVE: PM Modi US Visit | Miami G20 Summit | UP Election 2027 | CM Yogi ",
-   "since": "2026-12-14T01:08:41Z",
+   "id": "hzhKJru4hM0",
+   "t": "Aaj Ka Rashifal, 14 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
+   "since": "2026-12-14T01:52:49Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "EdeYOWSojA8",
-   "t": "Asansol Coal Mine Blast LIVE: aasansol ki khadan men bhishan dhamaka! | West Bengal |Break",
-   "since": "2026-12-14T01:38:46Z",
+   "id": "PFmr3u9Nw_Y",
+   "t": "Aaj Ki Taaza Khabar LIVE: PM Modi In Canada |Supriya Sule | UP Election | israel New PM | ",
+   "since": "2026-12-14T00:28:01Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "hnsdqvZ2o2c",
-   "t": "Suprabhatam LIVE: rigved ke sangthan sukt men loktantrik vicharon ki prachin virasat | DD ",
-   "since": "2026-12-14T01:29:11Z",
+   "id": "97Uyp414WIw",
+   "t": "Naya Savera LIVE: PM Modi miyami pahunche | G20 Summit men honge shamil | DD News",
+   "since": "2026-12-14T02:28:45Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -72,33 +72,26 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "TYgZlz8qEz8",
-   "t": "BREAKING NEWS LIVE: Trump Warns Iran | US Could Capture Iran Tonight? | Trump Speech LIVE",
-   "since": "2026-12-14T01:10:49Z",
+   "id": "9ENgdJe7mdM",
+   "t": "Trump LIVE: Is America Preparing Ground Troops For Iran? | Trump's Big Warning LIVE | US N",
+   "since": "2026-12-14T01:58:55Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "xScaIyJpbGM",
-   "t": "LIVE: Trump Meets Saudi Officials Ahead of G20 Summit | US-Saudi Relations in Focus | G20 ",
-   "since": "2026-12-14T00:46:13Z",
+   "id": "0OpXNn8IYHs",
+   "t": "US IRAN WAR LIVE: Trump's Big Announcement On Military Action Against Iran | Hormuz War | ",
+   "since": "2026-12-13T20:15:52Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "-mL0eC4dkDY",
-   "t": "Iran America War LIVE: eeran amerika yuddh ka bara apdet!| Netanyahu | Trump | Houthis Sau",
-   "since": "2026-12-14T01:19:22Z",
+   "id": "qTqwNBd5lGY",
+   "t": "JDU Leadership Update LIVE : JDU ke rashtriy adhyaksh bante hi Sanjay Jha ka bara ailan !|",
+   "since": "2026-12-14T02:25:28Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "nsG1wYjb92M",
-   "t": "JDU New President: sanjay jha ko nitish ne kyon saunpi JDU ki kaman? LIVE",
-   "since": "2026-12-14T01:29:31Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
