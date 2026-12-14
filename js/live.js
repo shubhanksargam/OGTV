@@ -2,23 +2,23 @@
 const LIVE = {
  "news": [
   {
-   "id": "gjb-kw_Ama4",
-   "t": "LIVE: India-US ke bich sabse bari dil ka kauntdaun! | India US Trade Deal | PM Modi | Dona",
-   "since": "2026-12-14T11:02:01Z",
+   "id": "wi_RLlvD0kk",
+   "t": "LIVE: CM Yogi ko lekar Amit Shah ne kah di bari bat! | UP Election 2027 | Rahul Gandhi | C",
+   "since": "2026-12-14T10:20:54Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "XfGRx2bYdTs",
-   "t": "Nishad Party vs BJP Clash UP Elections LIVE: yupi men bhayankar baval! | Akhilesh | PDA | ",
-   "since": "2026-12-14T11:00:08Z",
+   "id": "oSWHDsBQZv4",
+   "t": "Akhilesh Yadav Big Offer to Sanjay Nishad LIVE: akhilesh ne 'tori' ye parti | BJP-PDA | UP",
+   "since": "2026-12-14T11:28:00Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "wlGxQfRCtCw",
-   "t": "Amit Shah Agra Rally LIVE : aagra se Amit Shah ka sanbodhan | UP Election 2027 | BJP | Yog",
-   "since": "2026-12-14T11:05:38Z",
+   "id": "a_WLSivenRc",
+   "t": "Asansol Coal Mine Blast News Live : gussa, pathrav aur lathicharj aasansol men bhari baval",
+   "since": "2026-12-14T11:57:46Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -44,16 +44,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "_5tDvOQAbng",
-   "t": "Indigo Flight Crisis LIVE | Why Indigo Flight Is Cancelled | Indigo Flights Cancelled Toda",
-   "since": "2026-12-14T10:59:46Z",
+   "id": "ebyEQ9rvFx8",
+   "t": "5 Ki Panchayat: yupi ka ran ...shah-yogi ka shankhnad vipaksh men sit-vivad | UP Politics ",
+   "since": "2026-12-14T11:28:41Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "Izr4w82JC04",
+   "t": "China Earthquake LIVE Updates: 61 Killed After 5.8-Magnitude Earthquake Hits China's Gansu",
+   "since": "2026-12-14T11:19:08Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "e7IKXmE5qUw",
-   "t": "LIVE: Amit Shah's Speech In Poll-Bound Uttar Pradesh, Claims Landslide Victory Loading Aga",
-   "since": "2026-12-14T10:03:46Z",
+   "id": "RKBGe-IhnyM",
+   "t": "LIVE: Meta Goes Dark, Microsoft Meltdown, IndiGo Turbulence LIVE: What Went Wrong With Big",
+   "since": "2026-12-14T11:34:18Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,18 +79,18 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "FqyveI7U9-w",
-   "t": "JENSEN HUANG SENATE TESTIMONY LIVE: Senators Demand Answers Over China, Chips & Security |",
-   "since": "2026-12-14T10:39:51Z",
+   "id": "P12Ot23btAI",
+   "t": "Senate Showdown LIVE: Patel in the HOT SEAT! Kash Patel Faces Fiery Questions Over FBI Lea",
+   "since": "2026-12-14T11:18:55Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "uEuIjlHnotM",
-   "t": "Khan Sir Health Latest Updates : sarjari ke bad khan sar ko dekhkar bhavuk ho jaenge! | Me",
-   "since": "2026-12-14T09:50:18Z",
+   "id": "g_HM3i-qeTQ",
+   "t": "JDU New Leadership Update LIVE: JDU men ab Nishant Kumar ko naee jimmedari?| Nitish Kumar|",
+   "since": "2026-12-14T12:06:51Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -97,9 +104,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "cp16tnx0Ae4",
-   "t": "G20 SUMMIT 2026 LIVE: World Leaders Arrive in Miami | PM Modi Holds Key Bilateral Meetings",
-   "since": "2026-12-14T10:42:07Z",
+   "id": "baK30XJzl-w",
+   "t": "PM Modi Meets UK PM, German Chancellor and Tech Leaders at G20 Summit in Miami | IGR",
+   "since": "2026-12-14T11:33:55Z",
    "src": "IGR",
    "lang": "en"
   },
