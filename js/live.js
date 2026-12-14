@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "qP0-rNmwPmo",
-   "t": "Superfast News LIVE: PM Modi Miami Visit | G-20 Summit | Trump | Election 2027 | JDU | Aaj",
-   "since": "2026-12-14T02:44:52Z",
+   "id": "Q54HDFG7vFo",
+   "t": "PM Modi Miami Visit News LIVE: G-20 Summit men piem modi ki Trump se mulakat par tiki najr",
+   "since": "2026-12-14T03:46:51Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,31 +16,38 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "0qJxK5B6eDU",
-   "t": "Today TopNews LIVE: dophar ki bari khabren | PM Modi | IndiGo | West Bengal Mine explosion",
-   "since": "2026-12-14T06:19:45Z",
+   "id": "u0t5QwXZGrk",
+   "t": "Israel Protest LIVE : ijrayal men bekabu hue halat? | Gadi Eisenkot | Tel Aviv | G 20",
+   "since": "2026-12-14T06:45:45Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "lBEW6o1S_LQ",
-   "t": "Aaj Ki Badi Khabar LIVE: PM Modi US Visit | Miami G20 Summit | UP Election 2027 | CM Yogi ",
-   "since": "2026-12-14T01:08:41Z",
+   "id": "HRAfZm0Bcs0",
+   "t": "Kahani Kursi Ki Live: 2 din yupi men shah, braj se haitrik ki rah! UP Election | Amit Shah",
+   "since": "2026-12-14T07:29:14Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "gW7-TwYwByI",
-   "t": "Today Big Breaking News LIVE: abhi ki 100 sabse bari khabren Israel New PM| PM Modi Miami ",
-   "since": "2026-12-14T02:31:35Z",
+   "id": "ZCi2XzlqHXA",
+   "t": "Israel New PM LIVE: ijrail ko mila naya PM ? satta men arab muslim! sab hairan! Gadi Eisen",
+   "since": "2026-12-14T07:16:34Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "GXYk2wcMxa0",
-   "t": "Meta Down Live News : Facebook aur WhatsApp ka sarvar prabhavit | Breaking News",
-   "since": "2026-12-14T05:06:42Z",
+   "id": "QBMniQZTnXA",
+   "t": "PM Modi America Visit LIVE : Miami pahunche pie modi, Trump ne tred dil ko lekar kahi bari",
+   "since": "2026-12-14T07:10:22Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "NWtnR1OHrXc",
+   "t": "Mid Day Prime LIVE: DDNews",
+   "since": "2026-12-14T07:28:38Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -58,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ewAV_aoY-V8",
-   "t": "China Earthquake LIVE: Terrifying Moments Caught On Camera, Panic And Destruction In North",
-   "since": "2026-12-14T05:29:28Z",
+   "id": "tqRmK2xLcgs",
+   "t": "Russia-Ukraine War LIVE: Putin Destroys Major Kyiv Bridge As Attack On Ukrainian Capital C",
+   "since": "2026-12-14T00:54:52Z",
    "src": "WION",
    "lang": "en"
   },
@@ -81,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "Iv8zrdqWYuc",
-   "t": "JDU Leadership Update LIVE : JDU ke rashtriy adhyaksh bante hi Sanjay Jha ka bara ailan !|",
-   "since": "2026-12-14T05:36:08Z",
+   "id": "78JN3hREkHA",
+   "t": "RJD-Congress Alliance LIVE : RJD-kangres gathbandhan tut gaya ? bihar ki siyasat men harka",
+   "since": "2026-12-14T05:43:16Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -118,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "uX2a1hmzooU",
-   "t": "LIVE | '13 People Killed & 1,700 Injured': Aftermath Footage At State-Owned Plant In Serbi",
-   "since": "2026-12-14T06:13:00Z",
+   "id": "Ig0CldNikEU",
+   "t": "LIVE | 'Hamas-Led': New Israeli PM Holds Eisenkot Announces Inquiry Into October 7 Securit",
+   "since": "2026-12-14T07:22:33Z",
    "src": "Mint",
    "lang": "en"
   },
