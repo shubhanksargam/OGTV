@@ -44,6 +44,13 @@ const LIVE = {
    "lang": "hi"
   },
   {
+   "id": "5cS06Dbw-jc",
+   "t": "News @10 LIVE: DD News",
+   "since": "2026-12-14T04:28:30Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
    "id": "kyogPxC_EFs",
    "t": "NDTV LIVE: PM Modi In Miami | G20 | Trump | Rahul Gandhi | India-US Trade Talks | Asasnsol",
    "since": "2026-12-14T01:28:22Z",
@@ -65,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "9ENgdJe7mdM",
-   "t": "Trump LIVE: Is America Preparing Ground Troops For Iran? | Trump's Big Warning LIVE | US N",
-   "since": "2026-12-14T01:58:55Z",
+   "id": "Zfb5RN4CuNA",
+   "t": "LIVE: 'World WAR III...', Trump's HUGE WARNING To IRAN | Trump's Big Announcements LIVE | ",
+   "since": "2026-12-14T04:02:23Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,9 +95,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "cUARzMaAp-c",
-   "t": "Parisiman bil ke paksh men kiya vot? Pappu Yadav ne bataee khud vajah Live | ABP Bihar New",
-   "since": "2026-12-13T06:58:51Z",
+   "id": "IGz_8FhU4PI",
+   "t": "Upendra Kushwaha RLM Crisis : upendr kushvaha ki parti RLM ka 'adhikar yuddh' LIVE | Madha",
+   "since": "2026-12-14T04:30:04Z",
+   "src": "Zee Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "7pxQ9av2QLY",
+   "t": "Breaking News: Sanjay Jha bane JDU ke nae adhyaksh Live | Nitish Kumar Resigns Live Update",
+   "since": "2026-12-13T10:58:26Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -118,9 +132,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "hgQ7YsM7UrM",
-   "t": "G20 Summit LIVE: World Leaders Arrive In Miami For High-Stakes Meeting| Carney In Miami | ",
-   "since": "2026-12-13T13:21:15Z",
+   "id": "eeGLOcc7uEg",
+   "t": "LIVE | 'Vandenberg Launch': SpaceX Sends US Space Force Mission Into Space | WATCH",
+   "since": "2026-12-14T03:09:15Z",
    "src": "Mint",
    "lang": "en"
   },
