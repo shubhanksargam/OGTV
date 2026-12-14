@@ -2,23 +2,23 @@
 const LIVE = {
  "news": [
   {
-   "id": "tUUrDxPpb2E",
-   "t": "Khabardar With Sayeed Ansari LIVE: sansad ke bad UP Election men bhi bikhrega INDIA blok? ",
-   "since": "2026-12-14T14:23:55Z",
+   "id": "CFHdgFIM1Kk",
+   "t": "Black and White with Anjana Om Kashyap LIVE: Global Cyber Crisis | Trade Deal | PM Modi | ",
+   "since": "2026-12-14T15:23:54Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "XoAfxkXmEMk",
-   "t": "Sandeep Chaudhary LIVE: rajniti ki naee bisat..'aadhi aabadi' kiske sath? | UP Election 20",
-   "since": "2026-12-14T13:28:30Z",
+   "id": "AUSP-eywYQ8",
+   "t": "Big Breaking in Nitish Kumar Resign LIVE: nitish kumar ka bara ailan! | JDU New President ",
+   "since": "2026-12-14T13:13:01Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "mpnFC7KgmT0",
-   "t": "Asansol Coal Mine Blast News LIVE : aasansol se sabse khauphnak tasviren LIVE | West Benga",
-   "since": "2026-12-14T14:37:24Z",
+   "id": "Eze3gftJi_g",
+   "t": "Bharat Ki Baat Batata Hoon With Syed Suhail | nishad ke nikle aansu UP men siyasat bekabu!",
+   "since": "2026-12-14T15:15:36Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,37 +30,37 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "PLtDe6EHKnI",
-   "t": "India US Deal Big News LIVE : bharat-amerika ki mega dil LIVE | G20 Miami Summit | Trump |",
-   "since": "2026-12-14T14:33:37Z",
+   "id": "MghmeYJsaV0",
+   "t": "Bulldozer Action After Hindu Killing LIVE : hindu ki hatya karne vale muslimon ke ghar bul",
+   "since": "2026-12-14T12:50:22Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "WxnMy9TvAGE",
-   "t": "Aar Paar: Rahul Gandhi | India Alliance | 'Gaddar Row' | Akhilesh Yadav | MK Stalin | Teja",
-   "since": "2026-12-14T13:08:53Z",
+   "id": "GzJwfyjyYcQ",
+   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode 178 | PM Modi Trump",
+   "since": "2026-12-14T15:20:02Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "SedRSm-2yZg",
-   "t": "News Night LIVE: miyami men G20 vaishvik manch par piem modi | Miami G20 | PM Modi | Econo",
-   "since": "2026-12-14T14:29:41Z",
+   "id": "uU_kHxbz_Wc",
+   "t": "DECODE Live: Sudhir Chaudhary | PM Modi Miami G20 Summit | Meta WhatsApp Down | Rahul Vs S",
+   "since": "2026-12-14T15:32:19Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "aIaQPItMyWw",
-   "t": "G20 Summit LIVE: Trump Hosts World Leaders In Miami | Modi, Xi, Meloni At Global Meet | ND",
-   "since": "2026-12-14T14:01:19Z",
+   "id": "-sEVrYA4Fek",
+   "t": "G20 SUMMIT 2026 LIVE: World Leaders Arrive in Miami | Trump, Modi, Xi Jinping & Global Lea",
+   "since": "2026-12-14T15:41:45Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "AcD8GTvV8yM",
-   "t": "Live: Trump Hosts World Leaders In Miami | G20 Summit In Florida | Modi, XI, Carney, Macro",
-   "since": "2026-12-14T14:51:26Z",
+   "id": "CIKQOVgdCHk",
+   "t": "Rajdeep Show Live: India-US Deal During Modi's US Visit? Big Scoop, Trade Talks Near Concl",
+   "since": "2026-12-14T15:42:20Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -88,17 +88,10 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "RoHJmzHZdTs",
-   "t": "CM Kamal Yojna Portal Launch Live: yupi men aise milega 20,000 hajar jaldi se kar len ye k",
-   "since": "2026-12-14T11:55:00Z",
+   "id": "6FRgLGNNkJo",
+   "t": "Khan Sir Health Latest Updates : hadse ke bad pahli bar kya bole khan sar? | Medanta Hospi",
+   "since": "2026-12-14T13:41:47Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "ydX9i-JQBNk",
-   "t": "Sanjay Jha JDU New President: nitish ka tir...sanjay ko kaman | Nitish Kumar Nishant Kumar",
-   "since": "2026-12-14T14:27:30Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -111,16 +104,16 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "69i4FHtziHk",
-   "t": "G20 SUMMIT 2026 LIVE: World Leaders Arrive at Venue in Miami | PM Modi and Trump Meet | IG",
-   "since": "2026-12-14T14:19:03Z",
+   "id": "n23tn9m508A",
+   "t": "The Palki Sharma Show | December 14, 2026 | IGR | India Global Review",
+   "since": "2026-12-14T15:30:57Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "qsH0u2E71s4",
-   "t": "LIVE: China: 5.8 Magnitude Quake Kills At Least 60, Thousands of Homes Destroyed | Firstpo",
-   "since": "2026-12-14T09:29:43Z",
+   "id": "4HMrpyCQt4o",
+   "t": "G20 LIVE From Miami: PM Modi, Xi And Trump Arrive, What's On the Agenda? | Vantage on Firs",
+   "since": "2026-12-14T15:28:30Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -132,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "v2tztbq_eyA",
-   "t": "LIVE: Democratic Socialist Nithya Raman Takes Charge as Los Angeles Mayor After Defeating ",
-   "since": "2026-12-14T14:52:52Z",
+   "id": "p6VsUfYAVOs",
+   "t": "LIVE: Trump Faces G20 Showdown as Putin Joins Remotely, Ukraine and South Africa Shut Out ",
+   "since": "2026-12-14T15:24:51Z",
    "src": "Mint",
    "lang": "en"
   },
