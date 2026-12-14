@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "fXb9Y9BmfLU",
-   "t": "Amit Shah Exclusive : aajtak par amit shah LIVE | BJP | UP Election 2027 | Congress | Anja",
-   "since": "2026-12-13T15:31:16Z",
+   "id": "KaLCt0gjcUQ",
+   "t": "Aaj Tak LIVE: Sanjay Jha | PM Modi Foreign Tour | G20 | Rahul Gandhi | Mamata Banerjee | U",
+   "since": "2026-12-14T01:12:33Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -23,16 +23,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "RfwQi5yQPS0",
-   "t": "Rahul Gandhi Akhilesh Yadav Alliance Update LIVE : rahul ki vajah se bura phansa akhilesh ",
-   "since": "2026-12-13T03:43:55Z",
+   "id": "lBEW6o1S_LQ",
+   "t": "Aaj Ki Badi Khabar LIVE: PM Modi US Visit | Miami G20 Summit | UP Election 2027 | CM Yogi ",
+   "since": "2026-12-14T01:08:41Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "PFmr3u9Nw_Y",
-   "t": "Aaj Ki Taaza Khabar LIVE: PM Modi In Canada |Supriya Sule | UP Election | israel New PM | ",
-   "since": "2026-12-14T00:28:01Z",
+   "id": "EdeYOWSojA8",
+   "t": "Asansol Coal Mine Blast LIVE: aasansol ki khadan men bhishan dhamaka! | West Bengal |Break",
+   "since": "2026-12-14T01:38:46Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,37 +44,37 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "uBKoJpRfQJg",
-   "t": "LIVE Special Programme | India-US Relation | PM Modi’s Visit to the USA | DD News",
-   "since": "2026-12-13T20:31:11Z",
+   "id": "hnsdqvZ2o2c",
+   "t": "Suprabhatam LIVE: rigved ke sangthan sukt men loktantrik vicharon ki prachin virasat | DD ",
+   "since": "2026-12-14T01:29:11Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "u5QBOAQ82Ns",
-   "t": "Vandalur Tiger News LIVE | How Was Man-Eating Tiger Caught After 9 Days | Chennai Tiger Ne",
-   "since": "2026-12-13T16:33:58Z",
+   "id": "kyogPxC_EFs",
+   "t": "NDTV LIVE: Bengal Coal Mine Blast | G20 | PM Modi | Trump | Rahul Gandhi | Congress | UP E",
+   "since": "2026-12-14T01:28:22Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "lyotGpfFAoo",
-   "t": "LIVE: Prashant Kishor Exclusive With Rajdeep On Delimitation, Modi, Rahul Gandhi, Congress",
-   "since": "2026-12-13T18:34:41Z",
+   "id": "FmFa9GZfI30",
+   "t": "India Today LIVE: India-US Trade Talks | PM Modi Meets Sundar Pichai | G20 Summit | Rahul ",
+   "since": "2026-12-14T01:02:21Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "Uy9vJfEP_h0",
-   "t": "Russia-Ukraine War LIVE: Russian Strikes Pound Kyiv, Explosions Rock Ukraine | WION",
-   "since": "2026-12-12T01:19:11Z",
+   "id": "tqRmK2xLcgs",
+   "t": "Russia-Ukraine War LIVE: Putin Destroys Major Kyiv Bridge As Attack On Ukrainian Capital C",
+   "since": "2026-12-14T00:54:52Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "M76Mdk10jyE",
-   "t": "Watch LIVE: Nuclear Emergency Declared In US? | Leaves America in Panic! | Trump | US News",
-   "since": "2026-12-13T19:10:58Z",
+   "id": "TYgZlz8qEz8",
+   "t": "BREAKING NEWS LIVE: Trump Warns Iran | US Could Capture Iran Tonight? | Trump Speech LIVE",
+   "since": "2026-12-14T01:10:49Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,16 +88,23 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "OYrTOTJORNQ",
-   "t": "RJD-Congress Alliance : RJD-kangres gathbandhan tut gaya ? bihar ki siyasat men harkanp! |",
-   "since": "2026-12-13T18:01:46Z",
+   "id": "-mL0eC4dkDY",
+   "t": "Iran America War LIVE: eeran amerika yuddh ka bara apdet!| Netanyahu | Trump | Houthis Sau",
+   "since": "2026-12-14T01:19:22Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "cUARzMaAp-c",
-   "t": "Parisiman bil ke paksh men kiya vot? Pappu Yadav ne bataee khud vajah Live | ABP Bihar New",
-   "since": "2026-12-13T06:58:51Z",
+   "id": "nsG1wYjb92M",
+   "t": "JDU New President: sanjay jha ko nitish ne kyon saunpi JDU ki kaman? LIVE",
+   "since": "2026-12-14T01:29:31Z",
+   "src": "Zee Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "7pxQ9av2QLY",
+   "t": "Breaking News: Sanjay Jha bane JDU ke nae adhyaksh Live | Nitish Kumar Resigns Live Update",
+   "since": "2026-12-13T10:58:26Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -111,16 +118,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "7yEHOT56P1Y",
-   "t": "LIVE: Houthis Unleash Suicide Drones in Yemen's Aden Coastguard HQ | Is Saudi Arabia's Riy",
-   "since": "2026-12-13T10:40:46Z",
+   "id": "5viBDCEBXqo",
+   "t": "US-Iran Clash Over Hormuz Intensifies as Tehran Defends Explosive Five-Tanker Claim",
+   "since": "2026-12-14T00:47:57Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "Uy9vJfEP_h0",
-   "t": "Russia-Ukraine War LIVE: Russian Strikes Pound Kyiv, Explosions Rock Ukraine | WION",
-   "since": "2026-12-12T01:19:11Z",
+   "id": "tqRmK2xLcgs",
+   "t": "Russia-Ukraine War LIVE: Putin Destroys Major Kyiv Bridge As Attack On Ukrainian Capital C",
+   "since": "2026-12-14T00:54:52Z",
    "src": "WION",
    "lang": "en"
   },
