@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "zMrn8CCDa0E",
-   "t": "Akhilesh Yadav Ram Mandir Visit: akhilesh daura badla matdataon ka man?! | Ayodhya News | ",
-   "since": "2026-12-13T16:16:56Z",
+   "id": "qzz27lrSX7Y",
+   "t": "Today Breaking News LIVE | PM Modi | Israel | G20 Summit | Gold Rate | Yogi | Ayodhya | Ak",
+   "since": "2026-12-14T00:41:22Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,16 +30,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "qQAvMobvgf0",
-   "t": "Muslim Attack On Hindu LIVE : hindu ki hatya par bhayankar baval..! marne vale muslimon ko",
-   "since": "2026-12-13T15:15:13Z",
+   "id": "PFmr3u9Nw_Y",
+   "t": "Aaj Ki Taaza Khabar LIVE: PM Modi In Canada |Supriya Sule | UP Election | israel New PM | ",
+   "since": "2026-12-14T00:28:01Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "DSEQgW0ecZ0",
-   "t": "Aman Chopra Debate Live: Akhilesh Yadav | Rahul Gandhi | Jinnah Controversy | UP Election ",
-   "since": "2026-12-13T16:25:59Z",
+   "id": "4NjGNKtERfc",
+   "t": "Today's Breaking News LIVE: Miami G20 Summit | PM Modi Miami Visit | PM Modi US Visit | G2",
+   "since": "2026-12-13T23:59:00Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "Sr-FaNLhM5Y",
-   "t": "BENGAL COAL MINE BLAST LIVE: Worker Killed, 60 Others Feared Trapped After Coal Mine Blast",
-   "since": "2026-12-13T17:30:55Z",
+   "id": "u5QBOAQ82Ns",
+   "t": "Vandalur Tiger News LIVE | How Was Man-Eating Tiger Caught After 9 Days | Chennai Tiger Ne",
+   "since": "2026-12-13T16:33:58Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "EgWt2V8VsCY",
-   "t": "Russia-Ukraine War LIVE: Drone Storm Targets Moscow as Russia Fires Back | WION Live",
-   "since": "2026-12-13T18:06:36Z",
+   "id": "Uy9vJfEP_h0",
+   "t": "Russia-Ukraine War LIVE: Russian Strikes Pound Kyiv, Explosions Rock Ukraine | WION",
+   "since": "2026-12-12T01:19:11Z",
    "src": "WION",
    "lang": "en"
   },
@@ -79,9 +79,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "-Et_BBCkydo",
-   "t": "G20 Summit 2026 LIVE: World Leaders Arrive in Miami | Modi, Xi Jinping | Lavrov | Carney |",
-   "since": "2026-12-13T22:40:54Z",
+   "id": "xScaIyJpbGM",
+   "t": "LIVE: Trump Meets Saudi Officials Ahead of G20 Summit | US-Saudi Relations in Focus | G20 ",
+   "since": "2026-12-14T00:46:13Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -95,9 +95,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "7pxQ9av2QLY",
-   "t": "Breaking News: Sanjay Jha bane JDU ke nae adhyaksh Live | Nitish Kumar Resigns Live Update",
-   "since": "2026-12-13T10:58:26Z",
+   "id": "cUARzMaAp-c",
+   "t": "Parisiman bil ke paksh men kiya vot? Pappu Yadav ne bataee khud vajah Live | ABP Bihar New",
+   "since": "2026-12-13T06:58:51Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "EgWt2V8VsCY",
-   "t": "Russia-Ukraine War LIVE: Drone Storm Targets Moscow as Russia Fires Back | WION Live",
-   "since": "2026-12-13T18:06:36Z",
+   "id": "Uy9vJfEP_h0",
+   "t": "Russia-Ukraine War LIVE: Russian Strikes Pound Kyiv, Explosions Rock Ukraine | WION",
+   "since": "2026-12-12T01:19:11Z",
    "src": "WION",
    "lang": "en"
   },
