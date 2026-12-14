@@ -44,16 +44,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ry-ek4iZUao",
-   "t": "LIVE: Trump Hosts G20 Summit In Florida | PM Modi, World Leaders Gather | India-US Trade D",
-   "since": "2026-12-14T16:23:33Z",
+   "id": "-sEVrYA4Fek",
+   "t": "G20 SUMMIT 2026 LIVE: World Leaders Arrive in Miami | Trump, Modi, Xi Jinping & Global Lea",
+   "since": "2026-12-14T15:41:45Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "X2fOyFDAwyM",
-   "t": "Live: Modi-Trump Bilateral In Miami On G20 Sidelines, India-US Trade Deal Set To Be Finali",
-   "since": "2026-12-14T16:46:56Z",
+   "id": "XY91YeNh-NA",
+   "t": "Live: PM Modi's Key Address At G20 Summit In Miami, US | World Leaders Attend G20 Meeting",
+   "since": "2026-12-14T18:19:28Z",
    "src": "India Today",
    "lang": "en"
   },
