@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "09_6Jwjx-Wc",
-   "t": "PM Modi-Donald Trump Meeting LIVE: G20 Summit Miami 2027 | Trade Agreement | USA | Global ",
-   "since": "2026-12-14T20:56:57Z",
+   "id": "Fj3rTu_LcYE",
+   "t": "India - US Trade Deal : ho gaee bharat amerika ke bich tred dil",
+   "since": "2026-12-14T21:24:28Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -44,16 +44,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "LOK06SbsoAI",
-   "t": "LIVE Samachar: India-US Trade Deal Signed | PM Modi | Donald Trump | DD News",
-   "since": "2026-12-14T21:37:08Z",
+   "id": "7jh79WsTfec",
+   "t": "LIVE Special Programme | G-20: bharat ka vijan, vishv ka mishan | | PM Modi | G20 Summit 2",
+   "since": "2026-12-14T23:31:06Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "qdidj4hCGR0",
-   "t": "India-US Trade Deal Signing Live: PM Modi-Donald Trump Meeting Live | Trade Deal Signing| ",
-   "since": "2026-12-14T21:07:15Z",
+   "id": "xl6_TUF95sw",
+   "t": "G20 Dinner LIVE: Trump, PM Modi, Xi Jinping, Elon Musk, Sam Altman & Tech Titans At Mar-a-",
+   "since": "2026-12-14T23:36:23Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -65,16 +65,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "fh2tWK6tjCk",
-   "t": "Russia-Ukraine War LIVE: Putin Unleashes Monster Missile On Ukraine, Blasts Shake Kyiv | W",
-   "since": "2026-12-14T07:58:16Z",
+   "id": "XTDpoN1i1k0",
+   "t": "G20 Summit LIVE: PM Modi Delivers Powerful G20 Speech, Says 'Growth Must Deliver For Peopl",
+   "since": "2026-12-14T23:04:23Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "pIBpHVS69q8",
-   "t": "Donald Trump LIVE: Trump's Stunning Announcement | Trump Latest News LIVE | US News | Whit",
-   "since": "2026-12-14T18:17:02Z",
+   "id": "DBG5jtJF8PA",
+   "t": "Trump LIVE: US on High Alert? Urgent Warning Issued by Former President Shakes Nation!",
+   "since": "2026-12-14T22:36:09Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -118,16 +118,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "fh2tWK6tjCk",
-   "t": "Russia-Ukraine War LIVE: Putin Unleashes Monster Missile On Ukraine, Blasts Shake Kyiv | W",
-   "since": "2026-12-14T07:58:16Z",
+   "id": "XTDpoN1i1k0",
+   "t": "G20 Summit LIVE: PM Modi Delivers Powerful G20 Speech, Says 'Growth Must Deliver For Peopl",
+   "since": "2026-12-14T23:04:23Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "Kcux96pE8Ms",
-   "t": "LIVE: PM Modi's G20 Speech in Miami: India-US Trade Deal and Trump Meeting in Global Spotl",
-   "since": "2026-12-14T18:10:46Z",
+   "id": "C4oTV2cqCpc",
+   "t": "G20 Summit 2026 LIVE: Trump Leads Global Leaders at G20 Miami as World Leaders Gather | Pu",
+   "since": "2026-12-14T17:05:47Z",
    "src": "Mint",
    "lang": "en"
   },
