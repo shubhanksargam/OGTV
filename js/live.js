@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "K_93XQlUmGc",
-   "t": "AAJTAK 2 LIVE | ASANSOL MINE BLAST | 58 majduron ke phanse hone ki aashanka, RESCUE OPERAT",
-   "since": "2026-12-14T08:19:08Z",
+   "id": "_PZ6InWSUrc",
+   "t": "India US Trade Deal News LIVE: PM Modi aur Trump ki mulakat, Miami men banega tred dil ka ",
+   "since": "2026-12-14T08:29:40Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "3tLjoMJZt2U",
-   "t": "Israel New Prime Minister: Netanyahu ki 'bhavishyavani' sach? | Netanyahu | Iran | Gadi Ei",
-   "since": "2026-12-14T07:55:23Z",
+   "id": "mTV16zMPg6k",
+   "t": "Akhilesh Yadav Ram Mandir Visit:akhilesh daura badla matdataon ka man?! | Ayodhya News | S",
+   "since": "2026-12-14T08:38:55Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,44 +30,44 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "mHTu2HysLm8",
-   "t": "Big Action On Benjamin Netanyahu LIVE: 57 ghante..ijrayal men naee sarkar bante hi netanya",
-   "since": "2026-12-14T07:07:33Z",
+   "id": "ZCi2XzlqHXA",
+   "t": "Israel New PM LIVE: ijrail ko mila naya PM ? satta men arab muslim! sab hairan! Gadi Eisen",
+   "since": "2026-12-14T07:16:34Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "inNNUyrOTeM",
-   "t": "PM Modi US Visit Live: G20 Summit ke lie Miami pahunche piem modi,Sundar Pichai Tim Cook s",
-   "since": "2026-12-14T08:02:38Z",
+   "id": "QBMniQZTnXA",
+   "t": "PM Modi America Visit LIVE : Miami pahunche pie modi, Trump ne tred dil ko lekar kahi bari",
+   "since": "2026-12-14T07:10:22Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "oX2wbs3bKyM",
-   "t": "LIVE: IndiGo Flight Chaos After Massive IT Outage | Hundreds Of Flights Cancelled | NDTV L",
-   "since": "2026-12-14T07:01:06Z",
+   "id": "h0PLWz9qFlw",
+   "t": "UP Elections LIVE News | Trouble For BJP As Sanjay Nishad's Nishad Party Issues Ultimatum ",
+   "since": "2026-12-14T09:13:48Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "k0Qq8x547RU",
-   "t": "IndiGo Crisis LIVE: Ground Reports From Airports Across India | Passengers Hit By Cancella",
-   "since": "2026-12-14T07:37:08Z",
+   "id": "FmFa9GZfI30",
+   "t": "India Today LIVE: India-US Trade Talks | PM Modi Meets Sundar Pichai | G20 Summit | Rahul ",
+   "since": "2026-12-14T01:02:21Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "tqRmK2xLcgs",
-   "t": "Russia-Ukraine War LIVE: Putin Destroys Major Kyiv Bridge As Attack On Ukrainian Capital C",
-   "since": "2026-12-14T00:54:52Z",
+   "id": "fh2tWK6tjCk",
+   "t": "Russia-Ukraine War LIVE: Putin Unleashes Monster Missile On Ukraine, Blasts Shake Kyiv | W",
+   "since": "2026-12-14T07:58:16Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "Ok_466UGFeM",
-   "t": "World News LIVE | Trump Nuclear Emergency ? America on High Alert | US Nuclear Security Up",
-   "since": "2026-12-14T06:06:31Z",
+   "id": "pMryYilLeiQ",
+   "t": "Trump's Deadly New Order LIVE: Tough New Crime Crackdown Shocks America | US News LIVE",
+   "since": "2026-12-14T08:39:31Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -81,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "cQnitRVaJ9o",
-   "t": "JDU New Leadership Update LIVE: JDU men ab Nishant Kumar ko naee jimmedari?| Nitish Kumar|",
-   "since": "2026-12-14T07:53:19Z",
+   "id": "8tPQj73B2VE",
+   "t": "RJD-Congress Alliance LIVE : RJD-kangres gathbandhan tut gaya ? bihar ki siyasat men harka",
+   "since": "2026-12-14T08:40:08Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
