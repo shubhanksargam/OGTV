@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "b8Mf-0ORaKs",
-   "t": "LIVE: Agra men Amit Shah ka kangres-SP par hamla | UP Politics | Halla Bol With Anjana Om ",
-   "since": "2026-12-14T12:19:38Z",
+   "id": "tUUrDxPpb2E",
+   "t": "Khabardar With Sayeed Ansari LIVE: sansad ke bad UP Election men bhi bikhrega INDIA blok? ",
+   "since": "2026-12-14T14:23:55Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,23 +16,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "CtiX6BdOM1w",
-   "t": "Israel New Prime Minister: Netanyahu ki 'bhavishyavani' sach? | Netanyahu | Iran | Gadi Ei",
-   "since": "2026-12-14T13:15:06Z",
+   "id": "mpnFC7KgmT0",
+   "t": "Asansol Coal Mine Blast News LIVE : aasansol se sabse khauphnak tasviren LIVE | West Benga",
+   "since": "2026-12-14T14:37:24Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "1VqVcbGisIQ",
-   "t": "Coffee Par Kurukshetra LIVE | Peenaz Tyagi : 27 men uttar pradesh ka shakti kendr kidhar? ",
-   "since": "2026-12-14T12:57:51Z",
+   "id": "AYiMhbwSoxk",
+   "t": "Aaj Ki Baat LIVE | Rajat Sharma : shah ne akhilesh ko kya chetavni di? | Amit Shah Agra Ra",
+   "since": "2026-12-14T15:00:02Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "e4LaR6DjfHg",
-   "t": "Muslims Killed Hindu LIVE : udaypur men 5 muslimon ne hindu ko mar dala.. phir pulis se ha",
-   "since": "2026-12-14T10:28:36Z",
+   "id": "PLtDe6EHKnI",
+   "t": "India US Deal Big News LIVE : bharat-amerika ki mega dil LIVE | G20 Miami Summit | Trump |",
+   "since": "2026-12-14T14:33:37Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "bH9_swOUaBE",
-   "t": "Poora Sach LIVE: 17 disanbar ko kya tut jaega sapa-kangres gathbandhan? | SP Congress Alli",
-   "since": "2026-12-14T13:59:25Z",
+   "id": "SedRSm-2yZg",
+   "t": "News Night LIVE: miyami men G20 vaishvik manch par piem modi | Miami G20 | PM Modi | Econo",
+   "since": "2026-12-14T14:29:41Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "SJSWf2CiKG8",
-   "t": "Live: Bengal Mine Blast Horror, Safety Lapses Exposed? Who Monitors Mines, Who Takes Respo",
-   "since": "2026-12-14T13:34:07Z",
+   "id": "AcD8GTvV8yM",
+   "t": "Live: Trump Hosts World Leaders In Miami | G20 Summit In Florida | Modi, XI, Carney, Macro",
+   "since": "2026-12-14T14:51:26Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -95,6 +95,13 @@ const LIVE = {
    "lang": "hi"
   },
   {
+   "id": "ydX9i-JQBNk",
+   "t": "Sanjay Jha JDU New President: nitish ka tir...sanjay ko kaman | Nitish Kumar Nishant Kumar",
+   "since": "2026-12-14T14:27:30Z",
+   "src": "Zee Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
    "id": "xOYR67P7rY8",
    "t": "Big Breaking in Nitish Kumar Resign LIVE: nitish kumar ka bara ailan! Sanjay Jha | ABP BIh",
    "since": "2026-12-14T05:48:04Z",
@@ -104,9 +111,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "yu-7wIX2orc",
-   "t": "G20 SUMMIT 2026 LIVE: Trump Hosts World Leaders at Florida Golf Club | IGR",
-   "since": "2026-12-14T13:13:12Z",
+   "id": "69i4FHtziHk",
+   "t": "G20 SUMMIT 2026 LIVE: World Leaders Arrive at Venue in Miami | PM Modi and Trump Meet | IG",
+   "since": "2026-12-14T14:19:03Z",
    "src": "IGR",
    "lang": "en"
   },
@@ -125,9 +132,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "_6ilkMRQ-1U",
-   "t": "LIVE: Nigel Farage Threatens Fight Over Andy Burnham's EU Reset and Britain's Single Marke",
-   "since": "2026-12-14T12:44:38Z",
+   "id": "v2tztbq_eyA",
+   "t": "LIVE: Democratic Socialist Nithya Raman Takes Charge as Los Angeles Mayor After Defeating ",
+   "since": "2026-12-14T14:52:52Z",
    "src": "Mint",
    "lang": "en"
   },
