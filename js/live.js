@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "Qi5YaEx234w",
-   "t": "G20 Modi-Trump Meeting Trade Deal Live Updates: bharat ka jalva, dekhte rah gae Xi Jinping",
-   "since": "2026-12-14T16:38:57Z",
+   "id": "y_goqFCB_hw",
+   "t": "G20 Modi-Trump Meeting Trade Deal Live Updates: modi-tranp men ho gaee dil! | G20 Summit N",
+   "since": "2026-12-14T19:17:31Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "M2JKcMXqbKY",
-   "t": "Sone ki naee kimton ne urae hosh! LIVE | Gold Rate Today | Breaking | 24k Carat Rate | Bre",
-   "since": "2026-12-14T16:57:16Z",
+   "id": "8N-0_Y_4qPo",
+   "t": "PM Modi LIVE : G-20 samit men PM modi sanbodhan | Narendra Modi Speech | G20 Summit 2026 |",
+   "since": "2026-12-14T18:23:44Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -37,9 +37,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "GzJwfyjyYcQ",
-   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode 178 | PM Modi Trump",
-   "since": "2026-12-14T15:20:02Z",
+   "id": "ozg0BrEVhTs",
+   "t": "PM Modi & Donald Trump Meeting in G20 Summit | India US Trade Deal | Miami | LIVE",
+   "since": "2026-12-14T20:16:07Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ZAm_FIlGsow",
-   "t": "India Today LIVE: PM Modi's G20 Speech | High-Stakes Trump Meet | India-US Trade Deal | Mo",
-   "since": "2026-12-14T19:29:48Z",
+   "id": "-eXeq31alYI",
+   "t": "G20 Summit LIVE: PM Modi-Trump Meeting: US President Confirms India Trade Deal Signing|Mod",
+   "since": "2026-12-14T20:18:36Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "_ldPNvCdgwU",
-   "t": "KASH PATEL LIVE: Kash Patel Drops Bombshell, Big Name Involved in Trump Assassination Plot",
-   "since": "2026-12-14T13:21:08Z",
+   "id": "pIBpHVS69q8",
+   "t": "Donald Trump LIVE: Trump's Stunning Announcement | Trump Latest News LIVE | US News | Whit",
+   "since": "2026-12-14T18:17:02Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -81,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "R8TqGXvtz1U",
-   "t": "JDU Leadership Update LIVE : JDU ke rashtriy adhyaksh bante hi Sanjay Jha ka bara ailan !|",
-   "since": "2026-12-14T16:09:14Z",
+   "id": "jhMAlh-WvDs",
+   "t": "Bahas Bihar Ki LIVE: RJD-Congress Alliance ka kya hoga? | Tejashwi | Rahul Gandhi | Bihar ",
+   "since": "2026-12-14T15:21:54Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "C4oTV2cqCpc",
-   "t": "G20 Summit 2026 LIVE: Trump Leads Global Leaders at G20 Miami as World Leaders Gather | Pu",
-   "since": "2026-12-14T17:05:47Z",
+   "id": "Kcux96pE8Ms",
+   "t": "LIVE: PM Modi's G20 Speech in Miami: India-US Trade Deal and Trump Meeting in Global Spotl",
+   "since": "2026-12-14T18:10:46Z",
    "src": "Mint",
    "lang": "en"
   },
