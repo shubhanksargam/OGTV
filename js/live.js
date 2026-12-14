@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "_PZ6InWSUrc",
-   "t": "India US Trade Deal News LIVE: PM Modi aur Trump ki mulakat, Miami men banega tred dil ka ",
-   "since": "2026-12-14T08:29:40Z",
+   "id": "dlkHgQrjb-g",
+   "t": "LIVE: Agra pahunche Amit Shah, CM yogi ne kiya svagat | Yogi Adityanath | UP Election 2027",
+   "since": "2026-12-14T09:49:49Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,23 +16,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "mTV16zMPg6k",
-   "t": "Akhilesh Yadav Ram Mandir Visit:akhilesh daura badla matdataon ka man?! | Ayodhya News | S",
-   "since": "2026-12-14T08:38:55Z",
+   "id": "Jf6ZNhxfu9s",
+   "t": "Asansol Coal Mine Blast News Live : gussa, pathrav aur lathicharj aasansol men bhari baval",
+   "since": "2026-12-14T10:05:25Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "HRAfZm0Bcs0",
-   "t": "Kahani Kursi Ki Live: 2 din yupi men shah, braj se haitrik ki rah! UP Election | Amit Shah",
-   "since": "2026-12-14T07:29:14Z",
+   "id": "plFjwMiJQBo",
+   "t": "Amit Shah Agra Rally LIVE : aagra se amit shah ke dhuaandhar ailan ! | CM Yogi | UP Electi",
+   "since": "2026-12-14T09:57:19Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "ZCi2XzlqHXA",
-   "t": "Israel New PM LIVE: ijrail ko mila naya PM ? satta men arab muslim! sab hairan! Gadi Eisen",
-   "since": "2026-12-14T07:16:34Z",
+   "id": "9RUdp8MZ7Bw",
+   "t": "India US Trade Deal News LIVE: modi ke pahunchte hi Trump ka bara ailan, G20 men hogi mula",
+   "since": "2026-12-14T09:13:21Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,16 +44,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "h0PLWz9qFlw",
-   "t": "UP Elections LIVE News | Trouble For BJP As Sanjay Nishad's Nishad Party Issues Ultimatum ",
-   "since": "2026-12-14T09:13:48Z",
+   "id": "Mi5X66Lv47Q",
+   "t": "Iss Waqt LIVE: yupi: chunavi ranniti men uljhi siyasat | UP Election 2027 | CM Yogi Aditya",
+   "since": "2026-12-14T09:28:53Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "idpuW7umOkc",
+   "t": "China Earthquake LIVE Updates: 61 Killed After 5.8-Magnitude Earthquake Hits China's Gansu",
+   "since": "2026-12-14T09:47:01Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "FmFa9GZfI30",
-   "t": "India Today LIVE: India-US Trade Talks | PM Modi Meets Sundar Pichai | G20 Summit | Rahul ",
-   "since": "2026-12-14T01:02:21Z",
+   "id": "e7IKXmE5qUw",
+   "t": "LIVE: Amit Shah's Speech In Poll-Bound Uttar Pradesh, Claims Landslide Victory Loading Aga",
+   "since": "2026-12-14T10:03:46Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -65,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "pMryYilLeiQ",
-   "t": "Trump's Deadly New Order LIVE: Tough New Crime Crackdown Shocks America | US News LIVE",
-   "since": "2026-12-14T08:39:31Z",
+   "id": "vnfEb-s9zvk",
+   "t": "Donald Trump LIVE: 'Lockdown Now' | Immediate Order Sends Shockwaves Across Nation | US Ne",
+   "since": "2026-12-14T10:10:26Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -81,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "8tPQj73B2VE",
-   "t": "RJD-Congress Alliance LIVE : RJD-kangres gathbandhan tut gaya ? bihar ki siyasat men harka",
-   "since": "2026-12-14T08:40:08Z",
+   "id": "cQKpuiuM0L4",
+   "t": "JDU New Leadership Update LIVE: JDU men ab Nishant Kumar ko naee jimmedari?| Nitish Kumar|",
+   "since": "2026-12-14T09:40:26Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
