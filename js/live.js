@@ -2,23 +2,23 @@
 const LIVE = {
  "news": [
   {
-   "id": "ATaCAlWBNvM",
-   "t": "Halla Bol With Anjana Om Kashyap LIVE: India-US ka sauda khara-khara? | PM Modi | Rahul Ga",
-   "since": "2026-12-15T12:23:11Z",
+   "id": "9I1DWmLyu-A",
+   "t": "Khabardar With Sayeed Ansari LIVE: Trade Deal se 5 rajyon men chunavi baji? | India-US | J",
+   "since": "2026-12-15T14:23:04Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "gUcKhkOOzwU",
-   "t": "Sandeep Chaudhary LIVE: Sanjay Nishad ka 'aarakshan pran'..chunav se pahle 'ran'? | CM Yog",
-   "since": "2026-12-15T13:28:45Z",
+   "id": "mnr3hQWvMWY",
+   "t": "Sandeep Chaudhary LIVE: aarakshan par rar..yuva mange rojgar! | Sanjay Nishad | CM Yogi | ",
+   "since": "2026-12-15T13:37:18Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "GwFuDKYM8Ho",
-   "t": "Breaking News LIVE : siem ophis men ghuse pradarshankari, machaya tandav! | Chhattisgarh A",
-   "since": "2026-12-15T12:01:46Z",
+   "id": "1uTLA-r-CPU",
+   "t": "Mic On Hai With Sucherita Kukreti | siem ke ophis men torphor LIVE | Chhatisgarh Assembly ",
+   "since": "2026-12-15T14:25:40Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -44,30 +44,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "Chjye2M2jdU",
-   "t": "Creator's Corner LIVE: kanada ka bajar, bharat ki uran | India Canada Relations | Bilatera",
-   "since": "2026-12-15T13:30:49Z",
+   "id": "nHWgSNtak0U",
+   "t": "News Night LIVE: bharat-amerika tred dil dan | India-US Trade Deal | India-US Relations | ",
+   "since": "2026-12-15T14:35:05Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "pInoUoiBRKs",
-   "t": "G20 Summit 2026 LIVE | INSIDE Trump's Dinner For World Leaders | PM Modi, Xi Join At G20 D",
-   "since": "2026-12-15T13:02:25Z",
+   "id": "A6DhWABj1EY",
+   "t": "UP Elections News | Amit Shah Targets Akhilesh Yadav: \"If Jinnah Bhakt Comes In Power...\"",
+   "since": "2026-12-15T14:30:53Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "2HBqq5QrR3A",
-   "t": "Live: Piyush Goyal Exclusive After 'Historic' India-US Trade Deal Signing In Miami | Watch",
-   "since": "2026-12-15T13:46:09Z",
+   "id": "wRYS974PEgQ",
+   "t": "Live: How PM Modi Pulled Off An 'India First' Trade Deal | Chief Economic Advisor Exclusiv",
+   "since": "2026-12-15T14:31:51Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "WZFpNIjy9BM",
-   "t": "Japan-Russia Tensions LIVE: Tokyo Deploys Hypersonic Missiles Near Putin's Backyard | WION",
-   "since": "2026-12-15T07:30:32Z",
+   "id": "uaP6gWnzWDY",
+   "t": "India-US Sign Interim Deal: Rahul Gandhi Questions Farmer Impact, Minister Calls Him \"Off ",
+   "since": "2026-12-15T14:35:45Z",
    "src": "WION",
    "lang": "en"
   },
@@ -88,10 +88,17 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "nXGZgFzUFkI",
-   "t": "RJD-Congress Alliance Breaks : bihar men tut gaya kangres aur RJD ka gathbandhan! | Lalu |",
-   "since": "2026-12-15T13:38:13Z",
+   "id": "yCMakaSmFSc",
+   "t": "Bahas Bihar Ki LIVE:RJD Congress Alliance tutne se vipaksh kamjor hoga?| Lalu| Tejashwi| R",
+   "since": "2026-12-15T14:21:59Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "2t-Tp2M9zmA",
+   "t": "RJD-Congress Alliance Live Updates: kangres-RJD ke sath par sanshay ! Tejashwi Yadav Vs Ra",
+   "since": "2026-12-15T14:27:29Z",
+   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -118,16 +125,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "WZFpNIjy9BM",
-   "t": "Japan-Russia Tensions LIVE: Tokyo Deploys Hypersonic Missiles Near Putin's Backyard | WION",
-   "since": "2026-12-15T07:30:32Z",
+   "id": "uaP6gWnzWDY",
+   "t": "India-US Sign Interim Deal: Rahul Gandhi Questions Farmer Impact, Minister Calls Him \"Off ",
+   "since": "2026-12-15T14:35:45Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "e5xTeuiFlBk",
-   "t": "Mark Carney G20 Media Briefing LIVE: Canada's Trade Strategy and Trump Relations in Focus ",
-   "since": "2026-12-15T13:47:22Z",
+   "id": "V6ZurO7aV14",
+   "t": "G20 Summit 2026 Day 2 LIVE: Trump-Xi Meeting, Energy & AI Talks Take Centre Stage in Miami",
+   "since": "2026-12-15T14:48:51Z",
    "src": "Mint",
    "lang": "en"
   },
