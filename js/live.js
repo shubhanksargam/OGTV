@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "9I1DWmLyu-A",
-   "t": "Khabardar With Sayeed Ansari LIVE: Trade Deal se 5 rajyon men chunavi baji? | India-US | J",
-   "since": "2026-12-15T14:23:04Z",
+   "id": "y2B_41zesWA",
+   "t": "Black and White with Anjana Om Kashyap LIVE: India-US Trade Deal | PM Modi | Donald Trump ",
+   "since": "2026-12-15T15:21:46Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,65 +16,65 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "1uTLA-r-CPU",
-   "t": "Mic On Hai With Sucherita Kukreti | siem ke ophis men torphor LIVE | Chhatisgarh Assembly ",
-   "since": "2026-12-15T14:25:40Z",
+   "id": "jAJp8F-MEuY",
+   "t": "Bharat Ki Baat Batata Hoon With Syed Suhail | Trump ne kyon kaha 'bharat men chunav larung",
+   "since": "2026-12-15T15:15:21Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "Kb0plLMc2Pk",
-   "t": "Coffee Par Kurukshetra LIVE | Saurav Sharma : India-US Trade Deal men kise jyada phayda ? ",
-   "since": "2026-12-15T12:59:00Z",
+   "id": "HMOYm_U0o2c",
+   "t": "Aaj Ki Baat LIVE | Rajat Sharma : India-US Trade Deal se hamen phayda hoga ? | Trump | PM ",
+   "since": "2026-12-15T14:59:21Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "ApNn2EA9Lg4",
-   "t": "Muslims Killed Hindu Big News LIVE: hatya ki hatya..muslimon ko pakarne gaee pulis ke hath",
-   "since": "2026-12-15T10:40:44Z",
+   "id": "AWEBSkfshfA",
+   "t": "DNA LIVE : bharat-yues tred dil..kiski shart par? vidhanasbha men ghuskar torphor..ye khat",
+   "since": "2026-12-15T15:20:44Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "s7fcgj-SHEs",
-   "t": "Aar Paar With Rubika Liyaquat LIVE: PM Modi US Visit | India US Trade Deal | Trump | Rahul",
-   "since": "2026-12-15T13:11:56Z",
+   "id": "2Q6vMUCw29E",
+   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode 179 | PM Modi Trump",
+   "since": "2026-12-15T15:13:46Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "nHWgSNtak0U",
-   "t": "News Night LIVE: bharat-amerika tred dil dan | India-US Trade Deal | India-US Relations | ",
-   "since": "2026-12-15T14:35:05Z",
+   "id": "85nSxcIICTA",
+   "t": "DECODE Live: Sudhir Chaudhary on India-US Trade Deal | Trump G20 Gala Dinner | PM Modi-Mel",
+   "since": "2026-12-15T15:32:22Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "A6DhWABj1EY",
-   "t": "UP Elections News | Amit Shah Targets Akhilesh Yadav: \"If Jinnah Bhakt Comes In Power...\"",
-   "since": "2026-12-15T14:30:53Z",
+   "id": "t_C7fRd1j4Y",
+   "t": "G20 Summit Day 2 LIVE: Leaders meet in Doral, Florida | Donald Trump | PM Modi | Giorgia M",
+   "since": "2026-12-15T15:54:13Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "wRYS974PEgQ",
-   "t": "Live: How PM Modi Pulled Off An 'India First' Trade Deal | Chief Economic Advisor Exclusiv",
-   "since": "2026-12-15T14:31:51Z",
+   "id": "Uwlw5s4Ukn8",
+   "t": "Live: India-US Deal Signed, Surjit Bhalla & Sanjaya Baru On Whether India's Interests Are ",
+   "since": "2026-12-15T15:38:48Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "uaP6gWnzWDY",
-   "t": "India-US Sign Interim Deal: Rahul Gandhi Questions Farmer Impact, Minister Calls Him \"Off ",
-   "since": "2026-12-15T14:35:45Z",
+   "id": "slo2BbuVWh4",
+   "t": "LIVE: Zelensky snubbed, Hormuz sidelined: Inside Trump's G20 Summit in Miami | Gravitas",
+   "since": "2026-12-15T15:30:09Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "bXfB65mpIWc",
-   "t": "Live: Trump To America, 'Lockdown Now' – Immediate Order Sends Shockwaves Across Nation | ",
-   "since": "2026-12-15T12:30:35Z",
+   "id": "VP2D_5jUuJo",
+   "t": "US NEWS LIVE: Trump Stuns Everyone With Urgent 24-Hour Announcement | Donald Trump Speech ",
+   "since": "2026-12-15T15:04:42Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,17 +88,10 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "yCMakaSmFSc",
+   "id": "_EWsuJbxIsM",
    "t": "Bahas Bihar Ki LIVE:RJD Congress Alliance tutne se vipaksh kamjor hoga?| Lalu| Tejashwi| R",
-   "since": "2026-12-15T14:21:59Z",
+   "since": "2026-12-15T15:25:23Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "2t-Tp2M9zmA",
-   "t": "RJD-Congress Alliance Live Updates: kangres-RJD ke sath par sanshay ! Tejashwi Yadav Vs Ra",
-   "since": "2026-12-15T14:27:29Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -111,23 +104,23 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "tvghPjSFIIg",
-   "t": "G20 Summit LIVE: European Leaders Confront Putin Over Ukraine at G20 Summit | IGR",
-   "since": "2026-12-15T12:17:51Z",
+   "id": "OLaTTBtelzU",
+   "t": "LIVE: India, US Sign Trade Document After Modi-Trump Meeting | The Palki Sharma Show | IGR",
+   "since": "2026-12-15T15:29:03Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "Blr4bxiZ2_o",
-   "t": "G20 2026 LIVE:Modi-Meloni Selfie, Trump’s Office Tour & Awkward Leader Moments |FIRSTPOST ",
-   "since": "2026-12-15T14:00:41Z",
+   "id": "C7mc4EKWqlM",
+   "t": "LIVE | Putin vs Europe at G20: 'End War Now!' Meloni, Macron, Burnham Challenge Moscow | V",
+   "since": "2026-12-15T15:27:24Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "uaP6gWnzWDY",
-   "t": "India-US Sign Interim Deal: Rahul Gandhi Questions Farmer Impact, Minister Calls Him \"Off ",
-   "since": "2026-12-15T14:35:45Z",
+   "id": "slo2BbuVWh4",
+   "t": "LIVE: Zelensky snubbed, Hormuz sidelined: Inside Trump's G20 Summit in Miami | Gravitas",
+   "since": "2026-12-15T15:30:09Z",
    "src": "WION",
    "lang": "en"
   },
