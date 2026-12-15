@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "Bbxwb9Kl_YE",
-   "t": "PM Modi LIVE | PM Modi Address At G20 Summit Day 2 LIVE | \"Energy Security Is Key priority",
-   "since": "2026-12-15T17:52:46Z",
+   "id": "t_C7fRd1j4Y",
+   "t": "G20 Summit Day 2 LIVE: Leaders meet in Doral, Florida | Donald Trump | PM Modi | Giorgia M",
+   "since": "2026-12-15T15:54:13Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "qiVar38phl0",
-   "t": "US-Iran War LIVE: US Test-Fires Nuclear-Capable ICBM Amid Rising Tensions | Trump Live | U",
-   "since": "2026-12-15T18:07:44Z",
+   "id": "l-RflsZY410",
+   "t": "Trump LIVE: Shots Fired as Chaos Erupts During Presidential Briefing | Breaking News LIVE",
+   "since": "2026-12-15T19:55:34Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -104,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "T-PvgK8AhRQ",
-   "t": "LIVE: Who Killed Robert F. Kennedy? US House Committee Holds Hearing On Senator's Assassin",
-   "since": "2026-12-15T18:58:27Z",
+   "id": "eJwzX708DZg",
+   "t": "US War Live: Iran Defies Washington's Naval Blockade Even As Trump Warns Tehran From G20 T",
+   "since": "2026-12-15T20:30:16Z",
    "src": "Firstpost",
    "lang": "en"
   },
