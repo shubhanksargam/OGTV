@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "VqUxpLYT9-U",
-   "t": "G20 Modi-Trump Meeting Trade Deal Live Updates: modi-tranp men ho gaee dil! | G20 Summit N",
-   "since": "2026-12-15T02:15:04Z",
+   "id": "0wbwnup4JsM",
+   "t": "Big Reveal on UP Elections Freebies LIVE: Sandeep Chaudhary ke bare khulase! | Akhilesh | ",
+   "since": "2026-12-15T00:01:55Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -23,9 +23,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "jOFruX2RZFk",
-   "t": "Aaj Ka Rashifal, 15 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
-   "since": "2026-12-15T01:53:20Z",
+   "id": "ouPzotuJxh4",
+   "t": "India-US Trade Deal Final Updates LIVE : dil par tranp ka bayan, bharat ke lie khushkhabri",
+   "since": "2026-12-14T20:06:38Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -37,9 +37,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "HV4YORzhkxQ",
-   "t": "Aaj Ki Taja Khabar LIVE : India US Trade Deal | PM Modi Donald Trump Meeting | G20 Summit ",
-   "since": "2026-12-14T23:30:58Z",
+   "id": "YShRScSN_C8",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 15 December",
+   "since": "2026-12-15T02:32:22Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -52,7 +52,7 @@ const LIVE = {
   },
   {
    "id": "zlqynfYb9b8",
-   "t": "NDTV LIVE: India-US Trade Deal | G20 | PM Modi | Donald Trump | Piyush Goyal | Bilateral T",
+   "t": "NDTV LIVE: India-US Trade Deal | G20 | PM Modi | Donald Trump | Piyush Goyal | Trade Deal ",
    "since": "2026-12-15T00:53:41Z",
    "src": "NDTV 24x7",
    "lang": "en"
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "WdKGKAJ_J1A",
-   "t": "China Earthquake LIVE: Deadly Quake Leaves A Trail Of Destruction In Northwest China, 62 K",
-   "since": "2026-12-15T00:51:24Z",
+   "id": "aaNY0j0X6M0",
+   "t": "Saudi Under Attack LIVE: Back-To-Back Explosions In Riyadh After Houthis Fire Missiles On ",
+   "since": "2026-12-15T01:29:15Z",
    "src": "WION",
    "lang": "en"
   },
@@ -104,9 +104,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "n23tn9m508A",
-   "t": "The Palki Sharma Show | December 14, 2026 | IGR | India Global Review",
-   "since": "2026-12-14T15:30:57Z",
+   "id": "w3ld-mTQx-0",
+   "t": "The Palki Sharma Show LIVE: Trump Hosts G20 | India-US Trade Deal | Putin's Doomsday Missi",
+   "since": "2026-12-15T02:45:20Z",
    "src": "IGR",
    "lang": "en"
   },
@@ -118,16 +118,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "WdKGKAJ_J1A",
-   "t": "China Earthquake LIVE: Deadly Quake Leaves A Trail Of Destruction In Northwest China, 62 K",
-   "since": "2026-12-15T00:51:24Z",
+   "id": "aaNY0j0X6M0",
+   "t": "Saudi Under Attack LIVE: Back-To-Back Explosions In Riyadh After Houthis Fire Missiles On ",
+   "since": "2026-12-15T01:29:15Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "e7EHi_19KRo",
-   "t": "LIVE: 'Not An Invasion': Putin Defends Russia's War With Ukraine As G20 Leaders Urge End T",
-   "since": "2026-12-15T01:21:49Z",
+   "id": "SFIN30Q6mVo",
+   "t": "WATCH LIVE | Marco Rubio Receives Patriot Of The Year Honour At Special Ceremony | US News",
+   "since": "2026-12-15T02:15:40Z",
    "src": "Mint",
    "lang": "en"
   },
