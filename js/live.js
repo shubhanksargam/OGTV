@@ -2,58 +2,58 @@
 const LIVE = {
  "news": [
   {
-   "id": "iY3tOdOMldA",
-   "t": "Superfast News LIVE: bari khabren phataphat andaj men | INDIA US Trade Deal | PM Modi | Tr",
-   "since": "2026-12-15T02:27:28Z",
+   "id": "KcfiMxAwX3A",
+   "t": "Amit Shah LIVE: kanpur men grih mantri amit shah ki janasbha | CM Yogi | UP Elections 2027",
+   "since": "2026-12-15T08:07:07Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "W6Gp-eHW094",
-   "t": "UP Seat Sharing News LIVE: kangres ne utare ummidvar, kar diya bara ailan! | UP Elections ",
-   "since": "2026-12-15T04:15:47Z",
+   "id": "u4NiziShh8g",
+   "t": "BSP-Congress Alliance News LIVE: baspa aur kangres huee ek? | Mayawati | Rahul Gandhi | Ak",
+   "since": "2026-12-15T06:37:29Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "4TFWRwSMHQY",
-   "t": "India US Trade Deal LIVE| bharat-US dil se pakistan pareshan! |India-US Deal|Trade Deal 20",
-   "since": "2026-12-15T05:32:01Z",
+   "id": "EcJa1-A5Ubk",
+   "t": "Asansol Coal Mine Blast News LIVE : aasansol se sabse khauphnak tasviren LIVE | West Benga",
+   "since": "2026-12-15T07:54:51Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "KUwjlUwJDCI",
-   "t": "India-US Trade Deal Update LIVE : tranp se ho gaee dil, vipaksh hairan! Modi-Trump Meeting",
-   "since": "2026-12-15T03:04:26Z",
+   "id": "edyRP4ZzYSw",
+   "t": "Kahani Kursi Ki Live: kisanon ke hit se no samjhauta, karobar ka phul mauka! India US Trad",
+   "since": "2026-12-15T07:29:13Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "XuVc6pg19Pw",
-   "t": "Bulldozer Action After Hindu Killing LIVE: rahul ki hatya karne vale muslimon par Big eksh",
-   "since": "2026-12-15T02:29:18Z",
+   "id": "qGkTac8bgpQ",
+   "t": "Iran Attack on American Air Base: G-20 samit ke bich eeran ka ameriki eyarbes par bara ham",
+   "since": "2026-12-15T05:50:56Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "CncSdAD3PqI",
-   "t": "Top News LIVE: Miami G20 Summit | PM Modi Donald Trump Meeting | India US Trade Deal",
-   "since": "2026-12-15T04:27:46Z",
+   "id": "i8dVn4KB3Dg",
+   "t": "LIVE : Bihar men RJD-Congress gathbandhan tuta | I.N.D.I.A Alliance | Rahul Gandhi | Tejas",
+   "since": "2026-12-15T06:23:12Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "h38gUnGdXpI",
-   "t": "11 Baje LIVE: bharat-US tred dil phayde hi phayde | PM Modi| India-US Trade Deal | Economi",
-   "since": "2026-12-15T05:32:14Z",
+   "id": "VcLisLZizdE",
+   "t": "Mid Day Prime LIVE: bharat-US ke bich aitihasik samjhauta | India-US Relations | India-US ",
+   "since": "2026-12-15T07:28:59Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "zlqynfYb9b8",
-   "t": "NDTV LIVE: India-US Trade Deal | G20 | PM Modi | Donald Trump | Piyush Goyal | Trade Deal ",
-   "since": "2026-12-15T00:53:41Z",
+   "id": "ItlDoIkaQJw",
+   "t": "India-US Trade Agreement | What India Stands To Gain From US Deal | India-US Deal LIVE | P",
+   "since": "2026-12-15T07:05:43Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "aaNY0j0X6M0",
-   "t": "Saudi Under Attack LIVE: Back-To-Back Explosions In Riyadh After Houthis Fire Missiles On ",
-   "since": "2026-12-15T01:29:15Z",
+   "id": "WZFpNIjy9BM",
+   "t": "Japan-Russia Tensions LIVE: Tokyo Deploys Hypersonic Missiles Near Putin's Backyard | WION",
+   "since": "2026-12-15T07:30:32Z",
    "src": "WION",
    "lang": "en"
   },
@@ -79,26 +79,40 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "zEMjUxuUQmE",
-   "t": "LIVE | 'Trump Gets An F': Jim McGovern Leads Fiery Democratic Attack On GOP In House Showd",
-   "since": "2026-12-15T03:48:28Z",
+   "id": "klBUr72oVko",
+   "t": "US IRAN WAR Live: TRUMP THREATENS TO ‘FINISH IT ALL UP’ | Iran War Escalation & Hormuz Cri",
+   "since": "2026-12-15T06:38:16Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "QGtpI0YWtFo",
-   "t": "JDU Leadership Update LIVE : JDU ke rashtriy adhyaksh bante hi Sanjay Jha ka bara ailan !|",
-   "since": "2026-12-15T05:41:01Z",
+   "id": "hjUOD8PBPk0",
+   "t": "Bihar News Live: aaj ki bari khabren| RJD Congress Alliance Break | India US Trade Deal | ",
+   "since": "2026-12-15T07:27:44Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "xOYR67P7rY8",
-   "t": "Big Breaking in Nitish Kumar Resign LIVE: nitish kumar ka bara ailan! Sanjay Jha | ABP BIh",
-   "since": "2026-12-14T05:48:04Z",
+   "id": "1g8b2kWgnH4",
+   "t": "Congress RJD Alliance : bihar men kangres- RJD gathbandhan tuta LIVE",
+   "since": "2026-12-15T08:17:16Z",
+   "src": "Zee Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "D5eKCHOJgBU",
+   "t": "Breaking News: bihar men tut gaya kangres aur RJD ka gathbandhan - sutr LIVE | Rahul | Tej",
+   "since": "2026-12-15T07:41:08Z",
    "src": "ABP Bihar",
+   "lang": "hi"
+  },
+  {
+   "id": "yd5k3RYngTg",
+   "t": "Bihar Politics : RJD-kangres gathbandhan tuta ! aupcharik ailan ka intjar, dekhie LIVE apd",
+   "since": "2026-12-15T07:41:01Z",
+   "src": "Kashish News",
    "lang": "hi"
   }
  ],
@@ -118,16 +132,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "aaNY0j0X6M0",
-   "t": "Saudi Under Attack LIVE: Back-To-Back Explosions In Riyadh After Houthis Fire Missiles On ",
-   "since": "2026-12-15T01:29:15Z",
+   "id": "WZFpNIjy9BM",
+   "t": "Japan-Russia Tensions LIVE: Tokyo Deploys Hypersonic Missiles Near Putin's Backyard | WION",
+   "since": "2026-12-15T07:30:32Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "rhxE9cirJ_g",
-   "t": "LIVE | Larry Ellison Grilled In Congress Over Oracle Lobbying And White House Links To VA ",
-   "since": "2026-12-15T06:23:12Z",
+   "id": "t7LokRM-U_E",
+   "t": "LIVE | Kaja Kallas Announces Fresh EU Sanctions As Europe Steps Up Pressure On Russia",
+   "since": "2026-12-15T05:26:55Z",
    "src": "Mint",
    "lang": "en"
   },
