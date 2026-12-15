@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "nOkJCaMvUTs",
-   "t": "Chhattisgarh Protest LIVE : chhattisgarh vidhanasbha men jamkar baval, machi aphra-taphri!",
-   "since": "2026-12-15T17:40:49Z",
+   "id": "ze2ZBpioVh0",
+   "t": "Pakistan On US India Trade LIVE : bharat ki 500 arab dolar ki dil hote hi pakistan men ye ",
+   "since": "2026-12-15T16:00:04Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "pInoUoiBRKs",
-   "t": "G20 Summit 2026 LIVE | INSIDE Trump's Dinner For World Leaders | PM Modi, Xi Join At G20 D",
-   "since": "2026-12-15T13:02:25Z",
+   "id": "t_C7fRd1j4Y",
+   "t": "G20 Summit Day 2 LIVE: Leaders meet in Doral, Florida | Donald Trump | PM Modi | Giorgia M",
+   "since": "2026-12-15T15:54:13Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -58,16 +58,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "WZFpNIjy9BM",
-   "t": "Japan-Russia Tensions LIVE: Tokyo Deploys Hypersonic Missiles Near Putin's Backyard | WION",
-   "since": "2026-12-15T07:30:32Z",
+   "id": "sthG7xqkBUY",
+   "t": "G20 Summit Day 2: Trump Hosts World Leaders at Doral Golf Club | WION",
+   "since": "2026-12-15T18:37:29Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "NzvAjcm6AO4",
-   "t": "Rubio's Shocking Warning Live | Rubio's Iran Warning Stuns America | Trump Iran Showdown |",
-   "since": "2026-12-15T17:07:26Z",
+   "id": "qiVar38phl0",
+   "t": "US-Iran War LIVE: US Test-Fires Nuclear-Capable ICBM Amid Rising Tensions | Trump Live | U",
+   "since": "2026-12-15T18:07:44Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -81,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "mrt8lF8KO-0",
-   "t": "CM Kamal Yojna Portal Launch Live: yupi men aise milega 20,000 hajar jaldi se kar len ye k",
-   "since": "2026-12-15T15:54:40Z",
+   "id": "GVquAiSCtZ8",
+   "t": "RJD-Congress Alliance Breaks : bihar men tut gaya kangres aur RJD ka gathbandhan! | Lalu |",
+   "since": "2026-12-15T16:07:37Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -111,16 +111,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "WZFpNIjy9BM",
-   "t": "Japan-Russia Tensions LIVE: Tokyo Deploys Hypersonic Missiles Near Putin's Backyard | WION",
-   "since": "2026-12-15T07:30:32Z",
+   "id": "sthG7xqkBUY",
+   "t": "G20 Summit Day 2: Trump Hosts World Leaders at Doral Golf Club | WION",
+   "since": "2026-12-15T18:37:29Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "V6ZurO7aV14",
-   "t": "G20 Summit 2026 Day 2 LIVE: Trump-Xi Meeting, Energy & AI Talks Take Centre Stage in Miami",
-   "since": "2026-12-15T14:48:51Z",
+   "id": "yl90duPyz3Q",
+   "t": "PM Modi at G20 Day 2 LIVE: India Pushes Technology, Innovation and Global South Priorities",
+   "since": "2026-12-15T18:20:50Z",
    "src": "Mint",
    "lang": "en"
   },
