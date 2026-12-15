@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "1uofue-MD10",
-   "t": "Breaking News LIVE : siem ke ophis men torphor LIVE, machaya tandav! | Chhattisgarh Assemb",
-   "since": "2026-12-15T17:27:08Z",
+   "id": "G8n-KXYEQoM",
+   "t": "Chhattisgarh vidhansabha Protest LIVE : chhattisgarh vidhanasbha men jamkar hangama aur to",
+   "since": "2026-12-15T17:11:55Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -37,23 +37,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "7ZzYs8fP10s",
-   "t": "Sau Baat Ki Ek Baat With Kishore Ajwani Live: Trade Deal | Akhilesh | UP Election | Raipur",
-   "since": "2026-12-15T14:14:40Z",
+   "id": "R8PsKJkC6pw",
+   "t": "Aaj Ki Taja Khabar LIVE : G20 Summit | India US Trade Deal | PM Modi Donald Trump Meeting ",
+   "since": "2026-12-15T23:25:41Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "t_C7fRd1j4Y",
-   "t": "G20 Summit Day 2 LIVE: Leaders meet in Doral, Florida | Donald Trump | PM Modi | Giorgia M",
-   "since": "2026-12-15T15:54:13Z",
+   "id": "Bbxwb9Kl_YE",
+   "t": "PM Modi LIVE | PM Modi Address At G20 Summit Day 2 LIVE | \"Energy Security Is Key priority",
+   "since": "2026-12-15T17:52:46Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "Uwlw5s4Ukn8",
-   "t": "Live: India-US Deal Signed, Surjit Bhalla & Sanjaya Baru On Whether India's Interests Are ",
-   "since": "2026-12-15T15:38:48Z",
+   "id": "meHbbiLHgxc",
+   "t": "Rajdeep Show Live: India-US Interim Trade Deal Signed, Amitabh Kant Exclusive With Rajdeep",
+   "since": "2026-12-15T18:04:06Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -88,9 +88,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "A2PRYpixt2Y",
-   "t": "Breaking News: lalu-tejasvi ko bara jhatka, RJD-kangres ka tuta gathbandhan! Live | Rahul ",
-   "since": "2026-12-15T08:12:57Z",
+   "id": "D5eKCHOJgBU",
+   "t": "Breaking News: bihar men tut gaya kangres aur RJD ka gathbandhan - sutr LIVE | Rahul | Tej",
+   "since": "2026-12-15T07:41:08Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "V6ZurO7aV14",
-   "t": "G20 Summit 2026 Day 2 LIVE: Trump-Xi Meeting, Energy & AI Talks Take Centre Stage in Miami",
-   "since": "2026-12-15T14:48:51Z",
+   "id": "yl90duPyz3Q",
+   "t": "PM Modi at G20 Day 2 LIVE: India Pushes Technology, Innovation and Global South Priorities",
+   "since": "2026-12-15T18:20:50Z",
    "src": "Mint",
    "lang": "en"
   },
