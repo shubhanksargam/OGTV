@@ -321,6 +321,7 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(
 .screen.retro.fx-steady .vhs::after{display:none}
 .screen.retro.fx-nolines .vhs{display:none}
 .screen.retro.fx-clean #yt{filter:none}
+.screen.clear:not(.retro) #yt{filter:none} /* the sports channels in the normal look: a clear picture too (by request, 15 Dec 2026; js/app.js fxFor) */
 /* TV app: never a filter on the video, nor a rounded clip round it. A filter made a Sony TV's graphics chip redraw every
    frame (40% of frames dropped at 1080p), and on a Fire Stick either one leaves the video window black while its sound
    plays on (the retro set showed no picture, 29 Nov 2026). So the tube's rounded corners are a mask over the picture (the

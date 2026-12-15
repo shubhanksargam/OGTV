@@ -256,7 +256,7 @@ let lastCh=null; // the channel before this one, for the TV app remote's last-ch
 function tune(i){tuneFlip=false; const to=(i+CHANNELS.length)%CHANNELS.length;
   if(startOver&&to!==cur){if(startOver.ch===cur&&soOn()) startOver.leftAt=Date.now(); // leaving its From start: kept 2 minutes
     else if(startOver.ch===to){if(soFor(to)){delete startOver.leftAt; startOver.at=Date.now()} else startOver=null}} // back in time: it carries on
-  if(TV_APP&&to!==cur) lastCh=cur; if(to!==cur) appHaptic("tune"); cur=to; radioFor(cur); fillPicture();
+  if(TV_APP&&to!==cur) lastCh=cur; if(to!==cur) appHaptic("tune"); cur=to; radioFor(cur); fxFor(cur); fillPicture();
   countChannel(); browse=cur; clearDigits(); markGuide();
   showAddress(); aboutChannel();
   playingKey=null; tick(); showBanner(); if($("screen").classList.contains("strip-on")) renderStrip(); knobs(); vfd();
@@ -1026,7 +1026,7 @@ let retro=!APP; try{localStorage.removeItem("ogtv-retro"); const s=sessionStorag
 function setOn(){$("set").classList.toggle("on",retro)}
 function setRetro(on){retro=on; if(!on) staticSound.stop(); if(!on&&radio&&radioKind(cur)!=="music") applyRadio(false); $("main-tv").classList.toggle("retro-on",on); $("screen").classList.toggle("retro",on); setOn(); knobs(); if(on) vfd(); $("retro").setAttribute("aria-pressed",on); $("retroFs").setAttribute("aria-pressed",on);
   try{sessionStorage.setItem("ogtv-retro",on?"1":"0")}catch(e){} osd(); if(staticOn) updateStaticInfo(); // turning retro on mid-tune-in: fill it in, not a blank green box
-  if(on){if(radio) setFx(FX_RADIO); else if(fxLevel===FX_RADIO) setFx(FX_START)} // the knob shows Radio exactly when Radio is on
+  if(on){if(radio) setFx(FX_RADIO); else setFx(fxStart())} // the knob shows Radio exactly when Radio is on; otherwise where it stands for this channel, its effects with it (after Normal the old ones stayed on)
   if(roomFull()) onFullscreenChange()} // already full screen: stay full screen, in the other look
 function osd(){if(!retro)return; const d=new Date(tvNow()+IST), p=n=>String(n).padStart(2,"0");
   $("osdTime").textContent=`${MONTHS[d.getUTCMonth()].toUpperCase()} ${p(d.getUTCDate())} ${d.getUTCFullYear()}
@@ -1127,14 +1127,22 @@ $("home").addEventListener("click",()=>{if(!roomFull()) toggleFullscreen()}); //
 /* Retro's mode knob, where Exit retro was. Each setting peels off one more effect: Full (all of it), Steady (no tracking
    band sweeping down), Tinted (the tape colour and contrast but no lines or grain), Clean (no VCR effects at all), Quiet
    (no static hiss on channel changes), Radio (Quiet, with the radio screen: see Radio below), Normal (retro off;
-   in full screen that swaps to the plain full-screen look). Every visit and reload starts at Tinted. */
+   in full screen that swaps to the plain full-screen look). Every visit and reload starts at Tinted, and on the sports
+   channels at Clean (fxStart). */
 const FX_NAMES=["Full","Steady","Tinted","Clean","Quiet","Radio","Normal"], FX_DEG=[-90,-60,-30,0,30,60,90], FX_OFF=6, FX_RADIO=5;
-let radio=false, radioAuto=false, radioChoice=RESUME&&RESUME.radio||{}, fxBefore=null; // Radio mode (below), declared before the knob reads it; the rest: Radio on music channels by default (radioFor)
-const FX_START=TV_APP?3:2; // Tinted on the website, Clean in the TV app (no effects on the picture, which a TV redraws slowly)
-let fxLevel=FX_START;
+let radio=false, radioAuto=false, radioChoice=RESUME&&RESUME.radio||{}; // Radio mode (below), declared before the knob reads it; the rest: Radio on music channels by default (radioFor)
+// Where the knob starts: Tinted; Clean on the sports channels (by request, 15 Dec 2026: "the default mode in all the sports channels
+// should be clean", "in normal mode too": in the normal look their picture has no tape colour either, css .clear; the knowledge
+// channels were asked for and then left out), and everywhere in the TV app (no effects on the picture, which a TV redraws slowly).
+// Turned by hand, the setting holds for that kind of channel, sport or the rest, for the visit
+const CLEAR_GROUPS=["Sports"], fxKind=i=>CHANNELS[i]&&CLEAR_GROUPS.includes(CHANNELS[i].group)?CHANNELS[i].group:"rest", fxChoice={};
+const fxStart=(i=cur)=>{const k=fxKind(i); return k in fxChoice?fxChoice[k]:TV_APP||k!=="rest"?3:2};
+function fxFor(i){$("screen").classList.toggle("clear",fxKind(i)!=="rest"); if(!radio&&fxLevel!==fxStart(i)) setFx(fxStart(i))} // at every change of channel, after Radio's turn (radioFor)
+function turnFx(n){n=Math.max(0,Math.min(FX_OFF,n)); if(n<FX_RADIO) fxChoice[fxKind(cur)]=n; setFx(n,true)} // by hand
+let fxLevel=fxStart();
 function showFx(n){$("knobMode").title="Mode: "+FX_NAMES[n]; $("knobMode").style.setProperty("--rot",FX_DEG[n]+"deg")}
 function setFx(n,osdToo){n=Math.max(0,Math.min(FX_OFF,n)); if(osdToo) tvOsd(`<b>MODE</b> ${FX_NAMES[n].toUpperCase()}`);
-  if(n===FX_OFF){fxLevel=FX_START; showFx(FX_START); setRetro(false); return} // back at the start setting next time; a music channel stays a radio in the normal look, any other channel goes back to its picture (setRetro; by request, 29 Nov 2026)
+  if(n===FX_OFF){delete fxChoice[fxKind(cur)]; fxLevel=fxStart(); showFx(fxLevel); setRetro(false); return} // back at the start setting next time; a music channel stays a radio in the normal look, any other channel goes back to its picture (setRetro; by request, 29 Nov 2026)
   fxLevel=n;
   const sc=$("screen"); sc.classList.toggle("fx-steady",n>=1); sc.classList.toggle("fx-nolines",n>=2); sc.classList.toggle("fx-clean",n>=3);
   if(n>=4) staticSound.stop(); showFx(n);
@@ -1142,11 +1150,11 @@ function setFx(n,osdToo){n=Math.max(0,Math.min(FX_OFF,n)); if(osdToo) tvOsd(`<b>
 let fxPreview=0;
 turnable($("knobMode"),{
   onTurn:d=>{const f=Math.max(0,Math.min(FX_OFF,fxLevel+Math.round(d/30))); if(f!==fxPreview) appHaptic("tick"); fxPreview=f; $("knobMode").style.setProperty("--rot",FX_DEG[fxPreview]+"deg"); tvOsd(`<b>MODE</b> ${FX_NAMES[fxPreview].toUpperCase()}`)},
-  onDone:()=>setFx(fxPreview,true),
-  onClick:side=>setFx(fxLevel+side,true)});
-$("knobMode").addEventListener("wheel",e=>{e.preventDefault(); setFx(fxLevel+(e.deltaY>0?1:-1),true)},{passive:false});
+  onDone:()=>turnFx(fxPreview),
+  onClick:side=>turnFx(fxLevel+side)});
+$("knobMode").addEventListener("wheel",e=>{e.preventDefault(); turnFx(fxLevel+(e.deltaY>0?1:-1))},{passive:false});
 $("knobMode").addEventListener("keydown",e=>{const k=e.key; if(!/^Arrow/.test(k)) return; e.preventDefault(); e.stopPropagation();
-  setFx(fxLevel+(k==="ArrowRight"||k==="ArrowUp"?1:-1),true)});
+  turnFx(fxLevel+(k==="ArrowRight"||k==="ArrowUp"?1:-1))});
 setFx(fxLevel);
 /* ---------- Radio (by request) ----------
    The sound of whatever is on, with the TV's screen as a radio's face in the interlude's style: the channel, the song or
@@ -1166,14 +1174,14 @@ function renderRadio(){if(!radio) return; const ch=CHANNELS[cur], now=chNow(), s
 function applyRadio(on){radio=on; $("screen").classList.toggle("radio",on); fillPicture(); ["radio","radioFs"].forEach(id=>$(id).setAttribute("aria-pressed",on));
   if(!radioAuto) radioChoice[radioKind(cur)]=on; // turned on or off by hand: that holds for this kind of channel for the rest of the visit
   if(on){renderRadio(); track("radio-on","Radio on")}}
-function setRadio(on){if(retro) setFx(on?FX_RADIO:FX_START,true); else applyRadio(on)} // on the retro TV the Mode knob turns: to Radio, or back to where it starts, Tinted (by request)
+function setRadio(on){if(retro) setFx(on?FX_RADIO:fxStart(),true); else applyRadio(on)} // on the retro TV the Mode knob turns: to Radio, or back to where it stood or starts (by request)
 // Radio is the default on music channels (by request, 29 Nov 2026): tuning to one (or opening OGTV on one) turns it on, and
 // tuning to any other channel turns it off again, the retro TV's Mode knob going back to where it was. Turning Radio on or off
 // by hand holds for that kind of channel (music, or the rest) for the rest of the visit.
 const radioKind=i=>CHANNELS[i]&&CHANNELS[i].group==="Music"?"music":"tv";
 function radioFor(i){const k=radioKind(i), want=(!PHONE_APP||lookNow==="full")&&(k in radioChoice?radioChoice[k]:k==="music"&&!TV_APP); if(want===radio) return; // the TV app shows every channel's picture unless Radio is chosen (by request, 29 Nov 2026)
   radioAuto=true;
-  try{if(retro){if(want){fxBefore=fxLevel; setFx(FX_RADIO)} else setFx(fxBefore!==null&&fxBefore!==FX_RADIO?fxBefore:FX_START)} else applyRadio(want)}
+  try{if(retro) setFx(want?FX_RADIO:fxStart(i)); else applyRadio(want)}
   finally{radioAuto=false}}
 $("radio").addEventListener("click",()=>setRadio(!radio));
 // From start, and back live (see startOver at the top)
@@ -1197,6 +1205,7 @@ setRetro(retro); vfd();
 try{localStorage.removeItem("ogtv-radio")}catch(e){} // nothing about Radio is remembered between visits (this once was)
 if(document.querySelector('meta[name="ogtv-mode"][content="radio"]')) setRadio(true); // the radio page (/for/indian-radio/) opens as a radio
 else radioFor(cur); // otherwise Radio if OGTV opens on a music channel (radioFor above)
+fxFor(cur); // and Clean if it opens on a sports channel
 // The site opens straight into full screen (the plain look, or the TV set if retro is on for this tab): it fills
 // the window at once, and the first tap or key makes it true full screen (browsers only allow that after the
 // visitor does something). Exit full screen leaves it.
@@ -1608,7 +1617,7 @@ window.ogtv={
       case "info": nowInfo(); break;
       case "last": if(lastCh!==null) step(lastCh-cur); break;
       case "menu": {const i=MENU_FX.indexOf(retro?fxLevel:FX_OFF), n=MENU_FX.at((i+1)%MENU_FX.length); // the Mode knob, one setting per press
-        if(n===FX_OFF) setFx(FX_OFF,true); else {if(!retro) setRetro(true); setFx(n,true)} break}
+        if(n===FX_OFF) setFx(FX_OFF,true); else {if(!retro) setRetro(true); turnFx(n)} break}
       case "red": setRetro(!retro); if(retro) track("retro-on","Retro mode on"); break;
       case "playpause": togglePause(); break;
       case "play": playNow(); break;
