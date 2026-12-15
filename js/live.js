@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "EFZ__xRshTs",
-   "t": "Rahul Gandhi LIVE: panjab chunav ka shankhnad, rahul gandhi ki phagvara men chunavi janasb",
-   "since": "2026-12-15T09:39:26Z",
+   "id": "jVGjNKrWvWk",
+   "t": "AAJTAK 2 LIVE | ASANSOL MINE BLAST | aasansol men tisre din jindgi bachane ki jang jari| A",
+   "since": "2026-12-15T11:48:13Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,16 +16,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ZPM_L4dD8m8",
-   "t": "India US Trade Deal LIVE| tred-dil par tranp ka bara bayan LIVE | PM Modi | Trump | Rahul ",
-   "since": "2026-12-15T10:56:16Z",
+   "id": "RmvHHYgQfMk",
+   "t": "Israel New Prime Minister: Netanyahu ki 'bhavishyavani' sach? | Netanyahu | Iran | Gadi Ei",
+   "since": "2026-12-15T11:28:18Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "edyRP4ZzYSw",
-   "t": "Kahani Kursi Ki Live: kisanon ke hit se no samjhauta, karobar ka phul mauka! India US Trad",
-   "since": "2026-12-15T07:29:13Z",
+   "id": "t6n5ES616o4",
+   "t": "India-US Trade Deal Updates LIVE : khushkhabri! dil ke bad ye sab hoga sasta! | Trump | PM",
+   "since": "2026-12-15T11:57:32Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -37,30 +37,37 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "9Dvexh4ACz0",
-   "t": "PM Modi Press Conference on India US Trade Deal Live: bharat-amerika tred dil | Donald Tru",
-   "since": "2026-12-15T09:51:20Z",
+   "id": "kf7k5kDt5p0",
+   "t": "Goonj With Arpita Aarya Live: Rahul Gandhi | Tejashwi Yadav | UP Election | Akhilesh Yadav",
+   "since": "2026-12-15T11:16:05Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "7oGFzTCrm4s",
-   "t": "Rahul Gandhi News Today | India-US Trade Deal | Rahul Fires 5 Questions At Modi Govt Over ",
-   "since": "2026-12-15T08:27:19Z",
+   "id": "jHy-hTbXuAI",
+   "t": "5 Ki Panchayat LIVE: tred dil LOCKED vipaksh SHOCKED | India-USTrade Deal | India-US Relat",
+   "since": "2026-12-15T11:29:26Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "JCLNme0ua1U",
+   "t": "India US Deal | India US Trade Deal LIVE | How Indian Businesses & Exporters Will Gain | T",
+   "since": "2026-12-15T11:42:46Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "6xV4bF2jbs8",
-   "t": "India Today LIVE: India-US Trade Deal | PM Modi-Trump Meet | Tariff | Rahul Gandhi News | ",
-   "since": "2026-12-15T01:26:56Z",
+   "id": "tqxEm5Z3Cjo",
+   "t": "Live: India-US Trade Deal Signed, Trump Heaps Praise On Modi, 'Made In India' Eyes US Mark",
+   "since": "2026-12-15T11:36:59Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "WZFpNIjy9BM",
-   "t": "Japan-Russia Tensions LIVE: Tokyo Deploys Hypersonic Missiles Near Putin's Backyard | WION",
-   "since": "2026-12-15T07:30:32Z",
+   "id": "aaNY0j0X6M0",
+   "t": "Saudi Under Attack LIVE: Back-To-Back Explosions In Riyadh After Houthis Fire Missiles On ",
+   "since": "2026-12-15T01:29:15Z",
    "src": "WION",
    "lang": "en"
   },
@@ -72,55 +79,55 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "3ROLhnTSymE",
-   "t": "JENSEN HUANG LIVE GRILLING | NVIDIA CEO SHOCKING CONFESSION ON CHINA CHIPS AND US SECURITY",
-   "since": "2026-12-15T08:22:45Z",
+   "id": "gna7vUR7n3Q",
+   "t": "LUTNICK UNDER FIRE! Senators Demand Answers on Nvidia-China Chip Scandal | US Senate LIVE ",
+   "since": "2026-12-15T10:43:45Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "ArasM-KNB7s",
-   "t": "RJD-Congress Alliance LIVE : RJD-kangres gathbandhan tut gaya ? bihar ki siyasat men harka",
-   "since": "2026-12-15T10:34:36Z",
+   "id": "woa_VIuWS94",
+   "t": "Asansol Mine Accident LIVE Updates : aasansol khadan hadse par chaunkane vala apdet! | Res",
+   "since": "2026-12-15T11:38:29Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "1g8b2kWgnH4",
-   "t": "RJD Congress Alliance Break : bihar men kangres- RJD gathbandhan tuta LIVE",
-   "since": "2026-12-15T08:17:16Z",
+   "id": "pOw2e3Lwe4s",
+   "t": "RJD-Congress Alliance Live Update: kangres tor legi RJD se gathbandhan ?",
+   "since": "2026-12-15T11:28:04Z",
    "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "D5eKCHOJgBU",
-   "t": "Breaking News: bihar men tut gaya kangres aur RJD ka gathbandhan - sutr LIVE | Rahul | Tej",
-   "since": "2026-12-15T07:41:08Z",
+   "id": "A2PRYpixt2Y",
+   "t": "Breaking News: lalu-tejasvi ko bara jhatka, RJD-kangres ka tuta gathbandhan! Live | Rahul ",
+   "since": "2026-12-15T08:12:57Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "vk0cDyqvQmk",
-   "t": "India US Trade Deal LIVE: Trump Signs Trade Deal with India | Piyush Goyal | PM Modi | Don",
-   "since": "2026-12-15T03:25:12Z",
+   "id": "A2pc-ll4QDc",
+   "t": "India US Trade Deal News LIVE: PM Modi and Trump Clinch Landmark Trade Agreement | IGR",
+   "since": "2026-12-15T11:35:06Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "ZbXEyMRPY80",
-   "t": "LIVE: Yemen Rocked by Deadly Saudi Strike! 55 Feared Dead in Houthi Prison Bombing | Viral",
-   "since": "2026-12-15T05:40:40Z",
+   "id": "kYrYdy8GBzw",
+   "t": "LIVE: Houthi Drone Assault On Riyadh! Saudi Forces Foil 3 Incoming Drones Over Capital |Gu",
+   "since": "2026-12-15T10:56:43Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "WZFpNIjy9BM",
-   "t": "Japan-Russia Tensions LIVE: Tokyo Deploys Hypersonic Missiles Near Putin's Backyard | WION",
-   "since": "2026-12-15T07:30:32Z",
+   "id": "aaNY0j0X6M0",
+   "t": "Saudi Under Attack LIVE: Back-To-Back Explosions In Riyadh After Houthis Fire Missiles On ",
+   "since": "2026-12-15T01:29:15Z",
    "src": "WION",
    "lang": "en"
   },
