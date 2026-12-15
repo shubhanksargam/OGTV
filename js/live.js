@@ -2,16 +2,16 @@
 const LIVE = {
  "news": [
   {
-   "id": "N6Ips3r6zvk",
-   "t": "Aaj Tak LIVE TV: India-US Trade Deal | PM Modi-Trump Meeting | G20 Summit | Meta | Indigo ",
-   "since": "2026-12-15T01:04:14Z",
+   "id": "iY3tOdOMldA",
+   "t": "Superfast News LIVE: bari khabren phataphat andaj men | INDIA US Trade Deal | PM Modi | Tr",
+   "since": "2026-12-15T02:27:28Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "0wbwnup4JsM",
-   "t": "Big Reveal on UP Elections Freebies LIVE: Sandeep Chaudhary ke bare khulase! | Akhilesh | ",
-   "since": "2026-12-15T00:01:55Z",
+   "id": "W6Gp-eHW094",
+   "t": "UP Seat Sharing News LIVE: kangres ne utare ummidvar, kar diya bara ailan! | UP Elections ",
+   "since": "2026-12-15T04:15:47Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -23,9 +23,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ouPzotuJxh4",
-   "t": "India-US Trade Deal Final Updates LIVE : dil par tranp ka bayan, bharat ke lie khushkhabri",
-   "since": "2026-12-14T20:06:38Z",
+   "id": "KUwjlUwJDCI",
+   "t": "India-US Trade Deal Update LIVE : tranp se ho gaee dil, vipaksh hairan! Modi-Trump Meeting",
+   "since": "2026-12-15T03:04:26Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -41,6 +41,13 @@ const LIVE = {
    "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 15 December",
    "since": "2026-12-15T02:32:22Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "05o55FTPoqE",
+   "t": "News @10 LIVE: DD News",
+   "since": "2026-12-15T04:28:25Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -81,10 +88,17 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "8JXqOacIAzE",
-   "t": "🔴Bihar Jharkhand News LIVE: PM Modi in G20 Summit | CM Samrat | Sanjay Jha | Rahul Gandhi",
-   "since": "2026-12-15T01:13:25Z",
+   "id": "zEJLtusqtss",
+   "t": "Aaj Ki Taaja Khabar Live: aaj ki bari khabren| India US Trade Deal | Asansol Mine Blast| R",
+   "since": "2026-12-15T03:57:05Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "QSloCN_Lhu0",
+   "t": "Bihar Congress Meeting : gathbandhan men kangres ki aage ki rah kya hogi? LIVE | RJD | Rah",
+   "since": "2026-12-15T04:28:43Z",
+   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -118,9 +132,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "P-gJVvgWjoc",
-   "t": "LIVE | Piyush Goyal Details Major Developments After Trump & PM Modi Sign Deal | U.S. Indi",
-   "since": "2026-12-15T02:11:18Z",
+   "id": "sSuI7Qv6RRI",
+   "t": "US News LIVE | US Lawmakers Challenge Trump Over Illegal Iran War; Push To Limit President",
+   "since": "2026-12-15T04:20:18Z",
    "src": "Mint",
    "lang": "en"
   },
