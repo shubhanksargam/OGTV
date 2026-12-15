@@ -12,6 +12,7 @@ const N=CHANNELS.length, STEP=2*Math.PI/N, IDLE=15e3;
 const still=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
 const wrapD=d=>((d%N)+N*1.5)%N-N/2;            // a distance round the record, -N/2 to N/2 channels
 const at=p=>((Math.round(p)%N)+N)%N;            // the channel at a position
+const DIM=.76; // each disc this much as bright as the one before it, going away from the centre (by request, 15 Dec 2026: "a darker hue to all the non current discs in increasing order")
 const LIFT=54; // room under the centre disc for its number and name, above the rim
 let W=0, H=0, D=100, r=700, pos=cur, target=cur, raf=0, drag=null, dragged=false, idle=0, wheelT=0, shown=-1, busy=false, pending=null, changeT=0;
 // The record itself is painted once onto a canvas the size of the panel (drawRecord), so nothing about it has to be
@@ -31,10 +32,10 @@ dial.insertAdjacentHTML("beforeend",`<div class="dial-load" aria-hidden="true"><
 
 const items=CHANNELS.map((c,i)=>{const b=document.createElement("button");
   b.type="button"; b.className="dk"+(c.name.length>13?" long":""); b.dataset.i=i; b.tabIndex=-1; b.setAttribute("aria-label",`Watch ${c.n} ${c.name}`); // long: its name needs room on a phone (css)
-  b.innerHTML=`<span class="dk-disc"><i class="dk-logo"></i><i class="dk-gloss"></i></span>`
+  b.innerHTML=`<span class="dk-disc"><i class="dk-logo"></i><i class="dk-gloss"></i><i class="dk-dim"></i></span>`
     +`<span class="dk-n">${c.n}</span><span class="dk-name">${esc(c.name)}</span>`;
   b.style.visibility="hidden"; // hidden until placed (render): a disc first seen where it belongs, never moved into place
-  ring.appendChild(b); return {b, logo:b.querySelector(".dk-logo"), vis:false}});
+  ring.appendChild(b); return {b, logo:b.querySelector(".dk-logo"), shade:b.querySelector(".dk-dim"), dim:0, vis:false}});
 
 // Sizes: the discs' circle is wide enough that neighbours don't overlap; the record's rim is the panel's foot
 function measure(){W=dial.clientWidth; H=dial.clientHeight; if(!W) return false;
@@ -90,6 +91,7 @@ function render(){if(!W) return; // not measured yet (or out of sight): the obse
     it.b.style.transform=`translate3d(${(cx+x).toFixed(1)}px,${(cy+r*Math.cos(a)).toFixed(1)}px,0) scale(${s.toFixed(3)})`;
     it.b.style.opacity=ad<3.5?"":Math.max(0,(5.5-ad)/2).toFixed(2);
     it.b.style.zIndex=100-Math.round(ad*10);
+    const dim=+(1-Math.pow(DIM,ad)).toFixed(2); if(dim!==it.dim){it.dim=dim; it.shade.style.opacity=dim} // darker the further from the centre (css: the channel you're on never is)
     it.b.classList.toggle("near",ad<1.5); it.b.classList.toggle("mid",i===mid)}
   if(mid!==shown) showInfo(mid);
   drawTint(); nearCheck()}

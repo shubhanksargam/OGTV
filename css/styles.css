@@ -620,6 +620,8 @@ html.phone-app:not(.pip) .room.pseudo-fs .screen.retro:not(.fx-clean) #yt{filter
 .dk-gloss{position:absolute;inset:5px;border-radius:50%;pointer-events:none; /* a faint light across the black */
   background:conic-gradient(from 300deg,transparent,rgba(255,255,255,.1) 40deg,transparent 80deg 190deg,rgba(255,255,255,.06) 225deg,transparent 260deg);
   box-shadow:inset 0 0 0 1px rgba(0,0,0,.6)}
+.dk-dim{position:absolute;inset:0;border-radius:50%;pointer-events:none;background:#07050b;opacity:0} /* the dark over a disc away from the centre, deeper the further it is (js/dial.js DIM), its gold ring too */
+.dk.cur .dk-dim{opacity:0!important} /* never over the channel you're on, wherever the record is turned */
 .dk-hole{position:absolute;left:50%;top:50%;width:18%;height:18%;transform:translate(-50%,-50%);border-radius:50%;
   background:radial-gradient(circle,#0b090e 0 38%,#e9d6ae 42% 58%,#8a6a3c 63%);box-shadow:0 1px 3px rgba(0,0,0,.7)}
 .dk-n{font:700 .78rem/1 "Unbounded",var(--body);letter-spacing:.06em;color:var(--muted);font-variant-numeric:tabular-nums}
@@ -978,16 +980,14 @@ html:has(.pseudo-fs){overflow:hidden} /* filling the window: no page scrollbar o
   box-shadow:0 10px 30px rgba(0,0,0,.5);text-align:center;cursor:pointer}
 .ios-tip b{color:var(--marigold)}
 .room:is(:fullscreen,.pseudo-fs) .set.on .set-panel{justify-content:space-evenly} /* no speaker grille: the controls spread down the panel */
-/* Radio (renderRadio in app.js): the screen is a radio's face in the interlude's style, and YouTube's picture keeps playing
-   in a 200 x 200 window on it (the smallest YouTube allows), above everything else on the screen so nothing ever covers it.
-   The window keeps one place (by request, 29 Nov 2026: the full-screen strip and banner used to lift it), in the middle of
-   the screen's height, and sits above the banner. The place follows the screen's own shape,
-   not the phone's (the screen is a size container: in full screen on an upright phone the set lies on its side, so the
-   screen is wide though the phone is narrow, and the phone-width layout had put the window over the words). A wide screen:
-   the words on the left, their middle level with the window's on the right. A screen taller than wide: the window on top,
-   centred, the words under it, like a music player; in the page that screen grows to hold both. */
+/* Radio (renderRadio in app.js): the screen is a radio's face in the interlude's style, with YouTube's picture playing on it, never
+   under 200 x 200 (the smallest YouTube allows). One layout everywhere, further down: in full screen since 13 Dec 2026, in the page's
+   smaller TV too since 15 Dec (by report: "radio mode in website minimized does not have the updated style"; it had kept the 200 px
+   window at the right). It follows the screen's own shape, not the phone's (the screen is a size container: in full screen on an
+   upright phone the set lies on its side, so the screen is wide though the phone is narrow). The picture keeps one place (by
+   request, 29 Nov 2026: the full-screen strip and banner used to lift it). */
 .radio-screen{display:none}
-#screen.radio{container-type:size;--rd-top:max(16px,calc(50cqh - 100px))} /* by id, over the page's own inline-size container rule */
+#screen.radio{container-type:size} /* by id, over the page's own inline-size container rule */
 /* Full screen too: the window and the words in the middle of the screen (by request, 11 Dec 2026: on a short screen, a phone
    sideways, the window was kept up clear of the channel strip, leaving the foot of the screen blank; the retro set, which has
    no strip, did the same). On a wide screen too short for the strip as it is to pass under the window, a slimmer one does, the full
@@ -1012,14 +1012,11 @@ html:has(.pseudo-fs){overflow:hidden} /* filling the window: no page scrollbar o
 @container (orientation:landscape) and (max-height:524px) and (max-width:700px){ /* no room for them all beside the window: Sound and Pause over it */
   .screen.radio.strip-on .sound{left:auto;right:72px;bottom:auto;top:14px}.screen.radio.strip-on .pause-fs{left:auto;right:14px;bottom:auto;top:14px}}
 .screen.radio .radio-screen{position:absolute;inset:0;z-index:0;display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;
-  --rd-h:min(calc(var(--rd-top) + 84px),calc(100cqh - var(--rd-top) - 116px)); /* half the room round the window's middle, as far as it reaches both ways (16 px from the edges) */
-  gap:clamp(8px,1.6vh,16px);padding:max(16px,calc(var(--rd-top) + 100px - var(--rd-h))) calc(200px + clamp(36px,8%,110px)) max(16px,calc(100cqh - var(--rd-top) - 100px - var(--rd-h))) clamp(20px,6%,72px); /* the words centred on the window's middle */
   background:#000;color:#f4f1ec;overflow:hidden}
 .screen.radio .radio-screen>*{flex-shrink:0} /* never squeezed: a long title was cut through its letters (29 Nov 2026) */
 .screen.radio .radio-screen>:first-child{margin-top:auto}
 .screen.radio .radio-screen>:last-child{margin-bottom:auto} /* centred while they fit; taller, they start at the top and run down rather than being cut */
-.screen.radio #yt{inset:auto;right:clamp(16px,4%,56px);top:var(--rd-top);width:200px;height:200px;z-index:6; /* above the strip and the banner (5) */
-  box-shadow:0 0 0 6px #000,0 18px 40px rgba(0,0,0,.7)}
+.screen.radio #yt{inset:auto}
 #screen.radio #yt{filter:grayscale(1) sepia(.35) contrast(1.1) brightness(1.03)} /* Radio's picture: black and white, tinted warm like an old film (by request); by id, so it holds on the retro TV too */
 .tv-app #screen.radio #yt{filter:none} /* the TV app: no filter, as a TV's web view doesn't draw a filtered video at all (the Fire Stick showed an empty window, 29 Nov 2026) */
 .screen.radio:has(.static:not([hidden])) #yt,.screen.radio:has(.card:not([hidden])) #yt{z-index:0} /* the static's glitch while a channel tunes in, and the interlude between programmes, cover the window too, as they cover the picture outside Radio (by request) */
@@ -1045,43 +1042,41 @@ html:has(.pseudo-fs){overflow:hidden} /* filling the window: no page scrollbar o
 .rd-bar i{display:block;height:100%;background:var(--marigold)}
 .rd-next{margin:0;max-width:40ch;font-size:clamp(.78rem,1.2vw,.95rem);color:rgba(244,241,236,.6);overflow-wrap:anywhere}
 @media (prefers-reduced-motion:reduce){.rd-disc .vinyl-sweep{animation:none}}
-@container (orientation:portrait){ /* a screen taller than wide (see Radio above): the window on top, centred, the words under it */
-  .screen.radio .radio-screen{justify-content:flex-start;align-items:center;text-align:center;padding:232px 18px 0}
-  .screen.radio .radio-screen>:first-child{margin-top:0} /* the words straight under the window */
+@container (orientation:portrait){ /* a screen taller than wide: the picture on top, the words under it, centred */
+  .screen.radio .radio-screen{justify-content:flex-start;align-items:center;text-align:center}
+  .screen.radio .radio-screen>:first-child{margin-top:0} /* the words straight under the picture */
   .screen.radio .rd-kicker::after{margin-inline:auto}
-  .screen.radio .rd-title{-webkit-line-clamp:2}
-  .screen.radio #yt{left:50%;right:auto;top:16px;margin-left:-100px}
-  .screen.radio.pseudo-fs #yt{top:max(16px,env(safe-area-inset-top))} /* full screen on a phone, upright: clear of the status bar */
-  .screen.radio.pseudo-fs .radio-screen{padding-top:calc(max(16px,env(safe-area-inset-top)) + 216px)}}
-@media (max-width:600px){.room:not(:fullscreen):not(.pseudo-fs) .screen.radio:not(.pseudo-fs):not(:fullscreen){aspect-ratio:auto;height:520px}} /* in the page, the screen grows to hold both */
-/* Full screen, on every device (by request, 13 Dec 2026: "picture/video in larger size on left and all the other details on right"):
+  .screen.radio .rd-title{-webkit-line-clamp:2}}
+@media (max-width:600px){.room:not(:fullscreen):not(.pseudo-fs) .screen.radio:not(.pseudo-fs):not(:fullscreen){aspect-ratio:auto;height:570px}} /* in the page, the screen grows to hold both */
+/* The layout, on every device, in full screen and in the page (by request, 13 and 15 Dec 2026: "picture/video in larger size on left and all the other details on right"):
    the picture has the left of the screen, as large as it goes, and the words, the record and what's next are on its right, both in the
    middle of the height. Square for a song's cover (an audio track, .rd-art), 16:9 for a video, never under YouTube's 200 px; the words
    start at one place for both. It lies under the strip and the buttons, as the picture does outside Radio, and still never moves. On a
    screen taller than wide the picture is on top, as wide as the screen, the words under it */
-#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *)>*{--rd-m:clamp(18px,4cqw,72px);--rd-col:46cqw;--rd-fit:64cqh; /* its margin, its column, its height at the most */
+#screen.radio>*{--rd-m:clamp(18px,4cqw,72px);--rd-col:46cqw;--rd-fit:64cqh; /* its margin, its column, its height at the most */
   --rd-w:var(--rd-col);--rd-ph:max(200px,calc(var(--rd-w)*9/16))}
-#screen.radio.rd-art:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *)>*{--rd-w:max(200px,min(var(--rd-col),var(--rd-fit)));--rd-ph:var(--rd-w)}
-#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) #yt{left:calc(var(--rd-m) + (var(--rd-col) - var(--rd-w))/2);right:auto;top:calc(50cqh - var(--rd-ph)/2);margin:0;
+#screen.radio.rd-art>*{--rd-w:max(200px,min(var(--rd-col),var(--rd-fit)));--rd-ph:var(--rd-w)}
+#screen.radio #yt{left:calc(var(--rd-m) + (var(--rd-col) - var(--rd-w))/2);right:auto;top:calc(50cqh - var(--rd-ph)/2);margin:0;
   width:var(--rd-w);height:var(--rd-ph);z-index:1;box-shadow:0 18px 50px rgba(0,0,0,.7)}
-#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .radio-screen{padding:20px var(--rd-m) 20px calc(var(--rd-m) + var(--rd-col) + clamp(18px,4cqw,72px));gap:clamp(9px,2.2cqh,20px)}
-#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .rd-title{font-size:clamp(1.02rem,2.45cqw,3.2rem);max-width:none} /* the words grow with the screen */
-#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .rd-kicker{font-size:clamp(.6rem,1.05cqw,1.15rem)}
-#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .rd-by{font-size:clamp(.58rem,.95cqw,1rem)}
-#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .rd-next{font-size:clamp(.8rem,1.25cqw,1.4rem)}
-#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .rd-disc{width:clamp(54px,6.4cqw,118px);height:clamp(54px,6.4cqw,118px)}
-#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .rd-play{gap:clamp(14px,1.8cqw,30px)}
-#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .rd-bar{width:clamp(110px,17cqw,330px)}
-#screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) :is(#yt,.radio-screen>*){transition:opacity .3s ease}
-#screen.radio.strip-on:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) :is(#yt,.radio-screen>*){opacity:.3} /* both step back while the channel list is up, which passes over the picture's foot */
-@container (orientation:landscape) and (max-height:524px){ /* a phone sideways: nearly the whole height */
+#screen.radio .radio-screen{padding:20px var(--rd-m) 20px calc(var(--rd-m) + var(--rd-col) + clamp(18px,4cqw,72px));gap:clamp(9px,2.2cqh,20px)}
+#screen.radio .rd-title{font-size:clamp(1.02rem,2.45cqw,3.2rem);max-width:none} /* the words grow with the screen */
+#screen.radio .rd-kicker{font-size:clamp(.6rem,1.05cqw,1.15rem)}
+#screen.radio .rd-by{font-size:clamp(.58rem,.95cqw,1rem)}
+#screen.radio .rd-next{font-size:clamp(.8rem,1.25cqw,1.4rem)}
+#screen.radio .rd-disc{width:clamp(54px,6.4cqw,118px);height:clamp(54px,6.4cqw,118px)}
+#screen.radio .rd-play{gap:clamp(14px,1.8cqw,30px)}
+#screen.radio .rd-bar{width:clamp(110px,17cqw,330px)}
+#screen.radio :is(#yt,.radio-screen>*){transition:opacity .3s ease}
+#screen.radio.strip-on :is(#yt,.radio-screen>*){opacity:.3} /* both step back while the channel list is up, which passes over the picture's foot */
+@container (orientation:landscape) and (max-height:524px){ /* a phone sideways, full screen: nearly the whole height */
   #screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *)>*{--rd-fit:calc(100cqh - 44px)}
-  #screen.radio.strip-on:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) :is(#yt,.radio-screen>*){opacity:.15}}
+  #screen.radio.strip-on :is(#yt,.radio-screen>*){opacity:.15}}
 @container (orientation:portrait){
-  #screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *)>*{--rd-m:18px;--rd-col:calc(100cqw - 36px);--rd-fit:52cqh;--rd-top2:max(18px,env(safe-area-inset-top),calc((100cqh - var(--rd-ph) - 300px)/2))}
-  #screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) #yt{top:var(--rd-top2)}
-  #screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .radio-screen{padding:calc(var(--rd-top2) + var(--rd-ph) + 26px) 18px 0}
-  #screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .rd-title{font-size:clamp(1.05rem,4.6cqw,1.7rem)}}
+  #screen.radio>*{--rd-m:18px;--rd-col:calc(100cqw - 36px);--rd-fit:42cqh;--rd-top2:16px}
+  #screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *)>*{--rd-fit:52cqh;--rd-top2:max(18px,env(safe-area-inset-top),calc((100cqh - var(--rd-ph) - 300px)/2))}
+  #screen.radio #yt{top:var(--rd-top2)}
+  #screen.radio .radio-screen{padding:calc(var(--rd-top2) + var(--rd-ph) + 26px) 18px 0}
+  #screen.radio .rd-title{font-size:clamp(1.05rem,4.6cqw,1.7rem)}}
 /* The gold hover touches above apply only where there is a mouse or trackpad (hover:hover): on a phone a tapped button
    stays "hovered" until the next tap elsewhere, which left it framed in gold (by request) */
 /* The top bar's buttons are icons only, ultra minimal (by request): one round size, warm white lines, gold when on */
