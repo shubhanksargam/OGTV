@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "KcfiMxAwX3A",
-   "t": "Amit Shah LIVE: kanpur men grih mantri amit shah ki janasbha | CM Yogi | UP Elections 2027",
-   "since": "2026-12-15T08:07:07Z",
+   "id": "IfjK41TRTaw",
+   "t": "AAJTAK 2 LIVE . ASANSOL MINE ACCIDENT | 50 se jyada majdur phanse, ab aaya sabse bara apde",
+   "since": "2026-12-15T08:45:16Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "EcJa1-A5Ubk",
+   "id": "vJiEhWgrNuE",
    "t": "Asansol Coal Mine Blast News LIVE : aasansol se sabse khauphnak tasviren LIVE | West Benga",
-   "since": "2026-12-15T07:54:51Z",
+   "since": "2026-12-15T09:10:34Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -44,16 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "VcLisLZizdE",
-   "t": "Mid Day Prime LIVE: bharat-US ke bich aitihasik samjhauta | India-US Relations | India-US ",
-   "since": "2026-12-15T07:28:59Z",
-   "src": "DD News",
-   "lang": "hi"
-  },
-  {
-   "id": "ItlDoIkaQJw",
-   "t": "India-US Trade Agreement | What India Stands To Gain From US Deal | India-US Deal LIVE | P",
-   "since": "2026-12-15T07:05:43Z",
+   "id": "7oGFzTCrm4s",
+   "t": "Rahul GandhI News Today | India-US Trade Deal | Rahul Fires 5 Questions At Modi Govt Over ",
+   "since": "2026-12-15T08:27:19Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -72,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "UGtLrFO4VdE",
-   "t": "Trump's Deadly New Order LIVE: Tough New Crime Crackdown Shocks America | US News LIVE",
-   "since": "2026-12-15T05:33:01Z",
+   "id": "uVC785v2-vk",
+   "t": "Rubio's Shocking Order Live | Rubio's Iran Warning Stuns America | Trump Iran Showdown | T",
+   "since": "2026-12-15T08:29:30Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,15 +81,15 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "hjUOD8PBPk0",
-   "t": "Bihar News Live: aaj ki bari khabren| RJD Congress Alliance Break | India US Trade Deal | ",
-   "since": "2026-12-15T07:27:44Z",
+   "id": "h4dipt2tCy0",
+   "t": "Asansol Coal Mine Explosion Live : aasansol khadan hadsa ke reskyu opreshan ki dahlane val",
+   "since": "2026-12-15T08:58:01Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
    "id": "1g8b2kWgnH4",
-   "t": "Congress RJD Alliance : bihar men kangres- RJD gathbandhan tuta LIVE",
+   "t": "RJD Congress Alliance Break : bihar men kangres- RJD gathbandhan tuta LIVE",
    "since": "2026-12-15T08:17:16Z",
    "src": "Zee Bihar Jharkhand",
    "lang": "hi"
@@ -106,13 +99,6 @@ const LIVE = {
    "t": "Breaking News: bihar men tut gaya kangres aur RJD ka gathbandhan - sutr LIVE | Rahul | Tej",
    "since": "2026-12-15T07:41:08Z",
    "src": "ABP Bihar",
-   "lang": "hi"
-  },
-  {
-   "id": "yd5k3RYngTg",
-   "t": "Bihar Politics : RJD-kangres gathbandhan tuta ! aupcharik ailan ka intjar, dekhie LIVE apd",
-   "since": "2026-12-15T07:41:01Z",
-   "src": "Kashish News",
    "lang": "hi"
   }
  ],
@@ -139,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "t7LokRM-U_E",
-   "t": "LIVE | Kaja Kallas Announces Fresh EU Sanctions As Europe Steps Up Pressure On Russia",
-   "since": "2026-12-15T05:26:55Z",
+   "id": "rhxE9cirJ_g",
+   "t": "LIVE | Larry Ellison Grilled In Congress Over Oracle Lobbying And White House Links To VA ",
+   "since": "2026-12-15T06:23:12Z",
    "src": "Mint",
    "lang": "en"
   },
