@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "mnr3hQWvMWY",
-   "t": "Sandeep Chaudhary LIVE: aarakshan par rar..yuva mange rojgar! | Sanjay Nishad | CM Yogi | ",
-   "since": "2026-12-15T13:37:18Z",
+   "id": "W646Z1F4Ak8",
+   "t": "Chhattisgarh Vidhan Sabha Adivasi Protest LIVE Updates: chhattisgarh vidhanasbha par kabja",
+   "since": "2026-12-15T16:34:35Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "3kKvyr4g158",
-   "t": "Breaking News LIVE : siem ophis men ghuse pradarshankari, machaya tandav! | Chhattisgarh A",
-   "since": "2026-12-15T16:19:41Z",
+   "id": "1uofue-MD10",
+   "t": "Breaking News LIVE : siem ke ophis men torphor LIVE, machaya tandav! | Chhattisgarh Assemb",
+   "since": "2026-12-15T17:27:08Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ZYC4368ewxo",
-   "t": "Chhattisgarh Protest LIVE:chhattisgarh vidhanasbha men torphor, bhayankar baval LIVE Triba",
-   "since": "2026-12-15T16:20:10Z",
+   "id": "nOkJCaMvUTs",
+   "t": "Chhattisgarh Protest LIVE : chhattisgarh vidhanasbha men jamkar baval, machi aphra-taphri!",
+   "since": "2026-12-15T17:40:49Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,16 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "vNdkB3t71d8",
-   "t": "Do Took LIVE: dil DONE, jori nanbar ONE |India-US TradeDeal | India-US Relations",
-   "since": "2026-12-15T16:28:15Z",
-   "src": "DD News",
-   "lang": "hi"
-  },
-  {
-   "id": "t_C7fRd1j4Y",
-   "t": "G20 Summit Day 2 LIVE: Leaders meet in Doral, Florida | Donald Trump | PM Modi | Giorgia M",
-   "since": "2026-12-15T15:54:13Z",
+   "id": "pInoUoiBRKs",
+   "t": "G20 Summit 2026 LIVE | INSIDE Trump's Dinner For World Leaders | PM Modi, Xi Join At G20 D",
+   "since": "2026-12-15T13:02:25Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -72,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "2Gf8NYVl_k4",
-   "t": "G20 Summit Day 2 LIVE: President Trump Hosts World Leaders For G20 Summit at His Golf Club",
-   "since": "2026-12-15T16:38:21Z",
+   "id": "NzvAjcm6AO4",
+   "t": "Rubio's Shocking Warning Live | Rubio's Iran Warning Stuns America | Trump Iran Showdown |",
+   "since": "2026-12-15T17:07:26Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -95,9 +88,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "D5eKCHOJgBU",
-   "t": "Breaking News: bihar men tut gaya kangres aur RJD ka gathbandhan - sutr LIVE | Rahul | Tej",
-   "since": "2026-12-15T07:41:08Z",
+   "id": "A2PRYpixt2Y",
+   "t": "Breaking News: lalu-tejasvi ko bara jhatka, RJD-kangres ka tuta gathbandhan! Live | Rahul ",
+   "since": "2026-12-15T08:12:57Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -125,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "SBTWPZrbE4c",
-   "t": "LIVE: Carney Rejects a Bad Deal With Trump as Canada-US Trade Tensions Surface at G20 in F",
-   "since": "2026-12-15T16:34:19Z",
+   "id": "V6ZurO7aV14",
+   "t": "G20 Summit 2026 Day 2 LIVE: Trump-Xi Meeting, Energy & AI Talks Take Centre Stage in Miami",
+   "since": "2026-12-15T14:48:51Z",
    "src": "Mint",
    "lang": "en"
   },
