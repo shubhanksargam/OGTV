@@ -2,30 +2,30 @@
 const LIVE = {
  "news": [
   {
-   "id": "jVGjNKrWvWk",
-   "t": "AAJTAK 2 LIVE | ASANSOL MINE BLAST | aasansol men tisre din jindgi bachane ki jang jari| A",
-   "since": "2026-12-15T11:48:13Z",
+   "id": "ATaCAlWBNvM",
+   "t": "Halla Bol With Anjana Om Kashyap LIVE: India-US ka sauda khara-khara? | PM Modi | Rahul Ga",
+   "since": "2026-12-15T12:23:11Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "YvepZTB4E0Y",
-   "t": "Bihar Breaking LIVE: tuta ‘30 sal purana’ gathbandhan | Rahul Gandhi | Tejashwi Yadav | Mi",
-   "since": "2026-12-15T08:02:24Z",
+   "id": "qwYHFm-brKU",
+   "t": "Congress-RJD-SP Alliance Broken News LIVE: kangres toregi gathbandhan! | UP | Bihar | Rahu",
+   "since": "2026-12-15T12:13:00Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "RmvHHYgQfMk",
-   "t": "Israel New Prime Minister: Netanyahu ki 'bhavishyavani' sach? | Netanyahu | Iran | Gadi Ei",
-   "since": "2026-12-15T11:28:18Z",
+   "id": "GIQHKOitkLo",
+   "t": "Israel New Prime Minister : ijrayal men bhari baval! | Gadi Eisenkot | Netanyahu | Iran | ",
+   "since": "2026-12-15T12:14:02Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "t6n5ES616o4",
-   "t": "India-US Trade Deal Updates LIVE : khushkhabri! dil ke bad ye sab hoga sasta! | Trump | PM",
-   "since": "2026-12-15T11:57:32Z",
+   "id": "Kb0plLMc2Pk",
+   "t": "Coffee Par Kurukshetra LIVE | Saurav Sharma : India-US Trade Deal men kise jyada phayda ? ",
+   "since": "2026-12-15T12:59:00Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -37,23 +37,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "kf7k5kDt5p0",
-   "t": "Goonj With Arpita Aarya Live: Rahul Gandhi | Tejashwi Yadav | UP Election | Akhilesh Yadav",
-   "since": "2026-12-15T11:16:05Z",
+   "id": "sJgEBIYGIZ8",
+   "t": "Bhaiyaji Kahin With Sushant Sinha Live: India-US Trade Deal | PM Modi | Trump | Rahul Gand",
+   "since": "2026-12-15T12:10:06Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "jHy-hTbXuAI",
-   "t": "5 Ki Panchayat LIVE: tred dil LOCKED vipaksh SHOCKED | India-USTrade Deal | India-US Relat",
-   "since": "2026-12-15T11:29:26Z",
+   "id": "GtWShzp1Y94",
+   "t": "Khabar Duniya Ki LIVE: DD News",
+   "since": "2026-12-15T12:59:22Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "JCLNme0ua1U",
-   "t": "India US Deal | India US Trade Deal LIVE | How Indian Businesses & Exporters Will Gain | T",
-   "since": "2026-12-15T11:42:46Z",
+   "id": "pInoUoiBRKs",
+   "t": "G20 Summit 2026 LIVE | INSIDE Trump's Dinner For World Leaders | PM Modi, Xi Join At G20 D",
+   "since": "2026-12-15T13:02:25Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -65,16 +65,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "aaNY0j0X6M0",
-   "t": "Saudi Under Attack LIVE: Back-To-Back Explosions In Riyadh After Houthis Fire Missiles On ",
-   "since": "2026-12-15T01:29:15Z",
+   "id": "WZFpNIjy9BM",
+   "t": "Japan-Russia Tensions LIVE: Tokyo Deploys Hypersonic Missiles Near Putin's Backyard | WION",
+   "since": "2026-12-15T07:30:32Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "NYgnt-zV3vI",
-   "t": "LIVE | Trump Declares EMERGENCY From Whitehouse; Drops NUCLEAR Bombshell On Iran, Russia, ",
-   "since": "2026-12-15T09:48:39Z",
+   "id": "bXfB65mpIWc",
+   "t": "Live: Trump To America, 'Lockdown Now' – Immediate Order Sends Shockwaves Across Nation | ",
+   "since": "2026-12-15T12:30:35Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,17 +88,10 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "woa_VIuWS94",
-   "t": "Asansol Mine Accident LIVE Updates : aasansol khadan hadse par chaunkane vala apdet! | Res",
-   "since": "2026-12-15T11:38:29Z",
+   "id": "j_RKduoshP0",
+   "t": "CM Kamal Yojna Portal Launch Live: yupi men aise milega 20,000 hajar jaldi se kar len ye k",
+   "since": "2026-12-15T12:33:56Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "pOw2e3Lwe4s",
-   "t": "RJD-Congress Alliance Live Update: kangres tor legi RJD se gathbandhan ?",
-   "since": "2026-12-15T11:28:04Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -111,9 +104,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "A2pc-ll4QDc",
-   "t": "India US Trade Deal News LIVE: PM Modi and Trump Clinch Landmark Trade Agreement | IGR",
-   "since": "2026-12-15T11:35:06Z",
+   "id": "tvghPjSFIIg",
+   "t": "G20 Summit LIVE: European Leaders Confront Putin Over Ukraine at G20 Summit | IGR",
+   "since": "2026-12-15T12:17:51Z",
    "src": "IGR",
    "lang": "en"
   },
@@ -125,16 +118,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "aaNY0j0X6M0",
-   "t": "Saudi Under Attack LIVE: Back-To-Back Explosions In Riyadh After Houthis Fire Missiles On ",
-   "since": "2026-12-15T01:29:15Z",
+   "id": "WZFpNIjy9BM",
+   "t": "Japan-Russia Tensions LIVE: Tokyo Deploys Hypersonic Missiles Near Putin's Backyard | WION",
+   "since": "2026-12-15T07:30:32Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "crXRmI3z9fI",
-   "t": "LIVE: Pushkar Singh Dhami's Kartik Mahadeepam Programme Connects Uttarakhand With Tamil Na",
-   "since": "2026-12-15T11:01:51Z",
+   "id": "Kx3mi6h3aug",
+   "t": "LIVE: Kaja Kallas Meets Israel's Lapid as EU Presses New Government Over Gaza and Palestin",
+   "since": "2026-12-15T10:01:09Z",
    "src": "Mint",
    "lang": "en"
   },
