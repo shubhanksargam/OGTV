@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "jAJp8F-MEuY",
-   "t": "Bharat Ki Baat Batata Hoon With Syed Suhail | Trump ne kyon kaha 'bharat men chunav larung",
-   "since": "2026-12-15T15:15:21Z",
+   "id": "3kKvyr4g158",
+   "t": "Breaking News LIVE : siem ophis men ghuse pradarshankari, machaya tandav! | Chhattisgarh A",
+   "since": "2026-12-15T16:19:41Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,23 +30,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "AWEBSkfshfA",
-   "t": "DNA LIVE : bharat-yues tred dil..kiski shart par? vidhanasbha men ghuskar torphor..ye khat",
-   "since": "2026-12-15T15:20:44Z",
+   "id": "ZYC4368ewxo",
+   "t": "Chhattisgarh Protest LIVE:chhattisgarh vidhanasbha men torphor, bhayankar baval LIVE Triba",
+   "since": "2026-12-15T16:20:10Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "2Q6vMUCw29E",
-   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode 179 | PM Modi Trump",
-   "since": "2026-12-15T15:13:46Z",
+   "id": "7ZzYs8fP10s",
+   "t": "Sau Baat Ki Ek Baat With Kishore Ajwani Live: Trade Deal | Akhilesh | UP Election | Raipur",
+   "since": "2026-12-15T14:14:40Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "85nSxcIICTA",
-   "t": "DECODE Live: Sudhir Chaudhary on India-US Trade Deal | Trump G20 Gala Dinner | PM Modi-Mel",
-   "since": "2026-12-15T15:32:22Z",
+   "id": "vNdkB3t71d8",
+   "t": "Do Took LIVE: dil DONE, jori nanbar ONE |India-US TradeDeal | India-US Relations",
+   "since": "2026-12-15T16:28:15Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -65,16 +65,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "slo2BbuVWh4",
-   "t": "LIVE: Zelensky snubbed, Hormuz sidelined: Inside Trump's G20 Summit in Miami | Gravitas",
-   "since": "2026-12-15T15:30:09Z",
+   "id": "WZFpNIjy9BM",
+   "t": "Japan-Russia Tensions LIVE: Tokyo Deploys Hypersonic Missiles Near Putin's Backyard | WION",
+   "since": "2026-12-15T07:30:32Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "VP2D_5jUuJo",
-   "t": "US NEWS LIVE: Trump Stuns Everyone With Urgent 24-Hour Announcement | Donald Trump Speech ",
-   "since": "2026-12-15T15:04:42Z",
+   "id": "2Gf8NYVl_k4",
+   "t": "G20 Summit Day 2 LIVE: President Trump Hosts World Leaders For G20 Summit at His Golf Club",
+   "since": "2026-12-15T16:38:21Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,46 +88,46 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "_EWsuJbxIsM",
-   "t": "Bahas Bihar Ki LIVE:RJD Congress Alliance tutne se vipaksh kamjor hoga?| Lalu| Tejashwi| R",
-   "since": "2026-12-15T15:25:23Z",
+   "id": "mrt8lF8KO-0",
+   "t": "CM Kamal Yojna Portal Launch Live: yupi men aise milega 20,000 hajar jaldi se kar len ye k",
+   "since": "2026-12-15T15:54:40Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "A2PRYpixt2Y",
-   "t": "Breaking News: lalu-tejasvi ko bara jhatka, RJD-kangres ka tuta gathbandhan! Live | Rahul ",
-   "since": "2026-12-15T08:12:57Z",
+   "id": "D5eKCHOJgBU",
+   "t": "Breaking News: bihar men tut gaya kangres aur RJD ka gathbandhan - sutr LIVE | Rahul | Tej",
+   "since": "2026-12-15T07:41:08Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "OLaTTBtelzU",
-   "t": "LIVE: India, US Sign Trade Document After Modi-Trump Meeting | The Palki Sharma Show | IGR",
-   "since": "2026-12-15T15:29:03Z",
+   "id": "mACzH62Jq_s",
+   "t": "The Palki Sharma Show | December 15, 2026 | IGR | India Global Review",
+   "since": "2026-12-15T15:29:17Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "C7mc4EKWqlM",
-   "t": "LIVE | Putin vs Europe at G20: 'End War Now!' Meloni, Macron, Burnham Challenge Moscow | V",
-   "since": "2026-12-15T15:27:24Z",
+   "id": "7kCk6K60kb8",
+   "t": "LIVE: Turkey Ditches S-400s, Saudi Signs $24BN Deal: Inside Trump's F-35 Jet Power Play | ",
+   "since": "2026-12-15T15:27:17Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "slo2BbuVWh4",
-   "t": "LIVE: Zelensky snubbed, Hormuz sidelined: Inside Trump's G20 Summit in Miami | Gravitas",
-   "since": "2026-12-15T15:30:09Z",
+   "id": "WZFpNIjy9BM",
+   "t": "Japan-Russia Tensions LIVE: Tokyo Deploys Hypersonic Missiles Near Putin's Backyard | WION",
+   "since": "2026-12-15T07:30:32Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "V6ZurO7aV14",
-   "t": "G20 Summit 2026 Day 2 LIVE: Trump-Xi Meeting, Energy & AI Talks Take Centre Stage in Miami",
-   "since": "2026-12-15T14:48:51Z",
+   "id": "SBTWPZrbE4c",
+   "t": "LIVE: Carney Rejects a Bad Deal With Trump as Canada-US Trade Tensions Surface at G20 in F",
+   "since": "2026-12-15T16:34:19Z",
    "src": "Mint",
    "lang": "en"
   },
