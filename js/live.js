@@ -2,23 +2,23 @@
 const LIVE = {
  "news": [
   {
-   "id": "IfjK41TRTaw",
-   "t": "AAJTAK 2 LIVE . ASANSOL MINE ACCIDENT | 50 se jyada majdur phanse, ab aaya sabse bara apde",
-   "since": "2026-12-15T08:45:16Z",
+   "id": "EFZ__xRshTs",
+   "t": "Rahul Gandhi LIVE: panjab chunav ka shankhnad, rahul gandhi ki phagvara men chunavi janasb",
+   "since": "2026-12-15T09:39:26Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "u4NiziShh8g",
-   "t": "BSP-Congress Alliance News LIVE: baspa aur kangres huee ek? | Mayawati | Rahul Gandhi | Ak",
-   "since": "2026-12-15T06:37:29Z",
+   "id": "YvepZTB4E0Y",
+   "t": "Bihar Breaking LIVE: tuta ‘30 sal purana’ gathbandhan | Rahul Gandhi | Tejashwi Yadav | Mi",
+   "since": "2026-12-15T08:02:24Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "vJiEhWgrNuE",
-   "t": "Asansol Coal Mine Blast News LIVE : aasansol se sabse khauphnak tasviren LIVE | West Benga",
-   "since": "2026-12-15T09:10:34Z",
+   "id": "oaLgaPEgjaw",
+   "t": "Israel New Prime Minister: Netanyahu ki 'bhavishyavani' sach? | Netanyahu | Iran | Gadi Ei",
+   "since": "2026-12-15T09:26:58Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,22 +30,29 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "qGkTac8bgpQ",
-   "t": "Iran Attack on American Air Base: G-20 samit ke bich eeran ka ameriki eyarbes par bara ham",
-   "since": "2026-12-15T05:50:56Z",
+   "id": "4HWqmc_Z5Ds",
+   "t": "Bihar Breaking News LIVE: bihar men RJD-kangres gathbandhan ka 'THE END'! |Tejashwi |Rahul",
+   "since": "2026-12-15T09:14:43Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "i8dVn4KB3Dg",
-   "t": "LIVE : Bihar men RJD-Congress gathbandhan tuta | I.N.D.I.A Alliance | Rahul Gandhi | Tejas",
-   "since": "2026-12-15T06:23:12Z",
+   "id": "9Dvexh4ACz0",
+   "t": "PM Modi Press Conference on India US Trade Deal Live: bharat-amerika tred dil | Donald Tru",
+   "since": "2026-12-15T09:51:20Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
+   "id": "npMDzlj_3n8",
+   "t": "Iss Waqt LIVE: DD News",
+   "since": "2026-12-15T09:30:35Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
    "id": "7oGFzTCrm4s",
-   "t": "Rahul GandhI News Today | India-US Trade Deal | Rahul Fires 5 Questions At Modi Govt Over ",
+   "t": "Rahul Gandhi News Today | India-US Trade Deal | Rahul Fires 5 Questions At Modi Govt Over ",
    "since": "2026-12-15T08:27:19Z",
    "src": "NDTV 24x7",
    "lang": "en"
@@ -65,25 +72,25 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "uVC785v2-vk",
-   "t": "Rubio's Shocking Order Live | Rubio's Iran Warning Stuns America | Trump Iran Showdown | T",
-   "since": "2026-12-15T08:29:30Z",
+   "id": "NYgnt-zV3vI",
+   "t": "LIVE | Trump Declares EMERGENCY From Whitehouse; Drops NUCLEAR Bombshell On Iran, Russia, ",
+   "since": "2026-12-15T09:48:39Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "klBUr72oVko",
-   "t": "US IRAN WAR Live: TRUMP THREATENS TO ‘FINISH IT ALL UP’ | Iran War Escalation & Hormuz Cri",
-   "since": "2026-12-15T06:38:16Z",
+   "id": "3ROLhnTSymE",
+   "t": "JENSEN HUANG LIVE GRILLING | NVIDIA CEO SHOCKING CONFESSION ON CHINA CHIPS AND US SECURITY",
+   "since": "2026-12-15T08:22:45Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "h4dipt2tCy0",
-   "t": "Asansol Coal Mine Explosion Live : aasansol khadan hadsa ke reskyu opreshan ki dahlane val",
-   "since": "2026-12-15T08:58:01Z",
+   "id": "yYgSYKeDlAM",
+   "t": "CM Kamal Yojna Portal Launch Live: yupi men aise milega 20,000 hajar jaldi se kar len ye k",
+   "since": "2026-12-15T09:47:36Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -125,9 +132,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "rhxE9cirJ_g",
-   "t": "LIVE | Larry Ellison Grilled In Congress Over Oracle Lobbying And White House Links To VA ",
-   "since": "2026-12-15T06:23:12Z",
+   "id": "Kx3mi6h3aug",
+   "t": "LIVE: Kaja Kallas Meets Israel's Lapid as EU Presses New Government Over Gaza and Palestin",
+   "since": "2026-12-15T10:01:09Z",
    "src": "Mint",
    "lang": "en"
   },
