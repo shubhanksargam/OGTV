@@ -44,13 +44,6 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "dtI0b4IMg1Q",
-   "t": "LIVE: Union Commerce Minister Piyush Goyal's Press Conference on India-US Trade Agreement",
-   "since": "2026-12-15T02:07:56Z",
-   "src": "DD News",
-   "lang": "hi"
-  },
-  {
    "id": "zlqynfYb9b8",
    "t": "NDTV LIVE: India-US Trade Deal | G20 | PM Modi | Donald Trump | Piyush Goyal | Trade Deal ",
    "since": "2026-12-15T00:53:41Z",
@@ -125,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "SFIN30Q6mVo",
-   "t": "WATCH LIVE | Marco Rubio Receives Patriot Of The Year Honour At Special Ceremony | US News",
-   "since": "2026-12-15T02:15:40Z",
+   "id": "P-gJVvgWjoc",
+   "t": "LIVE | Piyush Goyal Details Major Developments After Trump & PM Modi Sign Deal | U.S. Indi",
+   "since": "2026-12-15T02:11:18Z",
    "src": "Mint",
    "lang": "en"
   },
