@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "0ZlToY5qi3k",
-   "t": "UP Seat Sharing News LIVE: sit sheyring par palta pura gem! | Rahul-Akhilesh Party Allianc",
-   "since": "2026-12-15T04:40:41Z",
+   "id": "W6Gp-eHW094",
+   "t": "UP Seat Sharing News LIVE: kangres ne utare ummidvar, kar diya bara ailan! | UP Elections ",
+   "since": "2026-12-15T04:15:47Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "glvF8O5uIG4",
-   "t": "Today Breaking News LIVE | PM Modi-Trump Meeting | India-US Trade Deal | G20 Summit | Meta",
-   "since": "2026-12-15T01:17:52Z",
+   "id": "4TFWRwSMHQY",
+   "t": "India US Trade Deal LIVE| bharat-US dil se pakistan pareshan! |India-US Deal|Trade Deal 20",
+   "since": "2026-12-15T05:32:01Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,23 +30,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "mJ-neYjYVtA",
-   "t": "Today Big Breaking News LIVE: abhi ki 100 sabse bari khabren | Modi US Visit | G20 Miami S",
-   "since": "2026-12-15T02:17:13Z",
+   "id": "XuVc6pg19Pw",
+   "t": "Bulldozer Action After Hindu Killing LIVE: rahul ki hatya karne vale muslimon par Big eksh",
+   "since": "2026-12-15T02:29:18Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "YShRScSN_C8",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 15 December",
-   "since": "2026-12-15T02:32:22Z",
+   "id": "CncSdAD3PqI",
+   "t": "Top News LIVE: Miami G20 Summit | PM Modi Donald Trump Meeting | India US Trade Deal",
+   "since": "2026-12-15T04:27:46Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "-f5v5U60TwY",
-   "t": "News Punch LIVE: tred dil sil bharat ki BIG DEAL | India-America Partnership | Bilateral T",
-   "since": "2026-12-15T05:00:28Z",
+   "id": "h38gUnGdXpI",
+   "t": "11 Baje LIVE: bharat-US tred dil phayde hi phayde | PM Modi| India-US Trade Deal | Economi",
+   "since": "2026-12-15T05:32:14Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -72,25 +72,25 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "nH786Z6vKIo",
-   "t": "Donald Trump LIVE: 'Lockdown Now' | Immediate Order Sends Shockwaves Across Nation | US Ne",
-   "since": "2026-12-15T01:41:39Z",
+   "id": "UGtLrFO4VdE",
+   "t": "Trump's Deadly New Order LIVE: Tough New Crime Crackdown Shocks America | US News LIVE",
+   "since": "2026-12-15T05:33:01Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "_4XP9N92FZQ",
-   "t": "Senate Showdown LIVE: Patel in the HOT SEAT! Kash Patel Faces Fiery Questions Over FBI Lea",
-   "since": "2026-12-15T01:11:47Z",
+   "id": "zEMjUxuUQmE",
+   "t": "LIVE | 'Trump Gets An F': Jim McGovern Leads Fiery Democratic Attack On GOP In House Showd",
+   "since": "2026-12-15T03:48:28Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "9RlLxEy_eV0",
-   "t": "RJD Congress Alliance LIVE : bihar men RJD aur kangres gathbandhan men aaj tut?| Rahul Gan",
-   "since": "2026-12-15T05:10:17Z",
+   "id": "QGtpI0YWtFo",
+   "t": "JDU Leadership Update LIVE : JDU ke rashtriy adhyaksh bante hi Sanjay Jha ka bara ailan !|",
+   "since": "2026-12-15T05:41:01Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -111,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ozs5HbpgzFY",
-   "t": "LIVE: 'Just The Start': Russia Deploys World's Most Powerful Missile For 'Combat' | Vantag",
-   "since": "2026-12-14T15:27:49Z",
+   "id": "ZbXEyMRPY80",
+   "t": "LIVE: Yemen Rocked by Deadly Saudi Strike! 55 Feared Dead in Houthi Prison Bombing | Viral",
+   "since": "2026-12-15T05:40:40Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "t7LokRM-U_E",
-   "t": "LIVE | Kaja Kallas Announces Fresh EU Sanctions As Europe Steps Up Pressure On Russia",
-   "since": "2026-12-15T05:26:55Z",
+   "id": "rhxE9cirJ_g",
+   "t": "LIVE | Larry Ellison Grilled In Congress Over Oracle Lobbying And White House Links To VA ",
+   "since": "2026-12-15T06:23:12Z",
    "src": "Mint",
    "lang": "en"
   },
