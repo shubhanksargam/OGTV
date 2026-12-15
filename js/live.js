@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "Fj3rTu_LcYE",
-   "t": "India - US Trade Deal : ho gaee bharat amerika ke bich tred dil",
-   "since": "2026-12-14T21:24:28Z",
+   "id": "N6Ips3r6zvk",
+   "t": "Aaj Tak LIVE TV: India-US Trade Deal | PM Modi-Trump Meeting | G20 Summit | Meta | Indigo ",
+   "since": "2026-12-15T01:04:14Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "D8TQFA1m1vk",
-   "t": "G20 Summit 2026 LIVE | PM Modi aur Trump ki mulakat! duniya ki tikin najren | India-US Dea",
-   "since": "2026-12-14T20:43:12Z",
+   "id": "E934LM91siU",
+   "t": "Aaj Ki Taaza Khabar LIVE:15 December 2026 | PM Modi-Trump Meeting | India-US Trade Deal | ",
+   "since": "2026-12-15T00:39:56Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "HKSZ9Aw-d70",
-   "t": "India US Trade Deal: modi-tranp ki aitihasik dil? | Modi Trump Meeting |G20 Miami | Zee Ne",
-   "since": "2026-12-15T00:14:16Z",
+   "id": "CAbSU4ETxPI",
+   "t": "Today Big Breaking News LIVE: subah ki sabse bari khabren LIVE |PM Modi US Visit |G20 Miam",
+   "since": "2026-12-15T00:36:28Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -51,23 +51,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "xl6_TUF95sw",
-   "t": "G20 Dinner LIVE: Trump, PM Modi, Xi Jinping, Elon Musk, Sam Altman & Tech Titans At Mar-a-",
-   "since": "2026-12-14T23:36:23Z",
+   "id": "zlqynfYb9b8",
+   "t": "NDTV LIVE: India-US Trade Deal | G20 | PM Modi | Donald Trump | Piyush Goyal | Bilateral T",
+   "since": "2026-12-15T00:53:41Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "Wn09T-5iQzQ",
-   "t": "G20 Summit: PM Modi, Donald Trump To Sign India-US Trade Deal | PM Modi-Trump Meeting LIVE",
-   "since": "2026-12-14T21:01:20Z",
+   "id": "6xV4bF2jbs8",
+   "t": "India Today LIVE: India-US Trade Deal | PM Modi-Trump Meet | Tariff | Rahul Gandhi News | ",
+   "since": "2026-12-15T01:26:56Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "mUNhMbQtrx8",
-   "t": "G20 Summit LIVE: Donald Trump Welcomes G20 Leaders In Florida, Hosts Banquet Dinner",
-   "since": "2026-12-15T00:12:59Z",
+   "id": "WdKGKAJ_J1A",
+   "t": "China Earthquake LIVE: Deadly Quake Leaves A Trail Of Destruction In Northwest China, 62 K",
+   "since": "2026-12-15T00:51:24Z",
    "src": "WION",
    "lang": "en"
   },
@@ -79,19 +79,26 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "AVu8OuRbFYM",
-   "t": "LIVE | US Senate Farm Bill Vote: Major Decision Ahead As Lawmakers Take Up Key Legislation",
-   "since": "2026-12-15T00:18:15Z",
+   "id": "_4XP9N92FZQ",
+   "t": "Senate Showdown LIVE: Patel in the HOT SEAT! Kash Patel Faces Fiery Questions Over FBI Lea",
+   "since": "2026-12-15T01:11:47Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "R8TqGXvtz1U",
-   "t": "JDU Leadership Update LIVE : JDU ke rashtriy adhyaksh bante hi Sanjay Jha ka bara ailan !|",
-   "since": "2026-12-14T16:09:14Z",
+   "id": "PHjal7O1dgk",
+   "t": "Bihar News Live : aaj ki bari khabren | Meta Outage | Indigo Flight Cancel | Sanjay Jha JD",
+   "since": "2026-12-15T01:26:36Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "cqlKeuNPLO8",
+   "t": "US Trade Deal : bharat-amerika aitihasik tred dil sain LIVE | G20 SUMMIT",
+   "since": "2026-12-15T01:26:40Z",
+   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -118,16 +125,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "mUNhMbQtrx8",
-   "t": "G20 Summit LIVE: Donald Trump Welcomes G20 Leaders In Florida, Hosts Banquet Dinner",
-   "since": "2026-12-15T00:12:59Z",
+   "id": "WdKGKAJ_J1A",
+   "t": "China Earthquake LIVE: Deadly Quake Leaves A Trail Of Destruction In Northwest China, 62 K",
+   "since": "2026-12-15T00:51:24Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "l-gONFUJdq0",
-   "t": "G20 Summit LIVE | U.S. And India Announce Trade Deal In Florida After Months Of Negotiatio",
-   "since": "2026-12-15T00:24:25Z",
+   "id": "e7EHi_19KRo",
+   "t": "LIVE: 'Not An Invasion': Putin Defends Russia's War With Ukraine As G20 Leaders Urge End T",
+   "since": "2026-12-15T01:21:49Z",
    "src": "Mint",
    "lang": "en"
   },
