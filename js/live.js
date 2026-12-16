@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "LLHvrGxJvU8",
-   "t": "Khabardar with Sweta Singh LIVE : aadivasi aandolan ke pichhe kaun hai? | Chhattisgarh Adi",
-   "since": "2026-12-16T14:24:23Z",
+   "id": "wqjXP9nQsps",
+   "t": "Black & White With Anjana Om Kashyap LIVE: India-US Trade Deal |PM Modi | BJP |Congress |U",
+   "since": "2026-12-16T15:23:58Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,89 +16,82 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "t02bngkhToo",
-   "t": "Kangres neta ko mari goli LIVE | Kamal Kishor | Congress | Chandigarh | Punjab | Breaking ",
-   "since": "2026-12-16T14:13:50Z",
+   "id": "mRo4ePktYPM",
+   "t": "LIVE: Chandigarh | Congress Bhawan Firing Breaking News | Kamal Kishore Sharma Shot | Punj",
+   "since": "2026-12-16T15:07:36Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "3P4CWSrtcp0",
-   "t": "Coffee Par Kurukshetra LIVE | Saurav Sharma : rahul aur akhilesh ki dil tut gaee ? | SP-Co",
-   "since": "2026-12-16T12:57:10Z",
+   "id": "CmbUESLtXys",
+   "t": "Aaj Ki Baat LIVE | Rajat Sharma : India-EU ki Trade Deal se kya phayda hoga ? | PM Modi In",
+   "since": "2026-12-16T14:59:37Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "NLfzgtZWyrY",
-   "t": "CM Kamal Yojana Big News LIVE : 'CM kamal' yojna ke lie yupi men muslim mahilaon men macha",
-   "since": "2026-12-16T13:33:31Z",
+   "id": "_l2i1WGlvlE",
+   "t": "DNA LIVE : opreshan 'kala patthar' ka DNA test, kya aadivasi..apmanit hone ke lie bane hai",
+   "since": "2026-12-16T15:21:10Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "cgaT5CRSgwg",
-   "t": "Aar Paar with Rubika Liyaquat : India US Trade Deal | PM Modi | Rahul Gandhi | India EU Tr",
-   "since": "2026-12-16T13:07:10Z",
+   "id": "FkUnjBp_m18",
+   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala EP 180 | PM Modi | India EU",
+   "since": "2026-12-16T15:22:25Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "ZOGP7IsO9Pw",
-   "t": "PM in Belgium LIVE: bharat-eeyu samjhauta aarthik sajhedari ka naya yug | DD News",
-   "since": "2026-12-16T14:28:51Z",
+   "id": "KVKQEGD7E2k",
+   "t": "DECODE Live: Sudhir Chaudhary on Chhattisgarh Assembly Vandalism | IPL Auction | India EU ",
+   "since": "2026-12-16T15:33:13Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "eqRysjp_jAw",
-   "t": "Congress' 'Solo' Signal: Plan Or Pressure Tactic? | The Buck Stops Here LIVE",
-   "since": "2026-12-16T14:31:27Z",
+   "id": "e8G095TY_D0",
+   "t": "India EU Trade Deal LIVE | India Signs Free-Trade Agreement With European Union | LIVE Upd",
+   "since": "2026-12-16T15:20:22Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "WP9KcXV0ndc",
-   "t": "Bengal Coal Mine Blast News Live: DNA Tests Ordered To Identify 18 Bodies | Coal Miner Wor",
-   "since": "2026-12-16T14:41:01Z",
+   "id": "daNm9sOxN3I",
+   "t": "Live: India-EU Trade Deal | PM Modi | India-EU FTA | Piyush Goyal | 'Mother Of All Deals'",
+   "since": "2026-12-16T15:11:42Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "7QNwAGr599E",
-   "t": "LIVE: The Big India-EU Free Trade Agreement: Modi Government Signs Two Trade Deals in Two ",
-   "since": "2026-12-16T14:29:33Z",
+   "id": "seaP4Oq2pdU",
+   "t": "G20 2026 LIVE: Putin Winner, Xi Runner Up, Europe Relegated |Zelensky Offers to Step Down ",
+   "since": "2026-12-16T15:30:09Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "MwK6BC0TeJ8",
-   "t": "US NEWS LIVE: Oval Office Emergency Broadcast, Trump Drops Historic White House Bombshell",
-   "since": "2026-12-16T11:37:56Z",
+   "id": "3CMKtdUmyPU",
+   "t": "Donald Trump LIVE | 'Within Next 24...', Trump Stuns World With HUGE Announcement; US In S",
+   "since": "2026-12-16T15:13:59Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "U04MhLdRZrE",
-   "t": "Trump LOSES HIS COOL? Heated CNN Clash Over Corruption Questions at Post-G20 Press Confere",
-   "since": "2026-12-16T13:29:37Z",
+   "id": "KwPiFCXgz2E",
+   "t": "US House LIVE: Epstein Files II Deadline Hits Tonight | Will Trump Sign or Veto the Bill? ",
+   "since": "2026-12-16T14:59:07Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "-B6wO4piRVg",
-   "t": "Asansol Mine Accident Updates : jan ka pyasa kyon bana hai chinakuri koyla khadan ? Rescue",
-   "since": "2026-12-16T14:01:53Z",
+   "id": "mF6rNDQ7po4",
+   "t": "Nishant Kumar Deputy CM News Live : bihar men nishant kumar banenge dipti siem | Nishant K",
+   "since": "2026-12-16T11:30:39Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "YwE5xBie6z4",
-   "t": "RJD-Congress Alliance Live Update: 'nishane par lalten' | Tejashwi Yadav | Rahul Gandhi |",
-   "since": "2026-12-16T14:28:13Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -111,30 +104,30 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "DSSLsGqYKK0",
-   "t": "LIVE | West Bengal Mine Blast: 18 Dead, Could the Tragedy Have Been Prevented? | IGR",
-   "since": "2026-12-16T13:16:02Z",
+   "id": "vN1XOotGzOo",
+   "t": "The Palki Sharma Show | December 16, 2026 | IGR | India Global Review",
+   "since": "2026-12-16T15:29:12Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "-FfQ8BbVSGk",
-   "t": "IRAN WAR LIVE: 'Strike US Ships...' Tehran Issues Fresh Strike Warning if Naval Blockade C",
-   "since": "2026-12-16T11:30:19Z",
+   "id": "3G-KNyLikEU",
+   "t": "LIVE: Putin Fortifies Secret Soviet-Era Island Base Near NATO | Russia's Military Buildup ",
+   "since": "2026-12-16T15:27:42Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "7QNwAGr599E",
-   "t": "LIVE: The Big India-EU Free Trade Agreement: Modi Government Signs Two Trade Deals in Two ",
-   "since": "2026-12-16T14:29:33Z",
+   "id": "seaP4Oq2pdU",
+   "t": "G20 2026 LIVE: Putin Winner, Xi Runner Up, Europe Relegated |Zelensky Offers to Step Down ",
+   "since": "2026-12-16T15:30:09Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "hxcZ8gFxrAE",
-   "t": "LIVE: Trump Envoys Witkoff and Kushner Oversee Major Russia-Ukraine Prisoner Exchange in B",
-   "since": "2026-12-16T12:53:26Z",
+   "id": "Z6Jn37hL1uE",
+   "t": "US House LIVE: Clash Erupts In US Congress As Epstein Files Deadlines Near | Trump Impeach",
+   "since": "2026-12-16T15:33:21Z",
    "src": "Mint",
    "lang": "en"
   },
