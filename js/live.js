@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "XcHoWaDikiQ",
-   "t": "Ekta Kapoor Office Firing Case: munbaee phayring kes men chaunkane vala nam! | Lawrence Bi",
-   "since": "2026-12-16T06:24:14Z",
+   "id": "ey7RBkdT64k",
+   "t": "Breaking News LIVE : siem ophis men ghuse pradarshankari, machaya tandav! | Chhattisgarh A",
+   "since": "2026-12-16T09:33:14Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "0SOF1dxMuEE",
-   "t": "Chhattisgarh Vidhan Sabha Protest LIVE Updates: chhattisgarh vidhanasbha men ghuse pradars",
-   "since": "2026-12-16T08:28:21Z",
+   "id": "7ev_E2RTN2E",
+   "t": "Congress SP Seat Sharing LIVE Updates: kangres ne kar liya sapa se alag hone ka phaisla? d",
+   "since": "2026-12-16T08:57:31Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,6 +44,13 @@ const LIVE = {
    "lang": "hi"
   },
   {
+   "id": "hmLYcnoa-w8",
+   "t": "Iss Waqt LIVE: yupi: do larkon men nahin bani bat! | Rahul Gandhi | Akhilesh Yadav | UP El",
+   "since": "2026-12-16T09:35:53Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
    "id": "L4MqfDwCCAg",
    "t": "Thailand Queen Mother Sirikit Funeral LIVE | Royal Funeral Procession In Bangkok | NDTV Li",
    "since": "2026-12-16T05:58:51Z",
@@ -51,40 +58,47 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "PqLo-3eLlxY",
-   "t": "Saurav Das Passport Row LIVE: Passport Office Tells Delhi HC It Can't Verify Father's Iden",
-   "since": "2026-12-16T06:49:48Z",
+   "id": "6xb6gj7-Yq4",
+   "t": "PM Modi Four-Nation Tour LIVE: PM Modi Arrives In Brussels After Concluding US Visit | Ind",
+   "since": "2026-12-16T08:39:05Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "qRZDVmEdlh4",
-   "t": "China vs Japan Clash EXPLODES After Tokyo Flags Chinese Vessels' Entry Into Its Territoria",
-   "since": "2026-12-16T08:04:04Z",
+   "id": "N2MjfBXxT6E",
+   "t": "Russia-Ukraine War LIVE: Putin Fires Monster Ballistic Missile On Ukraine, Blasts Shake Ky",
+   "since": "2026-12-16T00:49:01Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "QhMqP_z77Fs",
-   "t": "Donald Trump LIVE: 'Lockdown Now' | Immediate Order Sends Shockwaves Across Nation | US Ne",
-   "since": "2026-12-16T04:39:52Z",
+   "id": "_zaK7yEFcRs",
+   "t": "World News LIVE: Nuclear Emergency Fears Grip America? US on High Alert as Trump Faces Que",
+   "since": "2026-12-16T08:57:58Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "Xh_t17pDeLg",
-   "t": "LIVE: Lutnick in the HOT SEAT! Senate Grills Commerce Secretary Over Nvidia, Huang & Chip ",
-   "since": "2026-12-16T05:21:06Z",
+   "id": "d1uwo43VoV4",
+   "t": "LIVE: Nvidia CEO Jensen Huang Reportedly Admits More Foreign Women In Closed-Door Hearing",
+   "since": "2026-12-16T08:15:17Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "LnAHcjvNwJI",
-   "t": "Asansol Coal Mine Explosion LIVE : aasansol khadan hadsa ke reskyu opreshan ki dahlane val",
-   "since": "2026-12-16T08:57:40Z",
+   "id": "607rO3ACoeQ",
+   "t": "CM Kamal Yojna Portal Launch Live: yupi men aise milega 20,000 hajar jaldi se kar len ye k",
+   "since": "2026-12-16T09:55:59Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "DSefmGWap6Y",
+   "t": "RJD ke bad kya kangres-jansuraj aaenge karib? Prashant Kishor ki mulakat se charcha tej | ",
+   "since": "2026-12-16T09:13:33Z",
+   "src": "ABP Bihar",
    "lang": "hi"
   }
  ],
@@ -104,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "qRZDVmEdlh4",
-   "t": "China vs Japan Clash EXPLODES After Tokyo Flags Chinese Vessels' Entry Into Its Territoria",
-   "since": "2026-12-16T08:04:04Z",
+   "id": "N2MjfBXxT6E",
+   "t": "Russia-Ukraine War LIVE: Putin Fires Monster Ballistic Missile On Ukraine, Blasts Shake Ky",
+   "since": "2026-12-16T00:49:01Z",
    "src": "WION",
    "lang": "en"
   },
