@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "y2B_41zesWA",
-   "t": "Black and White with Anjana Om Kashyap LIVE: India-US Trade Deal | PM Modi | Donald Trump ",
-   "since": "2026-12-15T15:21:46Z",
+   "id": "Q0gQV7gj9Hg",
+   "t": "CM Kamal Yojana LIVE: mahilaon ko ₹20,000 ki madad ya karj? | Yogi Government | BJP vs SP ",
+   "since": "2026-12-15T17:14:40Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "OjSudcM91xA",
-   "t": "Today Big Breaking News LIVE: abhi ki 100 sabse bari khabren |India US Deal |PM Modi US Vi",
-   "since": "2026-12-15T18:33:16Z",
+   "id": "-9Be624cF6I",
+   "t": "Aaj Ki Taaza Khabar LIVE: PPM Modi | Rahul Gandhi | BJP| Congress | CM Yogi | UP Election ",
+   "since": "2026-12-16T00:27:19Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,30 +44,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "Bbxwb9Kl_YE",
-   "t": "PM Modi LIVE | PM Modi Address At G20 Summit Day 2 LIVE | \"Energy Security Is Key priority",
-   "since": "2026-12-15T17:52:46Z",
+   "id": "t_C7fRd1j4Y",
+   "t": "G20 Summit Day 2 LIVE: Leaders meet in Doral, Florida | Donald Trump | PM Modi | Giorgia M",
+   "since": "2026-12-15T15:54:13Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "meHbbiLHgxc",
-   "t": "Rajdeep Show Live: India-US Interim Trade Deal Signed, Amitabh Kant Exclusive With Rajdeep",
-   "since": "2026-12-15T18:04:06Z",
+   "id": "Uwlw5s4Ukn8",
+   "t": "Live: India-US Deal Signed, Surjit Bhalla & Sanjaya Baru On Whether India's Interests Are ",
+   "since": "2026-12-15T15:38:48Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "WZFpNIjy9BM",
-   "t": "Japan-Russia Tensions LIVE: Tokyo Deploys Hypersonic Missiles Near Putin's Backyard | WION",
-   "since": "2026-12-15T07:30:32Z",
+   "id": "yMOA5L0ua5E",
+   "t": "G20 Summit Day LIVE: MEA Briefs On PM Modi's US Visit, India-US Trade Deal & G20 Summit | ",
+   "since": "2026-12-16T00:05:36Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "l-RflsZY410",
-   "t": "Trump LIVE: Shots Fired as Chaos Erupts During Presidential Briefing | Breaking News LIVE",
-   "since": "2026-12-15T19:55:34Z",
+   "id": "0M47loQsPDI",
+   "t": "LIVE: 'World WAR III...', Trump's HUGE WARNING To IRAN | Trump's Big Announcements LIVE | ",
+   "since": "2026-12-15T23:46:20Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,9 +88,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "D5eKCHOJgBU",
-   "t": "Breaking News: bihar men tut gaya kangres aur RJD ka gathbandhan - sutr LIVE | Rahul | Tej",
-   "since": "2026-12-15T07:41:08Z",
+   "id": "A2PRYpixt2Y",
+   "t": "Breaking News: lalu-tejasvi ko bara jhatka, RJD-kangres ka tuta gathbandhan! Live | Rahul ",
+   "since": "2026-12-15T08:12:57Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -111,16 +111,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "WZFpNIjy9BM",
-   "t": "Japan-Russia Tensions LIVE: Tokyo Deploys Hypersonic Missiles Near Putin's Backyard | WION",
-   "since": "2026-12-15T07:30:32Z",
+   "id": "yMOA5L0ua5E",
+   "t": "G20 Summit Day LIVE: MEA Briefs On PM Modi's US Visit, India-US Trade Deal & G20 Summit | ",
+   "since": "2026-12-16T00:05:36Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "yl90duPyz3Q",
-   "t": "PM Modi at G20 Day 2 LIVE: India Pushes Technology, Innovation and Global South Priorities",
-   "since": "2026-12-15T18:20:50Z",
+   "id": "V6ZurO7aV14",
+   "t": "G20 Summit 2026 Day 2 LIVE: Trump-Xi Meeting, Energy & AI Talks Take Centre Stage in Miami",
+   "since": "2026-12-15T14:48:51Z",
    "src": "Mint",
    "lang": "en"
   },
