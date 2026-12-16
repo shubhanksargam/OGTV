@@ -44,6 +44,13 @@ const LIVE = {
    "lang": "hi"
   },
   {
+   "id": "XsJJmfWl0bQ",
+   "t": "LIVE : Special Briefing by Minister of Commerce and Industries | INDIA–EU TRADE DEAL",
+   "since": "2026-12-16T21:12:41Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
    "id": "pOB-gM0olAw",
    "t": "Salman Khan SPEECH LIVE | Salman Khan Charms Kolkata With Bangla Greeting | Kolkata NEWS",
    "since": "2026-12-16T17:24:33Z",
@@ -104,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "BMEXvrgMT18",
-   "t": "Live: Haiti Gang War Explodes: 3 Salvadoran Soldiers Killed in Bukele's Expanding Military",
-   "since": "2026-12-16T20:04:08Z",
+   "id": "3_p0Q-fXY5Y",
+   "t": "US-Iran War LIVE: Tanker Sinks Off Djibouti, Tehran Threatens Us Warships Amid Naval Block",
+   "since": "2026-12-16T20:23:11Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -118,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "CR_Q29IFBwc",
-   "t": "LIVE: Pirro Targets Wall Street as DOJ Probes JPMorgan, Bank of America & Major Banks Over",
-   "since": "2026-12-16T16:15:48Z",
+   "id": "w-tpjm2jmow",
+   "t": "LIVE | Outgoing UN Chief Guterres Holds Final Press Conference as UN Chief | United Nation",
+   "since": "2026-12-16T17:21:16Z",
    "src": "Mint",
    "lang": "en"
   },
