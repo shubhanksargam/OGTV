@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "U4d1SmJpfXQ",
-   "t": "Congress-SP Alliance UP Elections News LIVE: rahul karenge bara ailan | Rahul Akhilesh | S",
-   "since": "2026-12-16T16:13:42Z",
+   "id": "ybBozDeYnTc",
+   "t": "Sandeep Chaudhary LIVE: ata na pata..mil gae lakhon matdata? | UP SSR | Akhilesh | EC | SI",
+   "since": "2026-12-16T13:29:03Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -30,16 +30,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "-oGN5ImLFS0",
-   "t": "CM Kamal Yojana Big News LIVE : 'CM kamal' yojna ke lie tut pari muslim mahilaon ki bhir! ",
-   "since": "2026-12-16T15:59:54Z",
+   "id": "ODMREI7K52o",
+   "t": "CM Kamal Yojana Big News LIVE : 'CM kamal' yojna ke lie yupi men muslim mahilaon men macha",
+   "since": "2026-12-16T16:45:17Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "mKNaVKG5Fps",
-   "t": "Aman Chopra Debate: India US Trade Deal | PM Modi | CM Yogi | Rahul Gandhi | Akhilesh Yada",
-   "since": "2026-12-16T16:15:36Z",
+   "id": "cgaT5CRSgwg",
+   "t": "Aar Paar with Rubika Liyaquat : India US Trade Deal | PM Modi | Rahul Gandhi | India EU Tr",
+   "since": "2026-12-16T13:07:10Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "e8G095TY_D0",
-   "t": "India EU Trade Deal LIVE | India Signs Free-Trade Agreement With European Union | LIVE Upd",
-   "since": "2026-12-16T15:20:22Z",
+   "id": "pOB-gM0olAw",
+   "t": "Salman Khan SPEECH LIVE | Salman Khan Charms Kolkata With Bangla Greeting | Kolkata NEWS",
+   "since": "2026-12-16T17:24:33Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Ud-1pGuIroM",
-   "t": "LIVE: Bahrain Lights Up The Sky With Spectacular National Day Fireworks | WION",
-   "since": "2026-12-16T16:24:02Z",
+   "id": "RfxGVbr9BXg",
+   "t": "LIVE: China-Japan Row Explodes as Tokyo Raises Alarm Over Chinese Ships | WION",
+   "since": "2026-12-16T13:39:11Z",
    "src": "WION",
    "lang": "en"
   },
@@ -118,16 +118,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "N2MjfBXxT6E",
-   "t": "Russia-Ukraine War LIVE: Putin Fires Monster Ballistic Missile On Ukraine, Blasts Shake Ky",
-   "since": "2026-12-16T00:49:01Z",
+   "id": "RfxGVbr9BXg",
+   "t": "LIVE: China-Japan Row Explodes as Tokyo Raises Alarm Over Chinese Ships | WION",
+   "since": "2026-12-16T13:39:11Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "CR_Q29IFBwc",
-   "t": "LIVE: Pirro Targets Wall Street as DOJ Probes JPMorgan, Bank of America & Major Banks Over",
-   "since": "2026-12-16T16:15:48Z",
+   "id": "w-tpjm2jmow",
+   "t": "LIVE | Outgoing UN Chief Guterres Holds Final Press Conference as UN Chief | United Nation",
+   "since": "2026-12-16T17:21:16Z",
    "src": "Mint",
    "lang": "en"
   },
