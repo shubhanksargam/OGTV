@@ -2,23 +2,23 @@
 const LIVE = {
  "news": [
   {
-   "id": "iPHaem3Gf5w",
-   "t": "Superfast News LIVE: bari khabren phataphat andaj men | RJD | Congress | PM Modi | UP Elec",
-   "since": "2026-12-16T01:29:14Z",
+   "id": "WEDgskBG6v8",
+   "t": "SP Congress Alliance LIVE Updates: yupi men kangres aur samajvadi parti ke bich gathbandha",
+   "since": "2026-12-16T05:59:54Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "Mj2QGGdxvF0",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 16 December",
-   "since": "2026-12-16T00:52:42Z",
+   "id": "RfqzMIGpt3k",
+   "t": "Sanjay Nishad News LIVE: ro pare sanjay nishad aarakshan par aar-par!,achanak siem yogi se",
+   "since": "2026-12-16T05:40:54Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "oklqpYFjIC4",
-   "t": "Siem ophis men ghuse pradarshankari, machaya tandav! LIVE | Chhattisgarh Assembly | Raipur",
-   "since": "2026-12-16T03:13:58Z",
+   "id": "oRSSqDvfZK0",
+   "t": "Breaking News LIVE : siem ke ophis men torphor LIVE, machaya tandav! | Chhattisgarh Assemb",
+   "since": "2026-12-16T05:47:51Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -31,29 +31,29 @@ const LIVE = {
   },
   {
    "id": "e92-BhoMW6w",
-   "t": "Today Big Breaking News LIVE: subah 9 baje ki bari khabren LIVE | India US Trade Deal |PM ",
+   "t": "Today Big Breaking News LIVE: 11 baje ki bari khabren LIVE | India US Trade Deal |PM Modi ",
    "since": "2026-12-16T02:59:51Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "8GbUIYlonys",
-   "t": "LIVE : Asansol khadan hadsa men 18 shav baramad, 40 majdur phanse | Australia | Rescue Ope",
-   "since": "2026-12-16T04:10:11Z",
+   "id": "Y5r-kvSECoA",
+   "t": "LIVE: Chhattisgarh Vidhan Sabha men ghuse pradarshankari ki torphor, 4 karor ka nuksan | B",
+   "since": "2026-12-16T06:00:37Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "xNhGj-vB3XY",
-   "t": "News Punch LIVE: rikordator rispons mahilaon ko ₹20 hajar | Women Empowerment | Women Entr",
-   "since": "2026-12-16T05:04:58Z",
+   "id": "bNO3vFBoS8I",
+   "t": "11 Baje LIVE: bharat–EU samjhauta kya hai FTA | India-EU Trade Deal | India-Europe Trade |",
+   "since": "2026-12-16T05:28:46Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "gEAPchS6hoA",
-   "t": "NDTV LIVE: Bengal Coal Mine Blast | G20 Summit Miami | India-US Trade Deal | Asansol Mine ",
-   "since": "2026-12-16T01:25:35Z",
+   "id": "gIgnnhAayLM",
+   "t": "G20 News LIVE: Giorgia Meloni Greets Donald Trump With 'Namaste' At G20 In Miami | Meloni ",
+   "since": "2026-12-16T05:53:38Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -79,25 +79,25 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "8GOahK7Ztm8",
-   "t": "US Senate Showdown: Ossoff Erupts, Hegseth Stumbles Over Iran War Claims At Senate Hearing",
-   "since": "2026-12-16T03:16:38Z",
+   "id": "Xh_t17pDeLg",
+   "t": "LIVE: Lutnick in the HOT SEAT! Senate Grills Commerce Secretary Over Nvidia, Huang & Chip ",
+   "since": "2026-12-16T05:21:06Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "JcBxw0cCBNA",
+   "id": "IbZJNZz0uPo",
    "t": "Asansol Coal Mine Explosion LIVE : aasansol khadan hadsa ke reskyu opreshan ki dahlane val",
-   "since": "2026-12-16T04:59:41Z",
+   "since": "2026-12-16T05:54:16Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "A2PRYpixt2Y",
-   "t": "Breaking News: lalu-tejasvi ko bara jhatka, RJD-kangres ka tuta gathbandhan! Live | Rahul ",
-   "since": "2026-12-15T08:12:57Z",
+   "id": "D5eKCHOJgBU",
+   "t": "Breaking News: bihar men tut gaya kangres aur RJD ka gathbandhan - sutr LIVE | Rahul | Tej",
+   "since": "2026-12-15T07:41:08Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
