@@ -2,16 +2,16 @@
 const LIVE = {
  "news": [
   {
-   "id": "8qCP8APOtyA",
-   "t": "Punjab Congress leader shot dead LIVE : panjab men kangres neta ki goli markar hatya | Kam",
-   "since": "2026-12-16T10:55:59Z",
+   "id": "LTrWaEM1DI8",
+   "t": "Rahul Gandhi Press Conference LIVE: rahul gandhi ki pres konphrens | Chhattisgarh | Trade ",
+   "since": "2026-12-16T11:30:32Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "K0nZe40u1PM",
-   "t": "UP Seat Sharing News LIVE: 1 bajte hi kangres ke nae gathbandhan aaee bari khabar! | UP El",
-   "since": "2026-12-16T07:35:20Z",
+   "id": "OVnPN5NfT4U",
+   "t": "Big Breaking on Congress Bhawan Firing LIVE: kangres neta ki maut | Kamal Kishore Shot | C",
+   "since": "2026-12-16T11:19:14Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -30,44 +30,51 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "fLSbEbgVtMk",
-   "t": "Chhattisgarh Protest LIVE : chhattisgarh vidhanasbha men jamkar baval, machi aphra-taphri!",
-   "since": "2026-12-16T10:48:16Z",
+   "id": "Z3lrYklgTD8",
+   "t": "Muslims Killed Hindu Big News LIVE : hindu ki hatya.. majar men aagajni.. hote hi nikla sh",
+   "since": "2026-12-16T10:18:29Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "5eotJiKel9g",
-   "t": "LIVE: Chhattisgarh Vidhan Sabha men ghuse pradarshankari ki torphor, 4 karor ka nuksan | B",
-   "since": "2026-12-16T08:56:40Z",
+   "id": "_89az6DpiNg",
+   "t": "Goonj With Arpita Arya Live: CM Yogi | UP Election | Akhilesh Yadav | Rahul Gandhi | Owais",
+   "since": "2026-12-16T11:09:41Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "L4MqfDwCCAg",
-   "t": "Thailand Queen Mother Sirikit Funeral LIVE | Royal Funeral Procession In Bangkok | NDTV Li",
-   "since": "2026-12-16T05:58:51Z",
+   "id": "whbZWTRHmGA",
+   "t": "5 Ki Panchayat LIVE: yari ki kasmen hajar siton paraatka pyar! | Congress | Samajwadi Part",
+   "since": "2026-12-16T11:28:28Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "U_TDI3WuPRI",
+   "t": "Breaking News LIVE: Mohali Congress Chief Kamal Kishore Shot Dead In Chandigarh | NDTV Liv",
+   "since": "2026-12-16T10:58:42Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "-H2eVkTZ5hA",
-   "t": "Firing In Chandigarh Live: Congress Leader Shot In Stomach | Kamal Kishore Sharma | Crime ",
-   "since": "2026-12-16T10:50:23Z",
+   "id": "-ehoaJZtPAY",
+   "t": "LIVE: Rahul Gandhi's Big Press Briefing | Chhattisgarh Tribal Protest | Congress | Rahul G",
+   "since": "2026-12-16T11:30:07Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "qRZDVmEdlh4",
-   "t": "China vs Japan Clash EXPLODES After Tokyo Flags Chinese Vessels' Entry Into Its Territoria",
-   "since": "2026-12-16T08:04:04Z",
+   "id": "N2MjfBXxT6E",
+   "t": "Russia-Ukraine War LIVE: Putin Fires Monster Ballistic Missile On Ukraine, Blasts Shake Ky",
+   "since": "2026-12-16T00:49:01Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "_zaK7yEFcRs",
-   "t": "World News LIVE: Nuclear Emergency Fears Grip America? US on High Alert as Trump Faces Que",
-   "since": "2026-12-16T08:57:58Z",
+   "id": "MwK6BC0TeJ8",
+   "t": "US NEWS LIVE: Oval Office Emergency Broadcast, Trump Drops Historic White House Bombshell",
+   "since": "2026-12-16T11:37:56Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -81,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "uX8xeT3LAxU",
-   "t": "RJD-Congress Alliance Breaks : bihar men tut gaya kangres aur RJD ka gathbandhan! | Lalu |",
-   "since": "2026-12-16T10:48:16Z",
+   "id": "CmVf-lPSdgI",
+   "t": "Asansol Coal Mine Explosion LIVE : aasansol khadan hadsa ke reskyu opreshan ki dahlane val",
+   "since": "2026-12-16T11:24:12Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -93,27 +100,20 @@ const LIVE = {
    "since": "2026-12-16T09:13:33Z",
    "src": "ABP Bihar",
    "lang": "hi"
-  },
-  {
-   "id": "CW3u5AJ0XgE",
-   "t": "Samrat Chaudhry ko Live | Bihar News | News4Nation",
-   "since": "2026-12-16T10:19:54Z",
-   "src": "News4Nation",
-   "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "tvghPjSFIIg",
-   "t": "G20 Summit LIVE: European Leaders Confront Putin Over Ukraine at G20 Summit | IGR",
-   "since": "2026-12-15T12:17:51Z",
+   "id": "NtQ3ZVfZiDA",
+   "t": "G20 Summit LIVE: Trump Welcomes World Leaders to Miami for G20 Summit | Xi Jinping | Mark ",
+   "since": "2026-12-15T14:45:42Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "3HOPLu2-DYo",
-   "t": "LIVE: 'We'll Break Through' Iran's IRGC Targets US Naval Blockade as Hormuz Tanker Burns |",
-   "since": "2026-12-16T04:24:59Z",
+   "id": "-FfQ8BbVSGk",
+   "t": "IRAN WAR LIVE: 'Strike US Ships...' Tehran Issues Fresh Strike Warning if Naval Blockade C",
+   "since": "2026-12-16T11:30:19Z",
    "src": "Firstpost",
    "lang": "en"
   },
