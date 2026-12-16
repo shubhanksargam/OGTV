@@ -2,7 +2,7 @@
  "news": [
   {
    "id": "CIcyYaeg20E",
-   "t": "Aaj Tak LIVE TV: India US Trade Deal | PM Modi | Trump | Ekta Kapoor | Raipur | UP Electio",
+   "t": "Aaj Tak LIVE TV: PM Modi | Mumbai Firing | Asansol Coal Mine Rescue | UP Election | ITA Aw",
    "since": "2026-12-16T01:05:08Z",
    "src": "Aaj Tak",
    "lang": "hi"
@@ -22,9 +22,9 @@
    "lang": "hi"
   },
   {
-   "id": "MUKmi3fmSsU",
-   "t": "Aaj Ka Rashifal, 16 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
-   "since": "2026-12-16T01:53:20Z",
+   "id": "ElPWtKpSykM",
+   "t": "Aaj Ki Badi Khabar LIVE: PM Modi G20 Summit | Trump | Balaji Telefilms Firing |Chhattisgar",
+   "since": "2026-12-16T00:47:06Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -36,10 +36,17 @@
    "lang": "hi"
   },
   {
-   "id": "R8PsKJkC6pw",
-   "t": "Aaj Ki Taja Khabar LIVE : G20 Summit | India US Trade Deal | PM Modi Donald Trump Meeting ",
-   "since": "2026-12-15T23:25:41Z",
+   "id": "OnZmDDk8A8g",
+   "t": "Breaking News LIVE: India US Trade Deal | Donald Trump | PM Modi | G20 Summit | India US R",
+   "since": "2026-12-15T23:54:37Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "NkWLy0hTLXo",
+   "t": "Naya Savera LIVE : PM Modi ne vaishvik netaon se ki mulakat | G20 men bharat ki bari pahal",
+   "since": "2026-12-16T02:29:25Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -80,16 +87,16 @@
  ],
  "bihar": [
   {
-   "id": "EMBLWiXBryg",
-   "t": "RJD Congress Alliance LIVE: bihar men RJD aur kangres gathbandhan men bari tut?| Rahul Gan",
-   "since": "2026-12-16T02:05:24Z",
+   "id": "khmSnestsmk",
+   "t": "RJD Congress Alliance Update LIVE: kangres-RJD gathbandhan tuta to bihar men garmaee siyas",
+   "since": "2026-12-16T03:01:35Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "D5eKCHOJgBU",
-   "t": "Breaking News: bihar men tut gaya kangres aur RJD ka gathbandhan - sutr LIVE | Rahul | Tej",
-   "since": "2026-12-15T07:41:08Z",
+   "id": "A2PRYpixt2Y",
+   "t": "Breaking News: lalu-tejasvi ko bara jhatka, RJD-kangres ka tuta gathbandhan! Live | Rahul ",
+   "since": "2026-12-15T08:12:57Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -103,9 +110,9 @@
    "lang": "en"
   },
   {
-   "id": "eJwzX708DZg",
-   "t": "US War Live: Iran Defies Washington's Naval Blockade Even As Trump Warns Tehran From G20 T",
-   "since": "2026-12-15T20:30:16Z",
+   "id": "K-YI5b-LVDc",
+   "t": "LIVE| G20 Summit: Modi-Meloni Selfie, Trump's Expressions & Awkward Rubio-Wang Yi Moment",
+   "since": "2026-12-16T03:01:01Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -117,9 +124,9 @@
    "lang": "en"
   },
   {
-   "id": "mdqHg-CSeP4",
-   "t": "G20 Summit LIVE: US President Trump Holds A Press Conference | Xi Jinping | PM Modi | Carn",
-   "since": "2026-12-16T00:45:49Z",
+   "id": "7zgTF3MTzCc",
+   "t": "G20 Summit LIVE | Trump And Xi Jinping Hold Key US-China Meeting | Trump-Xi Jinping Meetin",
+   "since": "2026-12-16T01:10:20Z",
    "src": "Mint",
    "lang": "en"
   },
