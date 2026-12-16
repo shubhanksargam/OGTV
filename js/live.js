@@ -3,22 +3,22 @@ const LIVE = {
  "news": [
   {
    "id": "wqjXP9nQsps",
-   "t": "Black & White With Anjana Om Kashyap LIVE: India-US Trade Deal |PM Modi | BJP |Congress |U",
+   "t": "Black & White With Anjana Om Kashyap LIVE: India-EU Trade Deal |PM Modi | BJP | European U",
    "since": "2026-12-16T15:23:58Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "ybBozDeYnTc",
-   "t": "Sandeep Chaudhary LIVE: ata na pata..mil gae lakhon matdata? | UP SSR | Akhilesh | EC | SI",
-   "since": "2026-12-16T13:29:03Z",
+   "id": "U4d1SmJpfXQ",
+   "t": "Congress-SP Alliance UP Elections News LIVE: rahul karenge bara ailan | Rahul Akhilesh | S",
+   "since": "2026-12-16T16:13:42Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "mRo4ePktYPM",
-   "t": "LIVE: Chandigarh | Congress Bhawan Firing Breaking News | Kamal Kishore Sharma Shot | Punj",
-   "since": "2026-12-16T15:07:36Z",
+   "id": "lkN8MXPYRQ8",
+   "t": "Syed Suhail | Bharat Ki Baat Batata Hoon | 'maut ki khadan' men arnold karenge 'chamatkar'",
+   "since": "2026-12-16T15:19:32Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,23 +30,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "_l2i1WGlvlE",
-   "t": "DNA LIVE : opreshan 'kala patthar' ka DNA test, kya aadivasi..apmanit hone ke lie bane hai",
-   "since": "2026-12-16T15:21:10Z",
+   "id": "-oGN5ImLFS0",
+   "t": "CM Kamal Yojana Big News LIVE : 'CM kamal' yojna ke lie tut pari muslim mahilaon ki bhir! ",
+   "since": "2026-12-16T15:59:54Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "FkUnjBp_m18",
-   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala EP 180 | PM Modi | India EU",
-   "since": "2026-12-16T15:22:25Z",
+   "id": "mKNaVKG5Fps",
+   "t": "Aman Chopra Debate: India US Trade Deal | PM Modi | CM Yogi | Rahul Gandhi | Akhilesh Yada",
+   "since": "2026-12-16T16:15:36Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "KVKQEGD7E2k",
-   "t": "DECODE Live: Sudhir Chaudhary on Chhattisgarh Assembly Vandalism | IPL Auction | India EU ",
-   "since": "2026-12-16T15:33:13Z",
+   "id": "vud69tUZUOw",
+   "t": "LIVE Special Program: bharat-eeyu samjhauta, aarthik sajhedari ka naya yug | India-EU FTA ",
+   "since": "2026-12-16T16:31:44Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "seaP4Oq2pdU",
-   "t": "G20 2026 LIVE: Putin Winner, Xi Runner Up, Europe Relegated |Zelensky Offers to Step Down ",
-   "since": "2026-12-16T15:30:09Z",
+   "id": "Ud-1pGuIroM",
+   "t": "LIVE: Bahrain Lights Up The Sky With Spectacular National Day Fireworks | WION",
+   "since": "2026-12-16T16:24:02Z",
    "src": "WION",
    "lang": "en"
   },
@@ -79,9 +79,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "KwPiFCXgz2E",
-   "t": "US House LIVE: Epstein Files II Deadline Hits Tonight | Will Trump Sign or Veto the Bill? ",
-   "since": "2026-12-16T14:59:07Z",
+   "id": "EXXrxr_YUD4",
+   "t": "Bahrain National Day 2026 LIVE: Spectacular Fireworks Light Up Bahrain International Circu",
+   "since": "2026-12-16T16:02:03Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -111,23 +111,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "3G-KNyLikEU",
-   "t": "LIVE: Putin Fortifies Secret Soviet-Era Island Base Near NATO | Russia's Military Buildup ",
-   "since": "2026-12-16T15:27:42Z",
+   "id": "qBs_5W9BYR8",
+   "t": "LIVE: Trump's G20 Ego Show! Gold Statue, 'Sleepy Don' & Global Leaders | Vantage",
+   "since": "2026-12-16T15:27:36Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "seaP4Oq2pdU",
-   "t": "G20 2026 LIVE: Putin Winner, Xi Runner Up, Europe Relegated |Zelensky Offers to Step Down ",
-   "since": "2026-12-16T15:30:09Z",
+   "id": "N2MjfBXxT6E",
+   "t": "Russia-Ukraine War LIVE: Putin Fires Monster Ballistic Missile On Ukraine, Blasts Shake Ky",
+   "since": "2026-12-16T00:49:01Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "Z6Jn37hL1uE",
-   "t": "US House LIVE: Clash Erupts In US Congress As Epstein Files Deadlines Near | Trump Impeach",
-   "since": "2026-12-16T15:33:21Z",
+   "id": "CR_Q29IFBwc",
+   "t": "LIVE: Pirro Targets Wall Street as DOJ Probes JPMorgan, Bank of America & Major Banks Over",
+   "since": "2026-12-16T16:15:48Z",
    "src": "Mint",
    "lang": "en"
   },
