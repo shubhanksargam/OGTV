@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "S6BjiONnYCk",
-   "t": "US-IRAN WAR LIVE: Trump’s Major Iran War Announcement | US Military Options, Hormuz & Pete",
-   "since": "2026-12-16T18:34:01Z",
+   "id": "eziFYbUUo5A",
+   "t": "US Senate Showdown: Ossoff Erupts, Hegseth Stumbles Over Iran War Claims At Senate Hearing",
+   "since": "2026-12-16T19:26:16Z",
    "src": "CNN-News18",
    "lang": "en"
   }
