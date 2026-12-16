@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "wAv590xD1qw",
-   "t": "Breaking News LIVE : siem ke ophis men torphor LIVE, machaya tandav! | Chhattisgarh Assemb",
-   "since": "2026-12-16T01:08:01Z",
+   "id": "VYPOdFU-vaw",
+   "t": "Chhattisgarh Assembly News LIVE: gussa, hangama aur torphor... chhattisgarh vidhanasbha me",
+   "since": "2026-12-16T01:10:23Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -44,23 +44,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "FtpXTA7ySDI",
-   "t": "LIVE: Sringaar Aarti of Prabhu Shri Ram Lalla from Ram Janmabhoomi, Ayodhya | 16th Decembe",
-   "since": "2026-12-16T01:00:31Z",
-   "src": "DD News",
-   "lang": "hi"
-  },
-  {
-   "id": "Bbxwb9Kl_YE",
-   "t": "PM Modi LIVE | PM Modi Address At G20 Summit Day 2 LIVE | \"Energy Security Is Key priority",
-   "since": "2026-12-15T17:52:46Z",
+   "id": "4RBJpBOX_kQ",
+   "t": "Watch: PM Modi In US | Trump's Special Shoutout To PM Modi At Dinner During G20 Summit | L",
+   "since": "2026-12-16T01:12:44Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "Uwlw5s4Ukn8",
-   "t": "Live: India-US Deal Signed, Surjit Bhalla & Sanjaya Baru On Whether India's Interests Are ",
-   "since": "2026-12-15T15:38:48Z",
+   "id": "UWIXUJcJWSQ",
+   "t": "India Today LIVE: Bengal Coal Mine Blast | India-US Trade Deal | PM Modi | Rahul Gandhi | ",
+   "since": "2026-12-16T01:28:05Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -88,16 +81,23 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "GVquAiSCtZ8",
-   "t": "RJD-Congress Alliance Breaks : bihar men tut gaya kangres aur RJD ka gathbandhan! | Lalu |",
-   "since": "2026-12-15T16:07:37Z",
+   "id": "ioNb2prmsoA",
+   "t": "Bihar News Live: aaj ki bari khabren| RJD Congress Alliance Break| Asansol Mine Blast| Bih",
+   "since": "2026-12-16T01:26:08Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "A2PRYpixt2Y",
-   "t": "Breaking News: lalu-tejasvi ko bara jhatka, RJD-kangres ka tuta gathbandhan! Live | Rahul ",
-   "since": "2026-12-15T08:12:57Z",
+   "id": "fYf4f6n3B-w",
+   "t": "RJD Congress Alliance Break : rahul-tejasvi ke dosti men darar, kya tutega mahagathbandhan",
+   "since": "2026-12-16T01:27:32Z",
+   "src": "Zee Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "D5eKCHOJgBU",
+   "t": "Breaking News: bihar men tut gaya kangres aur RJD ka gathbandhan - sutr LIVE | Rahul | Tej",
+   "since": "2026-12-15T07:41:08Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
