@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "xKHCl-Q3sNs",
-   "t": "Chhattisgarh Assembly News LIVE: vidhanasbha men bhari hangama, dekhie andar ki LIVE tasvi",
-   "since": "2026-12-16T04:11:41Z",
+   "id": "oklqpYFjIC4",
+   "t": "Siem ophis men ghuse pradarshankari, machaya tandav! LIVE | Chhattisgarh Assembly | Raipur",
+   "since": "2026-12-16T03:13:58Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -37,10 +37,17 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "B8l4Fft-kvQ",
-   "t": "LIVE : Asansol khadan men dhamaka, 7 shav baramad, 40 majdur phanse, Rescue Operation jari",
-   "since": "2026-12-16T02:58:23Z",
+   "id": "8GbUIYlonys",
+   "t": "LIVE : Asansol khadan hadsa men 18 shav baramad, 40 majdur phanse | Australia | Rescue Ope",
+   "since": "2026-12-16T04:10:11Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "xNhGj-vB3XY",
+   "t": "News Punch LIVE: rikordator rispons mahilaon ko ₹20 hajar | Women Empowerment | Women Entr",
+   "since": "2026-12-16T05:04:58Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -58,16 +65,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "N2MjfBXxT6E",
-   "t": "Russia-Ukraine War LIVE: Putin Fires Monster Ballistic Missile On Ukraine, Blasts Shake Ky",
-   "since": "2026-12-16T00:49:01Z",
+   "id": "5CNRWQuDz4E",
+   "t": "Saudi Under Attack LIVE: Back-To-Back Explosions In Riyadh After Houthis Fire Missiles On ",
+   "since": "2026-12-16T03:45:58Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "-1v8ruYVFEg",
-   "t": "LIVE | Trump Declares EMERGENCY From Whitehouse; Drops NUCLEAR Bombshell On Iran, Russia, ",
-   "since": "2026-12-16T03:40:30Z",
+   "id": "QhMqP_z77Fs",
+   "t": "Donald Trump LIVE: 'Lockdown Now' | Immediate Order Sends Shockwaves Across Nation | US Ne",
+   "since": "2026-12-16T04:39:52Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -81,16 +88,16 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "OHjqLcHHSgA",
-   "t": "Iran America War LIVE: eeran amerika yuddh ka bara apdet!| Netanyahu | Trump | Houthis Sau",
-   "since": "2026-12-16T01:27:30Z",
+   "id": "JcBxw0cCBNA",
+   "t": "Asansol Coal Mine Explosion LIVE : aasansol khadan hadsa ke reskyu opreshan ki dahlane val",
+   "since": "2026-12-16T04:59:41Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "D5eKCHOJgBU",
-   "t": "Breaking News: bihar men tut gaya kangres aur RJD ka gathbandhan - sutr LIVE | Rahul | Tej",
-   "since": "2026-12-15T07:41:08Z",
+   "id": "A2PRYpixt2Y",
+   "t": "Breaking News: lalu-tejasvi ko bara jhatka, RJD-kangres ka tuta gathbandhan! Live | Rahul ",
+   "since": "2026-12-15T08:12:57Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -104,23 +111,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "K-YI5b-LVDc",
-   "t": "LIVE| G20 Summit: Modi-Meloni Selfie, Trump's Expressions & Awkward Rubio-Wang Yi Moment",
-   "since": "2026-12-16T03:01:01Z",
+   "id": "3HOPLu2-DYo",
+   "t": "LIVE: 'We'll Break Through' Iran's IRGC Targets US Naval Blockade as Hormuz Tanker Burns |",
+   "since": "2026-12-16T04:24:59Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "N2MjfBXxT6E",
-   "t": "Russia-Ukraine War LIVE: Putin Fires Monster Ballistic Missile On Ukraine, Blasts Shake Ky",
-   "since": "2026-12-16T00:49:01Z",
+   "id": "5CNRWQuDz4E",
+   "t": "Saudi Under Attack LIVE: Back-To-Back Explosions In Riyadh After Houthis Fire Missiles On ",
+   "since": "2026-12-16T03:45:58Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "wvLvlgTjSYU",
-   "t": "LIVE: Chhattisgarh Assembly STORMED! Tribal Protesters Smash Windows, Police Use Tear Gas",
-   "since": "2026-12-16T04:02:48Z",
+   "id": "HkXQsVouVbY",
+   "t": "LIVE: 'Trump Said It Takes Two To Tango!' Meloni's BLUNT Message About Putin | G20 Summit ",
+   "since": "2026-12-16T03:27:20Z",
    "src": "Mint",
    "lang": "en"
   },
