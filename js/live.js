@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "EXXrxr_YUD4",
-   "t": "Bahrain National Day 2026 LIVE: Spectacular Fireworks Light Up Bahrain International Circu",
-   "since": "2026-12-16T16:02:03Z",
+   "id": "S6BjiONnYCk",
+   "t": "US-IRAN WAR LIVE: Trump’s Major Iran War Announcement | US Military Options, Hormuz & Pete",
+   "since": "2026-12-16T18:34:01Z",
    "src": "CNN-News18",
    "lang": "en"
   }
