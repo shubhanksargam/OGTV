@@ -44,13 +44,6 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "XsJJmfWl0bQ",
-   "t": "LIVE : Special Briefing by Minister of Commerce and Industries | INDIA–EU TRADE DEAL",
-   "since": "2026-12-16T21:12:41Z",
-   "src": "DD News",
-   "lang": "hi"
-  },
-  {
    "id": "pOB-gM0olAw",
    "t": "Salman Khan SPEECH LIVE | Salman Khan Charms Kolkata With Bangla Greeting | Kolkata NEWS",
    "since": "2026-12-16T17:24:33Z",
@@ -58,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "TUbjdbaiYm8",
-   "t": "Rajdeep Sardesai Show Live: India-EU Sign Trade Deal | Cong Neta Shot Dead | Tribal Protes",
-   "since": "2026-12-16T15:58:48Z",
+   "id": "daNm9sOxN3I",
+   "t": "Live: India-EU Trade Deal | PM Modi | India-EU FTA | Piyush Goyal | 'Mother Of All Deals'",
+   "since": "2026-12-16T15:11:42Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -111,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "BMEXvrgMT18",
-   "t": "Live: Haiti Gang War Explodes: 3 Salvadoran Soldiers Killed in Bukele's Expanding Military",
-   "since": "2026-12-16T20:04:08Z",
+   "id": "3_p0Q-fXY5Y",
+   "t": "US-Iran War LIVE: Tanker Sinks Off Djibouti, Tehran Threatens Us Warships Amid Naval Block",
+   "since": "2026-12-16T20:23:11Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -125,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "w-tpjm2jmow",
-   "t": "LIVE | Outgoing UN Chief Guterres Holds Final Press Conference as UN Chief | United Nation",
-   "since": "2026-12-16T17:21:16Z",
+   "id": "Z6Jn37hL1uE",
+   "t": "US House LIVE: Clash Erupts In US Congress As Epstein Files Deadlines Near | Trump Impeach",
+   "since": "2026-12-16T15:33:21Z",
    "src": "Mint",
    "lang": "en"
   },
