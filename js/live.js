@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "GfW7X0qbsz4",
-   "t": "PM Modi Zelensky Meeting Live: piem modi se jelenski ki mulakat LIVE | Aaj Tak LIVE",
-   "since": "2026-12-17T10:34:27Z",
+   "id": "GEsvtSo4XIc",
+   "t": "Halla Bol With Anjana Om Kashyap LIVE: 'tranp' aur 'jinna' yupi ke maidan men! |Rahul Gand",
+   "since": "2026-12-17T12:22:08Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,37 +16,37 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ps2R7L1n9XE",
-   "t": "Nishad Reservation LIVE | Nishad Party Protest | vidhanasbha ki taraph barhi bhir | Sanjay",
-   "since": "2026-12-17T10:14:36Z",
+   "id": "VXNpecba3iY",
+   "t": "India-EU Trade Deal LIVE: kar, dava aur ghariyan hongi sasti! aa gaee bari khabar | PM Mod",
+   "since": "2026-12-17T10:06:03Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "LKXWqnhN7mE",
-   "t": "UP Ka Muqabla Live: rahul-akhilesh gathbandhan men kuchh nahin shesh ? Congress-SP Allianc",
-   "since": "2026-12-17T11:27:29Z",
+   "id": "1JIEXnqgz1U",
+   "t": "Aaj Ki Badi Khabar LIVE: India-EU Trade Deal | PM Modi | UP Assembly Session 2026 | Rahul ",
+   "since": "2026-12-17T01:08:46Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "Sh6kG3pV_Dg",
-   "t": "UP Women Scheme 2026 LIVE: khushkhabri.. UP men in mahilaon ko milega 10,000 rupae ! |CM K",
-   "since": "2026-12-17T11:12:59Z",
+   "id": "N3K-et9MJFg",
+   "t": "Priyanka Gandhi LIVE from Saharanpur: priyanka gandhi ka aisa raudr rup pahle kabhi nahin ",
+   "since": "2026-12-17T12:20:21Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "tEWy-eW1UJk",
-   "t": "Goonj With Arpita Arya Live: Sanjay Nishad Protest | Akhilesh Yadav | NishadParty | UP Ele",
-   "since": "2026-12-17T11:18:32Z",
+   "id": "laTHhlXmxQs",
+   "t": "Bhaiyaji Kahin With Prateek Trivedi Live: Rahul Gandhi | Akhilesh Yadav | Sanjay Nishad | ",
+   "since": "2026-12-17T12:10:10Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "FR--ogTrYwM",
-   "t": "5 Ki Panchayat LIVE: yogi ne mahilaon ko sadha do larke' dekhte rah gae! | CM Yogi Aditya ",
-   "since": "2026-12-17T11:29:42Z",
+   "id": "AeES0PyK8Dc",
+   "t": "LIVE Special Show: char desh, ek sankalp-bharat ki vaishvik kutniti aur naee sajhedariyan ",
+   "since": "2026-12-17T12:32:43Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "8ADOeKg3F2Q",
-   "t": "Rahul Gandhi LIVE: Rahul Gandhi's Big Address At Congress Rally In Saharanpur | UP Electio",
-   "since": "2026-12-17T09:11:48Z",
+   "id": "72cKFbMgzn8",
+   "t": "Live: TN CM Vijay Hands Over Red Scorpio SUVs To 123 Tamil Nadu MLAs, Political Row Erupts",
+   "since": "2026-12-17T12:33:53Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -88,17 +88,10 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "r-xrj8uarvw",
-   "t": "RJD Congress Alliance Breaks : kangres-jan suraj sath aaenge ? LIVE | Rahul Gandhi | Prash",
-   "since": "2026-12-17T10:16:31Z",
+   "id": "sSCb3DNkATg",
+   "t": "Asansol Mine Accident Updates : chinakuri koyla khadan men phanse jharkhand ke majduron ka",
+   "since": "2026-12-17T12:26:14Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "y_e3WJ1kJqU",
-   "t": "Nishant Kumar Deputy CM News: nishant kumar banenge Bihar ke Deputy CM? | Nitish Kumar",
-   "since": "2026-12-17T11:28:40Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -111,16 +104,16 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "g_p_IZ9kF1Q",
-   "t": "PM Modi in Brussels LIVE | India and EU Sign Free Trade Deal: What Does India Gain? | IGR",
-   "since": "2026-12-16T14:57:02Z",
+   "id": "-Lnxa6DpiYE",
+   "t": "UK Parliament LIVE: Andy Burnham Unveils Sweeping 10-Year Plan to Reshape Britain | IGR",
+   "since": "2026-12-17T11:51:14Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "zqSE5Kes3XA",
-   "t": "LIVE | Hormuz Crisis: Four Tankers Ablaze as Iran Warns US Warships | Firstpost Live",
-   "since": "2026-12-17T09:29:49Z",
+   "id": "SUc8KxGH0lo",
+   "t": "LIVE BREAKING: Sara Duterte Impeached | Senate Convicts, Ousts Her From Office In Historic",
+   "since": "2026-12-17T10:04:02Z",
    "src": "Firstpost",
    "lang": "en"
   },
