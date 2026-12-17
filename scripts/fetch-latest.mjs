@@ -123,8 +123,10 @@ for (const e of fresh.values()) {
   const t = clean(d.title); if (!t) continue;
   picked.push({id: e.id, t, src: d.author || f.src.replace(/:.*$/, ""), g: groupOf.get(f.cat) || "Entertainment", cat: f.cat, lang: f.lang, min: Math.ceil(d.sec / 60), sec: d.sec, pub: new Date(Date.parse(d.pub || e.pub)).toISOString().slice(0, 19) + "Z", views: d.views, y: e.ch});
 }
-// a channel whose feed failed keeps last run's videos (still within the two days)
-for (const v of prev.items || []) if (failed.includes(v.y) && now - Date.parse(v.pub) <= WINDOW && !picked.some(x => x.id === v.id)) picked.push(v);
+// a channel whose feed failed keeps last run's videos (still within the two days), without last run's "spare" mark: which are
+// spares is worked out again below. Kept, the mark left a group short of regulars and check.mjs threw the whole refresh away
+// (once a day, 14 to 17 Dec 2026, in the hour when many of YouTube's feeds don't answer)
+for (const {spare, ...v} of prev.items || []) if (failed.includes(v.y) && now - Date.parse(v.pub) <= WINDOW && !picked.some(x => x.id === v.id)) picked.push(v);
 
 // 4. Trending: views per hour since posting; at most PER_CHANNEL from a channel, the top PER_GROUP of each group
 const views = v => v.views / Math.max(1, (now - Date.parse(v.pub)) / 3600e3);
