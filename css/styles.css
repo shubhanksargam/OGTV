@@ -1075,6 +1075,12 @@ html:has(.pseudo-fs){overflow:hidden} /* filling the window: no page scrollbar o
 @container (orientation:landscape) and (max-height:524px){ /* a phone sideways, full screen: nearly the whole height */
   #screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *)>*{--rd-fit:calc(100cqh - 44px)}
   #screen.radio.strip-on :is(#yt,.radio-screen>*){opacity:.15}}
+@container (orientation:landscape) and (max-height:330px){ /* the shortest screens: the words a little closer, so the longest titles fit too */
+  #screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .radio-screen{padding-block:8px;gap:7px}
+  #screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .rd-disc{width:42px;height:42px}
+  #screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .rd-title{font-size:1rem;line-height:1.2}
+  #screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .rd-kicker::after{margin-top:.8em}
+  #screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *) .rd-next{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}
 @container (orientation:portrait){
   #screen.radio>*{--rd-m:18px;--rd-col:calc(100cqw - 36px);--rd-fit:42cqh;--rd-top2:16px}
   #screen.radio:is(.pseudo-fs,.room:is(:fullscreen,.pseudo-fs) *)>*{--rd-fit:52cqh;--rd-top2:max(18px,env(safe-area-inset-top),calc((100cqh - var(--rd-ph) - 300px)/2))}
@@ -1137,6 +1143,27 @@ html:has(.pseudo-fs){overflow:hidden} /* filling the window: no page scrollbar o
   .room:is(:fullscreen,.pseudo-fs) .set.on .set-panel{gap:6px;padding-top:8px;padding-bottom:8px}
   .room:is(:fullscreen,.pseudo-fs) .key{min-height:22px}
   .room:is(:fullscreen,.pseudo-fs) .keys{gap:5px}
+}
+/* The whole set fits, whatever the screen's shape (by report, 18 Dec 2026: "full screen on retro music channels with radio on often
+   results in the bottom portion of the tv being hidden"). The panel's parts follow the long side, so on a short, wide screen (a phone
+   sideways with the browser's bars showing, a low window) they came to more than the set's height: From start was cut in half, Exit
+   full screen and the red light were off the foot, and the set could slide up in the room. There each part is also held to its share of
+   the height: --pu is a hundredth of the panel's, less its edges (the set is as tall as the screen's short side, upright or on its
+   side), the shares add up to 91, and the rest is the air between them. Other screens are as they were */
+.room:is(:fullscreen,.pseudo-fs){overflow:clip} /* nothing in it ever scrolls (hidden alone still lets a focused key move it) */
+@media (min-aspect-ratio:41/20),(max-height:410px),(max-aspect-ratio:20/41),(orientation:portrait) and (max-width:410px){
+  .room:is(:fullscreen,.pseudo-fs) .set.on .set-panel{--short:100vmin;gap:0;padding-top:8px;padding-bottom:8px}
+  @supports (height:100dvmin){.room:is(:fullscreen,.pseudo-fs) .set.on .set-panel{--short:100dvmin}} /* less the browser's bars */
+  .room:is(:fullscreen,.pseudo-fs) .set.on .set-panel>*{--pu:calc((var(--short) - 2*clamp(10px,1.7vmax,26px) - 16px)/100);flex:none}
+  .room:is(:fullscreen,.pseudo-fs) .set-brand{font-size:min(clamp(.95rem,1.8vmax,1.7rem),4.2*var(--pu))}
+  .room:is(:fullscreen,.pseudo-fs) .vfd{font-size:min(1rem,4.2*var(--pu))}
+  .room:is(:fullscreen,.pseudo-fs) .vfd-n{font-size:min(clamp(1.3rem,2.4vmax,2.4rem),6*var(--pu))}
+  .room:is(:fullscreen,.pseudo-fs) .knob-wrap{gap:min(4px,1*var(--pu))}
+  .room:is(:fullscreen,.pseudo-fs) .knob{width:min(clamp(36px,4.4vmax,72px),9.7*var(--pu))}
+  .room:is(:fullscreen,.pseudo-fs) .knob-wrap small{font-size:min(.58rem,2.9*var(--pu));line-height:1.1}
+  .room:is(:fullscreen,.pseudo-fs) .keys{gap:min(5px,1.3*var(--pu))}
+  .room:is(:fullscreen,.pseudo-fs) .key{min-height:0;height:min(clamp(26px,2.4vmax,38px),7.2*var(--pu));padding:0 2px;font-size:min(clamp(.55rem,.8vmax,.75rem),2.9*var(--pu));line-height:1.05;letter-spacing:.08em}
+  .room:is(:fullscreen,.pseudo-fs) .led{width:min(8px,2.4*var(--pu));height:min(8px,2.4*var(--pu))}
 }
 /* A channel page's day and week, in plain text (scripts/build-pages.mjs): today's lineup, and what it plays this week */
 .ch-extra{margin-top:16px;max-width:75ch}
