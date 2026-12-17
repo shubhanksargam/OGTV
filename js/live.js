@@ -2,16 +2,16 @@
 const LIVE = {
  "news": [
   {
-   "id": "eBNwmnXtZx4",
-   "t": "Priyanka-Rahul Gandhi LIVE: saharanpur men aaj rahul-priyanka gandhi ki janasbha | UP Elec",
-   "since": "2026-12-17T08:40:23Z",
+   "id": "GfW7X0qbsz4",
+   "t": "PM Modi Zelensky Meeting Live: piem modi se jelenski ki mulakat LIVE | Aaj Tak LIVE",
+   "since": "2026-12-17T10:34:27Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "orL3y0GPia8",
-   "t": "Nishad Protest LIVE: vidhanasbha ki taraph barhi bhir, bhayankar baval! | Sanjay Nishad | ",
-   "since": "2026-12-17T08:11:17Z",
+   "id": "FF7jtZvvGqY",
+   "t": "Nishad Party Protest LIVE Updates: gusse men nishad! | Breaking News | CM Yogi vs Akhilesh",
+   "since": "2026-12-17T10:55:54Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -23,24 +23,31 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "kYs0t1YXkK0",
-   "t": "Kahani Kursi Ki LIVE- mishan yupi par BJP ka PLAN taiyar, CONGRESS-SP kya rukh legi? | YOG",
-   "since": "2026-12-17T07:31:21Z",
+   "id": "LKXWqnhN7mE",
+   "t": "UP Ka Muqabla Live: rahul-akhilesh gathbandhan men kuchh nahin shesh ? Congress-SP Allianc",
+   "since": "2026-12-17T11:27:29Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "fXiEGrBQev8",
-   "t": "Rahul Gandhi LIVE : maphi mangi... jinna vivad par rahul gandhi ka pahla bayan | Congress",
-   "since": "2026-12-17T10:33:16Z",
+   "id": "Sh6kG3pV_Dg",
+   "t": "UP Women Scheme 2026 LIVE: khushkhabri.. UP men in mahilaon ko milega 10,000 rupae ! |CM K",
+   "since": "2026-12-17T11:12:59Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "mreAzhLntss",
-   "t": "LIVE: Rahul Gandhi | Rahul Gandhi Rally | Saharanpur | UP Election 2027 | Congress | Uttar",
-   "since": "2026-12-17T10:29:06Z",
+   "id": "tEWy-eW1UJk",
+   "t": "Goonj With Arpita Arya Live: Sanjay Nishad Protest | Akhilesh Yadav | NishadParty | UP Ele",
+   "since": "2026-12-17T11:18:32Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "FR--ogTrYwM",
+   "t": "5 Ki Panchayat LIVE: yogi ne mahilaon ko sadha do larke' dekhte rah gae! | CM Yogi Aditya ",
+   "since": "2026-12-17T11:29:42Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -72,19 +79,26 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "I0pSiwspeqI",
-   "t": "Senate LIVE: Lutnick In The HOT SEAT! | Huang Ties, Nvidia Chips Diverted To China Under S",
-   "since": "2026-12-17T06:08:02Z",
+   "id": "8JMZh-2iFm4",
+   "t": "LIVE: VERDICT DAY! Philippine Senate Votes on Sara Duterte's Impeachment | Convicted or Ac",
+   "since": "2026-12-17T05:06:19Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "ETeGxPyCjWQ",
-   "t": "CM Kamal Yojna Portal Launch Live: mahilaon ke lie ye 2 dokyument jaruri, khate men aaenge",
-   "since": "2026-12-17T10:13:25Z",
+   "id": "r-xrj8uarvw",
+   "t": "RJD Congress Alliance Breaks : kangres-jan suraj sath aaenge ? LIVE | Rahul Gandhi | Prash",
+   "since": "2026-12-17T10:16:31Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "y_e3WJ1kJqU",
+   "t": "Nishant Kumar Deputy CM News: nishant kumar banenge Bihar ke Deputy CM? | Nitish Kumar",
+   "since": "2026-12-17T11:28:40Z",
+   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
