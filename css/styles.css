@@ -978,6 +978,17 @@ html:has(.pseudo-fs){overflow:hidden} /* filling the window: no page scrollbar o
   @media (orientation:portrait){.room:is(:fullscreen,.pseudo-fs) .set.on{width:100dvh;height:100vw}}
   .screen.pseudo-fs{height:100dvh}
 }
+/* And never sized by vh or dvh where it can be helped (by report, 18 Dec 2026, a screenshot from an Android phone sideways: the foot of
+   the TV, 56 px, off the screen). In full screen Chrome and Brave on Android can still count their address bar, gone by then, in
+   every height unit (vh, dvh, vmin: the screen's 412 px were 468). The room is pinned to the screen's four edges, which is always
+   right, so the set and the plain screen take their size from it: 100%, or on an upright phone, the set on its side, its width from
+   the room's height and the other way round (cqh and cqw: the room is a size container) */
+@supports (height:100cqh){
+  .room:is(:fullscreen,.pseudo-fs){container-type:size}
+  .room:is(:fullscreen,.pseudo-fs) .set.on{width:100%;height:100%}
+  @media (orientation:portrait){.room:is(:fullscreen,.pseudo-fs) .set.on{width:100cqh;height:100cqw}}
+  .screen.pseudo-fs{height:100%}
+}
 .room:is(:fullscreen,.pseudo-fs) .set.on .screen .crt-glass,.screen.pseudo-fs .fs-catch{touch-action:none}
 .ios-tip{position:fixed;left:50%;top:max(18px,env(safe-area-inset-top));transform:translateX(-50%);z-index:70;max-width:min(92vw,420px);
   padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:rgba(20,17,28,.94);color:var(--ink);font:500 .95rem/1.4 var(--body);
@@ -1148,13 +1159,13 @@ html:has(.pseudo-fs){overflow:hidden} /* filling the window: no page scrollbar o
    results in the bottom portion of the tv being hidden"). The panel's parts follow the long side, so on a short, wide screen (a phone
    sideways with the browser's bars showing, a low window) they came to more than the set's height: From start was cut in half, Exit
    full screen and the red light were off the foot, and the set could slide up in the room. There each part is also held to its share of
-   the height: --pu is a hundredth of the panel's, less its edges (the set is as tall as the screen's short side, upright or on its
-   side), the shares add up to 91, and the rest is the air between them. Other screens are as they were */
+   the height: --pu is a hundredth of the panel's, less its edges, the shares add up to 91, and the rest is the air between them.
+   Other screens are as they were */
 .room:is(:fullscreen,.pseudo-fs){overflow:clip} /* nothing in it ever scrolls (hidden alone still lets a focused key move it) */
 @media (min-aspect-ratio:41/20),(max-height:410px),(max-aspect-ratio:20/41),(orientation:portrait) and (max-width:410px){
-  .room:is(:fullscreen,.pseudo-fs) .set.on .set-panel{--short:100vmin;gap:0;padding-top:8px;padding-bottom:8px}
-  @supports (height:100dvmin){.room:is(:fullscreen,.pseudo-fs) .set.on .set-panel{--short:100dvmin}} /* less the browser's bars */
-  .room:is(:fullscreen,.pseudo-fs) .set.on .set-panel>*{--pu:calc((var(--short) - 2*clamp(10px,1.7vmax,26px) - 16px)/100);flex:none}
+  .room:is(:fullscreen,.pseudo-fs) .set.on .set-panel{gap:0;padding-top:8px;padding-bottom:8px}
+  .room:is(:fullscreen,.pseudo-fs) .set.on .set-panel>*{--pu:calc((100vmin - 2*clamp(10px,1.7vmax,26px) - 16px)/100);flex:none} /* an older browser: from the screen's short side */
+  @supports (height:1cqh){.room:is(:fullscreen,.pseudo-fs) .set.on .set-panel{container-type:size}.room:is(:fullscreen,.pseudo-fs) .set.on .set-panel>*{--pu:1cqh}} /* the panel itself, measured */
   .room:is(:fullscreen,.pseudo-fs) .set-brand{font-size:min(clamp(.95rem,1.8vmax,1.7rem),4.2*var(--pu))}
   .room:is(:fullscreen,.pseudo-fs) .vfd{font-size:min(1rem,4.2*var(--pu))}
   .room:is(:fullscreen,.pseudo-fs) .vfd-n{font-size:min(clamp(1.3rem,2.4vmax,2.4rem),6*var(--pu))}
