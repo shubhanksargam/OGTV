@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "yHe6OofTonY",
-   "t": "Aaj Tak LIVE TV: India EU Trade Deal | IPL Auction | PM Modi | Asansol Rescue | UP Electio",
-   "since": "2026-12-17T01:10:50Z",
+   "id": "ZkrOYyQKv9Y",
+   "t": "Superfast News LIVE: bari khabren phataphat andaj men | UP Elections | PM Modi | Rahul Gan",
+   "since": "2026-12-17T01:30:45Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,22 +16,22 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "jpoII2sq2cs",
-   "t": "Aaj Ki Taaza Khabar LIVE: 17 December 2026 | India EU Trade Deal | Rahul Gandhi | PM Modi ",
-   "since": "2026-12-17T02:03:49Z",
+   "id": "hBPM6Lttf6M",
+   "t": "India-EU Trade Deal LIVE: kar, dava aur ghariyan hongi sasti! aa gaee bari khabar | PM Mod",
+   "since": "2026-12-17T01:28:30Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "uaox7eWm0sE",
-   "t": "Aaj Ka Rashifal, 17 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
-   "since": "2026-12-17T01:56:46Z",
+   "id": "1JIEXnqgz1U",
+   "t": "Aaj Ki Badi Khabar LIVE: India-EU Trade Deal | PM Modi | UP Assembly Session 2026 | Rahul ",
+   "since": "2026-12-17T01:08:46Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
    "id": "BX3HbRMQoeo",
-   "t": "Today Big Breaking News LIVE: aaj ki 100 bari khabren LIVE | PM Modi Belgium Visit |CM Kam",
+   "t": "Today Big Breaking News LIVE: subah 8 baje ki bari khabren LIVE | PM Modi Belgium Visit |C",
    "since": "2026-12-17T00:32:31Z",
    "src": "Zee News",
    "lang": "hi"
@@ -41,6 +41,13 @@ const LIVE = {
    "t": "Aaj Ki Taja Khabar LIVE : India UE Trade Deal | PM Modi Belgium Visit | Trade Deal Explain",
    "since": "2026-12-16T23:26:57Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "Jg44TTa_ZiI",
+   "t": "Naya Savera LIVE : India-EU mukt vyapar samjhauta | yurop ke bajar men bharat aarthik rish",
+   "since": "2026-12-17T02:30:08Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -72,9 +79,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "eziFYbUUo5A",
-   "t": "US Senate Showdown: Ossoff Erupts, Hegseth Stumbles Over Iran War Claims At Senate Hearing",
-   "since": "2026-12-16T19:26:16Z",
+   "id": "dKAqmxppS-c",
+   "t": "LIVE: Nvidia CEO Jensen Huang Reportedly Admits More Foreign Women In Closed-Door Hearing",
+   "since": "2026-12-17T00:51:48Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -104,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "BMEXvrgMT18",
-   "t": "Live: Haiti Gang War Explodes: 3 Salvadoran Soldiers Killed in Bukele's Expanding Military",
-   "since": "2026-12-16T20:04:08Z",
+   "id": "ZLnROwLMyKQ",
+   "t": "LIVE: 'Ready to Fight & Win...' Indian Army Unleashes Homegrown Robot Soldier With Weapons",
+   "since": "2026-12-17T02:31:26Z",
    "src": "Firstpost",
    "lang": "en"
   },
