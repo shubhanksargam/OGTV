@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "wxzDEdY7OlU",
-   "t": "Bulldozer Action After Hindu Killing LIVE: rahul ki hatya karne vale muslimon par Big Acti",
-   "since": "2026-12-17T14:40:45Z",
+   "id": "seahRYG8Y7c",
+   "t": "Bulldozer Action After Hindu Killing LIVE: rahul gayri hatyakand men aisa ekshan, kisi ne ",
+   "since": "2026-12-17T15:52:38Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -41,13 +41,6 @@ const LIVE = {
    "t": "Sau Baat Ki Ek Baat With Kishore Ajwani Live: Rahul Gandhi | SanjayNishad | Asansol Traged",
    "since": "2026-12-17T14:10:20Z",
    "src": "News18 India",
-   "lang": "hi"
-  },
-  {
-   "id": "TAdFoxCPmqQ",
-   "t": "LIVE Do Took: kal tak the yar, aaj hue gaddar! | Rahul Gandhi | INDI Alliance | DMK | NCP ",
-   "since": "2026-12-17T16:32:00Z",
-   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -72,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "vxUYR54uUqk",
-   "t": "BREAKING LIVE: JD Vance INTERRUPTS Trump and Rubio! White House Briefing Takes an Unexpect",
-   "since": "2026-12-17T14:04:30Z",
+   "id": "egNk5ODiUUA",
+   "t": "BREAKING NEWS LIVE: Trump Warns Iran | US Could Capture Iran Tonight? | Trump Speech LIVE",
+   "since": "2026-12-17T17:13:57Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "RozJzU79n5s",
-   "t": "CM Kamal Yojna Portal Launch Live: yupi men aise milega 20,000 hajar jaldi se kar len ye k",
-   "since": "2026-12-17T16:15:36Z",
+   "id": "fe21v2zb3DI",
+   "t": "Nishant Kumar Deputy CM News Live : bihar men nishant kumar banenge dipti siem | Nishant K",
+   "since": "2026-12-17T16:19:12Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
