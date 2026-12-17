@@ -2,23 +2,23 @@
 const LIVE = {
  "news": [
   {
-   "id": "GEsvtSo4XIc",
-   "t": "Halla Bol With Anjana Om Kashyap LIVE: 'tranp' aur 'jinna' yupi ke maidan men! |Rahul Gand",
-   "since": "2026-12-17T12:22:08Z",
+   "id": "wV0GZy-uAcE",
+   "t": "Khabardar With Sayeed Ansari LIVE: kya chunav men BJP ka khel bigarenge Sanjay Nishad ? | ",
+   "since": "2026-12-17T14:26:57Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "FF7jtZvvGqY",
-   "t": "Nishad Party Protest LIVE Updates: gusse men nishad! | Breaking News | CM Yogi vs Akhilesh",
-   "since": "2026-12-17T10:55:54Z",
+   "id": "DNmKIkQeRO8",
+   "t": "Sandeep Chaudhary LIVE: 'donon bhaee'..kiski tabahi? | Akhilesh Yadav | Rahul Gandhi | UP ",
+   "since": "2026-12-17T13:29:19Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "vmKeKVBZLmc",
-   "t": "India- EU Trade Deal LIVE : bharat ki yurop se bari dil, tranp ke ure hosh! | PM Modi | Eu",
-   "since": "2026-12-17T12:58:40Z",
+   "id": "wpLCmM9toe4",
+   "t": "Mic On Hai With Sucherita Kukreti LIVE : Rahul-Akhilesh laenge 'tabahi'? | Nishad Party Pr",
+   "since": "2026-12-17T14:25:23Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "qg_jd-eAjrA",
-   "t": "Congress-SP Alliance Live :'samajvadi' se kangres ka gathbandhan tuta ? yupi men chunav se",
-   "since": "2026-12-17T13:13:34Z",
+   "id": "SEt5FoLDGTc",
+   "t": "Bulldozer Action After Hindu Killing LIVE: rahul ki hatya karne vale muslimon par shuru hu",
+   "since": "2026-12-17T13:03:34Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,16 +44,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "yFeRtOtgsYs",
-   "t": "LIVE Creator's Corner: DD News",
-   "since": "2026-12-17T13:31:10Z",
+   "id": "_4AMp9XdDpk",
+   "t": "LIVE News Night: tred dil ki haitrik | PM Modi | India-EU FTA | India-Canada CEPA | India-",
+   "since": "2026-12-17T14:28:50Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "IEfocIXPE4o",
-   "t": "Kirti Azad LIVE | West Bengal News | Mamata Banerjee | Kolkata | Delimitation Bill",
-   "since": "2026-12-17T10:16:40Z",
+   "id": "HU-wII9BV-c",
+   "t": "Tamil Nadu News | Chief Minister Vijay Hands Over 123 Mahindra Scorpios To MLAs",
+   "since": "2026-12-17T12:44:50Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "iYVqYddGfEM",
-   "t": "US News Live: Trump's LOCKDOWN BOMBSHELL! America on Edge as Middle East Crisis Explodes",
-   "since": "2026-12-17T13:32:06Z",
+   "id": "vxUYR54uUqk",
+   "t": "BREAKING LIVE: JD Vance INTERRUPTS Trump and Rubio! White House Briefing Takes an Unexpect",
+   "since": "2026-12-17T14:04:30Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -95,6 +95,13 @@ const LIVE = {
    "lang": "hi"
   },
   {
+   "id": "pH2IgKEB28M",
+   "t": "Rahul Gandhi Vs RJD: rahul ka var...RJD par prahar !Rahul Gandhi Vs Tejashwi Yadav | Cross",
+   "since": "2026-12-17T14:27:19Z",
+   "src": "Zee Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
    "id": "pYEMl8pl7lM",
    "t": "Breaking News : Bihar ke dipti CM ban sakte hain Nishant Kumar! kharmas ke bad shapath ki ",
    "since": "2026-12-16T11:59:34Z",
@@ -104,9 +111,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "-Lnxa6DpiYE",
-   "t": "UK Parliament LIVE: Andy Burnham Unveils Sweeping 10-Year Plan to Reshape Britain | IGR",
-   "since": "2026-12-17T11:51:14Z",
+   "id": "74iPWQpHFEw",
+   "t": "Trump vs Congress LIVE: US Congress Votes on Overriding Trump’s Veto of Epstein Files Bill",
+   "since": "2026-12-17T14:01:40Z",
    "src": "IGR",
    "lang": "en"
   },
@@ -133,7 +140,7 @@ const LIVE = {
   },
   {
    "id": "QB5BNdBFujE",
-   "t": "Bloomberg Business News Live",
+   "t": "Howard Lutnick Hearing | Bloomberg Business News Live",
    "since": "2026-06-14T10:32:22Z",
    "src": "Bloomberg",
    "lang": "en"
