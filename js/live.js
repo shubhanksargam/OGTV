@@ -16,37 +16,37 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "VXNpecba3iY",
-   "t": "India-EU Trade Deal LIVE: kar, dava aur ghariyan hongi sasti! aa gaee bari khabar | PM Mod",
-   "since": "2026-12-17T10:06:03Z",
+   "id": "vmKeKVBZLmc",
+   "t": "India- EU Trade Deal LIVE : bharat ki yurop se bari dil, tranp ke ure hosh! | PM Modi | Eu",
+   "since": "2026-12-17T12:58:40Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "1JIEXnqgz1U",
-   "t": "Aaj Ki Badi Khabar LIVE: India-EU Trade Deal | PM Modi | UP Assembly Session 2026 | Rahul ",
-   "since": "2026-12-17T01:08:46Z",
+   "id": "RDg_zPgqkz4",
+   "t": "Coffee Par Kurukshetra LIVE | Saurav Sharma: kya muslim vot par phans gae akhilesh-rahul ?",
+   "since": "2026-12-17T12:58:30Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "N3K-et9MJFg",
-   "t": "Priyanka Gandhi LIVE from Saharanpur: priyanka gandhi ka aisa raudr rup pahle kabhi nahin ",
-   "since": "2026-12-17T12:20:21Z",
+   "id": "qg_jd-eAjrA",
+   "t": "Congress-SP Alliance Live :'samajvadi' se kangres ka gathbandhan tuta ? yupi men chunav se",
+   "since": "2026-12-17T13:13:34Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "laTHhlXmxQs",
-   "t": "Bhaiyaji Kahin With Prateek Trivedi Live: Rahul Gandhi | Akhilesh Yadav | Sanjay Nishad | ",
-   "since": "2026-12-17T12:10:10Z",
+   "id": "xvL9wlO5-V8",
+   "t": "Aar Paar with Rubika Liyaquat: Rahul Gandhi Rally Saharanpur | Sharad Pawar | Akhilesh Yad",
+   "since": "2026-12-17T13:14:39Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "AeES0PyK8Dc",
-   "t": "LIVE Special Show: char desh, ek sankalp-bharat ki vaishvik kutniti aur naee sajhedariyan ",
-   "since": "2026-12-17T12:32:43Z",
+   "id": "yFeRtOtgsYs",
+   "t": "LIVE Creator's Corner: DD News",
+   "since": "2026-12-17T13:31:10Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "72cKFbMgzn8",
-   "t": "Live: TN CM Vijay Hands Over Red Scorpio SUVs To 123 Tamil Nadu MLAs, Political Row Erupts",
-   "since": "2026-12-17T12:33:53Z",
+   "id": "00AA42cqu74",
+   "t": "Live: India's Trade Deal Hattrick With US, EU & Canada, Cong Slams Modi Govt | Democratic ",
+   "since": "2026-12-17T13:32:16Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,25 +72,25 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "8BeJnQHZCdg",
-   "t": "US NEWS LIVE: Trump’s Briefing Takes Unexpected Turn, Rubio Suddenly Takes Podium! Where I",
-   "since": "2026-12-17T07:58:18Z",
+   "id": "iYVqYddGfEM",
+   "t": "US News Live: Trump's LOCKDOWN BOMBSHELL! America on Edge as Middle East Crisis Explodes",
+   "since": "2026-12-17T13:32:06Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "8JMZh-2iFm4",
-   "t": "LIVE: VERDICT DAY! Philippine Senate Votes on Sara Duterte's Impeachment | Convicted or Ac",
-   "since": "2026-12-17T05:06:19Z",
+   "id": "867pb3zuqt4",
+   "t": "US HOUSE LIVE: CONGRESS VOTES TO OVERRIDE TRUMP'S VETO | EPSTEIN FILES SHOWDOWN | TRANSPAR",
+   "since": "2026-12-17T13:39:25Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "sSCb3DNkATg",
-   "t": "Asansol Mine Accident Updates : chinakuri koyla khadan men phanse jharkhand ke majduron ka",
-   "since": "2026-12-17T12:26:14Z",
+   "id": "4tKHOZkkaFc",
+   "t": "CM Kamal Yojna Portal Launch Live: yupi men aise milega 20,000 hajar jaldi se kar len ye k",
+   "since": "2026-12-17T13:10:45Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
