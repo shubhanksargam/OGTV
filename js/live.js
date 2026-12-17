@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "DNmKIkQeRO8",
-   "t": "Sandeep Chaudhary LIVE: 'donon bhaee'..kiski tabahi? | Akhilesh Yadav | Rahul Gandhi | UP ",
-   "since": "2026-12-17T13:29:19Z",
+   "id": "2YEnt_7_HkQ",
+   "t": "Sandeep Chaudhary LIVE: siton par sangram..idhar bhi,udhar bhi? | UP Election 2027 | Sanja",
+   "since": "2026-12-17T13:36:46Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -37,9 +37,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "PlLLemHQJYs",
-   "t": "Sau Baat Ki Ek Baat With Kishore Ajwani Live: Rahul Gandhi | SanjayNishad | Asansol Traged",
-   "since": "2026-12-17T14:10:20Z",
+   "id": "2XzDmM-71pE",
+   "t": "Aman Chopra Debate: Rahul Gandhi | Akhilesh Yadav | PDA | Congress | UP Election | CM Yogi",
+   "since": "2026-12-17T17:21:20Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -81,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "fe21v2zb3DI",
-   "t": "Nishant Kumar Deputy CM News Live : bihar men nishant kumar banenge dipti siem | Nishant K",
-   "since": "2026-12-17T16:19:12Z",
+   "id": "shxct7zbQrE",
+   "t": "Iran America War LIVE: eeran amerika yuddh ka bara apdet!| Netanyahu | Trump | Houthis Sau",
+   "since": "2026-12-17T18:04:06Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
