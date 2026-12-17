@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "BX3HbRMQoeo",
-   "t": "Today Big Breaking News LIVE: subah 8 baje ki bari khabren LIVE | PM Modi Belgium Visit |C",
-   "since": "2026-12-17T00:32:31Z",
+   "id": "lD8-GUn9OkE",
+   "t": "Today Big Breaking News LIVE: aaj ki 100 bari khabren LIVE | PM Modi Belgium Visit |CM Kam",
+   "since": "2026-12-17T02:46:17Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -41,13 +41,6 @@ const LIVE = {
    "t": "Aaj Ki Taja Khabar LIVE : India UE Trade Deal | PM Modi Belgium Visit | Trade Deal Explain",
    "since": "2026-12-16T23:26:57Z",
    "src": "News18 India",
-   "lang": "hi"
-  },
-  {
-   "id": "Jg44TTa_ZiI",
-   "t": "Naya Savera LIVE : India-EU mukt vyapar samjhauta | yurop ke bajar men bharat aarthik rish",
-   "since": "2026-12-17T02:30:08Z",
-   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -72,25 +65,25 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "NDJ6Ea2q2js",
-   "t": "Donald Trump LIVE | 'Within Next 24...', Trump Stuns World With HUGE Announcement; US In S",
-   "since": "2026-12-17T01:34:41Z",
+   "id": "W2LU9olE86g",
+   "t": "US-Iran War LIVE: US Test-Fires Nuclear-Capable ICBM Amid Rising Tensions | Trump Live | U",
+   "since": "2026-12-17T03:37:29Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "dKAqmxppS-c",
-   "t": "LIVE: Nvidia CEO Jensen Huang Reportedly Admits More Foreign Women In Closed-Door Hearing",
-   "since": "2026-12-17T00:51:48Z",
+   "id": "_uqqHG61s3o",
+   "t": "LIVE: Philippines on Edge! Thousands Mobilize Outside Senate Before Sara Duterte Impeachme",
+   "since": "2026-12-17T02:47:42Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "mF6rNDQ7po4",
-   "t": "Nishant Kumar Deputy CM News Live : bihar men nishant kumar banenge dipti siem | Nishant K",
-   "since": "2026-12-16T11:30:39Z",
+   "id": "tv6vpRDhqLY",
+   "t": "Weather update live: aaj ka mausam apdet | weather forecast | weather news |",
+   "since": "2026-12-17T03:28:52Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -99,6 +92,13 @@ const LIVE = {
    "t": "Breaking News : Bihar ke dipti CM ban sakte hain Nishant Kumar! kharmas ke bad shapath ki ",
    "since": "2026-12-16T11:59:34Z",
    "src": "ABP Bihar",
+   "lang": "hi"
+  },
+  {
+   "id": "kmQ0l6U2c2U",
+   "t": "LIVE : BIG BREAKING: bihar daroga bharti ki prilims pariksha bhi radd, 7.26 lakh abhyarthi",
+   "since": "2026-12-17T03:40:52Z",
+   "src": "Kashish News",
    "lang": "hi"
   }
  ],
