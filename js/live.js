@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "i48k6KjZ5YI",
-   "t": "Nishad Reservation LIVE: achanak sarak par kyon utre sanjay nishad? | UP Vidhan Sabha | UP",
-   "since": "2026-12-17T09:20:43Z",
+   "id": "ps2R7L1n9XE",
+   "t": "Nishad Reservation LIVE | Nishad Party Protest | vidhanasbha ki taraph barhi bhir | Sanjay",
+   "since": "2026-12-17T10:14:36Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,30 +30,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "hZpsw2JD0Pw",
-   "t": "UP Women Scheme 2026 LIVE: UP me in mahilaon ko nahin milega 10,000! ka labh! |CM Kamal Yo",
-   "since": "2026-12-17T08:37:30Z",
+   "id": "fXiEGrBQev8",
+   "t": "Rahul Gandhi LIVE : maphi mangi... jinna vivad par rahul gandhi ka pahla bayan | Congress",
+   "since": "2026-12-17T10:33:16Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "ZB-Ot69uN4s",
-   "t": "Live: aasansol hadse rula dene vali kahani | Asansol Mine Blast | West Bengal | Bengal min",
-   "since": "2026-12-17T09:37:47Z",
+   "id": "mreAzhLntss",
+   "t": "LIVE: Rahul Gandhi | Rahul Gandhi Rally | Saharanpur | UP Election 2027 | Congress | Uttar",
+   "since": "2026-12-17T10:29:06Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "UHqqXT1XwF8",
-   "t": "Iss Waqt LIVE: do bhaeedonon tabahibat nahin ban paee | Congress | Samajwadi Party | Congr",
-   "since": "2026-12-17T09:29:26Z",
-   "src": "DD News",
-   "lang": "hi"
-  },
-  {
-   "id": "k8AhxG5TFtw",
-   "t": "Nepal News LIVE: VIRAL VIDEO | Nepal Man Rushes & Catches Son Mid-Air As He Falls From Sec",
-   "since": "2026-12-17T08:29:40Z",
+   "id": "IEfocIXPE4o",
+   "t": "Kirti Azad LIVE | West Bengal News | Mamata Banerjee | Kolkata | Delimitation Bill",
+   "since": "2026-12-17T10:16:40Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -88,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "yspZRVd4wOM",
-   "t": "How To Apply CM Kamal Yojna Live: yupi men CM kamal yojna ko lekar bari jankari ! | CM Yog",
-   "since": "2026-12-17T09:38:05Z",
+   "id": "ETeGxPyCjWQ",
+   "t": "CM Kamal Yojna Portal Launch Live: mahilaon ke lie ye 2 dokyument jaruri, khate men aaenge",
+   "since": "2026-12-17T10:13:25Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -111,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "WsZpQWeOqUQ",
-   "t": "LIVE: Houthis Strike Saudi Power Grid! Jazan Hit By Outage; Riyadh Bracing For More Missil",
-   "since": "2026-12-17T07:46:42Z",
+   "id": "zqSE5Kes3XA",
+   "t": "LIVE | Hormuz Crisis: Four Tankers Ablaze as Iran Warns US Warships | Firstpost Live",
+   "since": "2026-12-17T09:29:49Z",
    "src": "Firstpost",
    "lang": "en"
   },
