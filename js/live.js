@@ -16,16 +16,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "kXvZaV1HcYI",
-   "t": "Lucknow News LIVE: nishad aarakshan par ghamasan! vidhanasbha gherav? | Sanjay Nishad Prot",
-   "since": "2026-12-17T05:34:17Z",
+   "id": "tkh0RL6Xt6E",
+   "t": "Nishad Reservation LIVE: sanjay nishad ki mang se yupi ki siyasat garmaee! | UP Vidhan Sab",
+   "since": "2026-12-17T07:29:06Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "e0T6K2PlMQ8",
-   "t": "Nishad Samaj Protest Live : nishad samaj ka pradarshan LIVE",
-   "since": "2026-12-17T05:03:02Z",
+   "id": "kYs0t1YXkK0",
+   "t": "Kahani Kursi Ki LIVE- mishan yupi par BJP ka PLAN taiyar, CONGRESS-SP kya rukh legi? | YOG",
+   "since": "2026-12-17T07:31:21Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -37,16 +37,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "hdy1eZ0EoIQ",
-   "t": "Asansol Coal Mine Blast Live Update: 96 ghante men 33 shav baramad, Rescue Operation jari,",
-   "since": "2026-12-17T05:51:08Z",
+   "id": "CzBNvzkrZ84",
+   "t": "Nishad Party Protest Live: lakhnaoo men nishad parti ka pradarshan, Sanjay Nishad ka aarak",
+   "since": "2026-12-17T07:01:06Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "wUHM_x5W9qk",
-   "t": "11 Baje LIVE: bharat-eeyu FTA madar oph ol dils | Trade Deal HatTrick | India-EU Trade Dea",
-   "since": "2026-12-17T05:30:51Z",
+   "id": "2a9eQMhzeuQ",
+   "t": "Mid Day Prime LIVE: DD News",
+   "since": "2026-12-17T07:29:38Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -72,32 +72,32 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "NDJ6Ea2q2js",
-   "t": "Donald Trump LIVE | 'Within Next 24...', Trump Stuns World With HUGE Announcement; US In S",
-   "since": "2026-12-17T01:34:41Z",
+   "id": "8ZJzr2SMfwE",
+   "t": "TRUMP IRAN ANNOUNCEMENT LIVE | President Trump Makes Major Statement From The White House ",
+   "since": "2026-12-17T06:29:06Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "bTRCrQ7advA",
-   "t": "LIVE: Epstein Files Veto Showdown | U.S. House Debates Trump’s Next Move | Chaos In U.S Ho",
-   "since": "2026-12-17T05:09:14Z",
+   "id": "ZxwAYhX0kck",
+   "t": "LIVE: House Dems Announce Anti-Corruption Task Force | Joe Neguse Leads Trump | GOP Confus",
+   "since": "2026-12-17T02:44:17Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "cacb67kuGfM",
-   "t": "How To Apply CM Kamal Yojna Live: yupi men CM kamal yojna ko lekar bari jankari ! | CM Yog",
-   "since": "2026-12-17T05:03:54Z",
+   "id": "Sp5V2XUYeps",
+   "t": "RJD Congress Alliance Breaks : kangres-jan suraj sath aaenge ? LIVE | Rahul Gandhi | Prash",
+   "since": "2026-12-17T06:20:11Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "ag1rrUGC_nw",
-   "t": "Sanjay Nishad Protest: lakhnaoo men nishad parti ka pradarshan, vidhanasbha gherav LIVE | ",
-   "since": "2026-12-17T04:54:51Z",
+   "id": "wMJQLcxigy8",
+   "t": "Bihar Daroga Recruitment: daroga pariksha radd nahin!, vayral letar nikla pharji! LIVE",
+   "since": "2026-12-17T06:08:52Z",
    "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
@@ -106,13 +106,6 @@ const LIVE = {
    "t": "Breaking News : Bihar ke dipti CM ban sakte hain Nishant Kumar! kharmas ke bad shapath ki ",
    "since": "2026-12-16T11:59:34Z",
    "src": "ABP Bihar",
-   "lang": "hi"
-  },
-  {
-   "id": "a30n0RF9GUk",
-   "t": "LIVE : BPSSC PT pariksha radd huee ya nahin ? abhi-abhi kashish nyuj par bole aayog ke che",
-   "since": "2026-12-17T05:56:45Z",
-   "src": "Kashish News",
    "lang": "hi"
   }
  ],
