@@ -2,30 +2,30 @@
 const LIVE = {
  "news": [
   {
-   "id": "wV0GZy-uAcE",
-   "t": "Khabardar With Sayeed Ansari LIVE: kya chunav men BJP ka khel bigarenge Sanjay Nishad ? | ",
-   "since": "2026-12-17T14:26:57Z",
+   "id": "xJXDu0a7lVk",
+   "t": "Black & White With Anjana Om Kashyap LIVE: Lawrence Bishnoi | Sanjay Nishad | PM Modi | BJ",
+   "since": "2026-12-17T15:22:35Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "DNmKIkQeRO8",
-   "t": "Sandeep Chaudhary LIVE: 'donon bhaee'..kiski tabahi? | Akhilesh Yadav | Rahul Gandhi | UP ",
-   "since": "2026-12-17T13:29:19Z",
+   "id": "2YEnt_7_HkQ",
+   "t": "Sandeep Chaudhary LIVE: siton par sangram..idhar bhi,udhar bhi? | UP Election 2027 | Sanja",
+   "since": "2026-12-17T13:36:46Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "wpLCmM9toe4",
-   "t": "Mic On Hai With Sucherita Kukreti LIVE : Rahul-Akhilesh laenge 'tabahi'? | Nishad Party Pr",
-   "since": "2026-12-17T14:25:23Z",
+   "id": "0axnKN_kVGA",
+   "t": "Bharat Ki Baat Batata Hoon With Syed Suhail LIVE: andheri khadan men kaise bachegi 29 ki j",
+   "since": "2026-12-17T15:14:57Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "RDg_zPgqkz4",
-   "t": "Coffee Par Kurukshetra LIVE | Saurav Sharma: kya muslim vot par phans gae akhilesh-rahul ?",
-   "since": "2026-12-17T12:58:30Z",
+   "id": "xZBnAoEM1rU",
+   "t": "Aaj Ki Baat LIVE | Rajat Sharma: EU se phri tred egriment ka bharat ko kya-kya phayda mile",
+   "since": "2026-12-17T15:00:05Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -37,23 +37,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "xvL9wlO5-V8",
-   "t": "Aar Paar with Rubika Liyaquat: Rahul Gandhi Rally Saharanpur | Sharad Pawar | Akhilesh Yad",
-   "since": "2026-12-17T13:14:39Z",
+   "id": "Hi-sxCF6fL8",
+   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala EP 181 | PM Modi | India EU",
+   "since": "2026-12-17T15:09:52Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "_4AMp9XdDpk",
-   "t": "LIVE News Night: tred dil ki haitrik | PM Modi | India-EU FTA | India-Canada CEPA | India-",
-   "since": "2026-12-17T14:28:50Z",
+   "id": "EOeH0bhAzE0",
+   "t": "DECODE Live: Sudhir Chaudhary | Rahul Gandhi Saharanpur Rally | Kirti Azad Vs Mahua Moitra",
+   "since": "2026-12-17T15:29:51Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "HU-wII9BV-c",
-   "t": "Tamil Nadu News | Chief Minister Vijay Hands Over 123 Mahindra Scorpios To MLAs",
-   "since": "2026-12-17T12:44:50Z",
+   "id": "jwoxXscCBdc",
+   "t": "UP Elections | 'UP Ke Ladke' On The Rocks? Who Needs Whom More? | India Matters LIVE",
+   "since": "2026-12-17T15:25:17Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -88,17 +88,10 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "4tKHOZkkaFc",
-   "t": "CM Kamal Yojna Portal Launch Live: yupi men aise milega 20,000 hajar jaldi se kar len ye k",
-   "since": "2026-12-17T13:10:45Z",
+   "id": "z-8rmYCZ6Cs",
+   "t": "CM Kamal Yojana LIVE Updates : kamal yojna ka aavedan karte samay in baton ka rakhen dhyan",
+   "since": "2026-12-17T15:30:10Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "pH2IgKEB28M",
-   "t": "Rahul Gandhi Vs RJD: rahul ka var...RJD par prahar !Rahul Gandhi Vs Tejashwi Yadav | Cross",
-   "since": "2026-12-17T14:27:19Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -111,9 +104,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "74iPWQpHFEw",
-   "t": "Trump vs Congress LIVE: US Congress Votes on Overriding Trump’s Veto of Epstein Files Bill",
-   "since": "2026-12-17T14:01:40Z",
+   "id": "v47BCh9SbXI",
+   "t": "The Palki Sharma Show | December 17, 2026 | IGR | India Global Review",
+   "since": "2026-12-17T15:29:20Z",
    "src": "IGR",
    "lang": "en"
   },
