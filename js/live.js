@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ybBozDeYnTc",
-   "t": "Sandeep Chaudhary LIVE: ata na pata..mil gae lakhon matdata? | UP SSR | Akhilesh | EC | SI",
-   "since": "2026-12-16T13:29:03Z",
+   "id": "ys3E_IF5zTs",
+   "t": "Rahul Gandhi Press Conference LIVE: Chhattisgarh mudde par bharke rahul gandhi | BJP | Rai",
+   "since": "2026-12-16T16:06:17Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -30,30 +30,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "qWySHdfAm5Y",
-   "t": "Today Big Breaking News LIVE: aaj ki 100 bari khabren LIVE | PM Modi Belgium Visit |Rahul ",
-   "since": "2026-12-16T18:27:20Z",
+   "id": "ODMREI7K52o",
+   "t": "CM Kamal Yojana Big News LIVE : 'CM kamal' yojna ke lie yupi men muslim mahilaon men macha",
+   "since": "2026-12-16T16:45:17Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "mKNaVKG5Fps",
-   "t": "Aman Chopra Debate: India US Trade Deal | PM Modi | CM Yogi | Rahul Gandhi | Akhilesh Yada",
-   "since": "2026-12-16T16:15:36Z",
+   "id": "aV-UEKSQTcA",
+   "t": "Aaj Ki Taja Khabar LIVE : India UE Trade Deal | PM Modi Belgium Visit | Trade Deal Explain",
+   "since": "2026-12-16T23:26:57Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "e8G095TY_D0",
-   "t": "India EU Trade Deal LIVE | India Signs Free-Trade Agreement With European Union | LIVE Upd",
-   "since": "2026-12-16T15:20:22Z",
+   "id": "eqRysjp_jAw",
+   "t": "Congress' 'Solo' Signal: Plan Or Pressure Tactic? | The Buck Stops Here LIVE",
+   "since": "2026-12-16T14:31:27Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "TUbjdbaiYm8",
-   "t": "Rajdeep Sardesai Show Live: India-EU Sign Trade Deal | Cong Neta Shot Dead | Tribal Protes",
-   "since": "2026-12-16T15:58:48Z",
+   "id": "NJlzOZb_W-M",
+   "t": "India-EU Deal Live News: India-EU Trade Deal Sealed in Brussels | 'Mother Of All Deals' | ",
+   "since": "2026-12-16T17:50:20Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "3CMKtdUmyPU",
-   "t": "Donald Trump LIVE | 'Within Next 24...', Trump Stuns World With HUGE Announcement; US In S",
-   "since": "2026-12-16T15:13:59Z",
+   "id": "RSCzavzdTDM",
+   "t": "LIVE: Marco Rubio WALKS OUT Mid-Briefing! Chaos Erupts at the White House | US NEWS Live",
+   "since": "2026-12-16T23:50:46Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -104,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "3_p0Q-fXY5Y",
-   "t": "US-Iran War LIVE: Tanker Sinks Off Djibouti, Tehran Threatens Us Warships Amid Naval Block",
-   "since": "2026-12-16T20:23:11Z",
+   "id": "BMEXvrgMT18",
+   "t": "Live: Haiti Gang War Explodes: 3 Salvadoran Soldiers Killed in Bukele's Expanding Military",
+   "since": "2026-12-16T20:04:08Z",
    "src": "Firstpost",
    "lang": "en"
   },
