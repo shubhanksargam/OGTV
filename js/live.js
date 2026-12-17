@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "SEt5FoLDGTc",
-   "t": "Bulldozer Action After Hindu Killing LIVE: rahul ki hatya karne vale muslimon par shuru hu",
-   "since": "2026-12-17T13:03:34Z",
+   "id": "y44Ak7BNr0Y",
+   "t": "Pakistan Breaking News LIVE: sham 7 bajte hi pakistan se aaee bari khabar, puri duniya cha",
+   "since": "2026-12-17T13:29:00Z",
    "src": "Zee News",
    "lang": "hi"
   },
