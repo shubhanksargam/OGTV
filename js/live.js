@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "qRKRPD1jah8",
-   "t": "SP Congress Seat Sharing Clash UP Election LIVE: Akhilesh Yadav ko jhatka! | Rahul | Sande",
-   "since": "2026-12-17T13:56:15Z",
+   "id": "aUOkEbMBjxs",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 18 December",
+   "since": "2026-12-17T22:48:02Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "WjabX5r2WTc",
-   "t": "US SENATE LIVE: TRUMP'S EPSTEIN FILES VETO OVERRIDE | SENATE VOTE LIVE | 415–5 HOUSE VOTE ",
-   "since": "2026-12-17T16:42:06Z",
+   "id": "PU4EiF6s_BE",
+   "t": "US Senate Showdown: Ossoff Erupts, Hegseth Stumbles Over Iran War Claims At Senate Hearing",
+   "since": "2026-12-17T18:59:55Z",
    "src": "CNN-News18",
    "lang": "en"
   }
