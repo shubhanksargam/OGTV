@@ -2,23 +2,23 @@
 const LIVE = {
  "news": [
   {
-   "id": "ZkrOYyQKv9Y",
-   "t": "Superfast News LIVE: bari khabren phataphat andaj men | UP Elections | PM Modi | Rahul Gan",
-   "since": "2026-12-17T01:30:45Z",
+   "id": "Ssn2eBI4hoo",
+   "t": "UP Politics LIVE Updates: yogi kaibinet ki baithak men nahin pahunche Sanjay Nishad, ghar ",
+   "since": "2026-12-17T04:43:26Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "F2f0KsIzsF8",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 17 December",
-   "since": "2026-12-17T01:09:46Z",
+   "id": "ixaMv6nLoow",
+   "t": "Aaj Ki Taja Khabar LIVE: 9 baje ki 100 khabren, neta ko mari goli, kohre ka kahar shuru! |",
+   "since": "2026-12-17T03:36:26Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "hBPM6Lttf6M",
-   "t": "India-EU Trade Deal LIVE: kar, dava aur ghariyan hongi sasti! aa gaee bari khabar | PM Mod",
-   "since": "2026-12-17T01:28:30Z",
+   "id": "oPoh5csla7U",
+   "t": "Today Breaking News LIVE | India EU Trade Deal | Rahul Gandhi | PM Modi | UP Election 2027",
+   "since": "2026-12-17T03:13:02Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,17 +30,24 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "lD8-GUn9OkE",
-   "t": "Today Big Breaking News LIVE: aaj ki 100 bari khabren LIVE | PM Modi Belgium Visit |CM Kam",
-   "since": "2026-12-17T02:46:17Z",
+   "id": "Y7XwPl6awOI",
+   "t": "CM Kamal Yojana Big News LIVE: in mahilaon ko nahin milega 10,000! ka labh! bari khabar | ",
+   "since": "2026-12-17T04:33:06Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "aV-UEKSQTcA",
-   "t": "Aaj Ki Taja Khabar LIVE : India UE Trade Deal | PM Modi Belgium Visit | Trade Deal Explain",
-   "since": "2026-12-16T23:26:57Z",
+   "id": "VlZpmhgULxo",
+   "t": "Asansol Coal Mine Blast Live Update: 96 ghante men 33 shav baramad, Rescue Operation jari,",
+   "since": "2026-12-17T04:40:09Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "h1xkvOe9T80",
+   "t": "News Punch LIVE: DD News",
+   "since": "2026-12-17T05:00:23Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -65,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "W2LU9olE86g",
-   "t": "US-Iran War LIVE: US Test-Fires Nuclear-Capable ICBM Amid Rising Tensions | Trump Live | U",
-   "since": "2026-12-17T03:37:29Z",
+   "id": "NDJ6Ea2q2js",
+   "t": "Donald Trump LIVE | 'Within Next 24...', Trump Stuns World With HUGE Announcement; US In S",
+   "since": "2026-12-17T01:34:41Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -81,10 +88,17 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "tv6vpRDhqLY",
-   "t": "Weather update live: aaj ka mausam apdet | weather forecast | weather news |",
-   "since": "2026-12-17T03:28:52Z",
+   "id": "cacb67kuGfM",
+   "t": "How To Apply CM Kamal Yojna Live: yupi men CM kamal yojna ko lekar bari jankari ! | CM Yog",
+   "since": "2026-12-17T05:03:54Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "ag1rrUGC_nw",
+   "t": "Sanjay Nishad Protest: lakhnaoo men nishad parti ka pradarshan, vidhanasbha gherav LIVE | ",
+   "since": "2026-12-17T04:54:51Z",
+   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -125,9 +139,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "GxEiMUZoHrQ",
-   "t": "LIVE: Trump DEMANDS Zelensky Quit! \"Then He Should Do It!\" Bombshell G20 Showdown",
-   "since": "2026-12-17T01:41:03Z",
+   "id": "ncdA0eYwS6Q",
+   "t": "Sara Duterte Verdict LIVE | Philippine Senate Begins Crucial Verdict Vote | Duterte Impeac",
+   "since": "2026-12-17T05:04:09Z",
    "src": "Mint",
    "lang": "en"
   },
