@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "2YEnt_7_HkQ",
-   "t": "Sandeep Chaudhary LIVE: siton par sangram..idhar bhi,udhar bhi? | UP Election 2027 | Sanja",
-   "since": "2026-12-17T13:36:46Z",
+   "id": "DNmKIkQeRO8",
+   "t": "Sandeep Chaudhary LIVE: 'donon bhaee'..kiski tabahi? | Akhilesh Yadav | Rahul Gandhi | UP ",
+   "since": "2026-12-17T13:29:19Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -65,16 +65,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "egNk5ODiUUA",
-   "t": "BREAKING NEWS LIVE: Trump Warns Iran | US Could Capture Iran Tonight? | Trump Speech LIVE",
-   "since": "2026-12-17T17:13:57Z",
+   "id": "pfTQQHizlbg",
+   "t": "US NEWS LIVE: Oval Office Emergency Broadcast, Trump Drops Historic White House Bombshell",
+   "since": "2026-12-17T18:12:02Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "867pb3zuqt4",
-   "t": "US HOUSE LIVE: CONGRESS VOTES TO OVERRIDE TRUMP'S VETO | EPSTEIN FILES SHOWDOWN | TRANSPAR",
-   "since": "2026-12-17T13:39:25Z",
+   "id": "WjabX5r2WTc",
+   "t": "US SENATE LIVE: TRUMP'S EPSTEIN FILES VETO OVERRIDE | SENATE VOTE LIVE | 415–5 HOUSE VOTE ",
+   "since": "2026-12-17T16:42:06Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -104,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "SUc8KxGH0lo",
-   "t": "LIVE BREAKING: Sara Duterte Impeached | Senate Convicts, Ousts Her From Office In Historic",
-   "since": "2026-12-17T10:04:02Z",
+   "id": "PYFiutQQsJ0",
+   "t": "US Iran War LIVE: Iran Claims Capture of Another Drone Boat in Hormuz | Vantage on Firstpo",
+   "since": "2026-12-17T15:28:43Z",
    "src": "Firstpost",
    "lang": "en"
   },
