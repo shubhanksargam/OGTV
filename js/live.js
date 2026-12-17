@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "hBPM6Lttf6M",
-   "t": "India-EU Trade Deal LIVE: kar, dava aur ghariyan hongi sasti! aa gaee bari khabar | PM Mod",
-   "since": "2026-12-17T01:28:30Z",
+   "id": "jpoII2sq2cs",
+   "t": "Aaj Ki Taaza Khabar LIVE: 17 December 2026 | India EU Trade Deal | Rahul Gandhi | PM Modi ",
+   "since": "2026-12-17T02:03:49Z",
    "src": "NDTV India",
    "lang": "hi"
   },
