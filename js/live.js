@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "yJBaMyDAV_g",
-   "t": "Congress-BSP Alliance ?, News LIVE: kisi ne socha nahin kangres ye kar degi dekhti rah gae",
-   "since": "2026-12-18T15:08:29Z",
+   "id": "QxuIEsbuHOc",
+   "t": "SP-Congress Seat Sharing News LIVE: rat hote hi kangreska ailan, 100 siten nahin to tutega",
+   "since": "2026-12-18T18:04:45Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "cl6CjgLEQBY",
-   "t": "NDTV Live: Amit Shah Reaches Sharad Pawar Residence After Delimitation Bill| Shah Meets Sh",
-   "since": "2026-12-18T11:57:40Z",
+   "id": "xCsjVUD4qe4",
+   "t": "Vandalur Tiger | NDTV Focus: Autobiography Of A Runaway Tiger",
+   "since": "2026-12-18T16:59:49Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
