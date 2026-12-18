@@ -2,16 +2,16 @@
 const LIVE = {
  "news": [
   {
-   "id": "X2LA0dvMyt4",
-   "t": "Asansol Coal Mine Rescue LIVE Updates: aasansol koyla khadan men reskyu jari, ostreliya se",
-   "since": "2026-12-18T04:32:41Z",
+   "id": "pFGIV5wxOzA",
+   "t": "PM Modi Meeting On Asansol Mine Accident: aasansol hadse ko lekar piem modi ne eyarport pa",
+   "since": "2026-12-18T07:25:00Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "UjujQpbQ_wI",
-   "t": "Guru Randhawa House Firing LIVE Footage: phayring ke CCTV ne urae hosh! | Gurdaspur | Gold",
-   "since": "2026-12-18T06:38:57Z",
+   "id": "rOiiySu3Zfo",
+   "t": "NDA-Nishad Party Clash LIVE: rajbhar ne kiya bara ailan! | RLD | Jayant Chaudhary | SBSP |",
+   "since": "2026-12-18T05:29:31Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -23,16 +23,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "BkYLhiFkQBc",
-   "t": "🔴 Big Breaking News On sambhal Masjid LIVE: sanbhal masjid vivad par SC ka bara phaisla |",
-   "since": "2026-12-18T05:40:18Z",
+   "id": "E48a7LaUMnM",
+   "t": "Kahani Kursi Ki LIVE | Saurav Sharma: masjid kameti ko jhatka, sarve ka khula rasta! Shahi",
+   "since": "2026-12-18T07:29:31Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "2COdWGMwtEo",
-   "t": "CM Kamal Yojana Big News LIVE: 'CM kamal' yojna ke lie yupi men muslim mahilaon ki bhari b",
-   "since": "2026-12-18T05:21:21Z",
+   "id": "px0TBUpj-z0",
+   "t": "Today Big Breaking News LIVE: aaj ki 100 bari khabren LIVE | PM Modi Belgium Visit |Rahul ",
+   "since": "2026-12-18T06:01:47Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -41,6 +41,13 @@ const LIVE = {
    "t": "Akhilesh Yadav on News18 India Chaupal UP 2026 Live: NEWS18 indiya chaupal ke manch par ak",
    "since": "2026-12-18T06:44:37Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "R58bWMMUD_k",
+   "t": "Mid Day Prime LIVE : Asansol khadan hadsa | PM Modi ne ki High Level baithak | PM modi ne ",
+   "since": "2026-12-18T07:29:02Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -81,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "N6WM6KKP9x4",
-   "t": "CM Kamal Yojana LIVE Updates : kamal yojna ka aavedan karte samay in baton ka rakhen dhyan",
-   "since": "2026-12-18T06:22:11Z",
+   "id": "FLNkR1aLOME",
+   "t": "Asansol Mine Accident LIVE Updates : aasansol khadan men maut ka tandav! | Asansol Rescue ",
+   "since": "2026-12-18T07:28:57Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -104,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "xT1fxyGcJS4",
-   "t": "US WAR LIVE: Iran Attacks 8 Tankers In Record Gulf Assault As Pezeshkian Warns Of US Econo",
-   "since": "2026-12-18T02:00:32Z",
+   "id": "i5krOCqMe6c",
+   "t": "LIVE | 8 Tankers Hit In 24 Hours, US Drone Downed: Iran Taking Control Of Hormuz? | Firstp",
+   "since": "2026-12-18T06:30:12Z",
    "src": "Firstpost",
    "lang": "en"
   },
