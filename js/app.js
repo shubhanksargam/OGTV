@@ -868,9 +868,9 @@ function wakeUI(strip){mixWake();
 // phone the tap that brings them back does only that (as in full screen), it doesn't also pause
 let smallTimer=0, idleTap=false;
 function wakeSmall(wait=3000){const sc=$("screen"); clearTimeout(smallTimer); mixWake(); if(isFull()) return; sc.classList.remove("ui-idle");
-  smallTimer=setTimeout(()=>{if(!isFull()) sc.classList.add("ui-idle")},wait)}
+  smallTimer=setTimeout(function idle(){if(isFull()) return; if(document.querySelector("#lxStrip:hover,.lxs-a:hover")){smallTimer=setTimeout(idle,1000); return} sc.classList.add("ui-idle")},wait)} // not while the mouse is on Latest Mix's row: that would slide it down from under a click (css)
 $("screen").addEventListener("pointerdown",e=>{if(e.target.closest("#lxStrip")) return; if(e.pointerType!=="mouse"&&!e.target.closest("button")) mixQuiet=false; idleTap=e.pointerType!=="mouse"&&($("screen").classList.contains("ui-idle")||CHANNELS[cur].menu&&!mixOpen()); wakeSmall()},{passive:true});
-$("screen").addEventListener("pointermove",e=>{if(e.pointerType==="mouse") wakeSmall()},{passive:true});
+$("screen").addEventListener("pointermove",e=>{if(e.pointerType==="mouse"&&!e.target.closest("#lxStrip,.lxs-a")) wakeSmall()},{passive:true}); // on Latest Mix's row, the buttons stay away and the row where it is (css: it slides down once they fade)
 $("screen").addEventListener("mouseleave",()=>wakeSmall(800));
 $("screen").addEventListener("focusin",()=>wakeSmall());
 wakeSmall();

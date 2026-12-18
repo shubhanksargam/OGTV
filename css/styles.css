@@ -1271,6 +1271,12 @@ html.terms-lock,html.terms-lock body{overflow:hidden}
    above it; with the channel list up, from the bottom: the list, the videos, the buttons. --lxs-h is the row's height,
    which app.js measures (it is smaller on a phone). On the narrowest phones From start and the sound button still sit a
    row above the others, as they do without the mix */
+/* The page's smaller TV, the plain look (by report, 19 Dec 2026: "in normal mode minimized for latest mix, the mix thread comes in the
+   center", then "once the max and mix icons go away, it should slide down"): the row stays 44 px up, clear of the buttons, while they
+   are there, and slides down to the foot once they fade (.ui-idle), so on a phone's 190 px picture it no longer sits across the
+   middle. It doesn't move while the pointer is on it (js/app.js wakeSmall), which would take it from under a click */
+.room:not(:fullscreen):not(.pseudo-fs) .screen:not(.retro):not(.pseudo-fs):not(:fullscreen).lxs-on :is(.lxs,.lxs-a){transition:opacity .25s ease,transform .45s cubic-bezier(.22,1,.36,1)}
+.room:not(:fullscreen):not(.pseudo-fs) .screen.ui-idle:not(.retro):not(.pseudo-fs):not(:fullscreen).lxs-on :is(.lxs,.lxs-a){transform:translateY(44px)}
 .screen:is(.pseudo-fs,:fullscreen).lxs-on :is(.lxs,.lxs-a){bottom:0}
 .screen:is(.pseudo-fs,:fullscreen).lxs-on :is(.fs,.sound,.retro-fs,.help-fs,.radio-fs,.start-fs,.pause-fs,.share-fs){bottom:calc(6px + var(--lxs-h,74px))}
 .screen:is(.pseudo-fs,:fullscreen).strip-on :is(.lxs,.lxs-a){bottom:calc(5vh + 110px)}
