@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "yJBaMyDAV_g",
-   "t": "Congress-BSP Alliance ?, News LIVE: kisi ne socha nahin kangres ye kar degi dekhti rah gae",
-   "since": "2026-12-18T15:08:29Z",
+   "id": "QxuIEsbuHOc",
+   "t": "SP-Congress Seat Sharing News LIVE: rat hote hi kangreska ailan, 100 siten nahin to tutega",
+   "since": "2026-12-18T18:04:45Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -24,15 +24,15 @@ const LIVE = {
   },
   {
    "id": "bIiiydF2pJ4",
-   "t": "Aaj Ki Baat LIVE | Rajat Sharma : bhagvat ke hindu rashtr par kya ? | Mohan Bhagwat On Hin",
+   "t": "Aaj Ki Baat LIVE | Rajat Sharma : bhagvat ke hindu rashtr men kya ? | Mohan Bhagwat On Hin",
    "since": "2026-12-18T14:59:44Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "b5ypJcX-vl0",
+   "id": "0U0M3NUqtTk",
    "t": "Today Big Breaking News LIVE:aaj ki 100 bari khabren LIVE | India Trade Deal| PM Modi| UP ",
-   "since": "2026-12-18T16:38:43Z",
+   "since": "2026-12-18T17:52:10Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -41,13 +41,6 @@ const LIVE = {
    "t": "Sau Baat Ki Ek Baat with Kishore Ajwani Live: Amritsar Blast | SIR Form | Asansol Coal Min",
    "since": "2026-12-18T14:08:49Z",
    "src": "News18 India",
-   "lang": "hi"
-  },
-  {
-   "id": "NhPvO081sL8",
-   "t": "LIVE Do Took: bharat ki jay jaykar, phir kyon hahakar? PM Modi | Congress | India-EU FTA |",
-   "since": "2026-12-18T16:32:44Z",
-   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -72,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "EEq6pppoHz0",
-   "t": "Rubio's Shocking Warning Live | Rubio's Iran Warning Stuns America | Trump Iran Showdown |",
-   "since": "2026-12-18T14:41:45Z",
+   "id": "MvvA_RRt_Kc",
+   "t": "LIVE | Trump Declares EMERGENCY From Whitehouse; Drops NUCLEAR Bombshell On Iran, Russia, ",
+   "since": "2026-12-18T17:36:13Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -87,13 +80,6 @@ const LIVE = {
   }
  ],
  "bihar": [
-  {
-   "id": "wphPzugEjb0",
-   "t": "Asansol Mine Accident Updates :aasansol khadan hadse men barha maut ka aankra!| Coal Mine ",
-   "since": "2026-12-18T16:13:07Z",
-   "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
   {
    "id": "HeIHxzphDQk",
    "t": "Asansol Coal Mine Blast: aasansol hadse men kaee bihariyon ki atki jan, hadse ki dardanank",
