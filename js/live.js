@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "EvNwXpJl-P8",
-   "t": "Saudi Arabia Under Attack LIVE: Houthis Target Jazan Power Plant as Kingdom Raises Alert |",
-   "since": "2026-12-18T01:55:03Z",
+   "id": "i3TXgM3PoSM",
+   "t": "Russia-Ukraine War LIVE: Putin Unleashes Monster Missile On Ukraine, Blasts Shake Kyiv | W",
+   "since": "2026-12-18T01:51:00Z",
    "src": "WION",
    "lang": "en"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Y3aNoQNe9ko",
-   "t": "LIVE: HAKEEM JEFFRIES SPEAKS AFTER HOUSE EPSTEIN FILES VETO OVERRIDE VOTE | 415–5 HOUSE VO",
-   "since": "2026-12-18T01:42:49Z",
+   "id": "1lWFNITsRWw",
+   "t": "US Senate Showdown: Ossoff Erupts, Hegseth Stumbles Over Iran War Claims At Senate Hearing",
+   "since": "2026-12-18T01:10:04Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -104,16 +104,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ku2m41lO7fQ",
-   "t": "Israel Protest Live: Netanyahu's Call for Demonstration Puts Eisenkot Government Under Pre",
-   "since": "2026-12-18T00:12:21Z",
+   "id": "xT1fxyGcJS4",
+   "t": "US WAR LIVE: Iran Attacks 8 Tankers In Record Gulf Assault As Pezeshkian Warns Of US Econo",
+   "since": "2026-12-18T02:00:32Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "EvNwXpJl-P8",
-   "t": "Saudi Arabia Under Attack LIVE: Houthis Target Jazan Power Plant as Kingdom Raises Alert |",
-   "since": "2026-12-18T01:55:03Z",
+   "id": "i3TXgM3PoSM",
+   "t": "Russia-Ukraine War LIVE: Putin Unleashes Monster Missile On Ukraine, Blasts Shake Kyiv | W",
+   "since": "2026-12-18T01:51:00Z",
    "src": "WION",
    "lang": "en"
   },
