@@ -9,30 +9,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "aUOkEbMBjxs",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 18 December",
-   "since": "2026-12-17T22:48:02Z",
+   "id": "kb0AHyguYfQ",
+   "t": "Rahul Gandhi LIVE: raili se sidha tasviren | Saharanpur | UP Election 2027 | Seat Sharing ",
+   "since": "2026-12-18T03:45:00Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "d1qZZNKUoSw",
-   "t": "Today Breaking News LIVE | PM Modi meets Zelensky| Rahul Gandhi | Priyanka | Sanjay Nishad",
-   "since": "2026-12-18T00:57:45Z",
+   "id": "Xnz1E1CuY6g",
+   "t": "Aaj Ki Taaza Khabar LIVE: 17 | PM Modi | Rahul Gandhi | Sanjay Nishad | UP Election 2027 |",
+   "since": "2026-12-18T01:03:58Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "axbp3aEE8Uk",
-   "t": "Aaj Ka Rashifal, 18 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
-   "since": "2026-12-18T01:52:25Z",
+   "id": "VZqyyLn6Yb8",
+   "t": "Aaj Ki Badi Khabar LIVE: Asansol Mine Rescue Operation | SC on Sambhal Masjid |CM Yogi | U",
+   "since": "2026-12-18T00:53:43Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "BXIHhCQ_lGg",
-   "t": "Aaj Ki Taaza Khabar LIVE: PM Modi | Sanjay Nishad Protest | Rahul Gandhi | War | Weather |",
-   "since": "2026-12-18T00:31:15Z",
+   "id": "T2riGmT1oDA",
+   "t": "CM Kamal Yojana Big News LIVE: UP me in mahilaon ko nahin milega 10,000! ka labh! |UP Wome",
+   "since": "2026-12-18T03:37:36Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -41,13 +41,6 @@ const LIVE = {
    "t": "Aaj Ki Taja Khabar LIVE : PM Modi | Rahul Gandhi | UP Election 2027 | CM Yogi | Breaking N",
    "since": "2026-12-17T23:39:58Z",
    "src": "News18 India",
-   "lang": "hi"
-  },
-  {
-   "id": "vcnl6TCDD5Q",
-   "t": "Naya Savera LIVE : bharat ki vyaparik haitrik | tin bari aarthik shaktiyon se vyapar samjh",
-   "since": "2026-12-18T02:28:56Z",
-   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -65,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "7ks62WzDLpc",
-   "t": "US-Iran War LIVE: US Sends 40,000 Heavy Bombs To Israel, Massive Joint Strike On Iran Soon",
-   "since": "2026-12-17T08:49:39Z",
+   "id": "EvNwXpJl-P8",
+   "t": "Saudi Arabia Under Attack LIVE: Houthis Target Jazan Power Plant as Kingdom Raises Alert |",
+   "since": "2026-12-18T01:55:03Z",
    "src": "WION",
    "lang": "en"
   },
@@ -88,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "iWEVfiL-ERo",
-   "t": "CM Kamal Yojna Portal Launch Live: CM kamal yojna ka proses janie | CM Yogi | UP Election ",
-   "since": "2026-12-18T02:28:53Z",
+   "id": "OSZpSVDGlbc",
+   "t": "Asansol Mine Accident LIVE Updates : aasansol khadan men maut ka tandav! | Asansol Rescue ",
+   "since": "2026-12-18T03:29:31Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -111,23 +104,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "xT1fxyGcJS4",
-   "t": "US WAR LIVE: Iran Attacks 8 Tankers In Record Gulf Assault As Pezeshkian Warns Of US Econo",
-   "since": "2026-12-18T02:00:32Z",
+   "id": "QtpYefdA8HI",
+   "t": "Iran's Biggest Hormuz Assault Hits Multiple Tankers in Record Strike Wave | Big Headlines ",
+   "since": "2026-12-18T03:08:57Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "7ks62WzDLpc",
-   "t": "US-Iran War LIVE: US Sends 40,000 Heavy Bombs To Israel, Massive Joint Strike On Iran Soon",
-   "since": "2026-12-17T08:49:39Z",
+   "id": "EvNwXpJl-P8",
+   "t": "Saudi Arabia Under Attack LIVE: Houthis Target Jazan Power Plant as Kingdom Raises Alert |",
+   "since": "2026-12-18T01:55:03Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "F9-Q2uTG-8g",
-   "t": "LIVE: Lutnick Points Fingers At Bessent? \"I Was Not The Holdup\" In Senate Showdown | NVIDI",
-   "since": "2026-12-18T02:49:02Z",
+   "id": "htEarFzVtP8",
+   "t": "Hakeem Jeffries LIVE: \"Trump Has Lost!\" Jeffries' Explosive Reaction After Epstein Files V",
+   "since": "2026-12-18T03:28:24Z",
    "src": "Mint",
    "lang": "en"
   },
