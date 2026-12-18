@@ -847,7 +847,14 @@ kbd{font-family:var(--body);border:1px solid var(--line);border-radius:4px;paddi
 .about a{color:var(--marigold)}.about a:hover{color:#ffc27a}
 .about .credit{border-top:1px solid var(--line);padding-top:16px;font-size:.82rem;letter-spacing:.04em;color:var(--muted);opacity:.85;
   display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:none} /* the whole width: the icon at the far right */
-/* OGTV on YouTube: an icon on the right (by request), thin line like the others, gold on hover */
+/* OGTV on Instagram and X (by request, 18 Dec 2026: "at the bottom", "style should be minimal"): two line icons at the right of the
+   footer's last row, thin like the others, warm white, gold on hover; each a 40 px target, the last flush with the edge */
+.about .social{display:inline-flex;gap:2px;margin-right:-10px}
+.about .social a{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:999px;color:var(--ink)}
+@media (hover:hover){.about .social a:hover{color:var(--marigold)}}
+/* and in the phone app's About, under what the app is */
+.ab-social{display:flex;gap:2px;margin:12px 0 2px -10px}
+.ab-social a{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:999px;color:var(--ink)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
 /* Retro full screen: the whole set as big as the display allows, always in its landscape shape (side panel,
