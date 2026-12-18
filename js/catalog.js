@@ -1,5 +1,15 @@
 /* ---------- Catalog: real YouTube uploads, tagged so rules can select them ---------- */
 const CATALOG = [
+  // Satyajit Ray on Classics' "Indian masters" hours (by request, 19 Dec 2026): official uploads that play on other sites, besides
+  // those the "Satyajit Ray films" playlists bring (scripts/feeds.json). Bengali films are "multi"; Sadgati is in Hindi; Two has no words
+  {id:"7s67L5HGw3I",t:"Pather Panchali (1955) · Satyajit Ray",cat:"masters",lang:"multi",min:123,src:"Bengali Movies- Angel Digital",pub:"2026-01-19"},
+  {id:"n5V7r7lTCO0",t:"Aparajito (1956) · Satyajit Ray, with English subtitles",cat:"masters",lang:"multi",min:100,src:"Bengali Movies with English Subtitle",pub:"2026-06-29"},
+  {id:"5XCCxMJgh4c",t:"Apur Sansar: The World of Apu (1959) · Satyajit Ray",cat:"masters",lang:"multi",min:102,src:"Shemaroo Bengali",pub:"2024-09-22"},
+  {id:"qzGgR_Yb1WE",t:"Devi (1960) · Satyajit Ray",cat:"masters",lang:"multi",min:95,src:"Shemaroo Bengali",pub:"2024-09-21"},
+  {id:"HORb6BwyHkY",t:"Seemabaddha (1971) · Satyajit Ray, with English subtitles",cat:"masters",lang:"multi",min:105,src:"Bengali Movies with English Subtitle",pub:"2021-04-23"},
+  {id:"Xjyh0O0-XIs",t:"Hirak Rajar Deshe (1980) · Satyajit Ray, with English subtitles",cat:"masters",lang:"multi",min:111,src:"Bengali Movies with English Subtitle",pub:"2024-03-29"},
+  {id:"gZSczRE8xNg",t:"Sadgati (1981) · Satyajit Ray",cat:"masters",lang:"hi",min:46,src:"Doordarshan Sahyadri",pub:"2021-01-14"},
+  {id:"zACGLjd9JNY",t:"Two: A Film Fable (1964) · Satyajit Ray",cat:"masters",lang:"multi",min:13,src:"Oscars",pub:"2016-05-02"},
   // Bhakti
   // Hanuman Chalisa, for Bhakti's morning slot (official uploads)
   {id:"AETFvQonfV8",t:"Hanuman Chalisa · Gulshan Kumar, Hariharan",cat:"bhakti",tag:"chalisa",lang:"hi",min:10,src:"T-Series Bhakti Sagar"},
