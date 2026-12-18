@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "WEh9oIla-IE",
-   "t": "Pakra gaya chhattisgarh vidhanasbha hamle ka ‘mastarmaind’? bari khabarLIVE | Chhattisgarh",
-   "since": "2026-12-18T10:28:29Z",
+   "id": "YDfdQuV4o8s",
+   "t": "Chhattisgarh vidhanasbha hamle ke ‘mastarmaind’ ka bara kabulnama? LIVE Chhattisgarh Vidha",
+   "since": "2026-12-18T13:06:29Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "aV1JvEYbV9g",
+   "id": "PpbxgHzTugk",
    "t": "Today Big Breaking News LIVE:aaj ki 100 bari khabren LIVE | India Trade Deal| PM Modi| UP ",
-   "since": "2026-12-18T13:11:40Z",
+   "since": "2026-12-18T14:12:27Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,23 +44,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "uHLznpOZNoc",
-   "t": "LIVE Special Show: mega dils, global kanekt, indiyan impaikt | PM Modi | India-EU FTA | BT",
-   "since": "2026-12-18T13:31:54Z",
+   "id": "i8kV_FDcb2M",
+   "t": "LIVE News Night: Trade Deal ki haitrik, 50 phisdi bajar tak pahunch | PM Modi | Asansol | ",
+   "since": "2026-12-18T14:26:04Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "mszMxRp5poI",
-   "t": "LIVE: CM Vijay | High Court Warns Vijay Government Of President's Rule Over Non-Compliance",
-   "since": "2026-12-18T13:10:39Z",
+   "id": "7b3ZlCxo_Ck",
+   "t": "UP Elections News LIVE: Rahul-Akhilesh Alliance In Trouble: Who Needs Whom More In UP? | S",
+   "since": "2026-12-18T12:32:49Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "GvNhdU-NmmI",
-   "t": "Asansol Tragedy News Live: Blood On Whose Hands? West Bengal | Mine Workers | Chinakuri Ne",
-   "since": "2026-12-18T13:46:34Z",
+   "id": "6YaXQhBCxSU",
+   "t": "Live: Opposition Cracks Turn Into Chasm | Rahul Gandhi | INDIA bloc | NCP (SP) | RJD | Sha",
+   "since": "2026-12-18T14:09:17Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -95,6 +95,13 @@ const LIVE = {
    "lang": "hi"
   },
   {
+   "id": "XtcckqV7bmk",
+   "t": "Lalu Yadav VIP Bungalow: lalu parivar par sarkar meharban",
+   "since": "2026-12-18T14:28:27Z",
+   "src": "Zee Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
    "id": "HeIHxzphDQk",
    "t": "Asansol Coal Mine Blast: aasansol hadse men kaee bihariyon ki atki jan, hadse ki dardanank",
    "since": "2026-12-18T13:32:52Z",
@@ -111,9 +118,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "J1YQuXocoy4",
-   "t": "LIVE: Trump Says He Has ‘Nothing to Hide’ After Congress Overrides Epstein Veto | IGR",
-   "since": "2026-12-18T12:11:35Z",
+   "id": "wSldgwc3yFk",
+   "t": "Trump vs Congress LIVE: US Congress Defies Trump, Forces Release of More Epstein Files | I",
+   "since": "2026-12-18T13:28:44Z",
    "src": "IGR",
    "lang": "en"
   },
