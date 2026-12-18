@@ -23,16 +23,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "xZBnAoEM1rU",
-   "t": "Aaj Ki Baat LIVE | Rajat Sharma: EU se phri tred egriment ka bharat ko kya-kya phayda mile",
-   "since": "2026-12-17T15:00:05Z",
-   "src": "India TV",
-   "lang": "hi"
-  },
-  {
-   "id": "seahRYG8Y7c",
-   "t": "Bulldozer Action After Hindu Killing LIVE: rahul gayri hatyakand men aisa ekshan, kisi ne ",
-   "since": "2026-12-17T15:52:38Z",
+   "id": "BXIHhCQ_lGg",
+   "t": "Aaj Ki Taaza Khabar LIVE: PM Modi | Sanjay Nishad Protest | Rahul Gandhi | War | Weather |",
+   "since": "2026-12-18T00:31:15Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -81,9 +74,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "shxct7zbQrE",
-   "t": "Iran America War LIVE: eeran amerika yuddh ka bara apdet!| Netanyahu | Trump | Houthis Sau",
-   "since": "2026-12-17T18:04:06Z",
+   "id": "z-8rmYCZ6Cs",
+   "t": "CM Kamal Yojana LIVE Updates : kamal yojna ka aavedan karte samay in baton ka rakhen dhyan",
+   "since": "2026-12-17T15:30:10Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -118,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "TFxhV7qAvM4",
-   "t": "LIVE: Andy Burnham Sets Out Long-Term Vision For Britain | UK PARLIAMENT",
-   "since": "2026-12-17T12:06:17Z",
+   "id": "ncdA0eYwS6Q",
+   "t": "Sara Duterte Verdict LIVE | Philippine Senate Begins Crucial Verdict Vote | Duterte Impeac",
+   "since": "2026-12-17T05:04:09Z",
    "src": "Mint",
    "lang": "en"
   },
