@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "QxuIEsbuHOc",
-   "t": "SP-Congress Seat Sharing News LIVE: rat hote hi kangreska ailan, 100 siten nahin to tutega",
-   "since": "2026-12-18T18:04:45Z",
+   "id": "lVL30r3wLsA",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 19 December",
+   "since": "2026-12-18T22:32:44Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "xCsjVUD4qe4",
-   "t": "Vandalur Tiger | NDTV Focus: Autobiography Of A Runaway Tiger",
-   "since": "2026-12-18T16:59:49Z",
+   "id": "cl6CjgLEQBY",
+   "t": "NDTV Live: Amit Shah Reaches Sharad Pawar Residence After Delimitation Bill| Shah Meets Sh",
+   "since": "2026-12-18T11:57:40Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
