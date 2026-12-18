@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "d1J8M5QQZn0",
-   "t": "Nishad Party Big Demand In UP Election 2027 LIVE: aakhiri ghante men phir palte nishad? | ",
-   "since": "2026-12-18T04:59:32Z",
+   "id": "UjujQpbQ_wI",
+   "t": "Guru Randhawa House Firing LIVE Footage: phayring ke CCTV ne urae hosh! | Gurdaspur | Gold",
+   "since": "2026-12-18T06:38:57Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -37,9 +37,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "-88lbpYPneo",
-   "t": "Sambhal Mosque Case LIVE: sanbhal masjid par suprim kort ka bara aadesh | Supreme Court | ",
-   "since": "2026-12-18T06:00:14Z",
+   "id": "XYXmktejOVw",
+   "t": "Akhilesh Yadav on News18 India Chaupal UP 2026 Live: NEWS18 indiya chaupal ke manch par ak",
+   "since": "2026-12-18T06:44:37Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -104,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "QtpYefdA8HI",
-   "t": "Iran's Biggest Hormuz Assault Hits Multiple Tankers in Record Strike Wave | Big Headlines ",
-   "since": "2026-12-18T03:08:57Z",
+   "id": "xT1fxyGcJS4",
+   "t": "US WAR LIVE: Iran Attacks 8 Tankers In Record Gulf Assault As Pezeshkian Warns Of US Econo",
+   "since": "2026-12-18T02:00:32Z",
    "src": "Firstpost",
    "lang": "en"
   },
