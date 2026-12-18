@@ -2,16 +2,16 @@
 const LIVE = {
  "news": [
   {
-   "id": "agEySQU8FUQ",
-   "t": "LIVE: Amit Shah Meets Sharad Pawar | Parliament Winter Session | Halla Bol With Anjana Om ",
-   "since": "2026-12-18T12:26:28Z",
+   "id": "XHr8dkeUciI",
+   "t": "Black & White With Anjana Om Kashyap LIVE: Sharad Pawar | Amit Shah | Rahul Gandhi | Guru ",
+   "since": "2026-12-18T15:23:48Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "eXk9uthRKX8",
-   "t": "Sandeep Chaudhary LIVE: 1.12 karor votar jur jana..kitni hakikat, kitna phasana? | UP SSR ",
-   "since": "2026-12-18T13:28:46Z",
+   "id": "yJBaMyDAV_g",
+   "t": "Congress-BSP Alliance ?, News LIVE: kisi ne socha nahin kangres ye kar degi dekhti rah gae",
+   "since": "2026-12-18T15:08:29Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -23,37 +23,37 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "_EbX52fhmuI",
-   "t": "Coffee Par Kurukshetra Live: yupi chunav men 403 sit ka anuman kya? yogi ke vot barh rahe ",
-   "since": "2026-12-18T12:58:42Z",
+   "id": "bIiiydF2pJ4",
+   "t": "Aaj Ki Baat LIVE | Rajat Sharma : bhagvat ke hindu rashtr par kya ? | Mohan Bhagwat On Hin",
+   "since": "2026-12-18T14:59:44Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "PpbxgHzTugk",
-   "t": "Today Big Breaking News LIVE:aaj ki 100 bari khabren LIVE | India Trade Deal| PM Modi| UP ",
-   "since": "2026-12-18T14:12:27Z",
+   "id": "owt7NISw8_A",
+   "t": "Congress Broken Alliance In UP? LIVE: yupi men kangres ne tora gathbandhan? sari sapa men ",
+   "since": "2026-12-18T14:30:22Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "4EWwsJ_QIbs",
-   "t": "Goonj with Arpita Aarya Live: Rahul Gandhi | UP Election | Akhilesh Yadav | Owaisi | Shara",
-   "since": "2026-12-18T11:14:36Z",
+   "id": "rIyyxBLASmQ",
+   "t": "Sau Baat Ki Ek Baat with Kishore Ajwani Live: Amritsar Blast | SIR Form | Asansol Coal Min",
+   "since": "2026-12-18T14:08:49Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "i8kV_FDcb2M",
-   "t": "LIVE News Night: Trade Deal ki haitrik, 50 phisdi bajar tak pahunch | PM Modi | Asansol | ",
-   "since": "2026-12-18T14:26:04Z",
+   "id": "TVU19qboLVQ",
+   "t": "DECODE Live: Sudhir Chaudhary | Asansol Mine Rescue | PM Modi | Avengers Doomsday | NCP Ra",
+   "since": "2026-12-18T15:29:23Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "7b3ZlCxo_Ck",
-   "t": "UP Elections News LIVE: Rahul-Akhilesh Alliance In Trouble: Who Needs Whom More In UP? | S",
-   "since": "2026-12-18T12:32:49Z",
+   "id": "zUYjFJ-EM5M",
+   "t": "Rahul Gandhi | PM Modi | The Wardrobe Wars: Who Needs 'Sole'-Searching ? The Buck Stops He",
+   "since": "2026-12-18T14:26:15Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "H10Jst6fWLw",
-   "t": "Russia-Ukraine War LIVE: Putin Destroys Major Kyiv Bridge As Attack On Ukrainian Capital C",
-   "since": "2026-12-18T09:20:59Z",
+   "id": "ByDf1RtkrKY",
+   "t": "LIVE | 8 Oil Tankers Hit in 24 Hours: Iran Threatens Preemptive Strikes on US Warships | G",
+   "since": "2026-12-18T15:28:54Z",
    "src": "WION",
    "lang": "en"
   },
@@ -88,17 +88,10 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "42cKG155oz4",
-   "t": "CM Kamal Yojna Portal Launch Live: yupi men aise milega 20,000 hajar jaldi se kar len ye k",
-   "since": "2026-12-18T12:28:52Z",
+   "id": "ywbX2iVlyFI",
+   "t": "Deepak Birua Death News : jharkhand ke mantri dipak biruaa ka nidhan, CM hemant soren ne j",
+   "since": "2026-12-18T15:23:09Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "XtcckqV7bmk",
-   "t": "Lalu Yadav VIP Bungalow: lalu parivar par sarkar meharban",
-   "since": "2026-12-18T14:28:27Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -118,16 +111,16 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "wSldgwc3yFk",
-   "t": "Trump vs Congress LIVE: US Congress Defies Trump, Forces Release of More Epstein Files | I",
-   "since": "2026-12-18T13:28:44Z",
+   "id": "XCPOUjXIF1E",
+   "t": "The Palki Sharma Show | December 18, 2026 | IGR | India Global Review",
+   "since": "2026-12-18T15:29:25Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "skufScD__7Y",
-   "t": "US WAR LIVE: 'Never Forgive Nor Forget...' Iran Issues Chilling Warning After Minab Strike",
-   "since": "2026-12-18T11:34:01Z",
+   "id": "n__grfQfWpc",
+   "t": "US Iran War LIVE: IRGC Hits 8 Ships in Hormuz Strait as It Prepares to Break US Blockade |",
+   "since": "2026-12-18T15:27:10Z",
    "src": "Firstpost",
    "lang": "en"
   },
