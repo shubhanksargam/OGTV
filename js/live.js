@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "b5ypJcX-vl0",
+   "id": "0U0M3NUqtTk",
    "t": "Today Big Breaking News LIVE:aaj ki 100 bari khabren LIVE | India Trade Deal| PM Modi| UP ",
-   "since": "2026-12-18T16:38:43Z",
+   "since": "2026-12-18T17:52:10Z",
    "src": "Zee News",
    "lang": "hi"
   },
