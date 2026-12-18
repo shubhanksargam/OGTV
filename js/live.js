@@ -16,10 +16,17 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "2YRG84lxdYQ",
-   "t": "Syed Suhail | Bharat Ki Baat Batata Hoon | yogi ka ekshan! nishad ka dharna khatm! | Sanja",
-   "since": "2026-12-17T15:17:59Z",
+   "id": "Xnz1E1CuY6g",
+   "t": "Aaj Ki Taaza Khabar LIVE: 17 | PM Modi | Rahul Gandhi | Sanjay Nishad | UP Election 2027 |",
+   "since": "2026-12-18T01:03:58Z",
    "src": "NDTV India",
+   "lang": "hi"
+  },
+  {
+   "id": "VZqyyLn6Yb8",
+   "t": "Aaj Ki Badi Khabar LIVE: Asansol Mine Rescue Operation | SC on Sambhal Masjid |CM Yogi | U",
+   "since": "2026-12-18T00:53:43Z",
+   "src": "India TV",
    "lang": "hi"
   },
   {
@@ -34,6 +41,13 @@ const LIVE = {
    "t": "Aaj Ki Taja Khabar LIVE : PM Modi | Rahul Gandhi | UP Election 2027 | CM Yogi | Breaking N",
    "since": "2026-12-17T23:39:58Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "AmQQHer-3dc",
+   "t": "LIVE: Sringaar Aarti of Prabhu Shri Ram Lalla from Ram Janmabhoomi, Ayodhya | 18th Decembe",
+   "since": "2026-12-18T00:59:53Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -65,9 +79,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "PU4EiF6s_BE",
-   "t": "US Senate Showdown: Ossoff Erupts, Hegseth Stumbles Over Iran War Claims At Senate Hearing",
-   "since": "2026-12-17T18:59:55Z",
+   "id": "867pb3zuqt4",
+   "t": "US HOUSE LIVE: CONGRESS VOTES TO OVERRIDE TRUMP'S VETO | EPSTEIN FILES SHOWDOWN | TRANSPAR",
+   "since": "2026-12-17T13:39:25Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -111,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ncdA0eYwS6Q",
-   "t": "Sara Duterte Verdict LIVE | Philippine Senate Begins Crucial Verdict Vote | Duterte Impeac",
-   "since": "2026-12-17T05:04:09Z",
+   "id": "0KvMQxjT19M",
+   "t": "Lutnick Senate Hearing LIVE: Nvidia Chip Exports Explode as Lutnick Faces Senate Grilling ",
+   "since": "2026-12-17T14:07:12Z",
    "src": "Mint",
    "lang": "en"
   },
