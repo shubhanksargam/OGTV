@@ -2,51 +2,58 @@
 const LIVE = {
  "news": [
   {
-   "id": "X2LA0dvMyt4",
-   "t": "Asansol Coal Mine Rescue LIVE Updates: aasansol koyla khadan men reskyu jari, ostreliya se",
-   "since": "2026-12-18T04:32:41Z",
+   "id": "rNK2lsz_cj4",
+   "t": "PM Modi Meeting On Asansol Mine Accident LIVE: piem modi ne eyarport par ki aasansol hadse",
+   "since": "2026-12-18T05:44:54Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "kb0AHyguYfQ",
-   "t": "Rahul Gandhi LIVE: raili se sidha tasviren | Saharanpur | UP Election 2027 | Seat Sharing ",
-   "since": "2026-12-18T03:45:00Z",
+   "id": "d1J8M5QQZn0",
+   "t": "Nishad Party Big Demand In UP Election 2027 LIVE: aakhiri ghante men phir palte nishad? | ",
+   "since": "2026-12-18T04:59:32Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "pB8yDKsO7EA",
-   "t": "Sanjay Nishad LIVE : achanak LIVE aae sanjay nishad, kar diya bara ailan | CM Yogi | BJP |",
-   "since": "2026-12-18T04:29:03Z",
+   "id": "q7Pl8p5SYxk",
+   "t": "NDTV 'POWER PLAY' Punjab | panjab ka josh, panjab ki soch | Punjab Development | NdtvIndia",
+   "since": "2026-12-18T05:26:13Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "VZqyyLn6Yb8",
-   "t": "Aaj Ki Badi Khabar LIVE: Asansol Mine Rescue Operation | SC on Sambhal Masjid |CM Yogi | U",
-   "since": "2026-12-18T00:53:43Z",
+   "id": "BkYLhiFkQBc",
+   "t": "🔴 Big Breaking News On sambhal Masjid LIVE: sanbhal masjid vivad par SC ka bara phaisla |",
+   "since": "2026-12-18T05:40:18Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "DD2wJmA_0UY",
-   "t": "CM Kamal Yojana Big Update LIVE: UP men in mahilaon ko milega 10,000 rupae ! |CM Yogi",
-   "since": "2026-12-18T02:02:21Z",
+   "id": "2COdWGMwtEo",
+   "t": "CM Kamal Yojana Big News LIVE: 'CM kamal' yojna ke lie yupi men muslim mahilaon ki bhari b",
+   "since": "2026-12-18T05:21:21Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "7V1RjWJWAn4",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 18 December",
-   "since": "2026-12-18T02:09:20Z",
+   "id": "MjYrV_DVl3g",
+   "t": "LIVE: dilli lautte hi ekshan men PM Modi, Asansol hadse par ki bari baithak | CM Suvendu A",
+   "since": "2026-12-18T05:10:05Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "R7BYwNdFRxU",
-   "t": "NDTV LIVE: PM Modi | TVK | CM Vijay | Rahul | Trump | Epstein Files | Russia-Ukraine Peace",
-   "since": "2026-12-18T01:41:03Z",
+   "id": "m6Y_zaiaIKY",
+   "t": "11 Baje LIVE : Asansol khadan hadse par High-Level Meeting | PM Modi ne Rescue Operation k",
+   "since": "2026-12-18T05:28:59Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "yVhdscVCbv4",
+   "t": "NDTV Power Play Punjab | Punjab Da Josh, Punjab Di Soch - The Big Political Showdown",
+   "since": "2026-12-18T05:30:32Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -58,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "EvNwXpJl-P8",
-   "t": "Saudi Arabia Under Attack LIVE: Houthis Target Jazan Power Plant as Kingdom Raises Alert |",
-   "since": "2026-12-18T01:55:03Z",
+   "id": "7ks62WzDLpc",
+   "t": "US-Iran War LIVE: US Sends 40,000 Heavy Bombs To Israel, Massive Joint Strike On Iran Soon",
+   "since": "2026-12-17T08:49:39Z",
    "src": "WION",
    "lang": "en"
   },
@@ -72,18 +79,18 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ImIE7WYe1A4",
-   "t": "US HOUSE LIVE: CONGRESS VOTES TO OVERRIDE TRUMP'S VETO | EPSTEIN FILES SHOWDOWN | TRANSPAR",
-   "since": "2026-12-18T02:14:22Z",
+   "id": "CYzHVHXWa7g",
+   "t": "Howard Lutnick hearing LIVE: Senators Grill Over Nvidia Chips & Jensen Huang Ties | AI | C",
+   "since": "2026-12-18T02:17:06Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "OSZpSVDGlbc",
-   "t": "Asansol Mine Accident LIVE Updates : aasansol khadan men maut ka tandav! | Asansol Rescue ",
-   "since": "2026-12-18T03:29:31Z",
+   "id": "sm7zwwOz-s0",
+   "t": "Asansol Mine Accident Updates : chinakuri koyla khadan men 11 bajne ke sath 6 aur shav mil",
+   "since": "2026-12-18T05:32:49Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -97,30 +104,30 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "v47BCh9SbXI",
-   "t": "The Palki Sharma Show | December 17, 2026 | IGR | India Global Review",
-   "since": "2026-12-17T15:29:20Z",
+   "id": "3YSEuvY3r2c",
+   "t": "The Palki Sharma Show LIVE: Modi Meets Zelensky | Dhaka Provokes India | Sara Duterte Impe",
+   "since": "2026-12-18T05:26:25Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "xT1fxyGcJS4",
-   "t": "US WAR LIVE: Iran Attacks 8 Tankers In Record Gulf Assault As Pezeshkian Warns Of US Econo",
-   "since": "2026-12-18T02:00:32Z",
+   "id": "QtpYefdA8HI",
+   "t": "Iran's Biggest Hormuz Assault Hits Multiple Tankers in Record Strike Wave | Big Headlines ",
+   "since": "2026-12-18T03:08:57Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "EvNwXpJl-P8",
-   "t": "Saudi Arabia Under Attack LIVE: Houthis Target Jazan Power Plant as Kingdom Raises Alert |",
-   "since": "2026-12-18T01:55:03Z",
+   "id": "7ks62WzDLpc",
+   "t": "US-Iran War LIVE: US Sends 40,000 Heavy Bombs To Israel, Massive Joint Strike On Iran Soon",
+   "since": "2026-12-17T08:49:39Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "iTc4jZixBHc",
-   "t": "LIVE: Putin WARNS The West! Russia's Deadly Sarmat Nuclear Missile Declared Operational",
-   "since": "2026-12-18T04:54:31Z",
+   "id": "EnyLEzj2fVw",
+   "t": "Qatar Military Parade LIVE: Qatar Shows Its Military Might! Grand National Day Parade In D",
+   "since": "2026-12-18T05:18:35Z",
    "src": "Mint",
    "lang": "en"
   },
