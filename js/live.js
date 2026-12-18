@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "xJXDu0a7lVk",
-   "t": "Black & White With Anjana Om Kashyap LIVE: Lawrence Bishnoi | Sanjay Nishad | PM Modi | BJ",
-   "since": "2026-12-17T15:22:35Z",
+   "id": "UVE65_JFEP8",
+   "t": "Superfast News LIVE: bari khabren phataphat andaj men | UP Elections | PM Modi | Rahul Gan",
+   "since": "2026-12-18T01:27:16Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,16 +16,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "Xnz1E1CuY6g",
-   "t": "Aaj Ki Taaza Khabar LIVE: 17 | PM Modi | Rahul Gandhi | Sanjay Nishad | UP Election 2027 |",
-   "since": "2026-12-18T01:03:58Z",
+   "id": "d1qZZNKUoSw",
+   "t": "Today Breaking News LIVE | PM Modi meets Zelensky| Rahul Gandhi | Priyanka | Sanjay Nishad",
+   "since": "2026-12-18T00:57:45Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "VZqyyLn6Yb8",
-   "t": "Aaj Ki Badi Khabar LIVE: Asansol Mine Rescue Operation | SC on Sambhal Masjid |CM Yogi | U",
-   "since": "2026-12-18T00:53:43Z",
+   "id": "axbp3aEE8Uk",
+   "t": "Aaj Ka Rashifal, 18 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
+   "since": "2026-12-18T01:52:25Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -44,53 +44,46 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "AmQQHer-3dc",
-   "t": "LIVE: Sringaar Aarti of Prabhu Shri Ram Lalla from Ram Janmabhoomi, Ayodhya | 18th Decembe",
-   "since": "2026-12-18T00:59:53Z",
-   "src": "DD News",
-   "lang": "hi"
-  },
-  {
-   "id": "EmF2I0fMIY8",
-   "t": "PSL Toss | Pakistan's PSL Wants IPL Stars, But Can The PCB Afford Them? | NDTV LIVE",
-   "since": "2026-12-17T19:25:59Z",
+   "id": "R7BYwNdFRxU",
+   "t": "NDTV LIVE: PM Modi | TVK | CM Vijay | Rahul | Trump | Epstein Files | Russia-Ukraine Peace",
+   "since": "2026-12-18T01:41:03Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "1UR4MA5YSDQ",
-   "t": "Live: India’s Trade Deal Hattrick With US, EU & Canada, Cong Attacks Modi Govt | Democrati",
-   "since": "2026-12-17T18:16:57Z",
+   "id": "yf-k7qTLseY",
+   "t": "India Today Live: Asansol Mine Tragedy | PM Modi News | Rahul Gandhi | BJP vs Cong | Delim",
+   "since": "2026-12-18T01:48:21Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "7ks62WzDLpc",
-   "t": "US-Iran War LIVE: US Sends 40,000 Heavy Bombs To Israel, Massive Joint Strike On Iran Soon",
-   "since": "2026-12-17T08:49:39Z",
+   "id": "EvNwXpJl-P8",
+   "t": "Saudi Arabia Under Attack LIVE: Houthis Target Jazan Power Plant as Kingdom Raises Alert |",
+   "since": "2026-12-18T01:55:03Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "pfTQQHizlbg",
-   "t": "US NEWS LIVE: Oval Office Emergency Broadcast, Trump Drops Historic White House Bombshell",
-   "since": "2026-12-17T18:12:02Z",
+   "id": "Irfhdov2QG4",
+   "t": "TRUMP IRAN ANNOUNCEMENT LIVE | President Trump Makes Major Statement From The White House ",
+   "since": "2026-12-18T01:38:04Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "867pb3zuqt4",
-   "t": "US HOUSE LIVE: CONGRESS VOTES TO OVERRIDE TRUMP'S VETO | EPSTEIN FILES SHOWDOWN | TRANSPAR",
-   "since": "2026-12-17T13:39:25Z",
+   "id": "Y3aNoQNe9ko",
+   "t": "LIVE: HAKEEM JEFFRIES SPEAKS AFTER HOUSE EPSTEIN FILES VETO OVERRIDE VOTE | 415–5 HOUSE VO",
+   "since": "2026-12-18T01:42:49Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "z-8rmYCZ6Cs",
-   "t": "CM Kamal Yojana LIVE Updates : kamal yojna ka aavedan karte samay in baton ka rakhen dhyan",
-   "since": "2026-12-17T15:30:10Z",
+   "id": "shxct7zbQrE",
+   "t": "Iran America War LIVE: eeran amerika yuddh ka bara apdet!| Netanyahu | Trump | Houthis Sau",
+   "since": "2026-12-17T18:04:06Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -118,16 +111,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "7ks62WzDLpc",
-   "t": "US-Iran War LIVE: US Sends 40,000 Heavy Bombs To Israel, Massive Joint Strike On Iran Soon",
-   "since": "2026-12-17T08:49:39Z",
+   "id": "EvNwXpJl-P8",
+   "t": "Saudi Arabia Under Attack LIVE: Houthis Target Jazan Power Plant as Kingdom Raises Alert |",
+   "since": "2026-12-18T01:55:03Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "0KvMQxjT19M",
-   "t": "Lutnick Senate Hearing LIVE: Nvidia Chip Exports Explode as Lutnick Faces Senate Grilling ",
-   "since": "2026-12-17T14:07:12Z",
+   "id": "mAoEE5ql_Y4",
+   "t": "US House LIVE: Trump's Veto CRUSHED! Republicans Join Democrats In 98-1 Senate Showdown | ",
+   "since": "2026-12-18T01:35:52Z",
    "src": "Mint",
    "lang": "en"
   },
