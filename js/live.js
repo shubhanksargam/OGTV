@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "TwgAg-kR6Yw",
-   "t": "SP-Congress Seat Sharing News LIVE: sham hote hi kangreska ailan, 100 siten nahin to tuteg",
-   "since": "2026-12-18T13:12:44Z",
+   "id": "eXk9uthRKX8",
+   "t": "Sandeep Chaudhary LIVE: 1.12 karor votar jur jana..kitni hakikat, kitna phasana? | UP SSR ",
+   "since": "2026-12-18T13:28:46Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "YDfdQuV4o8s",
-   "t": "Chhattisgarh vidhanasbha hamle ke ‘mastarmaind’ ka bara kabulnama? LIVE Chhattisgarh Vidha",
-   "since": "2026-12-18T13:06:29Z",
+   "id": "WEh9oIla-IE",
+   "t": "Pakra gaya chhattisgarh vidhanasbha hamle ka ‘mastarmaind’? bari khabarLIVE | Chhattisgarh",
+   "since": "2026-12-18T10:28:29Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "B4ozuTLg6Xk",
-   "t": "HM Amit Shah Arrives At Sharad Pawar's House | NCP (SP) | Maharashtra | Mumbai | BJP | NDA",
-   "since": "2026-12-18T12:51:53Z",
+   "id": "GvNhdU-NmmI",
+   "t": "Asansol Tragedy News Live: Blood On Whose Hands? West Bengal | Mine Workers | Chinakuri Ne",
+   "since": "2026-12-18T13:46:34Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,16 +72,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "3dvcTHBfJH4",
-   "t": "LIVE | Trump Drops NUCLEAR Bombshell On Iran, Russia, China | Declares EMERGENCY From Whit",
-   "since": "2026-12-18T09:32:29Z",
+   "id": "1NYpKgO9rbs",
+   "t": "US NEWS LIVE: Trump Stuns Everyone With Urgent 24-Hour Announcement | Donald Trump Speech ",
+   "since": "2026-12-18T13:36:12Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "BcsYuNvY4nU",
-   "t": "LIVE: Trump Veto Overturned! Republicans Join Dems As Epstein Files Transparency Act Becom",
-   "since": "2026-12-18T12:14:47Z",
+   "id": "u32EfwL-AGg",
+   "t": "LIVE: LUTNICK LOSES HIS COOL IN FIERY SENATE HEARING | Senators Grill Over Nvidia Chips an",
+   "since": "2026-12-18T13:46:14Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -111,9 +111,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "MQlNkQ1WnCo",
-   "t": "Asansol Coal Mine Blast News LIVE: Coalmine Explosion Kills 42 as Toxic Gases Impede Rescu",
-   "since": "2026-12-18T11:31:26Z",
+   "id": "J1YQuXocoy4",
+   "t": "LIVE: Trump Says He Has ‘Nothing to Hide’ After Congress Overrides Epstein Veto | IGR",
+   "since": "2026-12-18T12:11:35Z",
    "src": "IGR",
    "lang": "en"
   },
