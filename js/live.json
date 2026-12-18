@@ -1,9 +1,9 @@
 {
  "news": [
   {
-   "id": "UVE65_JFEP8",
-   "t": "Superfast News LIVE: bari khabren phataphat andaj men | UP Elections | PM Modi | Rahul Gan",
-   "since": "2026-12-18T01:27:16Z",
+   "id": "NXsVh7c_55I",
+   "t": "Aaj Tak LIVE TV: Sanjay Nishad | UP Election 2027 | PM Modi | Lawrence Bishnoi Gang | Asan",
+   "since": "2026-12-18T01:09:53Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -43,6 +43,13 @@
    "lang": "hi"
   },
   {
+   "id": "vcnl6TCDD5Q",
+   "t": "Naya Savera LIVE : bharat ki vyaparik haitrik | tin bari aarthik shaktiyon se vyapar samjh",
+   "since": "2026-12-18T02:28:56Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
    "id": "R7BYwNdFRxU",
    "t": "NDTV LIVE: PM Modi | TVK | CM Vijay | Rahul | Trump | Epstein Files | Russia-Ukraine Peace",
    "since": "2026-12-18T01:41:03Z",
@@ -57,9 +64,9 @@
    "lang": "en"
   },
   {
-   "id": "i3TXgM3PoSM",
-   "t": "Russia-Ukraine War LIVE: Putin Unleashes Monster Missile On Ukraine, Blasts Shake Kyiv | W",
-   "since": "2026-12-18T01:51:00Z",
+   "id": "7ks62WzDLpc",
+   "t": "US-Iran War LIVE: US Sends 40,000 Heavy Bombs To Israel, Massive Joint Strike On Iran Soon",
+   "since": "2026-12-17T08:49:39Z",
    "src": "WION",
    "lang": "en"
   },
@@ -71,18 +78,18 @@
    "lang": "en"
   },
   {
-   "id": "1lWFNITsRWw",
-   "t": "US Senate Showdown: Ossoff Erupts, Hegseth Stumbles Over Iran War Claims At Senate Hearing",
-   "since": "2026-12-18T01:10:04Z",
+   "id": "ImIE7WYe1A4",
+   "t": "US HOUSE LIVE: CONGRESS VOTES TO OVERRIDE TRUMP'S VETO | EPSTEIN FILES SHOWDOWN | TRANSPAR",
+   "since": "2026-12-18T02:14:22Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "shxct7zbQrE",
-   "t": "Iran America War LIVE: eeran amerika yuddh ka bara apdet!| Netanyahu | Trump | Houthis Sau",
-   "since": "2026-12-17T18:04:06Z",
+   "id": "iWEVfiL-ERo",
+   "t": "CM Kamal Yojna Portal Launch Live: CM kamal yojna ka proses janie | CM Yogi | UP Election ",
+   "since": "2026-12-18T02:28:53Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -110,16 +117,16 @@
    "lang": "en"
   },
   {
-   "id": "i3TXgM3PoSM",
-   "t": "Russia-Ukraine War LIVE: Putin Unleashes Monster Missile On Ukraine, Blasts Shake Kyiv | W",
-   "since": "2026-12-18T01:51:00Z",
+   "id": "7ks62WzDLpc",
+   "t": "US-Iran War LIVE: US Sends 40,000 Heavy Bombs To Israel, Massive Joint Strike On Iran Soon",
+   "since": "2026-12-17T08:49:39Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "mAoEE5ql_Y4",
-   "t": "US House LIVE: Trump's Veto CRUSHED! Republicans Join Democrats In 98-1 Senate Showdown | ",
-   "since": "2026-12-18T01:35:52Z",
+   "id": "F9-Q2uTG-8g",
+   "t": "LIVE: Lutnick Points Fingers At Bessent? \"I Was Not The Holdup\" In Senate Showdown | NVIDI",
+   "since": "2026-12-18T02:49:02Z",
    "src": "Mint",
    "lang": "en"
   },
