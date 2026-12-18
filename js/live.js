@@ -111,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "i5krOCqMe6c",
-   "t": "LIVE | 8 Tankers Hit In 24 Hours, US Drone Downed: Iran Taking Control Of Hormuz? | Firstp",
-   "since": "2026-12-18T06:30:12Z",
+   "id": "QtpYefdA8HI",
+   "t": "Iran's Biggest Hormuz Assault Hits Multiple Tankers in Record Strike Wave | Big Headlines ",
+   "since": "2026-12-18T03:08:57Z",
    "src": "Firstpost",
    "lang": "en"
   },
