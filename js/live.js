@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "fq0PCz4nU84",
-   "t": "LIVE: Chuck Schumer Unveils Democrats’ 120th Congress Agenda: Trump Showdown, Healthcare, ",
-   "since": "2026-12-18T16:44:52Z",
+   "id": "aL9BwXhmlro",
+   "t": "US Senate Showdown: Ossoff Erupts, Hegseth Stumbles Over Iran War Claims At Senate Hearing",
+   "since": "2026-12-18T20:16:34Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -90,9 +90,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "XCPOUjXIF1E",
-   "t": "The Palki Sharma Show | December 18, 2026 | IGR | India Global Review",
-   "since": "2026-12-18T15:29:25Z",
+   "id": "wSldgwc3yFk",
+   "t": "Trump vs Congress LIVE: US Congress Defies Trump, Forces Release of More Epstein Files | I",
+   "since": "2026-12-18T13:28:44Z",
    "src": "IGR",
    "lang": "en"
   },
