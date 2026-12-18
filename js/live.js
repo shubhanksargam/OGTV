@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "X2LA0dvMyt4",
-   "t": "Asansol Coal Mine Rescue LIVE Updates: aasansol koyla khadan men reskyu jari, ostreliya se",
-   "since": "2026-12-18T04:32:41Z",
+   "id": "wBhOsu619mY",
+   "t": "AAJTAK 2 LIVE | UP ELECTIONS | SP - CONGRESS men ab dil mushkil! RAHUL GANDHI ne banaya an",
+   "since": "2026-12-18T09:28:41Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "q7Pl8p5SYxk",
-   "t": "NDTV 'POWER PLAY' Punjab | panjab ka josh, panjab ki soch | Punjab Development | NdtvIndia",
-   "since": "2026-12-18T05:26:13Z",
+   "id": "-E2NAoWD_lA",
+   "t": "Sanjay Nishad LIVE : achanak LIVE aae sanjay nishad, kar diya bara ailan | CM Yogi | BJP |",
+   "since": "2026-12-18T06:04:53Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "7ks62WzDLpc",
-   "t": "US-Iran War LIVE: US Sends 40,000 Heavy Bombs To Israel, Massive Joint Strike On Iran Soon",
-   "since": "2026-12-17T08:49:39Z",
+   "id": "trRza5jMQvo",
+   "t": "Saudi Under Attack LIVE: Houthi Strike Targets Jazan Power Plant, Kingdom on High Alert | ",
+   "since": "2026-12-18T08:00:54Z",
    "src": "WION",
    "lang": "en"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "fiB5LTV4wtM",
-   "t": "CM Kamal Yojna Portal Launch Live: yupi men aise milega 20,000 hajar jaldi se kar len ye k",
-   "since": "2026-12-18T07:53:08Z",
+   "id": "sm7zwwOz-s0",
+   "t": "Asansol Mine Accident Updates : chinakuri koyla khadan men 2 bajne ke sath 6 aur shav mile",
+   "since": "2026-12-18T05:32:49Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -102,21 +102,14 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "SKfEF8SM--Y",
-   "t": "Chhatron ke aandolan par jharkhand vidhanasbha men khub bole CM hemant soren, babulal ne b",
-   "since": "2026-12-18T08:06:38Z",
+   "id": "7Avj7QR21XI",
+   "t": "BIG BREAKING :Jharkhand Minister Deepak Birua Death LIVE | hemant soren ke karibi mantri k",
+   "since": "2026-12-18T09:09:48Z",
    "src": "Kashish News",
    "lang": "hi"
   }
  ],
  "newsroom": [
-  {
-   "id": "Urx-PqI8Jm4",
-   "t": "Piyush Goyal LIVE: India Seals 3 Trade Deals in 6 Days, Covers Half the World’s GDP | PM M",
-   "since": "2026-12-18T08:29:46Z",
-   "src": "IGR",
-   "lang": "en"
-  },
   {
    "id": "i5krOCqMe6c",
    "t": "LIVE | 8 Tankers Hit In 24 Hours, US Drone Downed: Iran Taking Control Of Hormuz? | Firstp",
@@ -125,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "7ks62WzDLpc",
-   "t": "US-Iran War LIVE: US Sends 40,000 Heavy Bombs To Israel, Massive Joint Strike On Iran Soon",
-   "since": "2026-12-17T08:49:39Z",
+   "id": "trRza5jMQvo",
+   "t": "Saudi Under Attack LIVE: Houthi Strike Targets Jazan Power Plant, Kingdom on High Alert | ",
+   "since": "2026-12-18T08:00:54Z",
    "src": "WION",
    "lang": "en"
   },
