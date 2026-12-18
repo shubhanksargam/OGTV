@@ -276,7 +276,7 @@ const CHANNELS = [
   {key:"premium",n:30,group:"Entertainment",name:"Classics",en:"Great films from India & the world",parts:[
     {from:0,to:6,  cat:"premium",src:"Mosfilm",label:"World cinema after midnight"},
     {from:6,to:14, cat:"premium",srcSkip:"Mosfilm",label:"Bollywood hits"},
-    {from:14,to:18,cat:"masters",alt:"premium",label:"Indian masters: Ray & art cinema"},
+    {from:14,to:18,cat:"masters",alt:"premium",daily:{src:"^Satyajit Ray films",match:"Satyajit Ray",label:"Satyajit Ray: one of his films every afternoon, in turn"},label:"Indian masters: Ray & art cinema"}, // daily: by request, 19 Dec 2026 (js/scheduler.js)
     {from:18,to:22,cat:"premium",srcSkip:"Mosfilm",label:"Prime-time blockbuster"},
     {from:22,to:24,cat:"premium",src:"Mosfilm",label:"World cinema classics"}]},
   // South Gems (by request, 21 Nov): critically acclaimed South Indian films only, dubbed in Hindi (js/catalog.js, "southgems")

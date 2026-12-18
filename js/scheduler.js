@@ -189,7 +189,13 @@ function buildDay(ch,dayStart){if(ch.menu) return []; // Latest Mix: no day to w
       return}}
     if(!pool.length) pool=heard(ch,chPool(ch).filter(v=>!BAD.has(v.id))); // every song it had was covered with no track (never in practice)
     const perDay=Math.max(1,Math.round((p.to-p.from)*60/(pool.reduce((t,v)=>t+v.min,0)/pool.length||30))), at=Math.round(dayStart/DAY)*perDay%pool.length;
-    const fresh=()=>p.newest?newestFirst(pool):p.inOrder?pool.slice(at).concat(pool.slice(0,at)):shuffle(pool,rnd); // p.inOrder: lesson after lesson, carrying on each day
+    // p.daily {src, match, label}: the part opens each day with the next of these, in turn (Classics' 2 pm Satyajit Ray film, by request,
+    // 19 Dec 2026): those of the channel's videos whose source (src) or title (match) says so, one copy of each film, in an order that
+    // is the same for everyone and every day, so each comes round once before any comes again. Not again later the same day
+    let daily=null, dailyPart=null; if(p.daily){const sx=rx(p.daily.src), mx=rx(p.daily.match), seen=new Set(), key=v=>String(v.t).toLowerCase().replace(/[^a-z]/g,"").slice(0,10);
+      const L=shuffle(heard(ch,chPool(ch).filter(v=>!BAD.has(v.id)&&(sx&&sx.test(v.src||"")||mx&&mx.test(v.t)))).filter(v=>!seen.has(key(v))&&seen.add(key(v))).sort((a,b)=>a.id<b.id?-1:1),seeded(ch.key+"|daily|"+pi));
+      if(L.length){daily=L[Math.round(dayStart/DAY)%L.length]; dailyPart={...p,label:p.daily.label||p.label}}}
+    const fresh=()=>(p.newest?newestFirst(pool):p.inOrder?pool.slice(at).concat(pool.slice(0,at)):shuffle(pool,rnd)).filter(v=>v!==daily); // p.inOrder: lesson after lesson, carrying on each day
     let order=fresh(), i=0, n=0;
     let run=null;
     if(p.boost){const b=p.boost, cats=[].concat(p.cat), re=rx(b.src), bk=b.id||JSON.stringify([b.tag,b.src,cats]);
@@ -221,9 +227,9 @@ function buildDay(ch,dayStart){if(ch.menu) return []; // Latest Mix: no day to w
       let t=dayStart+from*HOUR; const end=dayStart+to*HOUR;
       while(t<end){
         if(!mixNext&&i>=order.length){order=fresh();i=0}
-        const v=run&&++n%p.boost.every===0?run.list[run.at++%run.list.length]:mixNext?mixNext():order[i++]; const e=Math.min(t+v.min*MIN,end);
-        if(!flex) slots.push({start:t,end:e,v,part:p,ch});
-        else for(const [a,b] of cutOut([[t,e]],fixed)) slots.push({start:a,end:b,v,part:p,ch}); // around the fixed shows
+        const first=!!daily&&!slots.some(s=>s.v===daily), v=first?daily:run&&++n%p.boost.every===0?run.list[run.at++%run.list.length]:mixNext?mixNext():order[i++], e=Math.min(t+v.min*MIN,end), part=first?dailyPart:p;
+        if(!flex) slots.push({start:t,end:e,v,part,ch});
+        else for(const [a,b] of cutOut([[t,e]],fixed)) slots.push({start:a,end:b,v,part,ch}); // around the fixed shows
         t=e;
       }
     }
