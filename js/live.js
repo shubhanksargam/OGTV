@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "rNK2lsz_cj4",
-   "t": "PM Modi Meeting On Asansol Mine Accident LIVE: piem modi ne eyarport par ki aasansol hadse",
-   "since": "2026-12-18T05:44:54Z",
+   "id": "X2LA0dvMyt4",
+   "t": "Asansol Coal Mine Rescue LIVE Updates: aasansol koyla khadan men reskyu jari, ostreliya se",
+   "since": "2026-12-18T04:32:41Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -37,17 +37,10 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "MjYrV_DVl3g",
-   "t": "LIVE: dilli lautte hi ekshan men PM Modi, Asansol hadse par ki bari baithak | CM Suvendu A",
-   "since": "2026-12-18T05:10:05Z",
+   "id": "-88lbpYPneo",
+   "t": "Sambhal Mosque Case LIVE: sanbhal masjid par suprim kort ka bara aadesh | Supreme Court | ",
+   "since": "2026-12-18T06:00:14Z",
    "src": "News18 India",
-   "lang": "hi"
-  },
-  {
-   "id": "m6Y_zaiaIKY",
-   "t": "11 Baje LIVE : Asansol khadan hadse par High-Level Meeting | PM Modi ne Rescue Operation k",
-   "since": "2026-12-18T05:28:59Z",
-   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -79,18 +72,18 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "CYzHVHXWa7g",
-   "t": "Howard Lutnick hearing LIVE: Senators Grill Over Nvidia Chips & Jensen Huang Ties | AI | C",
-   "since": "2026-12-18T02:17:06Z",
+   "id": "ImIE7WYe1A4",
+   "t": "US HOUSE LIVE: CONGRESS VOTES TO OVERRIDE TRUMP'S VETO | EPSTEIN FILES SHOWDOWN | TRANSPAR",
+   "since": "2026-12-18T02:14:22Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "sm7zwwOz-s0",
-   "t": "Asansol Mine Accident Updates : chinakuri koyla khadan men 11 bajne ke sath 6 aur shav mil",
-   "since": "2026-12-18T05:32:49Z",
+   "id": "N6WM6KKP9x4",
+   "t": "CM Kamal Yojana LIVE Updates : kamal yojna ka aavedan karte samay in baton ka rakhen dhyan",
+   "since": "2026-12-18T06:22:11Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
