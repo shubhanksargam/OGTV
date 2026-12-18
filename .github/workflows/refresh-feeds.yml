@@ -20,6 +20,8 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
+      - name: Every video still there and embeddable (the hand-picked ones every night, the rest once a week)
+        run: node scripts/check-embeds.mjs || echo "embed check skipped"   # never stops the refresh; what it finds, fetch-feeds keeps out
       - run: node scripts/fetch-feeds.mjs
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}

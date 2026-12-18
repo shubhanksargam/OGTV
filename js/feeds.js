@@ -20821,4 +20821,4 @@ const FEED = [
 {"id":"_7BoOozJ0a4","t":"Anupama - Hindi Full Movies - Dharmendra - Sharmila Tagore - Superhit Bollywood Movies","cat":"masters","lang":"hi","min":140,"src":"Hindi art and parallel films","pub":"2014-09-01"}
 ];
 (have => CATALOG.push(...FEED.filter(f => !have.has(f.id + "|" + f.cat))))(new Set(CATALOG.map(c => c.id + "|" + c.cat)));
-const REFUSED = "rl0jMc5dnFo";
+const REFUSED = "0DeqQiiKrTs 1jD-ndDnHaU 2pLrp2kKRKc 97KhLpCgcUM A4JpsSKg7FI AJT9MN8hv-s CY6LX36aQbc CtMO-YJjbOU DXLDnLe4w7o FPmYT3Ze8v0 HsmC3Eyc7RM LVpmB8-qjqA LaRgYHDIjxU O3a35L3wnB0 Q4ryZfcMg3A QnRihvLHNUY UiLy42q_-8w WEZO07MzD_I XAYeI1IITyc emiOo6bKqSo hCOgtsuZYbI hfAwT2ZqrE0 i0MlQng-x9M l61RMuMxBiA lwcflUPYrGQ nSfXH0SQ3Xs rl0jMc5dnFo rvlb37DoZoU sIMmuO2zBE8 tqnSS0Ozbe0 ubxHMQum8Co xYov4xy-eG4";

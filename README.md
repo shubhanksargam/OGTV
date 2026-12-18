@@ -78,6 +78,8 @@ Scripts load in that order as plain `<script>` tags. No build step.
 
 **After every publish** — `.github/workflows/after-publish.yml` runs `scripts/check-live.mjs`: every page of the live site is asked for, compressed and plain, some of them from India too (globalping.io). If any come back empty, or GitHub was slow to copy the files, it has GitHub publish the same version again, at most 4 times, then fails and GitHub emails you. On 14 Dec 2026 a slow hour at GitHub left a third of the pages blank for visitors in India. To only look: `node scripts/check-live.mjs`.
 
+**Still embeddable** — `scripts/check-embeds.mjs` runs before the nightly refresh: every hand-picked video and audio-only track, and a seventh of the rest in turn (so the whole catalogue weekly), is asked of YouTube's oEmbed. A video deleted, made private or no longer embeddable is kept out for 30 days through `scripts/refused.json`, as viewers' reports are. By hand: `node scripts/check-embeds.mjs all`.
+
 **Nightly refresh** — `.github/workflows/refresh-feeds.yml` reruns the feed script at 03:00 IST, then the description script, and commits `js/feeds.js` and `desc/` when there is anything new. Run it by hand from the repo's Actions tab → Refresh feeds → Run workflow. For more reliable lookups, add a YouTube Data API key as a repository secret named `YT_API_KEY`. Descriptions in particular need it: without a key they come from watch pages, which YouTube stops serving (HTTP 429) after a couple of hundred in a few minutes, so the ~15,000 videos would fill in over weeks; with a key, one run does them all.
 
 **A rule** — each channel in `js/channels.js` has `parts`. Each part is a block of hours in IST:
