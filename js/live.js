@@ -104,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "trRza5jMQvo",
-   "t": "Saudi Under Attack LIVE: Houthi Strike Targets Jazan Power Plant, Kingdom on High Alert | ",
-   "since": "2026-12-18T08:00:54Z",
+   "id": "H10Jst6fWLw",
+   "t": "Russia-Ukraine War LIVE: Putin Destroys Major Kyiv Bridge As Attack On Ukrainian Capital C",
+   "since": "2026-12-18T09:20:59Z",
    "src": "WION",
    "lang": "en"
   },
