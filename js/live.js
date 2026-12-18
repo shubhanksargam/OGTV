@@ -2,16 +2,16 @@
 const LIVE = {
  "news": [
   {
-   "id": "pFGIV5wxOzA",
-   "t": "PM Modi Meeting On Asansol Mine Accident: aasansol hadse ko lekar piem modi ne eyarport pa",
-   "since": "2026-12-18T07:25:00Z",
+   "id": "X2LA0dvMyt4",
+   "t": "Asansol Coal Mine Rescue LIVE Updates: aasansol koyla khadan men reskyu jari, ostreliya se",
+   "since": "2026-12-18T04:32:41Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "rOiiySu3Zfo",
-   "t": "NDA-Nishad Party Clash LIVE: rajbhar ne kiya bara ailan! | RLD | Jayant Chaudhary | SBSP |",
-   "since": "2026-12-18T05:29:31Z",
+   "id": "7alqvyg_yzU",
+   "t": "SP-Congress Seat Sharing Breaking LIVE: ‘siton par samjhauta nahin’ | Rahul-Akhilesh | UP ",
+   "since": "2026-12-18T08:31:56Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "R58bWMMUD_k",
-   "t": "Mid Day Prime LIVE : Asansol khadan hadsa | PM Modi ne ki High Level baithak | PM modi ne ",
-   "since": "2026-12-18T07:29:02Z",
+   "id": "ekP4WdXoblU",
+   "t": "LIVE: Union Minister Piyush Goyal’s Briefing on 3 Trade Announcements During PM Modi’s Vis",
+   "since": "2026-12-18T08:29:11Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "6uZ2DedLZ1o",
-   "t": "TRUMP IRAN ANNOUNCEMENT LIVE | President Trump Makes Major Statement From The White House ",
-   "since": "2026-12-18T03:31:53Z",
+   "id": "tiN7AGjNut4",
+   "t": "Donald Trump LIVE: 'Lockdown Now' | Immediate Order Sends Shockwaves Across Nation | US Ne",
+   "since": "2026-12-18T07:59:56Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,32 +88,39 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "FLNkR1aLOME",
-   "t": "Asansol Mine Accident LIVE Updates : aasansol khadan men maut ka tandav! | Asansol Rescue ",
-   "since": "2026-12-18T07:28:57Z",
+   "id": "fiB5LTV4wtM",
+   "t": "CM Kamal Yojna Portal Launch Live: yupi men aise milega 20,000 hajar jaldi se kar len ye k",
+   "since": "2026-12-18T07:53:08Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "pYEMl8pl7lM",
-   "t": "Breaking News : Bihar ke dipti CM ban sakte hain Nishant Kumar! kharmas ke bad shapath ki ",
-   "since": "2026-12-16T11:59:34Z",
-   "src": "ABP Bihar",
+   "id": "IoaAY0vBF24",
+   "t": "Viksit Bihar Samriddh Bihar : kishanganj ke vikas par manthan, viksit bihar, samriddh biha",
+   "since": "2026-12-18T08:27:19Z",
+   "src": "Zee Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "SKfEF8SM--Y",
+   "t": "Chhatron ke aandolan par jharkhand vidhanasbha men khub bole CM hemant soren, babulal ne b",
+   "since": "2026-12-18T08:06:38Z",
+   "src": "Kashish News",
    "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "3YSEuvY3r2c",
-   "t": "The Palki Sharma Show LIVE: Modi Meets Zelensky | Dhaka Provokes India | Sara Duterte Impe",
-   "since": "2026-12-18T05:26:25Z",
+   "id": "Urx-PqI8Jm4",
+   "t": "Piyush Goyal LIVE: India Seals 3 Trade Deals in 6 Days, Covers Half the World’s GDP | PM M",
+   "since": "2026-12-18T08:29:46Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "QtpYefdA8HI",
-   "t": "Iran's Biggest Hormuz Assault Hits Multiple Tankers in Record Strike Wave | Big Headlines ",
-   "since": "2026-12-18T03:08:57Z",
+   "id": "i5krOCqMe6c",
+   "t": "LIVE | 8 Tankers Hit In 24 Hours, US Drone Downed: Iran Taking Control Of Hormuz? | Firstp",
+   "since": "2026-12-18T06:30:12Z",
    "src": "Firstpost",
    "lang": "en"
   },
