@@ -30,30 +30,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "WGcbHAOdlZ8",
-   "t": "Congress Broken Alliance In UP? tut gaya gathbandhan? yupi men kangres ka bara danv! 403 s",
-   "since": "2026-12-19T04:44:32Z",
+   "id": "LJb6zZrOgJ8",
+   "t": "Pakistan Terrorists Killed LIVE: bharat ke dushman lashkar aatanki ka THE END! Mohammad ch",
+   "since": "2026-12-19T06:30:51Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "uS4tYrV3YoY",
-   "t": "Top News : PM Modi | Rahul Gandhi | Chhattisgarh Protest | Asansol Coal Mine | UP Election",
-   "since": "2026-12-19T00:50:32Z",
+   "id": "bP27QMJU9U0",
+   "t": "Asansol Mine Rescue LIVE: aasansol hadse men 42 ki maut, DAY 7 par bhi reskyu jari | West ",
+   "since": "2026-12-19T06:15:57Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "yzGBQS5HGlM",
-   "t": "11 Baje LIVE : dilli men bijepi ka mahamanthan | DD News",
-   "since": "2026-12-19T05:29:19Z",
+   "id": "g8D7UF_KUc8",
+   "t": "Vande Bharat LIVE : Gujarat men aadivasi mahilaon ne sanbhali Pink E-Auto ki kaman | DD Ne",
+   "since": "2026-12-19T06:30:46Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "fDfq-APPbRk",
-   "t": "NDTV LIVE: Asansol Mine Blast | PM Modi | Rahul Gandhi | Indian Navy Drug Seizure | BJP Me",
-   "since": "2026-12-19T01:44:52Z",
+   "id": "PPxmlCJoNVg",
+   "t": "BJP National Executive Meet | Nitin Nabin | PM Modi | Amit Shah | BJP Meeting | NDTV LIVE",
+   "since": "2026-12-19T04:48:45Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "Sb5RN57nH0U",
-   "t": "CM Kamal Yojna Portal Launch Live: yupi men aise milega 20,000 hajar jaldi se kar len ye k",
-   "since": "2026-12-19T01:51:59Z",
+   "id": "RYwvTHdifKI",
+   "t": "Deepak Birua Death LIVE: mantri dipak biruva ka parthiv sharir pahuncha ranchi, samarthako",
+   "since": "2026-12-19T06:16:52Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "tDKQMgHLX4I",
-   "t": "Asansol Mine Blast Live: Rescue Efforts Intensify As Death Toll Climbs; 7 Teams Deployed I",
-   "since": "2026-12-19T05:32:24Z",
+   "id": "cKP-WP8VYHA",
+   "t": "LIVE: Trump's WW3 BOMBSHELL! \"Maybe We'd Be In World War III If It Wasn't For Me!\" | Russi",
+   "since": "2026-12-19T06:39:13Z",
    "src": "Mint",
    "lang": "en"
   },
