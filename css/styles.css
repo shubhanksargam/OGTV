@@ -583,6 +583,9 @@ html.phone-app:not(.pip) .room.pseudo-fs .screen.retro:not(.fx-clean) #yt{filter
 .screen:not(.pseudo-fs):not(:fullscreen) .card.interlude h2{font-size:min(3.8cqw,2.1rem)}
 .screen:not(.pseudo-fs):not(:fullscreen) .card.interlude p{font-size:min(2cqw,.7rem)}
 .screen:not(.pseudo-fs):not(:fullscreen) .card.interlude .count{font-size:min(4.6cqw,2.4rem)}
+.card.held{pointer-events:none} /* paused past a programme's end (js/app.js holdPaused): click-through, as the pause wash is, so every way to play works */
+.card.interlude.held{animation-duration:.45s}
+.card.interlude.held>*{animation-duration:.6s;animation-delay:.1s}
 .card.interlude.fading{animation:card-out .8s ease forwards} /* the next programme appears from behind it */
 @keyframes card-out{from{opacity:1}to{opacity:0}}
 @keyframes card-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}} /* opacity and movement only: smooth on any device */

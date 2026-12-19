@@ -253,7 +253,7 @@ let watchTimer=0;
 function countChannel(){clearTimeout(watchTimer); const c=CHANNELS[cur];
   watchTimer=setTimeout(()=>track("ch-"+String(c.n).padStart(2,"0")+"-"+c.key,c.n+" · "+c.name),10e3)}
 let lastCh=null; // the channel before this one, for the TV app remote's last-channel key
-function tune(i){tuneFlip=false; const to=(i+CHANNELS.length)%CHANNELS.length;
+function tune(i){tuneFlip=false; held=handPaused=false; const to=(i+CHANNELS.length)%CHANNELS.length;
   if(startOver&&to!==cur){if(startOver.ch===cur&&soOn()) startOver.leftAt=Date.now(); // leaving its From start: kept 2 minutes
     else if(startOver.ch===to){if(soFor(to)){delete startOver.leftAt; startOver.at=Date.now()} else startOver=null}} // back in time: it carries on
   if(TV_APP&&to!==cur) lastCh=cur; if(to!==cur) appHaptic("tune"); cur=to; radioFor(cur); fxFor(cur); fillPicture();
@@ -385,6 +385,8 @@ function restWhenSteady(){if(restDone||restLooking) return; restLooking=true; co
 const playerEvents={
   onStateChange:e=>{const S=YT.PlayerState; dbg("video: "+({"-1":"unstarted",0:"ended",1:"playing",2:"paused",3:"buffering",5:"cued"}[e.data]||e.data));
     clearTimeout(bufTimer); clearTimeout(stallTimer);
+    if(held){if(e.data===S.PLAYING) playHeld(); return} // paused past the programme's end: a media button that reached the old video plays what is on now
+    if(e.data===S.PLAYING&&picturePlaying()) handPaused=false; // whatever started it
     if(e.data===S.PLAYING){if(ended&&!handing&&atRealEnd()===false){ended=false; gapHushed=false; interlude.stop(); $("card").hidden=true} hidePauseScreen(); rejoin();remote.playing();$("set").classList.remove("idle");hideStatic(); if(subsFor!==playingId){subsFor=playingId; applySubs()} videoUp=true; restWhenSteady(); openIris(); tvGo(); if(APP&&NATIVE_INTRO) introReady(); fadeCard(); keepAwake(true); skips=0; retries=0} // captions once per video, not on every resume
     else if(e.data===S.BUFFERING){if(APP&&NATIVE_INTRO&&!started) introReady(); // the app's opening can end now: its last 6 s or so (on a Fire Stick) and YouTube's last seconds of loading go together
       if(started&&!handing&&Date.now()-resumedAt>6e3&&!(APP&&Date.now()-startedAt<8e3)) bufTimer=setTimeout(showStatic,800); // TV app: no static (with its own OGTV) for a stall just after the intro // no static while a resume catches up // a brief stall shows no static; the ident covers loading
@@ -453,6 +455,24 @@ let wakeLock=null, wantAwake=false;
 // the lock screen, which all reach the video. Play is instant: it carries on exactly where it paused (seeking to the
 // channel's moment made the video reload for a second or two); the channel catches up at the next programme change.
 let pausedAt=0, resumedAt=0, subsFor=null;
+// Paused past a programme's end (by report, 19 Dec 2026: the next one "starts abruptly, instead, it should keep the next programme at
+// pause and the next audio should be heard only if someone plays that"): the channel moves on in silence (held). The programme now on
+// waits, paused, on a card with its name, nothing loaded, as does the one after it, until play joins it at the channel's moment
+let held=false, awayPaused=false; // awayPaused: it was paused already when the app was left (ogtv.pause, ogtv.resume)
+// handPaused: paused here by the viewer, so nothing the page does by itself plays it: not the check that the browser allows sound,
+// which took a pause in a programme's first second for a refusal, muted it and played on. soundDue: that check, put off until play
+let handPaused=false, soundDue=false;
+// Paused, and to stay so: by hand or a media button, also in Coming up next; not a pause at a video's own end (YouTube can send one
+// just before "ended"), nor a browser waiting for the viewer's first tap
+function tvPaused(){if(held) return true; if(!started||MODE!=="yt"||!player) return false; if(ended) return gapHushed; if(handPaused) return true; if(needTap) return false;
+  try{return !!pausedAt&&player.getPlayerState()===YT.PlayerState.PAUSED&&!(atRealEnd()&&Date.now()-pausedAt<1500)}catch(e){return false}}
+function holdPaused(s){const card=$("card"); held=true; handing=false; pausedAt=pausedAt||Date.now(); hidePauseScreen(); if(staticOn) hideStatic(); if(panelDue) revealPanel(); // nothing is tuning in: the panel and the record show what waits
+  try{player.mute()}catch(e){} // a button that reaches YouTube's player directly plays the old video for a moment before onStateChange takes over: never heard
+  clearTimeout(bannerTimer); $("screen").classList.remove("banner-on"); $("set").classList.add("idle");
+  card.className="card interlude held"; card.hidden=false;
+  card.innerHTML=`<span class="kicker">Paused</span><h2>${esc(onAir(s))}</h2><p>${esc(s.live?"Live now":catLabel(s.v.cat)+" · "+langName(s.v)+" · on since "+fmt(s.start))}</p>`; remote.paused()}
+function playHeld(){held=handPaused=soundDue=false; rejoin(); const k=$("card").querySelector(".kicker"); if(k) k.textContent="Now playing"; // the card stays up until the picture plays, then fades (handOver)
+  playingKey="held"; tick()}
 // YouTube's ENDED counts only when it's this programme's video, at its end (not a stale one from the video before)
 // Live streams are never seeked: YouTube starts them at the live moment, and a live stream's getDuration() here can run an
 // hour ahead of the real edge (the same ABP stream, same moment: OGTV's player said 20985 s, a plain one 17305 s, both
@@ -462,20 +482,20 @@ function atRealEnd(){try{const v=player.getVideoData&&player.getVideoData().vide
 function rejoin(){if(!pausedAt)return; pausedAt=0; resumedAt=Date.now()} // resumed: no static while it picks up
 // Between programmes (Coming up next) pause hushes the jingle and play brings it back for the rest of the gap.
 let gapHushed=false;
-function tvPlaying(){try{if(MODE!=="yt"||!player)return false; if(ended)return !gapHushed;
+function tvPlaying(){try{if(MODE!=="yt"||!player||held)return false; if(ended)return !gapHushed;
   const st=player.getPlayerState(); return st===YT.PlayerState.PLAYING||st===YT.PlayerState.BUFFERING}catch(e){return false}}
 // Pausing mid-programme: a flat dark wash goes over the picture the instant the real pauseVideo() call goes out,
 // click-through so every way of resuming still works, and comes off the instant play resumes. The ended/interstitial
 // gap already has its own card.
 function showPauseScreen(){$("pauseScreen").hidden=false}
 function hidePauseScreen(){$("pauseScreen").hidden=true}
-function pauseNow(){if(MODE!=="yt"||!player)return; interlude.stop(); if(ended){gapHushed=true; remote.paused()} else {player.pauseVideo(); pausedAt=Date.now(); showPauseScreen()}}
-function playNow(){if(MODE!=="yt"||!player)return;
+function pauseNow(){if(MODE!=="yt"||!player||held)return; interlude.stop(); if(ended){gapHushed=true; remote.paused()} else {handPaused=true; clearTimeout(stallTimer); clearTimeout(bufTimer); player.pauseVideo(); pausedAt=Date.now(); showPauseScreen()}}
+function playNow(){if(MODE!=="yt"||!player)return; if(held){playHeld(); return}
   if(ended){if(gapHushed){gapHushed=false; const s=slotAt(CHANNELS[cur],tvNow()); interlude.start((s.end-tvNow())/1000); remote.playing()} return}
-  const wasPaused=pausedAt; hidePauseScreen(); rejoin();
+  const wasPaused=pausedAt; hidePauseScreen(); rejoin(); handPaused=false;
   // a live stream picks up at the live moment, not where it was paused (by request): loaded again, YouTube starts it there
   if(wasPaused&&Date.now()-wasPaused>3000&&playingId&&slotAt(CHANNELS[cur],tvNow()).live){try{player.loadVideoById({videoId:playingId}); return}catch(e){}}
-  player.playVideo()}
+  player.playVideo(); if(soundDue){soundDue=false; if(!muted) checkSound()}}
 function togglePause(){tvPlaying()?pauseNow():playNow()}
 // ?debug: an on-screen log of the player and the media buttons, for tracking down device-specific trouble
 const dbg=/[?&]debug\b/.test(location.search)?(()=>{const box=document.createElement("pre"), lines=[], t0=Date.now();
@@ -548,7 +568,7 @@ function skip(code){
   playingKey=null; tick(); renderGuide();
   if(wasLive) refreshLive(); // a broadcast ended or failed: the next live channel plays now, and the list is re-read for the channel's new stream
 }
-addEventListener("online",()=>{retries=0; if(MODE==="yt") replay()}); // also while a new player is still loading (player null)
+addEventListener("online",()=>{retries=0; if(MODE==="yt"&&!tvPaused()) replay()}); // paused stays paused; also while a new player is still loading (player null)
 // Back in view: a programme that stalled while hidden is tried again; one that changed while hidden on a touch screen gets a
 // new player, covered by the static as at any change, unless under two minutes of it are left (the next brings a new one)
 document.addEventListener("visibilitychange",()=>{if(document.hidden||MODE!=="yt") return;
@@ -772,9 +792,10 @@ const tvHiss=(()=>{
   return {make,start,stop};
 })();
 function setSound(on,force){if(on&&needTap&&!force){tapHint(); return} muted=!on; soundBtn(muted); knobs(); if(MODE!=="yt"||!player)return;
-  if(muted){player.mute(); interlude.stop(); staticSound.stop(); return} player.unMute(); player.playVideo(); checkSound()}
+  if(muted){player.mute(); interlude.stop(); staticSound.stop(); return} if(held) return; player.unMute(); if(tvPaused()&&!force){soundDue=true; return} player.playVideo(); checkSound()} // paused: the sound is on for when it plays
 function checkSound(tries=0,asks=0,p=player){ // refused (muted again or paused by the browser): carry on muted, picture first
   setTimeout(()=>{if(MODE!=="yt"||!player||muted||p!==player)return; // a newer player has its own check
+    if(held) return; if(handPaused){soundDue=true; return} // the viewer's own pause is no refusal: checked once it plays
     // A hidden page (another tab or app in front) is never judged: the browser may hold a new video back until it is
     // seen, and calling that a refusal muted the next programme for good. The sound stays on; it's checked on return.
     if(document.hidden){soundOnReturn=true; return}
@@ -804,7 +825,7 @@ function soundRefused(){dbg("sound refused: waiting for a tap on the picture"); 
 // Back in view after a sound check was put off: the sound is asked for again, and judged now
 let soundOnReturn=false;
 document.addEventListener("visibilitychange",()=>{if(document.hidden||!soundOnReturn)return; soundOnReturn=false;
-  if(MODE==="yt"&&player&&!muted&&!needTap){player.unMute(); player.playVideo(); checkSound()}});
+  if(MODE==="yt"&&player&&!muted&&!needTap){if(held) return; player.unMute(); if(tvPaused()){soundDue=true; return} player.playVideo(); checkSound()}});
 function tapMode(on){needTap=on; $("screen").classList.toggle("tap-sound",on); $("tapHint").hidden=!on}
 function tapHint(){tapMode(true); const h=$("tapHint"); h.classList.remove("pulse"); void h.offsetWidth; h.classList.add("pulse")}
 // A tap inside YouTube's player takes the focus into it, so the page sees its own window lose focus
@@ -1253,7 +1274,7 @@ function fadeCard(){if(!handing)return; handing=false; clearTimeout(handTimer); 
   setTimeout(()=>{if(!c.classList.contains("fading"))return; c.hidden=true; c.classList.remove("fading")},850)}
 function showCard(msg){
   const now=tvNow(), ch=CHANNELS[cur], s=pickOn()?pickSlot():slotAt(ch,now); if(s.pending||s.menu) return; const nx=s.picked?s:slotAt(ch,s.end);
-  handing=false; const card=$("card"); card.hidden=false; card.classList.remove("fading");
+  handing=false; const card=$("card"); card.hidden=false; card.classList.remove("fading","held");
   card.classList.toggle("interlude",MODE==="yt"&&!msg); // fades up with the jingle's bloom
   if(MODE==="yt"){ // interstitial between programmes
     if(!msg){clearTimeout(bannerTimer); $("screen").classList.remove("banner-on"); $("set").classList.add("idle")} // the TV's red light is off between programmes // the channel banner never covers Coming up next
@@ -1302,12 +1323,14 @@ function tick(){
   $("clock").innerHTML=fmt(real)+"<small>IST</small>"; osd(); // the real time, also while a programme plays from its start
   $("chanbug").textContent=ch.n+" · "+ch.name;
   if(key!==playingKey&&!finishing){
-    if(playingKey&&reloadNow()&&!pk){resumeMark(); location.reload(); return} // never in place of a video just picked
+    const hold=!!playingKey&&!/^(pending\||held$)/.test(playingKey)&&tvPaused(); // paused: the next programme waits too (holdPaused)
+    if(playingKey&&!hold&&playingKey!=="held"&&reloadNow()&&!pk){resumeMark(); location.reload(); return} // never in place of a video just picked
     if(playingKey&&DATA&&DATA.staged()){swapFeed(); return tick()}
     if(/^pending\|/.test(playingKey||"")) tuneFlip=false; // its videos have come: the static names what plays
     const card=$("card"), handover=!!playingKey&&!card.hidden&&card.classList.contains("interlude"); // the programme follows Coming up next
     playingKey=key; playingId=s.v.id; playingEnd=s.end; ended=false; gapHushed=false; interlude.stop(); remote.meta(onAir(s),ch.n+" · "+ch.name); // next programme: the jingle fades out
-    if(MODE==="yt"){hidePauseScreen(); if(handover) handOver(); else {handing=false;card.hidden=true;showStatic(); hidePanel()} // always cover the switch -- harmless and invisible if the intro splash is still up, but closes any gap if it isn't
+    if(hold) holdPaused(s);
+    else if(MODE==="yt"){held=handPaused=false; hidePauseScreen(); if(handover) handOver(); else {handing=false;card.hidden=true;showStatic(); hidePanel()} // always cover the switch -- harmless and invisible if the intro splash is still up, but closes any gap if it isn't
       // A hidden page (another tab or app in front, or a phone's screen off) keeps its player for the next programme, on
       // every device: the browser lets a player that is already playing carry on with sound, where a new one is held back,
       // silent, until the page is seen (on a phone too: by report, 23 Nov 2026, Brave played only the static's glitch and
@@ -1636,8 +1659,8 @@ window.ogtv={
     if(inRow()){if(k==="down"&&!(CHANNELS[cur].menu&&mixGo())){rowLeave(); channelList()} return true} // up on the buttons: already at the top
     if(k==="up"&&stripOn()){if(!(CHANNELS[cur].menu&&mixGo())) rowEnter(); return true}
     return false},
-  pause(){if(MODE==="yt"&&player) player.pauseVideo(); pausedAt=Date.now(); keepAwake(false)}, // the app went to the background
-  resume(){playingKey=null; tick()}, // back in front: rejoin the programme at this moment
+  pause(){awayPaused=tvPaused(); if(MODE==="yt"&&player) player.pauseVideo(); pausedAt=Date.now(); keepAwake(false)}, // the app went to the background
+  resume(){if(awayPaused){awayPaused=false; tick(); return} playingKey=null; tick()}, // back in front: rejoin the programme at this moment, or stay paused if it was paused before
   ready(){return videoUp}, // the app's intro waits for the picture (it has its own time limit)
   introDone(){const g=glitchHold; if(!started) start(true); // the app's iris is open: the channel's sound rises
     if(g){staticSince=Date.now(); const id=$("ident"); id.style.animation="none"; void id.offsetWidth; id.style.animation=""; // app 1.7: the page's static, as on a channel change (by request, 30 Nov 2026):
