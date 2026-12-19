@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "09IhIXXQGU0",
-   "t": "Sonia Gandhi FIR News LIVE: gova men the rahul gandhi dilli men ho gaee soniya gandhi par ",
-   "since": "2026-12-19T17:27:35Z",
+   "id": "fh6S9i5xIAY",
+   "t": "Sonia Gandhi FIR News LIVE: lo soniya gandhi par FIR, khali kangres daphtar, daure neta! |",
+   "since": "2026-12-19T18:03:34Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -58,23 +58,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "tCgGdfJDycg",
-   "t": "Russia-Ukraine War LIVE: Moscow Turns Up Missile Threat, Kyiv on High Alert | WION Live",
-   "since": "2026-12-19T18:14:48Z",
+   "id": "JOogD6r3hlk",
+   "t": "Saudi Under Attack LIVE: Houthis Unleash Massive Strike Wave On Oil And Energy Facilities ",
+   "since": "2026-12-19T01:32:02Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "6m0KpxW-p1o",
-   "t": "US News Live: Trump’s BIG Iran Nuclear Decision? White House Move Sparks Global Alarm! | T",
-   "since": "2026-12-19T18:24:11Z",
+   "id": "fzo6YbXqIlU",
+   "t": "BREAKING LIVE: Rubio Issues Massive Warning! America on High Alert Amid Rising Tensions | ",
+   "since": "2026-12-19T15:27:29Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "ZY3ns_6xS5c",
-   "t": "US Senate Showdown: Ossoff Erupts, Hegseth Stumbles Over Iran War Claims At Senate Hearing",
-   "since": "2026-12-19T18:08:44Z",
+   "id": "W_ooH-Fi3Vc",
+   "t": "LIVE: Senator Sheldon Whitehouse Claims \"Cover-Up\" | Trump, Epstein & Russia: \"It's All Co",
+   "since": "2026-12-19T20:13:00Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "YWTPhOtz-pM",
-   "t": "LIVE FROM UTTAR PRADESH: Azam Khan Addresses Court Order In Sonia Gandhi Case",
-   "since": "2026-12-19T13:12:15Z",
+   "id": "QLZvDU4KQwg",
+   "t": "Sonia Gandhi Voter List Row: Nishikant Dubey Addresses Court's FIR Order | BJP",
+   "since": "2026-12-19T14:33:15Z",
    "src": "Mint",
    "lang": "en"
   },
