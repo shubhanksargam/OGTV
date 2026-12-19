@@ -111,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ndlcDnppZUM",
-   "t": "LIVE l 'We Will Never Forget Minab': Iran's Araghchi Sends Strong Message To US",
-   "since": "2026-12-19T11:36:06Z",
+   "id": "BQFKVAvlbIs",
+   "t": "Iran Claims U.S. Arming Rebels, Seizes 500 Weapons As Trump Vows To 'Finish The Job' | LIV",
+   "since": "2026-12-19T03:29:24Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "YWTPhOtz-pM",
-   "t": "LIVE FROM UTTAR PRADESH: Azam Khan Addresses Court Order In Sonia Gandhi Case",
-   "since": "2026-12-19T13:12:15Z",
+   "id": "QLZvDU4KQwg",
+   "t": "Sonia Gandhi Voter List Row: Nishikant Dubey Addresses Court's FIR Order | BJP",
+   "since": "2026-12-19T14:33:15Z",
    "src": "Mint",
    "lang": "en"
   },
