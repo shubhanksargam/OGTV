@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "fh6S9i5xIAY",
-   "t": "Sonia Gandhi FIR News LIVE: lo soniya gandhi par FIR, khali kangres daphtar, daure neta! |",
-   "since": "2026-12-19T18:03:34Z",
+   "id": "bRutTEU-CuU",
+   "t": "CM Kamal Yojana News LIVE: aadhi rat siem kamal yojna ki vebsait haik? | CM Yogi | Akhiles",
+   "since": "2026-12-19T16:50:06Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "LoyYWY4Puh0",
-   "t": "UP Elections | 'UP Ke Ladke' On The Rocks? Who Needs Whom More? | India Matters LIVE",
-   "since": "2026-12-19T14:46:38Z",
+   "id": "XWwt92uxEws",
+   "t": "Sonia Gandhi FIR | Sonia Gandhi News Today | FIR Against Sonia Gandhi | NDTV LIVE",
+   "since": "2026-12-19T11:40:28Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "tCgGdfJDycg",
-   "t": "Russia-Ukraine War LIVE: Moscow Turns Up Missile Threat, Kyiv on High Alert | WION Live",
-   "since": "2026-12-19T18:14:48Z",
+   "id": "JOogD6r3hlk",
+   "t": "Saudi Under Attack LIVE: Houthis Unleash Massive Strike Wave On Oil And Energy Facilities ",
+   "since": "2026-12-19T01:32:02Z",
    "src": "WION",
    "lang": "en"
   },
@@ -81,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "BiBU8cX1K-s",
-   "t": "Prashant Kishor Exclusive Live : prashant kishor ke dhamakedar khulase se bihar men naee s",
-   "since": "2026-12-19T15:28:18Z",
+   "id": "cD8rWhzVLdU",
+   "t": "CM Kamal Yojna Portal Launch Live: yupi men aise milega 20,000 hajar jaldi se kar len ye k",
+   "since": "2026-12-19T15:14:03Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Uy5Zn6C1E-A",
-   "t": "Israel's New Government Faces Street Protests As Netanyahu Supporters Mobilise | TEL AVIV ",
-   "since": "2026-12-19T18:05:55Z",
+   "id": "YWTPhOtz-pM",
+   "t": "LIVE FROM UTTAR PRADESH: Azam Khan Addresses Court Order In Sonia Gandhi Case",
+   "since": "2026-12-19T13:12:15Z",
    "src": "Mint",
    "lang": "en"
   },
