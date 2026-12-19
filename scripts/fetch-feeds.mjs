@@ -8,6 +8,8 @@
 // "keepDays" keeps videos from earlier runs that are newer than that many days.
 // "maxDays" keeps only videos uploaded in the last that many days (e.g. this week's match highlights).
 // "authors": only videos uploaded by these channels (use fan-made playlists to find films, keep official uploads only).
+// "videos": a list of video IDs chosen by hand, in place of a channel or playlist.
+// "year": the year a label's own list is of ("Best of 2016"), for the decade channels (scripts/decades.mjs).
 // "list": "popular" reads the channel's most popular uploads instead of its latest (used for Blockbusters).
 // "route": sorts each song by scripts/home.mjs (YouTube's India chart): {"south": {cat, tag, lang}, "foreign": {...}} sends
 //   South Indian and foreign songs to those categories instead, null leaves them out; desi songs stay in "cat".
@@ -16,13 +18,14 @@
 //   "desi": null leaves out every desi song (Global Hits' charts, by request: no desi song there).
 // "noLangs" (a routed source): desi songs in these regional languages are left out (Desi Pop: Bhojpuri and its neighbours).
 // Usage: node scripts/fetch-feeds.mjs            refresh every source
-//        node scripts/fetch-feeds.mjs khel,geet  refresh only these categories, keep the rest as they are
+//        node scripts/fetch-feeds.mjs khel,geet  refresh only these categories (or sources, by their "src"), keep the rest as they are
 import {readFile, writeFile} from "node:fs/promises";
 import {readFileSync} from "node:fs";
 import {roman} from "./roman.mjs";
 import {homeOf, coverOf, desiLangOf, devotionalOf, SOUTH_LABEL} from "./home.mjs";
 import {BHOJPURI, BIHAR_FOLK, SOUTH_TITLE, SOUTH_AUTHOR} from "./feed-rules.mjs";
 import {ERA_CATS, eraWhy} from "./era-check.mjs";
+import {DECADE_CATS, isListed, sortDecades} from "./decades.mjs";
 
 const ROOT = new URL("..", import.meta.url);
 const OUT = new URL("js/feeds.js", ROOT);
@@ -209,14 +212,16 @@ async function previous() {
 const eraChecked = new Set(), eraOut = [];
 const storedDesc = id => { try { return JSON.parse(readFileSync(new URL(`desc/${id}.json`, ROOT), "utf8")).d || ""; } catch { return ""; } };
 const eraFails = v => ERA_CATS.has(v.cat) && !eraChecked.has(v.id) && !!eraWhy(v.t, storedDesc(v.id));
+// 90s, 2000s and 2010s Hits: every song to its own decade (scripts/decades.mjs). heard: what YouTube says of those read tonight
+const heard = new Map();
 const sinceDays = n => new Date(Date.now() + 5.5 * 3600e3 - n * 86400e3).toISOString().slice(0, 10);
-const keyOf = f => (f.id || f.playlist) + "|" + f.cat + (f.tag ? "|" + f.tag : "") + (f.match ? "|m" : ""); // a filtered source is distinct from the same channel unfiltered // one source can feed several categories (Star Sports: cricket, football, khel)
+const keyOf = f => (f.id || f.playlist || "videos:" + f.src) + "|" + f.cat + (f.tag ? "|" + f.tag : "") + (f.match ? "|m" : ""); // a filtered source is distinct from the same channel unfiltered // one source can feed several categories (Star Sports: cricket, football, khel)
 async function fetchFeed(f, old) {
   try {
-    const entries = f.playlist ? await playlist(f.playlist, f.take ?? 50) : await uploads(f.id, f.list === "popular");
+    const entries = f.videos ? f.videos.map(id => ({id})) : f.playlist ? await playlist(f.playlist, f.take ?? 50) : await uploads(f.id, f.list === "popular");
     const match = f.match && new RegExp(f.match, "i"), skip = f.skip && new RegExp(f.skip, "i");
     const info = KEY ? await detailsFromApi(entries.map(e => e.id)) : {};
-    if (!KEY) { // the uploads page and playlists have no dates; the RSS feed has them for the latest 15 (Newsroom keeps only
+    if (!KEY && !f.videos) { // the uploads page and playlists have no dates; the RSS feed has them for the latest 15 (Newsroom keeps only
       // the last two days, so its videos need dates even when this runs without the API, as on a computer)
       const pubs = new Map((await rss(f.id, f.playlist).catch(() => [])).map(x => [x.id, x.pub]));
       for (const e of entries) e.pub ||= pubs.get(e.id);
@@ -237,6 +242,10 @@ async function fetchFeed(f, old) {
         const more = d.desc === undefined ? await detailsFromPage(e.id).catch(() => null) : d;
         const why = eraWhy(d.title, more ? more.desc || "" : ""); if (why) { eraOut.push(`${e.id} ${d.title.slice(0, 50)}: ${why}`); continue; }
         eraChecked.add(e.id);
+      }
+      if (DECADE_CATS.has(f.cat)) { // its full title, description and uploader, for its decade (scripts/decades.mjs)
+        const more = d.desc === undefined && !isListed(e.id) ? await detailsFromPage(e.id).catch(() => null) : d;
+        heard.set(e.id, {title: d.title, desc: more?.desc || "", author: d.author || more?.author || ""});
       }
       const min = Math.ceil(d.sec / 60);
       if (min <= 3 && await isReel(e.id)) continue;
@@ -337,7 +346,7 @@ await Promise.all(Array.from({length: +process.env.FEEDS_PARALLEL || 6}, async (
   while (next < feeds.length) {
     const i = next++, f = feeds[i];
     const kept = old.filter(v => v.feed === keyOf(f));
-    const skipNow = (ONLY && !ONLY.includes(f.cat)) || (f.cat.startsWith("fest-") && !inSeason(f.cat) && kept.length);
+    const skipNow = (ONLY && !ONLY.includes(f.cat) && !ONLY.includes(f.src)) || (f.cat.startsWith("fest-") && !inSeason(f.cat) && kept.length);
     results[i] = skipNow ? kept : await fetchFeed(f, old);
     if (!skipNow && f.keepDays) { // e.g. trailers: keep earlier finds for a while so the channel builds up
       const since = new Date(Date.now() - f.keepDays * DAY).toISOString().slice(0, 10);
@@ -380,7 +389,8 @@ const passes = v => { if (BLOCKED_IDS.has(v.id) || eraFails(v) || (NO_MUSLIM_DEV
 const filmKey = v => v.t.toLowerCase().replace(/\(.*?\)|\[.*?\]|\{.*?\}/g, "").split(/full|hindi|movie|film|\||-|4k|hd|comedy|action|horror|drama|romantic|thriller|superhit|blockbuster/)[0].replace(/[^a-z0-9]/g, "");
 // A song routed onto another channel comes last, so that channel's own copy (with its creator and tag) is the one kept
 const routed = v => { const f = bySource.get(v.feed); return !!f?.route && v.cat !== f.cat };
-const flat = results.flat(), ordered = [...flat.filter(v => !routed(v)), ...flat.filter(routed)];
+const decades = sortDecades(results.flat(), v => heard.get(v.id) || null, bySource); // every song to its own decade's channel
+const flat = decades.items, ordered = [...flat.filter(v => !routed(v)), ...flat.filter(routed)];
 // Three or more videos of a category with the same title (a daily bulletin) are told apart by their date, added once: a
 // video kept from an earlier run comes with the date that run gave it, so every date is taken off first (it was added
 // again on each run before, piling up "· 20 Nov 2026 · 20 Nov 2026 · ...")
@@ -420,4 +430,5 @@ const onRouted = new Set(ordered.filter(v => bySource.get(v.feed)?.route).map(v 
 await writeFile(HOMES, `{"rules": ${HOME_RULES}, "videos": {\n` + Object.keys(homes.videos).filter(id => onRouted.has(id)).sort()
   .map(id => JSON.stringify(id) + ": " + JSON.stringify(homes.videos[id])).join(",\n") + "\n}}\n");
 if (eraOut.length) console.log(`Sadabahar's era rule turned away ${eraOut.length}:\n  ` + eraOut.join("\n  "));
+if (decades.log.length) console.log(`Sorted by decade, ${decades.log.length} songs moved or left out:\n  ` + decades.log.join("\n  "));
 console.log(`${items.length} videos written to js/feeds.js`);

@@ -8,6 +8,7 @@ import {fileURLToPath} from "node:url";
 import {splitFeeds} from "./split-feeds.mjs";
 import {LOGOS} from "./channel-logos.mjs";
 import {ERA_CATS, eraWhy} from "./era-check.mjs";
+import {DECADE_CATS, decadeOf, isListed} from "./decades.mjs";
 
 const ROOT = new URL("..", import.meta.url);
 const read = p => readFileSync(new URL(p, ROOT), "utf8");
@@ -205,6 +206,10 @@ for (const c of S.CHANNELS) { const s = S.chSlug(c), has = f => { try { return r
 // 16. Sadabahar's era rule (scripts/era-check.mjs): every geet song shows it is from the 60s to the 80s
 { const out = S.CATALOG.filter(v => ERA_CATS.has(v.cat) && eraWhy(v.t, (() => { try { return JSON.parse(read(`desc/${v.id}.json`)).d || ""; } catch { return ""; } })()));
   if (out.length) warn(`Sadabahar has ${out.length} song(s) its era rule turns away: ${out.slice(0, 5).map(v => v.id + " " + v.t.slice(0, 40)).join("; ")} (scripts/fetch-feeds.mjs drops them tonight)`); }
+
+// 17. 90s, 2000s and 2010s Hits: every song with a year on the checked list (scripts/song-years.json) is on its own decade's channel
+{ const out = S.CATALOG.filter(v => DECADE_CATS.has(v.cat) && isListed(v.id) && decadeOf(v).cat !== v.cat);
+  if (out.length) warn(`${out.length} song(s) on another decade's channel: ${out.slice(0, 5).map(v => v.id + " " + v.t.slice(0, 40) + " on " + v.cat).join("; ")} (scripts/fetch-feeds.mjs moves them tonight)`); }
 
 // 9. Programme descriptions for the guide (desc/<id>.json, from scripts/fetch-descriptions.mjs): valid, plain text
 {
