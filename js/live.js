@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "lVL30r3wLsA",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 19 December",
-   "since": "2026-12-18T22:32:44Z",
+   "id": "bDqO6OSYfos",
+   "t": "Congress-NCP Alliance Break News LIVE: kangres-NCP men do phar | Amit Shah- Sharad Pawar M",
+   "since": "2026-12-19T03:39:53Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "5VdaHiHXQr4",
-   "t": "Chhattisgarh vidhanasbha hamle ke ‘mastarmaind’ ka bara kabulnama? LIVE Chhattisgarh Vidha",
-   "since": "2026-12-19T01:13:50Z",
+   "id": "Y1UPBKHq3vI",
+   "t": "Aaj Ki Taaza Khabar LIVE: 19 December 2026 | PM Modi | Rahul Gandhi | UP Election 2027 | C",
+   "since": "2026-12-19T01:02:52Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "aOyDWXx7cvo",
-   "t": "Today Big Breaking News LIVE:aaj ki 100 bari khabren LIVE | India Trade Deal| PM Modi| UP ",
-   "since": "2026-12-19T01:28:04Z",
+   "id": "0M9NZ70pg14",
+   "t": "Congress Broken Alliance In UP? sapa-kangres gathbandhan par ho gaya tagra ailan..! chaunk",
+   "since": "2026-12-19T03:04:49Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,15 +44,15 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "JGqHpPzNUeA",
-   "t": "Naya Savera LIVE : BJP ki rashtriy karyasmiti baithak aaj | PM Modi bhi honge shamil | DD ",
-   "since": "2026-12-19T02:28:53Z",
+   "id": "ZyAOv8ep9d8",
+   "t": "Money mantr LIVE : FD ke alava kahan lagaen paisa? | janie Guaranteed Return ke vikalp | D",
+   "since": "2026-12-19T03:29:25Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
    "id": "fDfq-APPbRk",
-   "t": "NDTV LIVE: Asansol Mine Tragedy | PM Modi | Amit Shah | Rahul Gandhi | Nvidia | Jensen Hua",
+   "t": "NDTV LIVE: Asansol Mine Tragedy | PM Modi | BJP National Executive Meet | Rahul Gandhi | N",
    "since": "2026-12-19T01:44:52Z",
    "src": "NDTV 24x7",
    "lang": "en"
@@ -79,18 +79,18 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "j8YUHutAvD0",
-   "t": "Howard Lutnick Faces Brutal, Humiliating Bipartisan Senate Grilling Over Nvidia-China Chip",
-   "since": "2026-12-19T01:11:01Z",
+   "id": "t8Xg4Z9Hn28",
+   "t": "LIVE: LUTNICK LOSES HIS COOL IN FIERY SENATE HEARING | Senators Grill Over Nvidia Chips an",
+   "since": "2026-12-19T01:38:31Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "RQlRW4LT_xA",
-   "t": "Asansol Coal Mine Explosion LIVE : aasansol khadan hadsa ke reskyu opreshan ki dahlane val",
-   "since": "2026-12-19T02:50:16Z",
+   "id": "ojryK2sMYfw",
+   "t": "CM Kamal Yojana LIVE Updates : kamal yojna ka aavedan karte samay in baton ka rakhen dhyan",
+   "since": "2026-12-19T03:17:15Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -104,16 +104,16 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "wSldgwc3yFk",
-   "t": "Trump vs Congress LIVE: US Congress Defies Trump, Forces Release of More Epstein Files | I",
-   "since": "2026-12-18T13:28:44Z",
+   "id": "XCPOUjXIF1E",
+   "t": "The Palki Sharma Show | December 18, 2026 | IGR | India Global Review",
+   "since": "2026-12-18T15:29:25Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "n__grfQfWpc",
-   "t": "US Iran War LIVE: IRGC Hits 8 Ships in Hormuz Strait as It Prepares to Break US Blockade |",
-   "since": "2026-12-18T15:27:10Z",
+   "id": "BQFKVAvlbIs",
+   "t": "Iran Claims U.S. Arming Rebels, Seizes 500 Weapons As Trump Vows To 'Finish The Job' | LIV",
+   "since": "2026-12-19T03:29:24Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "smdd-H7F29o",
-   "t": "LIVE: Anti-ICE Protest At LAX Airport! Demonstrators Call For End To Deportation Flights",
-   "since": "2026-12-19T02:20:22Z",
+   "id": "48xi6g16P0c",
+   "t": "LIVE: Trump Hosts South Korean President Lee Jae Myung At Mar-a-Lago Amid Trade Tensions",
+   "since": "2026-12-19T03:24:26Z",
    "src": "Mint",
    "lang": "en"
   },
