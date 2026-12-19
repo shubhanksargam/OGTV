@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "_9uxo6VNNww",
-   "t": "Adbhut Avishvasniya Akalpniya With Sweta Singh: Shri Krishna ki tribhangi mudra men kaun s",
-   "since": "2026-12-19T14:28:14Z",
+   "id": "jfSylZnOHZg",
+   "t": "LIVE: Voter ID vivad men Sonia Gandhi ko rahat ya barhegi mushkil? | Congress | Court Verd",
+   "since": "2026-12-19T15:46:40Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "4mlj5bVS-gA",
-   "t": "Bharat Ki Baat Batata Hoon With Syed Suhail LIVE : soniya gandhi ke khilaph ho gaee FIR ! ",
-   "since": "2026-12-19T15:15:20Z",
+   "id": "EtvCp5eB53w",
+   "t": "Mushkil men Sonia Gandhi , hongin giraphtar? LIVE | Syed Suhail | Bharat Ki Baat Batata Ho",
+   "since": "2026-12-19T15:17:45Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,30 +30,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "GtQyz1FXVmU",
-   "t": "Court Orders FIR Against Sonia Gandhi LIVE:soniya gandhi par FIR..hote hi kangres men bhay",
-   "since": "2026-12-19T15:00:33Z",
+   "id": "xIisjffIuNk",
+   "t": "Court Orders FIR Against Sonia Gandhi LIVE:votar list par buri phansi soniya gandhi,ho gay",
+   "since": "2026-12-19T16:02:15Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "_8A943nRzyk",
-   "t": "Lapete Mein Netaji With Kishore Ajwani: UP Election 2027 | CM Yogi vs Akhilesh Yadav | Jin",
-   "since": "2026-12-19T14:20:19Z",
+   "id": "mKdMsPaUpF0",
+   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode 183 | FIR on Sonia ",
+   "since": "2026-12-19T15:20:57Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "u3It5YdpDsI",
-   "t": "LIVE News Night: soniya kaise banin bina nagrikta ke matdata ? Sonia Gandhi | BJP Meeting ",
-   "since": "2026-12-19T14:24:21Z",
+   "id": "mdX_1y3zG3E",
+   "t": "DECODE Live: Sudhir Chaudhary | IPL vs PSL | Pakistan | Avengers Doomsday India | Baraati ",
+   "since": "2026-12-19T15:28:36Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "gnSYlLwDajM",
-   "t": "Asansol Coal Mine Blast | Coal Mine Accident | Bengal Coal Mine Blast | Chinakuri Coal Min",
-   "since": "2026-12-19T14:39:36Z",
+   "id": "LoyYWY4Puh0",
+   "t": "UP Elections | 'UP Ke Ladke' On The Rocks? Who Needs Whom More? | India Matters LIVE",
+   "since": "2026-12-19T14:46:38Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -65,16 +65,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "eSrTqLn_yi0",
-   "t": "Russia-Ukraine War LIVE: Putin's Missile Threat Escalates, Ukraine Braces for Fresh Aerial",
-   "since": "2026-12-19T04:39:46Z",
+   "id": "WMjmHfarb1o",
+   "t": "France Protests LIVE: Paris Hits Breaking Point? Protesters Rail Against Austerity | WION ",
+   "since": "2026-12-19T16:18:06Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "JboupWl-8jE",
-   "t": "US NEWS LIVE: Trump’s Briefing Takes Unexpected Turn, Rubio Suddenly Takes Podium! Where I",
-   "since": "2026-12-19T13:16:48Z",
+   "id": "fzo6YbXqIlU",
+   "t": "BREAKING LIVE: Rubio Issues Massive Warning! America on High Alert Amid Rising Tensions | ",
+   "since": "2026-12-19T15:27:29Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "frmULAccYb8",
-   "t": "Deepak Birua Death LIVE: CM Hemant ke ek aur mantri ka nidhan, rote hue siem ka vidiyo vay",
-   "since": "2026-12-19T13:21:18Z",
+   "id": "cD8rWhzVLdU",
+   "t": "CM Kamal Yojna Portal Launch Live: yupi men aise milega 20,000 hajar jaldi se kar len ye k",
+   "since": "2026-12-19T15:14:03Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -111,23 +111,23 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "wSldgwc3yFk",
-   "t": "Trump vs Congress LIVE: US Congress Defies Trump, Forces Release of More Epstein Files | I",
-   "since": "2026-12-18T13:28:44Z",
+   "id": "slJZ5Ciov1Y",
+   "t": "LIVE | India-US Deal: Who Wins? | AI vs The Internet | Goa Losing Its Charm? | The Palki S",
+   "since": "2026-12-19T16:11:36Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "NuUUEj8OBIM",
-   "t": "SAUDI HOUTHI WAR LIVE: Saudi Arabia on High Alert! Houthis Launch Fresh Missile Attacks",
-   "since": "2026-12-19T12:48:00Z",
+   "id": "ndlcDnppZUM",
+   "t": "LIVE l 'We Will Never Forget Minab': Iran's Araghchi Sends Strong Message To US",
+   "since": "2026-12-19T11:36:06Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "eSrTqLn_yi0",
-   "t": "Russia-Ukraine War LIVE: Putin's Missile Threat Escalates, Ukraine Braces for Fresh Aerial",
-   "since": "2026-12-19T04:39:46Z",
+   "id": "WMjmHfarb1o",
+   "t": "France Protests LIVE: Paris Hits Breaking Point? Protesters Rail Against Austerity | WION ",
+   "since": "2026-12-19T16:18:06Z",
    "src": "WION",
    "lang": "en"
   },
