@@ -2,16 +2,16 @@
 const LIVE = {
  "news": [
   {
-   "id": "jfSylZnOHZg",
-   "t": "LIVE: Voter ID vivad men Sonia Gandhi ko rahat ya barhegi mushkil? | Congress | Court Verd",
-   "since": "2026-12-19T15:46:40Z",
+   "id": "e-p_Ua_SpOI",
+   "t": "LIVE: Sonia Gandhi ke khilaph FIR darj, Voter ID Case par BJP Vs Congress men siyasi ghama",
+   "since": "2026-12-19T17:06:51Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "B-5ffFwlcuc",
-   "t": "Sandeep Chaudhary LIVE: nishad-rajbhar jhanki...NDA ki laraee baki ? | Seat Sharing | UP E",
-   "since": "2026-12-19T13:28:41Z",
+   "id": "bRutTEU-CuU",
+   "t": "CM Kamal Yojana News LIVE: aadhi rat siem kamal yojna ki vebsait haik? | CM Yogi | Akhiles",
+   "since": "2026-12-19T16:50:06Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -30,24 +30,17 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "xIisjffIuNk",
-   "t": "Court Orders FIR Against Sonia Gandhi LIVE:votar list par buri phansi soniya gandhi,ho gay",
-   "since": "2026-12-19T16:02:15Z",
+   "id": "Ynb49KtABfU",
+   "t": "Court Orders FIR Against Sonia Gandhi LIVE: soniya par FIR..priyanka gandhi ne jo bola...|",
+   "since": "2026-12-19T16:40:10Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "mKdMsPaUpF0",
-   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode 183 | FIR on Sonia ",
-   "since": "2026-12-19T15:20:57Z",
+   "id": "T44s7LlApDc",
+   "t": "Aman Chopra Debate Live: Rahul Gandhi | Akhilesh Yadav | 'Jinnah' | CM Yogi | UP Election ",
+   "since": "2026-12-19T16:24:49Z",
    "src": "News18 India",
-   "lang": "hi"
-  },
-  {
-   "id": "mdX_1y3zG3E",
-   "t": "DECODE Live: Sudhir Chaudhary | IPL vs PSL | Pakistan | Avengers Doomsday India | Baraati ",
-   "since": "2026-12-19T15:28:36Z",
-   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -65,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "WMjmHfarb1o",
-   "t": "France Protests LIVE: Paris Hits Breaking Point? Protesters Rail Against Austerity | WION ",
-   "since": "2026-12-19T16:18:06Z",
+   "id": "JOogD6r3hlk",
+   "t": "Saudi Under Attack LIVE: Houthis Unleash Massive Strike Wave On Oil And Energy Facilities ",
+   "since": "2026-12-19T01:32:02Z",
    "src": "WION",
    "lang": "en"
   },
@@ -118,16 +111,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ndlcDnppZUM",
-   "t": "LIVE l 'We Will Never Forget Minab': Iran's Araghchi Sends Strong Message To US",
-   "since": "2026-12-19T11:36:06Z",
+   "id": "2tk3rnhEeVY",
+   "t": "LIVE: Erdogan Desperate to Sell Russian S-400 so he can Buy US F-35 Fighter Jets | Vantage",
+   "since": "2026-12-19T16:34:02Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "WMjmHfarb1o",
-   "t": "France Protests LIVE: Paris Hits Breaking Point? Protesters Rail Against Austerity | WION ",
-   "since": "2026-12-19T16:18:06Z",
+   "id": "JOogD6r3hlk",
+   "t": "Saudi Under Attack LIVE: Houthis Unleash Massive Strike Wave On Oil And Energy Facilities ",
+   "since": "2026-12-19T01:32:02Z",
    "src": "WION",
    "lang": "en"
   },
