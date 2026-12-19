@@ -1524,3 +1524,88 @@ html.phone-console.pulling{scroll-snap-type:none}
 .phone-app.intro-wait .rvb{opacity:1}
 .phone-app.intro-wait :is(.hero,.dial,.mthread-a,.cbrand){opacity:0}
 @media (prefers-reduced-motion:reduce){.hero.in .hero-text>*,.phone-console .dial{animation:none}}
+
+/* ---------- The retro set in 3D (by request, 19 Dec 2026) ----------
+   Every part is a render (img/set: walnut box, tube surround, brass plate, display window, knobs, keys, the cut-in name), laid out by
+   the rules above, so the knobs, keys, display and full screen work as they did. Big parts are cut in nine (border-image), so the set
+   takes any shape. Nothing new lies over the picture. --u: a hundredth-and-a-bit of the set, one pixel of a set 1240 px wide.
+   Two steps: the proportions at once, with the drawn set above in them, and the renders (html.set3d) once js/app.js setArt has fetched
+   them all, after the video; if they never come, the drawn set stays. The TV app keeps the drawn set, and so do browsers without cq units */
+/* lengths, worked out where they are set: the panel is a container of its own on short screens, and would measure them by itself */
+@property --u{syntax:"<length>";inherits:true;initial-value:1px}
+@property --f{syntax:"<length>";inherits:true;initial-value:1px}
+@supports (width:1cqw){
+  html:not(.tv-app) .set.on>*,html:not(.tv-app) .set.on::before,html:not(.tv-app) .set.on::after{--u:calc(100cqw / 1240);--f:var(--u)}
+  @media (max-width:640px){
+    html:not(.tv-app) .room:not(:fullscreen):not(.pseudo-fs) .set.on>*,html:not(.tv-app) .room:not(:fullscreen):not(.pseudo-fs) .set.on::before,html:not(.tv-app) .room:not(:fullscreen):not(.pseudo-fs) .set.on::after{--u:calc(100cqw / 728);--f:calc(var(--u) * .8)}
+  }
+  /* a phone in full screen, on its side or upright (the set then lies on its side): a slimmer surround, the height goes to the picture */
+  @media (max-height:500px),(orientation:portrait) and (max-width:500px){html:not(.tv-app) .room:is(:fullscreen,.pseudo-fs) .set.on>*{--f:calc(var(--u) * .62)}}
+  /* the proportions */
+  html:not(.tv-app) .room:not(:fullscreen):not(.pseudo-fs) .set.on{padding:1.95%;margin:14px 0 4.6%}
+  html:not(.tv-app) .set.on .set-bezel,html:not(.tv-app) .room:is(:fullscreen,.pseudo-fs) .set.on .set-bezel{position:relative;padding:calc(30 * var(--f))}
+  html:not(.tv-app) .set.on .set-bezel>.screen{z-index:1}
+  html:not(.tv-app):not(.phone-app) .set.on .screen:not(.pseudo-fs){border-radius:calc(58 * var(--f))}
+  html:not(.tv-app) .set.on .knob-wrap{gap:calc(11 * var(--f))}
+  html:not(.tv-app) .room:not(:fullscreen):not(.pseudo-fs) .set.on .knob{width:clamp(30px,calc(60 * var(--f)),62px)}
+  @media (max-width:640px){
+    html:not(.tv-app) .room:not(:fullscreen):not(.pseudo-fs) .set.on .knob{width:40px} /* a thumb's size, as before */
+    html:not(.tv-app) .room:not(:fullscreen):not(.pseudo-fs) .set.on .knob-wrap small{top:calc(100% + 8px)}
+    html:not(.tv-app) .room:not(:fullscreen):not(.pseudo-fs) .set.on .set-panel{row-gap:28px;padding:10px 14px 12px}
+  }
+  /* the box: its top just showing, on splayed legs (in full screen both fall past the display's edge) */
+  .set3d .set.on{isolation:isolate;box-shadow:none} /* layers of its own: the box lies behind the parts, in front of the page */
+  .set3d .room:not(:fullscreen):not(.pseudo-fs) .set.on{background:none;border-radius:0}
+  .set3d .room:not(:fullscreen):not(.pseudo-fs){overflow-x:clip} /* the render's see-through edges never widen the page (a 1280 px window scrolled sideways) */
+  .set3d .set.on::before,.set3d .room:is(:fullscreen,.pseudo-fs) .set.on::before{content:"";display:block;position:absolute;z-index:-1;width:auto;min-width:0;height:auto;clip-path:none;background:none;
+    left:calc(-30 * var(--u));right:calc(-30 * var(--u));top:calc(-55 * var(--u));bottom:calc(-65 * var(--u));
+    border:0 solid transparent;border-image:url(../img/set/cabinet.webp?v=1) 157.5 285 165 285 fill / calc(105 * var(--u)) calc(190 * var(--u)) calc(110 * var(--u)) calc(190 * var(--u)) stretch}
+  .set3d .room:is(:fullscreen,.pseudo-fs) .set.on::before{top:calc(-58 * var(--u));bottom:calc(-71 * var(--u))} /* the legs' tops well past the edge */
+  .set3d .set.on::after{content:"";position:absolute;z-index:-2;left:3%;right:3%;width:auto;min-width:0;bottom:calc(-66 * var(--u));height:calc(46 * var(--u));clip-path:none;
+    background:radial-gradient(50% 50% at 50% 50%,rgba(0,0,0,.62),rgba(0,0,0,.34) 55%,transparent)} /* its shadow on the floor */
+  /* the surround, rolling in to the glass beside the picture */
+  .set3d .set.on .set-bezel,.set3d .room:is(:fullscreen,.pseudo-fs) .set.on .set-bezel{background:none;box-shadow:none;border-radius:0}
+  .set3d .set.on .set-bezel::before{content:"";position:absolute;inset:calc(8 * var(--f));border-radius:calc(44 * var(--f));background:#040303}
+  .set3d .set.on .set-bezel::after{content:"";position:absolute;inset:calc(-25 * var(--f));border:0 solid transparent;border-image:url(../img/set/bezel.webp?v=1) 165 / calc(110 * var(--f)) stretch}
+  .set3d:not(.phone-app) .set.on .screen:not(.pseudo-fs){box-shadow:none}
+  /* the phone app masks the tube's corners over the picture instead of clipping it (see .crt-glass above): the same curve, and the surround drawn over that mask */
+  .set3d.phone-app .set.on .screen:not(.pseudo-fs):not(:fullscreen) .crt-glass{border-radius:calc(58 * var(--f))}
+  .set3d.phone-app .set.on .set-bezel::after{z-index:2}
+  /* the brass plate */
+  .set3d .set.on .set-panel{position:relative;background:none;box-shadow:none;border-radius:0;z-index:0}
+  .set3d .set.on .set-panel::before{content:"";position:absolute;z-index:-1;inset:calc(-20 * var(--f));border:0 solid transparent;border-image:url(../img/set/panel.webp?v=1) 67.5 fill / calc(45 * var(--f)) stretch}
+  @media (max-width:640px){
+    .set3d .room:not(:fullscreen):not(.pseudo-fs) .set.on::before{border-image-source:url(../img/set/cabinet-tall.webp?v=1)}
+    .set3d .room:not(:fullscreen):not(.pseudo-fs) .set.on .set-panel::before{border-image-source:url(../img/set/panel-under.webp?v=1)}
+  }
+  /* OGTV's own logo cut into the plate: rendered from the markup it replaces, so it takes exactly its place and size (never redraw it) */
+  .set3d .set.on .set-brand .logo{position:relative;text-shadow:none}.set3d .set.on .set-brand .logo>*{visibility:hidden}
+  .set3d .set.on .set-brand .logo::after{content:"";position:absolute;inset:-.3em;background:url(../img/set/brand.webp?v=1) center/100% 100% no-repeat;filter:drop-shadow(0 .045em 0 rgba(255,242,212,.62))} /* the light on the lower edge of each cut */
+  .set3d .set.on .knob-wrap small{position:relative;z-index:1;color:#1a0f06;text-shadow:0 1px 0 rgba(255,238,202,.55),0 -.5px .5px rgba(30,14,2,.45)} /* engraved */
+  /* the display's window */
+  .set3d .set.on .vfd{position:relative;z-index:0;background:none;box-shadow:none}
+  .set3d .set.on .vfd::before{content:"";position:absolute;z-index:-1;inset:-6px;border:0 solid transparent;border-image:url(../img/set/vfd.webp?v=1) 36 fill / 18px stretch}
+  /* the knobs: the skirt and its pointer turn; the recess, the cap and the light on them stay still (turned back by as much).
+     The pointer (i) keeps its own size and place: js/app.js turnable() reads from it which way a click turns the knob */
+  .set3d .set.on .knob{background:none;box-shadow:none}
+  .set3d .set.on .knob::before,.set3d .set.on .knob::after{content:"";position:absolute;border-radius:0;box-shadow:none;transform:rotate(calc(-1 * var(--rot,0deg)));transition:transform .45s cubic-bezier(.3,1.4,.5,1)}
+  .set3d .set.on .knob::before{inset:-67.2%;background:url(../img/set/knob-base.webp?v=1) center/100% 100%;-webkit-mask-image:radial-gradient(closest-side,#000 80%,transparent);mask-image:radial-gradient(closest-side,#000 80%,transparent)}
+  .set3d .set.on .knob i{background:none;box-shadow:none}
+  .set3d .set.on .knob i::before{content:"";position:absolute;left:50%;top:200%;height:710%;aspect-ratio:1;transform:translate(-50%,-50%);background:url(../img/set/knob-turn.webp?v=1) center/100% 100%}
+  .set3d .set.on .knob::after{inset:-28.1%;background:url(../img/set/knob-cap.webp?v=1) center/100% 100%;z-index:2}
+  .set3d .set.on .knob.turning::before,.set3d .set.on .knob.turning::after{transition:none}
+  @media (max-height:500px),(orientation:portrait) and (max-width:500px){.set3d .room:is(:fullscreen,.pseudo-fs) .set.on .knob{scale:.84}} /* a short panel: room for the recess above each knob's name */
+  /* the push keys: each stands in a slot in the plate and sinks into it while pressed, its name pressed into it */
+  .set3d .set.on .key{position:relative;z-index:0;background:none;box-shadow:none;transform:none;color:#2a1b0e;text-shadow:0 1px 0 rgba(255,255,255,.85),0 -.5px .5px rgba(40,22,8,.5)}
+  .set3d .set.on .key::before{content:"";position:absolute;z-index:-1;inset:-20px;border:0 solid transparent;border-image:url(../img/set/key.webp?v=1) 90 fill / 30px stretch}
+  .set3d .set.on .key:active,.set3d .set.on .key[aria-pressed="true"]{background:none;box-shadow:none;transform:none}
+  .set3d .set.on .key:active::before,.set3d .set.on .key[aria-pressed="true"]::before{border-image-source:url(../img/set/key-down.webp?v=1)}
+  .set3d .set.on .key#keyMute[aria-pressed="true"]{background:none;color:#fff;text-shadow:0 -1px 0 rgba(90,8,0,.65)}.set3d .set.on .key#keyMute[aria-pressed="true"]::before{border-image-source:url(../img/set/key-red.webp?v=1)}
+  /* the red light */
+  .set3d .set.on .led{position:relative;background:none;box-shadow:none}
+  .set3d .set.on .led::before{content:"";position:absolute;inset:-8px;background:url(../img/set/led-on.webp?v=1) center/100% 100%}
+  .set3d .set.on .led::after{content:"";position:absolute;inset:-10px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,70,50,.5),transparent);mix-blend-mode:screen}
+  .set3d .set.idle .led::before{background-image:url(../img/set/led-off.webp?v=1)}.set3d .set.idle .led::after{display:none}
+  /* the renders reach past the parts they dress (shadows), so they never take a press meant for a neighbour */
+  .set3d .set.on::before,.set3d .set.on::after,.set3d .set.on :is(.set-bezel,.set-panel,.vfd,.key,.led,.knob,.knob i)::before,.set3d .set.on :is(.set-bezel,.led,.knob,.logo)::after{pointer-events:none}
+}

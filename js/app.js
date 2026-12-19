@@ -373,12 +373,28 @@ addEventListener("online",()=>{if(!ytApi&&ytFailed) loadYT()});
 // The rest (the record's covers, then the other channels' lists: js/dial.js, js/data.js) come after the picture, once it has a
 // little in hand (8 s loaded ahead, or 12 s after it started), so on a slow connection they don't make it stall just as it starts
 let restDone=false, restLooking=false;
-function restGo(){if(restDone) return; restDone=true; if(DATA) DATA.go(); if(typeof dialGo==="function") dialGo()}
+function restGo(){if(restDone) return; restDone=true; setArt(); if(DATA) DATA.go(); if(typeof dialGo==="function") dialGo()}
 function restWhenSteady(){if(restDone||restLooking) return; restLooking=true; const t0=Date.now();
   const look=()=>{if(restDone) return; if(APP&&(!started||staticOn||Date.now()-startedAt<4e3)){setTimeout(look,1000); return} // the TV and phone apps: not under its opening or just as the picture comes out of the static
     let ahead=99; try{const d=player.getDuration(), f=player.getVideoLoadedFraction(), t=player.getCurrentTime(); if(d>0&&!onNow().live) ahead=d*f-t}catch(e){}
     if(ahead>=8||Date.now()-t0>12e3) restGo(); else setTimeout(look,1000)};
   look()}
+// The retro set's 3D parts (img/set; css/styles.css, "The retro set in 3D"; by request, 19 Dec 2026), about 160 KB: never in the video's way. The
+// drawn set stands in, in the same proportions, until every part it needs is here; if one doesn't come, it stays and the next call tries
+// again. Called with the rest (restGo: the picture is playing, with some in hand), when retro is turned on, and before that only when
+// nothing is waiting on the connection: on a first visit while the Terms are being read, or when this browser still has the parts.
+// Not in the TV app: laying things over its video has cost it the picture before
+const SET_V=1, SET_ALL=["bezel","vfd","knob-base","knob-turn","knob-cap","key","key-down","brand","led-on"], SET_WIDE=["cabinet","panel"], SET_TALL=["cabinet-tall","panel-under"];
+let set3d=false, setBusy=false;
+const setUrl=n=>"/img/set/"+n+".webp?v="+SET_V, setPart=n=>{const i=new Image(); i.fetchPriority="low"; i.src=setUrl(n); return i.decode()};
+const setParts=()=>[...SET_ALL,...(matchMedia("(max-width:640px)").matches&&!$("room").classList.contains("pseudo-fs")&&!document.fullscreenElement?SET_TALL:SET_WIDE)];
+function setArt(){if(set3d||setBusy||TV_APP||!retro||!(window.CSS&&CSS.supports("width","1cqw"))) return; setBusy=true;
+  Promise.all(setParts().map(setPart)).then(()=>{set3d=true; document.documentElement.classList.add("set3d");
+    const rest=()=>{if(!restDone){setTimeout(rest,3000); return} [...SET_WIDE,...SET_TALL,"key-red","led-off"].forEach(n=>setPart(n).catch(()=>{}))}; setTimeout(rest,3000)}) // what another shape or a press will want, when the picture can spare it
+  .catch(()=>{setBusy=false})}
+function setArtEarly(){if(TV_APP||!retro) return; const c=navigator.connection||{}, slow=c.saveData||/2g|3g/.test(c.effectiveType||"");
+  if(needConsent){if(!slow) setArt(); return}
+  fetch(setUrl("bezel"),{cache:"only-if-cached",mode:"same-origin"}).then(r=>{if(r.ok) setArt()},()=>{})} // here from the last visit (the parts come together): no download to speak of
 // Shared by the player's first creation and every later recreation (see recreatePlayer): the ongoing playback events
 // don't depend on how the player came to exist, only onReady differs (the first video has its own sound-permission
 // dance; a recreated one just carries over the current volume).
@@ -624,6 +640,7 @@ const TERMS_VERSION="1.0";
 const termsAgreed=()=>{try{const t=JSON.parse(localStorage.getItem("ogtv-terms")||"null"); return !!t&&t.v===TERMS_VERSION}catch(e){return false}};
 let needConsent=!TV_APP&&!termsAgreed();
 const consentOk=()=>$("agreeTerms").checked&&$("agreePrivacy").checked;
+if(document.readyState==="complete") setArtEarly(); else addEventListener("load",setArtEarly,{once:true}); // the set's 3D parts, if nothing else is waiting (setArt)
 function termsPop(){if(!needConsent||$("termsVeil")) return;
   const veil=document.createElement("div"), pop=document.createElement("div"), c=$("startConsent"); veil.className="terms-veil"; veil.id="termsVeil";
   pop.className="terms-pop"; pop.id="termsPop"; pop.setAttribute("role","dialog"); pop.setAttribute("aria-modal","true"); pop.setAttribute("aria-labelledby","termsPopH");
@@ -1045,7 +1062,7 @@ document.addEventListener("webkitfullscreenchange",onFullscreenChange);
 let retro=!APP; try{localStorage.removeItem("ogtv-retro"); const s=sessionStorage.getItem("ogtv-retro"); retro=TV_APP?s==="1":PHONE_APP?false:s!=="0"}catch(e){} // every visit and channel page opens in retro, the TV app in the plain look; a change lasts for this tab (or app session) only
 // The TV set, with its panel of knobs and keys: the retro look's (the phone app's console, upright, has none: phoneLook)
 function setOn(){$("set").classList.toggle("on",retro)}
-function setRetro(on){retro=on; if(!on) staticSound.stop(); if(!on&&radio&&radioKind(cur)!=="music") applyRadio(false); $("main-tv").classList.toggle("retro-on",on); $("screen").classList.toggle("retro",on); setOn(); knobs(); if(on) vfd(); $("retro").setAttribute("aria-pressed",on); $("retroFs").setAttribute("aria-pressed",on);
+function setRetro(on){retro=on; if(!on) staticSound.stop(); if(!on&&radio&&radioKind(cur)!=="music") applyRadio(false); $("main-tv").classList.toggle("retro-on",on); $("screen").classList.toggle("retro",on); setOn(); knobs(); if(on){vfd(); if(restDone) setArt()} $("retro").setAttribute("aria-pressed",on); $("retroFs").setAttribute("aria-pressed",on);
   try{sessionStorage.setItem("ogtv-retro",on?"1":"0")}catch(e){} osd(); if(staticOn) updateStaticInfo(); // turning retro on mid-tune-in: fill it in, not a blank green box
   if(on){if(radio) setFx(FX_RADIO); else setFx(fxStart())} // the knob shows Radio exactly when Radio is on; otherwise where it stands for this channel, its effects with it (after Normal the old ones stayed on)
   if(roomFull()) onFullscreenChange()} // already full screen: stay full screen, in the other look
