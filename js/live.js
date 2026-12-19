@@ -2,23 +2,23 @@
 const LIVE = {
  "news": [
   {
-   "id": "XmaY1IcjIBo",
-   "t": "Samajwadi Party Press Conference LIVE: akhilesh yadav, aajam khan ki pres konphrens | UP E",
-   "since": "2026-12-19T08:05:20Z",
+   "id": "H2ZuDWZcc0M",
+   "t": "Sonia Gandhi Electoral Roll Case LIVE: soniya gandhi par FIR darj karne ki ijajat | Congre",
+   "since": "2026-12-19T08:41:48Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "zE9dhHD9P2k",
-   "t": "Nishad-SBSP & RLD Seat Sharing List LIVE: rajbhar, RLD ne bheji NDA ko list | BJP | CM Yog",
-   "since": "2026-12-19T05:53:29Z",
+   "id": "bvyBFDtyhLg",
+   "t": "Sonia Gandhi Citizenship Controversy LIVE: kangres ko jhatka! | Voter List Name | Rahul Ga",
+   "since": "2026-12-19T09:24:33Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "33ZxP2O7ijc",
-   "t": "Asansol Coal Mine Blast News LIVE | aasansol se dardanak tasviren, dekhen vidiyo ! | West ",
-   "since": "2026-12-19T08:14:04Z",
+   "id": "scsNODs9uM8",
+   "t": "Soniya gandhi par FIR? buri tarah phansi kangres LIVE | Delhi Court Orders FIR Against Son",
+   "since": "2026-12-19T09:26:42Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,23 +30,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "rhmSWyAw_Cg",
-   "t": "Congress Broken Alliance In UP? 12 bajte hi sapa-kangres gathbandhan par ho gaya bara! ail",
-   "since": "2026-12-19T06:48:43Z",
+   "id": "eEUrE0z6fEc",
+   "t": "Congress Broken Alliance In UP? sapa-kangres men siton ka ghamasan! tut gaya gathbandhan? ",
+   "since": "2026-12-19T09:00:21Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "PETdzBKd72Y",
-   "t": "Top News : PM Modi | Rahul Gandhi | Chhattisgarh Protest | Asansol Coal Mine | UP Election",
-   "since": "2026-12-19T08:19:51Z",
+   "id": "JEuoHA9IaQQ",
+   "t": "Asansol Mine Rescue LIVE: aasansol hadse ke 7 ve din khadan se nikle shav!, 42 ki maut, re",
+   "since": "2026-12-19T09:27:01Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "lC7wICDn8JU",
-   "t": "News Punch LIVE : yupi men phri skuti | DD News",
-   "since": "2026-12-19T08:29:25Z",
+   "id": "FCrY793hTsg",
+   "t": "LIVE Nation 2 Nation: munir ki sena par 'dabal ataik'! | Pakistan Army | Epstein File | Tr",
+   "since": "2026-12-19T09:29:16Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "eSrTqLn_yi0",
-   "t": "Russia-Ukraine War LIVE: Putin's Missile Threat Escalates, Ukraine Braces for Fresh Aerial",
-   "since": "2026-12-19T04:39:46Z",
+   "id": "JOogD6r3hlk",
+   "t": "Saudi Under Attack LIVE: Houthis Unleash Massive Strike Wave On Oil And Energy Facilities ",
+   "since": "2026-12-19T01:32:02Z",
    "src": "WION",
    "lang": "en"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "RYwvTHdifKI",
-   "t": "Deepak Birua Death LIVE: mantri dipak biruva ka parthiv sharir pahuncha ranchi, samarthako",
-   "since": "2026-12-19T06:16:52Z",
+   "id": "2SvgRTDM3YA",
+   "t": "CM Kamal Yojana Update LIVE : siem kamal yojna ki pahli kist men aise milegi 20 hajar rupy",
+   "since": "2026-12-19T09:17:41Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "eSrTqLn_yi0",
-   "t": "Russia-Ukraine War LIVE: Putin's Missile Threat Escalates, Ukraine Braces for Fresh Aerial",
-   "since": "2026-12-19T04:39:46Z",
+   "id": "JOogD6r3hlk",
+   "t": "Saudi Under Attack LIVE: Houthis Unleash Massive Strike Wave On Oil And Energy Facilities ",
+   "since": "2026-12-19T01:32:02Z",
    "src": "WION",
    "lang": "en"
   },
