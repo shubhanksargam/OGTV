@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "LSOq_aVXv90",
-   "t": "Sonia Gandhi FIR News LIVE: soniya gandhi par FIR darj, kangres men bhagdar!, sidhe LIVE |",
-   "since": "2026-12-19T13:08:57Z",
+   "id": "B-5ffFwlcuc",
+   "t": "Sandeep Chaudhary LIVE: nishad-rajbhar jhanki...NDA ki laraee baki ? | Seat Sharing | UP E",
+   "since": "2026-12-19T13:28:41Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "ib7wqm52Oio",
-   "t": "Aasansol khadan hadse par chaunkane vala khulasa? hosh urane vali khabar LIVE | Asansol Co",
-   "since": "2026-12-19T10:02:41Z",
+   "id": "K1S80Ot3qOc",
+   "t": "Soniya gandhi par aaee hosh urane vali khabar pura desh hairan! LIVE | Citizenship Case | ",
+   "since": "2026-12-19T13:53:42Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "8aU9kDDMl38",
+   "id": "wMWIFKQ-zOQ",
    "t": "Today Big Breaking News LIVE: abhi ki sabse bari khabren LIVE | Sonia Gandhi FIR | Congres",
-   "since": "2026-12-19T13:02:47Z",
+   "since": "2026-12-19T13:57:30Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "DeGUR4vK93o",
-   "t": "India Today LIVE: Sonia Gandhi FIR Controversy | Asansol Rescue Operation | BJP's Mega Mee",
-   "since": "2026-12-19T01:39:50Z",
+   "id": "E4ZQo1w0Wak",
+   "t": "LIVE: Sonia Gandhi Faces FIR Over Voter List Entry Before Citizenship | Delhi Police Actio",
+   "since": "2026-12-19T13:58:55Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "uBCvfss9-y8",
-   "t": "US News Live: Trump's SHOCK Iran Decision Sparks Global Alarm! Is the World on the Brink o",
-   "since": "2026-12-19T12:11:02Z",
+   "id": "JboupWl-8jE",
+   "t": "US NEWS LIVE: Trump’s Briefing Takes Unexpected Turn, Rubio Suddenly Takes Podium! Where I",
+   "since": "2026-12-19T13:16:48Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -81,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "obnLhRUZM10",
-   "t": "Chhattisgarh Assembly Protest LIVE Updates : chhattisgarh vidhanasbha men bhari baval! | A",
-   "since": "2026-12-19T11:22:05Z",
+   "id": "frmULAccYb8",
+   "t": "Deepak Birua Death LIVE: CM Hemant ke ek aur mantri ka nidhan, rote hue siem ka vidiyo vay",
+   "since": "2026-12-19T13:21:18Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
