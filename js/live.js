@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "09IhIXXQGU0",
-   "t": "Sonia Gandhi FIR News LIVE: gova men the rahul gandhi dilli men ho gaee soniya gandhi par ",
-   "since": "2026-12-19T17:27:35Z",
+   "id": "fh6S9i5xIAY",
+   "t": "Sonia Gandhi FIR News LIVE: lo soniya gandhi par FIR, khali kangres daphtar, daure neta! |",
+   "since": "2026-12-19T18:03:34Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "JOogD6r3hlk",
-   "t": "Saudi Under Attack LIVE: Houthis Unleash Massive Strike Wave On Oil And Energy Facilities ",
-   "since": "2026-12-19T01:32:02Z",
+   "id": "tCgGdfJDycg",
+   "t": "Russia-Ukraine War LIVE: Moscow Turns Up Missile Threat, Kyiv on High Alert | WION Live",
+   "since": "2026-12-19T18:14:48Z",
    "src": "WION",
    "lang": "en"
   },
@@ -111,23 +111,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "BQFKVAvlbIs",
-   "t": "Iran Claims U.S. Arming Rebels, Seizes 500 Weapons As Trump Vows To 'Finish The Job' | LIV",
-   "since": "2026-12-19T03:29:24Z",
+   "id": "ndlcDnppZUM",
+   "t": "LIVE l 'We Will Never Forget Minab': Iran's Araghchi Sends Strong Message To US",
+   "since": "2026-12-19T11:36:06Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "JOogD6r3hlk",
-   "t": "Saudi Under Attack LIVE: Houthis Unleash Massive Strike Wave On Oil And Energy Facilities ",
-   "since": "2026-12-19T01:32:02Z",
+   "id": "tCgGdfJDycg",
+   "t": "Russia-Ukraine War LIVE: Moscow Turns Up Missile Threat, Kyiv on High Alert | WION Live",
+   "since": "2026-12-19T18:14:48Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "QLZvDU4KQwg",
-   "t": "Sonia Gandhi Voter List Row: Nishikant Dubey Addresses Court's FIR Order | BJP",
-   "since": "2026-12-19T14:33:15Z",
+   "id": "Uy5Zn6C1E-A",
+   "t": "Israel's New Government Faces Street Protests As Netanyahu Supporters Mobilise | TEL AVIV ",
+   "since": "2026-12-19T18:05:55Z",
    "src": "Mint",
    "lang": "en"
   },
