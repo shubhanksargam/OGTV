@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "jfSylZnOHZg",
-   "t": "LIVE: Voter ID vivad men Sonia Gandhi ko rahat ya barhegi mushkil? | Congress | Court Verd",
-   "since": "2026-12-19T15:46:40Z",
+   "id": "bifzIWdHZOw",
+   "t": "Sonia Gandhi Voter ID Case LIVE: Rouse Avenue Court ka bara phaisla | Congress | Citizensh",
+   "since": "2026-12-19T17:56:25Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -23,9 +23,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "6XaYMAu0BJg",
-   "t": "Kailash Kher in Aap Ki Adalat LIVE: kailash kher ne 'aap ki adalat' men khole bare raj! | ",
-   "since": "2026-12-19T16:28:58Z",
+   "id": "Vlb0rUE0xLw",
+   "t": "Sonia Gandhi Electoral Roll Case LIVE : 'pharji vot' ki SIR, soniya gandhi par FIR ? Congr",
+   "since": "2026-12-19T12:31:28Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -51,16 +51,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "3jWlQoZMO54",
-   "t": "India Today LIVE: Revanth Reddy Exclusive | Sharp Attack On KTR | Telangana's Development ",
-   "since": "2026-12-19T12:17:37Z",
+   "id": "bv9UknGhJ7A",
+   "t": "Asansol Coal Mine Blast LIVE: 42 Bodies Accounted For | 3 More Accused Surrender | Probe I",
+   "since": "2026-12-19T18:13:26Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "WMjmHfarb1o",
-   "t": "France Protests LIVE: Paris Hits Breaking Point? Protesters Rail Against Austerity | WION ",
-   "since": "2026-12-19T16:18:06Z",
+   "id": "tCgGdfJDycg",
+   "t": "Russia-Ukraine War LIVE: Moscow Turns Up Missile Threat, Kyiv on High Alert | WION Live",
+   "since": "2026-12-19T18:14:48Z",
    "src": "WION",
    "lang": "en"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "G0JG4e9jCnI",
-   "t": "LIVE: LUTNICK LOSES HIS COOL IN FIERY SENATE HEARING | Senators Grill Over Nvidia Chips an",
-   "since": "2026-12-19T14:44:27Z",
+   "id": "rOfUUY6QkHc",
+   "t": "EPSTEIN FILES HEARING LIVE: Sheldon Whitehouse EXPOSES the Shocking Trump-Epstein-Russia C",
+   "since": "2026-12-19T15:45:04Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -85,13 +85,6 @@ const LIVE = {
    "t": "Prashant Kishor Exclusive Live : prashant kishor ke dhamakedar khulase se bihar men naee s",
    "since": "2026-12-19T15:28:18Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "0yCKlpY4FQM",
-   "t": "Zee Media Fashion Week 2026 Live: Two Days of Glamour, Fashion & Celebrity Collections | Z",
-   "since": "2026-12-19T11:32:03Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -111,23 +104,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "2tk3rnhEeVY",
-   "t": "LIVE: Erdogan Desperate to Sell Russian S-400 so he can Buy US F-35 Fighter Jets | Vantage",
-   "since": "2026-12-19T16:34:02Z",
+   "id": "BQFKVAvlbIs",
+   "t": "Iran Claims U.S. Arming Rebels, Seizes 500 Weapons As Trump Vows To 'Finish The Job' | LIV",
+   "since": "2026-12-19T03:29:24Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "WMjmHfarb1o",
-   "t": "France Protests LIVE: Paris Hits Breaking Point? Protesters Rail Against Austerity | WION ",
-   "since": "2026-12-19T16:18:06Z",
+   "id": "tCgGdfJDycg",
+   "t": "Russia-Ukraine War LIVE: Moscow Turns Up Missile Threat, Kyiv on High Alert | WION Live",
+   "since": "2026-12-19T18:14:48Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "YWTPhOtz-pM",
-   "t": "LIVE FROM UTTAR PRADESH: Azam Khan Addresses Court Order In Sonia Gandhi Case",
-   "since": "2026-12-19T13:12:15Z",
+   "id": "QLZvDU4KQwg",
+   "t": "Sonia Gandhi Voter List Row: Nishikant Dubey Addresses Court's FIR Order | BJP",
+   "since": "2026-12-19T14:33:15Z",
    "src": "Mint",
    "lang": "en"
   },
