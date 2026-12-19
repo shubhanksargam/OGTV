@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "wMWIFKQ-zOQ",
-   "t": "Today Big Breaking News LIVE: abhi ki sabse bari khabren LIVE | Sonia Gandhi FIR | Congres",
-   "since": "2026-12-19T13:57:30Z",
+   "id": "q2B7U_tiVZA",
+   "t": "FIR Filed Against Sonia Gandhi LIVE: soniya gandhi par FIR .. priyanka gandhi ne jo bola s",
+   "since": "2026-12-19T13:33:33Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -41,6 +41,13 @@ const LIVE = {
    "t": "Aar Paar with Rubika Liyaquat: Rahul Gandhi | Akhilesh Yadav | CM Yogi | Sanjay Nishad | U",
    "since": "2026-12-19T13:14:25Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "u3It5YdpDsI",
+   "t": "LIVE News Night: soniya kaise banin bina nagrikta ke matdata ? Sonia Gandhi | BJP Meeting ",
+   "since": "2026-12-19T14:24:21Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -111,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "NuUUEj8OBIM",
-   "t": "SAUDI HOUTHI WAR LIVE: Saudi Arabia on High Alert! Houthis Launch Fresh Missile Attacks",
-   "since": "2026-12-19T12:48:00Z",
+   "id": "ndlcDnppZUM",
+   "t": "LIVE l 'We Will Never Forget Minab': Iran's Araghchi Sends Strong Message To US",
+   "since": "2026-12-19T11:36:06Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -125,9 +132,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "JIU2Rh46yZc",
-   "t": "Doha LIVE: Qatar's Most Unusual Parade? Jet Suits, Drones And Military Might On Display",
-   "since": "2026-12-19T07:42:52Z",
+   "id": "3TFGhfv6NQQ",
+   "t": "LIVE | French Streets Under Tight Security Amid Rising Protest Concerns On Affordability C",
+   "since": "2026-12-19T14:18:10Z",
    "src": "Mint",
    "lang": "en"
   },
