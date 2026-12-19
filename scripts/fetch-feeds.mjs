@@ -18,9 +18,11 @@
 // Usage: node scripts/fetch-feeds.mjs            refresh every source
 //        node scripts/fetch-feeds.mjs khel,geet  refresh only these categories, keep the rest as they are
 import {readFile, writeFile} from "node:fs/promises";
+import {readFileSync} from "node:fs";
 import {roman} from "./roman.mjs";
 import {homeOf, coverOf, desiLangOf, devotionalOf, SOUTH_LABEL} from "./home.mjs";
 import {BHOJPURI, BIHAR_FOLK, SOUTH_TITLE, SOUTH_AUTHOR} from "./feed-rules.mjs";
+import {ERA_CATS, eraWhy} from "./era-check.mjs";
 
 const ROOT = new URL("..", import.meta.url);
 const OUT = new URL("js/feeds.js", ROOT);
@@ -202,6 +204,11 @@ async function previous() {
   } catch { return []; }
 }
 
+// Sadabahar's era rule (scripts/era-check.mjs): songs read tonight were checked as they came in (eraChecked); the kept ones are checked
+// again against their stored description (desc/<id>.json, scripts/fetch-descriptions.mjs), so a rule made stricter applies to them too
+const eraChecked = new Set(), eraOut = [];
+const storedDesc = id => { try { return JSON.parse(readFileSync(new URL(`desc/${id}.json`, ROOT), "utf8")).d || ""; } catch { return ""; } };
+const eraFails = v => ERA_CATS.has(v.cat) && !eraChecked.has(v.id) && !!eraWhy(v.t, storedDesc(v.id));
 const sinceDays = n => new Date(Date.now() + 5.5 * 3600e3 - n * 86400e3).toISOString().slice(0, 10);
 const keyOf = f => (f.id || f.playlist) + "|" + f.cat + (f.tag ? "|" + f.tag : "") + (f.match ? "|m" : ""); // a filtered source is distinct from the same channel unfiltered // one source can feed several categories (Star Sports: cricket, football, khel)
 async function fetchFeed(f, old) {
@@ -226,6 +233,11 @@ async function fetchFeed(f, old) {
         if (BIHAR_FOLK.test(d.title) || more && (BHOJPURI.test(more.tags + " " + more.desc) || BIHAR_FOLK.test(more.tags))) continue;
       }
       if (f.authors && !f.authors.includes(d.author)) continue; // fan playlists: only official uploaders
+      if (ERA_CATS.has(f.cat)) { // Sadabahar: only a song whose title and description show it is from the 60s to the 80s (scripts/era-check.mjs)
+        const more = d.desc === undefined ? await detailsFromPage(e.id).catch(() => null) : d;
+        const why = eraWhy(d.title, more ? more.desc || "" : ""); if (why) { eraOut.push(`${e.id} ${d.title.slice(0, 50)}: ${why}`); continue; }
+        eraChecked.add(e.id);
+      }
       const min = Math.ceil(d.sec / 60);
       if (min <= 3 && await isReel(e.id)) continue;
       if (min < (f.minMin ?? 3) || min > maxOf(f)) continue; // drops Shorts and very long uploads
@@ -358,7 +370,7 @@ for (const [id, d] of Object.entries(refused)) if ((Date.parse(refusedToday) - D
 await writeFile(REFUSED_FILE, "{\n" + Object.keys(refused).sort().map(id => JSON.stringify(id) + ": " + JSON.stringify(refused[id])).join(",\n") + "\n}\n");
 const BLOCKED_IDS = new Set([...blockVideos, ...Object.keys(refused)]);
 const fitsShort = (f, v) => (!f.match || new RegExp(f.match, "i").test(v.t)) && !(f.skip && new RegExp(f.skip, "i").test(v.t)); // by the title as shown
-const passes = v => { if (BLOCKED_IDS.has(v.id) || (NO_MUSLIM_DEVOTIONAL.has(v.cat) && MUSLIM_DEVOTIONAL.test(v.t)) || (NO_SOUTH.has(v.cat) && SOUTH_TITLE.test(v.t)) || (NO_BHOJPURI.has(v.cat) && BHOJPURI.test(v.t)) || (STRICT_BHOJPURI.has(v.cat) && BIHAR_FOLK.test(v.t))) return false;
+const passes = v => { if (BLOCKED_IDS.has(v.id) || eraFails(v) || (NO_MUSLIM_DEVOTIONAL.has(v.cat) && MUSLIM_DEVOTIONAL.test(v.t)) || (NO_SOUTH.has(v.cat) && SOUTH_TITLE.test(v.t)) || (NO_BHOJPURI.has(v.cat) && BHOJPURI.test(v.t)) || (STRICT_BHOJPURI.has(v.cat) && BIHAR_FOLK.test(v.t))) return false;
   if (v.cat !== "trailers" && /\b(official )?(trailer|teaser)\b/i.test(v.t)) return false; // trailers play only on Trailers
   const f = bySource.get(v.feed); if (!f) return true;
   if (v.min < (f.minMin ?? 3) || v.min > maxOf(f)) return false; // kept videos meet today's length rules too
@@ -407,4 +419,5 @@ await writeFile(STATE, "{\n" + items.map(v => { const f = bySource.get(v.feed); 
 const onRouted = new Set(ordered.filter(v => bySource.get(v.feed)?.route).map(v => v.id)); // songs off every routed list are forgotten
 await writeFile(HOMES, `{"rules": ${HOME_RULES}, "videos": {\n` + Object.keys(homes.videos).filter(id => onRouted.has(id)).sort()
   .map(id => JSON.stringify(id) + ": " + JSON.stringify(homes.videos[id])).join(",\n") + "\n}}\n");
+if (eraOut.length) console.log(`Sadabahar's era rule turned away ${eraOut.length}:\n  ` + eraOut.join("\n  "));
 console.log(`${items.length} videos written to js/feeds.js`);

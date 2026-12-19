@@ -7,6 +7,7 @@ import {spawnSync, execFileSync} from "node:child_process";
 import {fileURLToPath} from "node:url";
 import {splitFeeds} from "./split-feeds.mjs";
 import {LOGOS} from "./channel-logos.mjs";
+import {ERA_CATS, eraWhy} from "./era-check.mjs";
 
 const ROOT = new URL("..", import.meta.url);
 const read = p => readFileSync(new URL(p, ROOT), "utf8");
@@ -200,6 +201,10 @@ for (const c of S.CHANNELS) { const s = S.chSlug(c), has = f => { try { return r
   const no = [`img/logos/${s}.svg`, `img/logos/${s}.png`, `img/share/${s}.png`].filter(f => !has(f));
   if (!LOGOS[c.name] || no.length) warn(`${c.name} has no logo of its own (${LOGOS[c.name] ? no.join(", ") : "scripts/channel-logos.mjs"}): run node scripts/render-share-art.mjs channels`);
   else { const page = read(`${s}/index.html`); if (!page.includes(`og:image" content="https://ogtv.co.in/img/share/${s}.png"`) || !page.includes(`src="/img/logos/${s}.png"`)) fail(`${s}/index.html doesn't show its own pictures: run node scripts/build-pages.mjs`); } }
+
+// 16. Sadabahar's era rule (scripts/era-check.mjs): every geet song shows it is from the 60s to the 80s
+{ const out = S.CATALOG.filter(v => ERA_CATS.has(v.cat) && eraWhy(v.t, (() => { try { return JSON.parse(read(`desc/${v.id}.json`)).d || ""; } catch { return ""; } })()));
+  if (out.length) warn(`Sadabahar has ${out.length} song(s) its era rule turns away: ${out.slice(0, 5).map(v => v.id + " " + v.t.slice(0, 40)).join("; ")} (scripts/fetch-feeds.mjs drops them tonight)`); }
 
 // 9. Programme descriptions for the guide (desc/<id>.json, from scripts/fetch-descriptions.mjs): valid, plain text
 {
