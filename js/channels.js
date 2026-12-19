@@ -332,7 +332,8 @@ const CHANNELS = [
     {from:20,to:22,cat:"hits2000",tag:"kk",alt:"hits2000",label:"KK, back to back: Khuda Jaane, Zara Sa, Alvida & Tu Hi Meri Shab Hai"}, // by request, 23 Nov 2026
     {from:22,to:24,cat:"hits2000",label:"2000s hits"}]},
   {key:"hits90",n:38,group:"Music",name:"90s Hits",en:"Bollywood 1990-1999",parts:[{from:0,to:24,cat:"hits90",label:"90s hits", // audio-only uploads first (by request): most of the airtime,
-    mix:[{tag:"audio",share:0.6,once:true},{notTag:"audio"}]}]}, // as long as none comes round twice a day. By request, 21 Nov: official 90s playlists, long uploads too
+    mix:[{tag:"audio",share:0.6,once:true},{notTag:"audio"}],boost:{src:"Hum Aapke Hain Koun",every:10}}]}, // as long as none comes round twice a day. By request, 21 Nov: official 90s playlists, long uploads too
+    // boost: Hum Aapke Hain Koun's songs every day, in turn (by request, 19 Dec 2026: covered here, not on Sadabahar)
   {key:"deccan",n:39,group:"Music",name:"Deccan Chargers",en:"Anirudh, A. R. Rahman, Ilaiyaraaja, Keeravaani & South Indian bangers",parts:[  // the one channel outside Hindi & English, by request; composer spotlights back to back, by request: Anirudh 9 h, Ilaiyaraaja 4 h, A. R. Rahman 3 h, Keeravaani 2 h, Sai Abhyankkar 2 h a day
     {from:0,to:2,   cat:"deccan",src:"Ilaiyaraaja",alt:"deccan",label:"Midnight melodies: Ilaiyaraaja, back to back"},
     {from:2,to:3,   cat:"deccan",tag:"keeravani",alt:"deccan",label:"M. M. Keeravaani, back to back"},

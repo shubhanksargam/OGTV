@@ -42,6 +42,18 @@ const CATALOG = [
   {id:"0efkVn-I5gk",t:"Morning yoga for beginners",cat:"sehat",lang:"hi",min:32,src:"Yoga",tag:"yoga"},
   {id:"DbbsVGkZ1Ck",t:"How to start yoga, part 1",cat:"sehat",lang:"hi",min:7,src:"Yoga",tag:"yoga"},
   // Sadabahar (evergreen songs)
+  // By hand (by request, 19 Dec 2026): old songs whose own YouTube details don't say when they are from, so its era rule
+  // (scripts/era-check.mjs) would turn them away; the film and its year are in the title here
+  {id:"HPYhaJm-Q9M",t:"Maajhi Naiya Dhoondhe Kinara (Uphaar, 1971) · Mukesh",cat:"geet",tag:"mukesh",lang:"hi",min:5,src:"Rajshri",pub:"2008-02-25"},
+  {id:"jQPKs3GxD9g",t:"Chori Chori Jo Tumse Mili (Parasmani, 1963) · Lata Mangeshkar & Mukesh",cat:"geet",tag:"mukesh",lang:"hi",min:5,src:"Rajshri",pub:"2008-03-26"},
+  {id:"iDQ0d9tQ9FM",t:"Aaiye Bahar Ko Hum Baant Le (Taqdeer, 1967) · Lata Mangeshkar",cat:"geet",tag:"lata",lang:"hi",min:5,src:"Bollywood Classics",pub:"2022-11-30"},
+  {id:"pX4lXA_lCJs",t:"Jab Jab Bahar Aaye (Taqdeer, 1967) · Lata Mangeshkar",cat:"geet",tag:"lata",lang:"hi",min:5,src:"Bollywood Classics",pub:"2022-12-10"},
+  {id:"snQg9mDaD7I",t:"Woh Din Yaad Karo (Hamrahi, 1963) · Lata Mangeshkar & Mohammed Rafi",cat:"geet",tag:"rafi",lang:"hi",min:5,src:"Bollywood Classics",pub:"2023-02-01"},
+  {id:"w-OIilgyibQ",t:"Geet Gaata Chal (title song, 1975) · Jaspal Singh",cat:"geet",tag:"70s",lang:"hi",min:4,src:"Bollywood Classics",pub:"2017-07-25"},
+  {id:"UMul8RhHSfQ",t:"Geet Gaata Chal (sad version, 1975) · Jaspal Singh",cat:"geet",tag:"70s",lang:"hi",min:2,src:"Bollywood Classics",pub:"2017-08-10"},
+  {id:"8ZctD4a5dvo",t:"Mangal Bhawan Amangal Haari (Geet Gaata Chal, 1975) · Jaspal Singh",cat:"geet",tag:"70s",lang:"hi",min:4,src:"Bollywood Classics",pub:"2017-07-29"},
+  {id:"eltYdp4SEaQ",t:"Dharti Meri Mata (Geet Gaata Chal, 1975) · Jaspal Singh",cat:"geet",tag:"70s",lang:"hi",min:4,src:"Bollywood Classics",pub:"2017-07-26"},
+  {id:"xgFBmXQWnps",t:"Tan Bhije Mora Man Bhije (Paheli, 1977) · Hemlata",cat:"geet",tag:"70s",lang:"hi",min:5,src:"Bollywood Classics",pub:"2020-07-01"},
   // Gyaan (knowledge)
   {id:"oyw87aNY42E",t:"Passage to the Moon · Chandrayaan-1, part 2",cat:"gyaan",lang:"en",min:10,src:"ISRO"},
   {id:"K2YaqO6loyU",t:"The full story of Chandrayaan-2",cat:"gyaan",lang:"en",min:44,src:"Documentary"},
