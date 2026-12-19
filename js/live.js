@@ -2,58 +2,65 @@
 const LIVE = {
  "news": [
   {
-   "id": "onpQsm7s0C8",
-   "t": "Sonia Gandhi News LIVE: soniya gandhi par darj karen FIR, votar ID mamle men kort ne di ij",
-   "since": "2026-12-19T08:59:08Z",
+   "id": "7n9siwGYWiE",
+   "t": "Halla Bol With Anjana Om Kashyap LIVE: Amit Shah ke Ayodhya jane ke kya hain mayne? | Ram ",
+   "since": "2026-12-19T12:22:53Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "PQ21z-QkEWk",
-   "t": "Azad Samaj Party Leaders Resign News LIVE: 4 bajte hi aaee khabar, bara istipha! bijepi me",
-   "since": "2026-12-19T10:31:56Z",
+   "id": "630ER2dJWWc",
+   "t": "Sonia Gandhi FIR News LIVE: soniya gandhi par FIR ka aadesh aate hi kangres men aphra-taph",
+   "since": "2026-12-19T12:02:58Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "uKaCKakm7Z8",
-   "t": "Pakra gaya chhattisgarh vidhanasbha hamle ka ‘mastarmaind’? bari khabarLIVE | Chhattisgarh",
-   "since": "2026-12-19T09:29:41Z",
+   "id": "Aju_27Y2RA8",
+   "t": "Chhattisgarh vidhanasbha hamle ke ‘mastarmaind’ne kabula sach? LIVE Chhattisgarh Vidhan Sa",
+   "since": "2026-12-19T11:10:48Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "MUdhNLvSng0",
-   "t": "Kahani Kursi Ki LIVE | Saurav Sharma: modi ka vijay rath taiyar, 30 sal tak bhagva sarkar?",
-   "since": "2026-12-19T07:36:37Z",
+   "id": "N9fK_ddCdes",
+   "t": "FIR Against Sonia Gandhi LIVE: soniya gandhi ko bar jhatka, FIR darj ke aadesh | Congress",
+   "since": "2026-12-19T11:04:35Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "lsMMNRlwUGU",
-   "t": "Congress Broken Alliance In UP? LIVE: yupi men kangres ne tora gathbandhan? sari sapa men ",
-   "since": "2026-12-19T10:21:43Z",
+   "id": "HTn0LeKrsrU",
+   "t": "Rajniti LIVE : soniya par 'FIR', kangres 'phayar' | Congress | Sonia Gandhi | Rouse Avenue",
+   "since": "2026-12-19T12:28:07Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "k3fPoB8ceB8",
-   "t": "Rouse Avenue Court Verdict on Sonia Gandhi LIVE: kort ka aadesh, soniya gandhi par darj ho",
-   "since": "2026-12-19T08:51:47Z",
+   "id": "Brak0lsLjH8",
+   "t": "Bhaiyaji Kahin with Prateek Trivedi Live: Akhilesh Yadav | CM Yogi | UP Election 2027 | BJ",
+   "since": "2026-12-19T12:10:10Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "IFx75Ec2X2w",
-   "t": "CM Kamal Yojana | Samajwadi Party Calls UP's 'CM Kamal Yojana' 'Kamar Tod', BJP Hits Back ",
-   "since": "2026-12-19T09:14:13Z",
+   "id": "UXTXawIfaFc",
+   "t": "LIVE Charcha Me: bharat aur yurop…sajhedari ka naya adhyay | India-EU FTA | Trade Deal | D",
+   "since": "2026-12-19T12:29:49Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "XWwt92uxEws",
+   "t": "Sonia Gandhi FIR | Sonia Gandhi News Today | FIR Against Sonia Gandhi | NDTV LIVE",
+   "since": "2026-12-19T11:40:28Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "lzo2LSpibA8",
-   "t": "Telangana Roundtable LIVE: CM Revanth Reddy On The Road Ahead For Telangana LIVE | India T",
-   "since": "2026-12-19T05:32:06Z",
+   "id": "DeGUR4vK93o",
+   "t": "India Today LIVE: Sonia Gandhi FIR Controversy | Asansol Rescue Operation | BJP's Mega Mee",
+   "since": "2026-12-19T01:39:50Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -65,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "XPzc2-Pcy_w",
-   "t": "TRUMP LIVE | Trump Declares EMERGENCY From Whitehouse; Drops NUCLEAR Bombshell On Iran, Ru",
-   "since": "2026-12-19T09:06:52Z",
+   "id": "uBCvfss9-y8",
+   "t": "US News Live: Trump's SHOCK Iran Decision Sparks Global Alarm! Is the World on the Brink o",
+   "since": "2026-12-19T12:11:02Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,6 +95,13 @@ const LIVE = {
    "lang": "hi"
   },
   {
+   "id": "0yCKlpY4FQM",
+   "t": "Zee Media Fashion Week 2026 Live: Two Days of Glamour, Fashion & Celebrity Collections | Z",
+   "since": "2026-12-19T11:32:03Z",
+   "src": "Zee Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
    "id": "UUCxEBaOjQA",
    "t": "Bihar News: aaj ki taja 100 bari khabren Live | Bihar Politics | Headlines | 100 News | 19",
    "since": "2026-12-19T04:58:35Z",
@@ -104,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "BQFKVAvlbIs",
-   "t": "Iran Claims U.S. Arming Rebels, Seizes 500 Weapons As Trump Vows To 'Finish The Job' | LIV",
-   "since": "2026-12-19T03:29:24Z",
+   "id": "ndlcDnppZUM",
+   "t": "LIVE l 'We Will Never Forget Minab': Iran's Araghchi Sends Strong Message To US",
+   "since": "2026-12-19T11:36:06Z",
    "src": "Firstpost",
    "lang": "en"
   },
