@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "QUKuIVZ9bcA",
-   "t": "Court Orders FIR Against Sonia Gandhi LIVE : lo soniya par FIR..kangres men macha harkanp!",
-   "since": "2026-12-19T17:36:14Z",
+   "id": "BiZ-CNdx_ec",
+   "t": "Court Orders FIR Against Sonia Gandhi LIVE: soniya par FIR..priyanka gandhi ne jo bola...|",
+   "since": "2026-12-19T18:06:47Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "LoyYWY4Puh0",
-   "t": "UP Elections | 'UP Ke Ladke' On The Rocks? Who Needs Whom More? | India Matters LIVE",
-   "since": "2026-12-19T14:46:38Z",
+   "id": "Z93Qrab5vTs",
+   "t": "Chinakuri Coal Mine | Coal Mine Blast | Asansol Coal Mine | Coal Mine Accident | NDTV LIVE",
+   "since": "2026-12-19T15:36:28Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -104,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "BQFKVAvlbIs",
-   "t": "Iran Claims U.S. Arming Rebels, Seizes 500 Weapons As Trump Vows To 'Finish The Job' | LIV",
-   "since": "2026-12-19T03:29:24Z",
+   "id": "2tk3rnhEeVY",
+   "t": "LIVE: Erdogan Desperate to Sell Russian S-400 so he can Buy US F-35 Fighter Jets | Vantage",
+   "since": "2026-12-19T16:34:02Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "QLZvDU4KQwg",
-   "t": "Sonia Gandhi Voter List Row: Nishikant Dubey Addresses Court's FIR Order | BJP",
-   "since": "2026-12-19T14:33:15Z",
+   "id": "YWTPhOtz-pM",
+   "t": "LIVE FROM UTTAR PRADESH: Azam Khan Addresses Court Order In Sonia Gandhi Case",
+   "since": "2026-12-19T13:12:15Z",
    "src": "Mint",
    "lang": "en"
   },
