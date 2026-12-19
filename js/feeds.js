@@ -8906,6 +8906,7 @@ const FEED = [
 {"id":"uExhaU_wh7U","t":"A Day in the Life of Moara Miranda","cat":"football","lang":"en","tag":"latest","min":6,"src":"FIFA: latest","pub":"2026-12-18"},
 {"id":"8tgchfCf0UU","t":"Group H Know How To Score Great Goals","cat":"football","lang":"en","tag":"latest","min":3,"src":"FIFA: latest","pub":"2026-12-18"},
 {"id":"V9hPkzZz8uY","t":"Haaland Keeps Norway's World Cup Dream Alive","cat":"football","lang":"en","tag":"latest","min":2,"src":"FIFA: latest","pub":"2026-12-17"},
+{"id":"y4r-IIDVqWY","t":"FC BARCELONA 3 - 0 REAL SOCIEDAD","cat":"football","lang":"en","tag":"latest","min":4,"src":"LaLiga: latest","pub":"2026-12-19"},
 {"id":"1cfSjBqnm5o","t":"CA OSASUNA 1 - 3 VILLARREAL CF","cat":"football","lang":"en","tag":"latest","min":4,"src":"LaLiga: latest","pub":"2026-12-19"},
 {"id":"IpONJxvZPp4","t":"VALENCIA CF 0 - 2 RCD ESPANYOL","cat":"football","lang":"en","tag":"latest","min":4,"src":"LaLiga: latest","pub":"2026-12-19"},
 {"id":"gyEHoBaiuxs","t":"SEVILLA FC 4 - 0 R. RACING CLUB","cat":"football","lang":"en","tag":"latest","min":4,"src":"LaLiga: latest","pub":"2026-12-19"},

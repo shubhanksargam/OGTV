@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "XWwt92uxEws",
-   "t": "Sonia Gandhi FIR | Sonia Gandhi News Today | FIR Against Sonia Gandhi | NDTV LIVE",
-   "since": "2026-12-19T11:40:28Z",
+   "id": "LoyYWY4Puh0",
+   "t": "UP Elections | 'UP Ke Ladke' On The Rocks? Who Needs Whom More? | India Matters LIVE",
+   "since": "2026-12-19T14:46:38Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "tCgGdfJDycg",
-   "t": "Russia-Ukraine War LIVE: Moscow Turns Up Missile Threat, Kyiv on High Alert | WION Live",
-   "since": "2026-12-19T18:14:48Z",
+   "id": "JOogD6r3hlk",
+   "t": "Saudi Under Attack LIVE: Houthis Unleash Massive Strike Wave On Oil And Energy Facilities ",
+   "since": "2026-12-19T01:32:02Z",
    "src": "WION",
    "lang": "en"
   },
