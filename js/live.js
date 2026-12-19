@@ -2,23 +2,23 @@
 const LIVE = {
  "news": [
   {
-   "id": "F-NNzzIY-38",
-   "t": "Superfast News LIVE: bari khabren phataphat andaj men | UP Elections | Amit Shah | Rahul G",
-   "since": "2026-12-19T01:17:30Z",
+   "id": "XmaY1IcjIBo",
+   "t": "Samajwadi Party Press Conference LIVE: akhilesh yadav, aajam khan ki pres konphrens | UP E",
+   "since": "2026-12-19T08:05:20Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "F5jFDwtIFA0",
-   "t": "Hindi News LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 19 December | UP El",
-   "since": "2026-12-19T04:33:52Z",
+   "id": "zE9dhHD9P2k",
+   "t": "Nishad-SBSP & RLD Seat Sharing List LIVE: rajbhar, RLD ne bheji NDA ko list | BJP | CM Yog",
+   "since": "2026-12-19T05:53:29Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "DdF1Gwn2cZ8",
-   "t": "Asansol Coal Mine Blast News LIVE: aasansol khadan se aaeen rula dene vali tasviren! West ",
-   "since": "2026-12-19T07:46:59Z",
+   "id": "33ZxP2O7ijc",
+   "t": "Asansol Coal Mine Blast News LIVE | aasansol se dardanak tasviren, dekhen vidiyo ! | West ",
+   "since": "2026-12-19T08:14:04Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,23 +30,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "WGcbHAOdlZ8",
-   "t": "Congress Broken Alliance In UP? tut gaya gathbandhan? yupi men kangres ka bara danv! 403 s",
-   "since": "2026-12-19T04:44:32Z",
+   "id": "rhmSWyAw_Cg",
+   "t": "Congress Broken Alliance In UP? 12 bajte hi sapa-kangres gathbandhan par ho gaya bara! ail",
+   "since": "2026-12-19T06:48:43Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "W4OlNArVljQ",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 19 December",
-   "since": "2026-12-19T07:39:28Z",
+   "id": "PETdzBKd72Y",
+   "t": "Top News : PM Modi | Rahul Gandhi | Chhattisgarh Protest | Asansol Coal Mine | UP Election",
+   "since": "2026-12-19T08:19:51Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "6AaSodVxx8I",
-   "t": "Mid Day Prime LIVE : BJP ka pavar sho | 5 rajyon ke chunav par banegi ranniti | DD News",
-   "since": "2026-12-19T07:28:31Z",
+   "id": "lC7wICDn8JU",
+   "t": "News Punch LIVE : yupi men phri skuti | DD News",
+   "since": "2026-12-19T08:29:25Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "JOogD6r3hlk",
-   "t": "Saudi Under Attack LIVE: Houthis Unleash Massive Strike Wave On Oil And Energy Facilities ",
-   "since": "2026-12-19T01:32:02Z",
+   "id": "eSrTqLn_yi0",
+   "t": "Russia-Ukraine War LIVE: Putin's Missile Threat Escalates, Ukraine Braces for Fresh Aerial",
+   "since": "2026-12-19T04:39:46Z",
    "src": "WION",
    "lang": "en"
   },
@@ -88,16 +88,16 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "siyOEHt4leM",
-   "t": "CM Kamal Yojana Update LIVE : siem kamal yojna ki pahli kist men aise milegi 20 hajar rupy",
-   "since": "2026-12-19T07:24:06Z",
+   "id": "RYwvTHdifKI",
+   "t": "Deepak Birua Death LIVE: mantri dipak biruva ka parthiv sharir pahuncha ranchi, samarthako",
+   "since": "2026-12-19T06:16:52Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "HeIHxzphDQk",
-   "t": "Asansol Coal Mine Blast: aasansol hadse men kaee bihariyon ki atki jan, hadse ki dardanank",
-   "since": "2026-12-18T13:32:52Z",
+   "id": "UUCxEBaOjQA",
+   "t": "Bihar News: aaj ki taja 100 bari khabren Live | Bihar Politics | Headlines | 100 News | 19",
+   "since": "2026-12-19T04:58:35Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "JOogD6r3hlk",
-   "t": "Saudi Under Attack LIVE: Houthis Unleash Massive Strike Wave On Oil And Energy Facilities ",
-   "since": "2026-12-19T01:32:02Z",
+   "id": "eSrTqLn_yi0",
+   "t": "Russia-Ukraine War LIVE: Putin's Missile Threat Escalates, Ukraine Braces for Fresh Aerial",
+   "since": "2026-12-19T04:39:46Z",
    "src": "WION",
    "lang": "en"
   },
