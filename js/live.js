@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "bDqO6OSYfos",
-   "t": "Congress-NCP Alliance Break News LIVE: kangres-NCP men do phar | Amit Shah- Sharad Pawar M",
-   "since": "2026-12-19T03:39:53Z",
+   "id": "F5jFDwtIFA0",
+   "t": "Hindi News LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 19 December | UP El",
+   "since": "2026-12-19T04:33:52Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -23,16 +23,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "Bg1yuULggZI",
-   "t": "Aaj Ka Rashifal, 19 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
-   "since": "2026-12-19T01:55:14Z",
+   "id": "ChHeOaHZAFc",
+   "t": "Aaj Ki Badi Khabar LIVE: BJP Meeting | Nitin Nabin | UP Election | CM Yogi | Sonia Gandhi ",
+   "since": "2026-12-19T01:21:28Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "0M9NZ70pg14",
-   "t": "Congress Broken Alliance In UP? sapa-kangres gathbandhan par ho gaya tagra ailan..! chaunk",
-   "since": "2026-12-19T03:04:49Z",
+   "id": "aOyDWXx7cvo",
+   "t": "Today Big Breaking News LIVE:aaj ki 100 bari khabren LIVE | India Trade Deal| PM Modi| UP ",
+   "since": "2026-12-19T01:28:04Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ZyAOv8ep9d8",
-   "t": "Money mantr LIVE : FD ke alava kahan lagaen paisa? | janie Guaranteed Return ke vikalp | D",
-   "since": "2026-12-19T03:29:25Z",
+   "id": "mr37S_5E3gw",
+   "t": "News@10 LIVE : BJP ki 2 divsiy rashtriy karyasmiti baithak | PM Modi karenge samapan | DD ",
+   "since": "2026-12-19T04:28:31Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -79,18 +79,18 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "t8Xg4Z9Hn28",
-   "t": "LIVE: LUTNICK LOSES HIS COOL IN FIERY SENATE HEARING | Senators Grill Over Nvidia Chips an",
-   "since": "2026-12-19T01:38:31Z",
+   "id": "k6j-51D6tkM",
+   "t": "LIVE | 7.4 Magnitude Earthquake Hits Japan's Hokkaido; Megaquake Advisory Issued | N18G",
+   "since": "2026-12-19T04:28:34Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "ojryK2sMYfw",
-   "t": "CM Kamal Yojana LIVE Updates : kamal yojna ka aavedan karte samay in baton ka rakhen dhyan",
-   "since": "2026-12-19T03:17:15Z",
+   "id": "nOCvRsaGDVA",
+   "t": "Deepak Birua Death LIVE: CM Hemant ke ek aur mantri ka nidhan, jharkhand men dipak biruaa ",
+   "since": "2026-12-19T04:01:05Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
