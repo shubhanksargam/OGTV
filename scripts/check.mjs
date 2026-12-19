@@ -204,7 +204,7 @@ for (const c of S.CHANNELS) { const s = S.chSlug(c), has = f => { try { return r
   else { const page = read(`${s}/index.html`); if (!page.includes(`og:image" content="https://ogtv.co.in/img/share/${s}.png"`) || !page.includes(`src="/img/logos/${s}.png"`)) fail(`${s}/index.html doesn't show its own pictures: run node scripts/build-pages.mjs`); } }
 
 // 16. Sadabahar's era rule (scripts/era-check.mjs): every geet song shows it is from the 60s to the 80s
-{ const out = S.CATALOG.filter(v => ERA_CATS.has(v.cat) && eraWhy(v.t, (() => { try { return JSON.parse(read(`desc/${v.id}.json`)).d || ""; } catch { return ""; } })()));
+{ const out = S.CATALOG.filter(v => ERA_CATS.has(v.cat) && eraWhy(v.t, (() => { try { return JSON.parse(read(`desc/${v.id}.json`)).d || ""; } catch { return ""; } })(), v.id));
   if (out.length) warn(`Sadabahar has ${out.length} song(s) its era rule turns away: ${out.slice(0, 5).map(v => v.id + " " + v.t.slice(0, 40)).join("; ")} (scripts/fetch-feeds.mjs drops them tonight)`); }
 
 // 17. 90s, 2000s and 2010s Hits: every song with a year on the checked list (scripts/song-years.json) is on its own decade's channel

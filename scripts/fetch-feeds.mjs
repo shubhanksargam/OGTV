@@ -8,7 +8,7 @@
 // "keepDays" keeps videos from earlier runs that are newer than that many days.
 // "maxDays" keeps only videos uploaded in the last that many days (e.g. this week's match highlights).
 // "authors": only videos uploaded by these channels (use fan-made playlists to find films, keep official uploads only).
-// "videos": a list of video IDs chosen by hand, in place of a channel or playlist.
+// "videos": videos chosen by hand, in place of a channel or playlist: a list of IDs, or {ID: the title to show}.
 // "year": the year a label's own list is of ("Best of 2016"), for the decade channels (scripts/decades.mjs).
 // "list": "popular" reads the channel's most popular uploads instead of its latest (used for Blockbusters).
 // "route": sorts each song by scripts/home.mjs (YouTube's India chart): {"south": {cat, tag, lang}, "foreign": {...}} sends
@@ -211,14 +211,14 @@ async function previous() {
 // again against their stored description (desc/<id>.json, scripts/fetch-descriptions.mjs), so a rule made stricter applies to them too
 const eraChecked = new Set(), eraOut = [];
 const storedDesc = id => { try { return JSON.parse(readFileSync(new URL(`desc/${id}.json`, ROOT), "utf8")).d || ""; } catch { return ""; } };
-const eraFails = v => ERA_CATS.has(v.cat) && !eraChecked.has(v.id) && !!eraWhy(v.t, storedDesc(v.id));
+const eraFails = v => ERA_CATS.has(v.cat) && !eraChecked.has(v.id) && !!eraWhy(v.t, storedDesc(v.id), v.id);
 // 90s, 2000s and 2010s Hits: every song to its own decade (scripts/decades.mjs). heard: what YouTube says of those read tonight
 const heard = new Map();
 const sinceDays = n => new Date(Date.now() + 5.5 * 3600e3 - n * 86400e3).toISOString().slice(0, 10);
 const keyOf = f => (f.id || f.playlist || "videos:" + f.src) + "|" + f.cat + (f.tag ? "|" + f.tag : "") + (f.match ? "|m" : ""); // a filtered source is distinct from the same channel unfiltered // one source can feed several categories (Star Sports: cricket, football, khel)
 async function fetchFeed(f, old) {
   try {
-    const entries = f.videos ? f.videos.map(id => ({id})) : f.playlist ? await playlist(f.playlist, f.take ?? 50) : await uploads(f.id, f.list === "popular");
+    const entries = f.videos ? Array.isArray(f.videos) ? f.videos.map(id => ({id})) : Object.entries(f.videos).map(([id, say]) => ({id, say})) : f.playlist ? await playlist(f.playlist, f.take ?? 50) : await uploads(f.id, f.list === "popular");
     const match = f.match && new RegExp(f.match, "i"), skip = f.skip && new RegExp(f.skip, "i");
     const info = KEY ? await detailsFromApi(entries.map(e => e.id)) : {};
     if (!KEY && !f.videos) { // the uploads page and playlists have no dates; the RSS feed has them for the latest 15 (Newsroom keeps only
@@ -240,7 +240,7 @@ async function fetchFeed(f, old) {
       if (f.authors && !f.authors.includes(d.author)) continue; // fan playlists: only official uploaders
       if (ERA_CATS.has(f.cat)) { // Sadabahar: only a song whose title and description show it is from the 60s to the 80s (scripts/era-check.mjs)
         const more = d.desc === undefined ? await detailsFromPage(e.id).catch(() => null) : d;
-        const why = eraWhy(d.title, more ? more.desc || "" : ""); if (why) { eraOut.push(`${e.id} ${d.title.slice(0, 50)}: ${why}`); continue; }
+        const why = eraWhy(d.title, more ? more.desc || "" : "", e.id); if (why) { eraOut.push(`${e.id} ${d.title.slice(0, 50)}: ${why}`); continue; }
         eraChecked.add(e.id);
       }
       if (DECADE_CATS.has(f.cat)) { // its full title, description and uploader, for its decade (scripts/decades.mjs)
@@ -255,7 +255,7 @@ async function fetchFeed(f, old) {
       // f.tagAudio: an audio-only upload ("Audio Jukebox", "(Audio)" in its full title, which the cleaned one may drop) is
       // tagged audio, for a channel to prefer (90s Hits, by request)
       const tag = f.tag || (f.tagAudio && /\baudio\b/i.test(d.title) ? "audio" : "");
-      items.push({id: e.id, t: f.retitle ? `${f.retitle} · ${items.length + 1}` : titleFor(f, d.title, match) + (f.suffix || ""), cat: f.cat, lang: f.lang, ...(tag && {tag}), min, src: f.src, pub: e.pub || d.pub, feed: keyOf(f), ok: ruleOf(f)});
+      items.push({id: e.id, t: e.say ? e.say : f.retitle ? `${f.retitle} · ${items.length + 1}` : titleFor(f, d.title, match) + (f.suffix || ""), cat: f.cat, lang: f.lang, ...(tag && {tag}), min, src: f.src, pub: e.pub || d.pub, feed: keyOf(f), ok: ruleOf(f)});
     }
     // Rate-limited (HTTP 429): half or more unread means this run tells us little, so keep last run's list.
     // A few unread: keep their previous entries rather than silently dropping them.
