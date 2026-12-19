@@ -2,16 +2,16 @@
 const LIVE = {
  "news": [
   {
-   "id": "e-p_Ua_SpOI",
-   "t": "LIVE: Sonia Gandhi ke khilaph FIR darj, Voter ID Case par BJP Vs Congress men siyasi ghama",
-   "since": "2026-12-19T17:06:51Z",
+   "id": "jfSylZnOHZg",
+   "t": "LIVE: Voter ID vivad men Sonia Gandhi ko rahat ya barhegi mushkil? | Congress | Court Verd",
+   "since": "2026-12-19T15:46:40Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "bRutTEU-CuU",
-   "t": "CM Kamal Yojana News LIVE: aadhi rat siem kamal yojna ki vebsait haik? | CM Yogi | Akhiles",
-   "since": "2026-12-19T16:50:06Z",
+   "id": "09IhIXXQGU0",
+   "t": "Sonia Gandhi FIR News LIVE: gova men the rahul gandhi dilli men ho gaee soniya gandhi par ",
+   "since": "2026-12-19T17:27:35Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -23,16 +23,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "Vlb0rUE0xLw",
-   "t": "Sonia Gandhi Electoral Roll Case LIVE : 'pharji vot' ki SIR, soniya gandhi par FIR ? Congr",
-   "since": "2026-12-19T12:31:28Z",
+   "id": "6XaYMAu0BJg",
+   "t": "Kailash Kher in Aap Ki Adalat LIVE: kailash kher ne 'aap ki adalat' men khole bare raj! | ",
+   "since": "2026-12-19T16:28:58Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "Ynb49KtABfU",
-   "t": "Court Orders FIR Against Sonia Gandhi LIVE: soniya par FIR..priyanka gandhi ne jo bola...|",
-   "since": "2026-12-19T16:40:10Z",
+   "id": "QUKuIVZ9bcA",
+   "t": "Court Orders FIR Against Sonia Gandhi LIVE : lo soniya par FIR..kangres men macha harkanp!",
+   "since": "2026-12-19T17:36:14Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -51,16 +51,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "6H_iCCzZRnE",
-   "t": "Rahul Gandhi LIVE From Goa: Chhatron Ki Goonj | Congress Leader Interacts With Students LI",
-   "since": "2026-12-19T14:15:37Z",
+   "id": "3jWlQoZMO54",
+   "t": "India Today LIVE: Revanth Reddy Exclusive | Sharp Attack On KTR | Telangana's Development ",
+   "since": "2026-12-19T12:17:37Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "JOogD6r3hlk",
-   "t": "Saudi Under Attack LIVE: Houthis Unleash Massive Strike Wave On Oil And Energy Facilities ",
-   "since": "2026-12-19T01:32:02Z",
+   "id": "WMjmHfarb1o",
+   "t": "France Protests LIVE: Paris Hits Breaking Point? Protesters Rail Against Austerity | WION ",
+   "since": "2026-12-19T16:18:06Z",
    "src": "WION",
    "lang": "en"
   },
@@ -81,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "cD8rWhzVLdU",
-   "t": "CM Kamal Yojna Portal Launch Live: yupi men aise milega 20,000 hajar jaldi se kar len ye k",
-   "since": "2026-12-19T15:14:03Z",
+   "id": "BiBU8cX1K-s",
+   "t": "Prashant Kishor Exclusive Live : prashant kishor ke dhamakedar khulase se bihar men naee s",
+   "since": "2026-12-19T15:28:18Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -118,16 +118,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "JOogD6r3hlk",
-   "t": "Saudi Under Attack LIVE: Houthis Unleash Massive Strike Wave On Oil And Energy Facilities ",
-   "since": "2026-12-19T01:32:02Z",
+   "id": "WMjmHfarb1o",
+   "t": "France Protests LIVE: Paris Hits Breaking Point? Protesters Rail Against Austerity | WION ",
+   "since": "2026-12-19T16:18:06Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "QLZvDU4KQwg",
-   "t": "Sonia Gandhi Voter List Row: Nishikant Dubey Addresses Court's FIR Order | BJP",
-   "since": "2026-12-19T14:33:15Z",
+   "id": "YWTPhOtz-pM",
+   "t": "LIVE FROM UTTAR PRADESH: Azam Khan Addresses Court Order In Sonia Gandhi Case",
+   "since": "2026-12-19T13:12:15Z",
    "src": "Mint",
    "lang": "en"
   },
