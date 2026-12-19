@@ -2,88 +2,102 @@
 const LIVE = {
  "news": [
   {
-   "id": "XHr8dkeUciI",
-   "t": "Black & White With Anjana Om Kashyap LIVE: Sharad Pawar | Amit Shah | Rahul Gandhi | Guru ",
-   "since": "2026-12-18T15:23:48Z",
+   "id": "H2ZuDWZcc0M",
+   "t": "Sonia Gandhi Electoral Roll Case LIVE: soniya gandhi par FIR darj karne ki ijajat | Congre",
+   "since": "2026-12-19T08:41:48Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "lVL30r3wLsA",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 19 December",
-   "since": "2026-12-18T22:32:44Z",
+   "id": "bvyBFDtyhLg",
+   "t": "Sonia Gandhi Citizenship Controversy LIVE: kangres ko jhatka! | Voter List Name | Rahul Ga",
+   "since": "2026-12-19T09:24:33Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "Z6H4By36x_w",
-   "t": "Aasansol khadan men yuddhastar par opreshan LIVE | Syed Suhail | Bharat Ki Baat Batata Hoo",
-   "since": "2026-12-18T15:20:18Z",
+   "id": "scsNODs9uM8",
+   "t": "Soniya gandhi par FIR? buri tarah phansi kangres LIVE | Delhi Court Orders FIR Against Son",
+   "since": "2026-12-19T09:26:42Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "bIiiydF2pJ4",
-   "t": "Aaj Ki Baat LIVE | Rajat Sharma : bhagvat ke hindu rashtr men kya ? | Mohan Bhagwat On Hin",
-   "since": "2026-12-18T14:59:44Z",
+   "id": "MUdhNLvSng0",
+   "t": "Kahani Kursi Ki LIVE | Saurav Sharma: modi ka vijay rath taiyar, 30 sal tak bhagva sarkar?",
+   "since": "2026-12-19T07:36:37Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "0U0M3NUqtTk",
-   "t": "Today Big Breaking News LIVE:aaj ki 100 bari khabren LIVE | India Trade Deal| PM Modi| UP ",
-   "since": "2026-12-18T17:52:10Z",
+   "id": "eEUrE0z6fEc",
+   "t": "Congress Broken Alliance In UP? sapa-kangres men siton ka ghamasan! tut gaya gathbandhan? ",
+   "since": "2026-12-19T09:00:21Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "IC31mVwqmrA",
-   "t": "Aman Chopra Debate: Amit Shah | CM Yogi | Akhilesh Yadav | Sanjay Nishad | UP Election | O",
-   "since": "2026-12-18T16:18:55Z",
+   "id": "JEuoHA9IaQQ",
+   "t": "Asansol Mine Rescue LIVE: aasansol hadse ke 7 ve din khadan se nikle shav!, 42 ki maut, re",
+   "since": "2026-12-19T09:27:01Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "cl6CjgLEQBY",
-   "t": "NDTV Live: Amit Shah Reaches Sharad Pawar Residence After Delimitation Bill| Shah Meets Sh",
-   "since": "2026-12-18T11:57:40Z",
+   "id": "FCrY793hTsg",
+   "t": "LIVE Nation 2 Nation: munir ki sena par 'dabal ataik'! | Pakistan Army | Epstein File | Tr",
+   "since": "2026-12-19T09:29:16Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "RlV6uf8SaC4",
+   "t": "BJP Vs Congress LIVE | Rahul Gandhi's Burberry, PM Modi's Shoes: Hypocrisy Or Aspirational",
+   "since": "2026-12-19T07:25:05Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "6YaXQhBCxSU",
-   "t": "Live: Opposition Cracks Turn Into Chasm | Rahul Gandhi | INDIA bloc | NCP (SP) | RJD | Sha",
-   "since": "2026-12-18T14:09:17Z",
+   "id": "lzo2LSpibA8",
+   "t": "Telangana Roundtable LIVE: CM Revanth Reddy On The Road Ahead For Telangana LIVE | India T",
+   "since": "2026-12-19T05:32:06Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "H10Jst6fWLw",
-   "t": "Russia-Ukraine War LIVE: Putin Destroys Major Kyiv Bridge As Attack On Ukrainian Capital C",
-   "since": "2026-12-18T09:20:59Z",
+   "id": "JOogD6r3hlk",
+   "t": "Saudi Under Attack LIVE: Houthis Unleash Massive Strike Wave On Oil And Energy Facilities ",
+   "since": "2026-12-19T01:32:02Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "JSCDPhMnEH8",
-   "t": "BREAKING LIVE: JD Vance INTERRUPTS Trump and Rubio! White House Briefing Takes an Unexpect",
-   "since": "2026-12-18T18:40:53Z",
+   "id": "PV4QCTvCh3s",
+   "t": "World News LIVE: US Declares Nuclear Emergency? | America On High Alert | Trump LIVE | US ",
+   "since": "2026-12-19T01:59:17Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "aL9BwXhmlro",
-   "t": "US Senate Showdown: Ossoff Erupts, Hegseth Stumbles Over Iran War Claims At Senate Hearing",
-   "since": "2026-12-18T20:16:34Z",
+   "id": "KZhXZotaQXg",
+   "t": "LIVE: Trump's Accused | R*p* in Epstein File | Dems expose SHOCKING Detail | Russia | Isra",
+   "since": "2026-12-19T07:18:19Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "HeIHxzphDQk",
-   "t": "Asansol Coal Mine Blast: aasansol hadse men kaee bihariyon ki atki jan, hadse ki dardanank",
-   "since": "2026-12-18T13:32:52Z",
+   "id": "2SvgRTDM3YA",
+   "t": "CM Kamal Yojana Update LIVE : siem kamal yojna ki pahli kist men aise milegi 20 hajar rupy",
+   "since": "2026-12-19T09:17:41Z",
+   "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "UUCxEBaOjQA",
+   "t": "Bihar News: aaj ki taja 100 bari khabren Live | Bihar Politics | Headlines | 100 News | 19",
+   "since": "2026-12-19T04:58:35Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -97,23 +111,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "n__grfQfWpc",
-   "t": "US Iran War LIVE: IRGC Hits 8 Ships in Hormuz Strait as It Prepares to Break US Blockade |",
-   "since": "2026-12-18T15:27:10Z",
+   "id": "BQFKVAvlbIs",
+   "t": "Iran Claims U.S. Arming Rebels, Seizes 500 Weapons As Trump Vows To 'Finish The Job' | LIV",
+   "since": "2026-12-19T03:29:24Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "H10Jst6fWLw",
-   "t": "Russia-Ukraine War LIVE: Putin Destroys Major Kyiv Bridge As Attack On Ukrainian Capital C",
-   "since": "2026-12-18T09:20:59Z",
+   "id": "JOogD6r3hlk",
+   "t": "Saudi Under Attack LIVE: Houthis Unleash Massive Strike Wave On Oil And Energy Facilities ",
+   "since": "2026-12-19T01:32:02Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "EnyLEzj2fVw",
-   "t": "Qatar Military Parade LIVE: Qatar Shows Its Military Might! Grand National Day Parade In D",
-   "since": "2026-12-18T05:18:35Z",
+   "id": "JIU2Rh46yZc",
+   "t": "Doha LIVE: Qatar's Most Unusual Parade? Jet Suits, Drones And Military Might On Display",
+   "since": "2026-12-19T07:42:52Z",
    "src": "Mint",
    "lang": "en"
   },
