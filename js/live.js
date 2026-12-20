@@ -37,16 +37,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "q50trpVvxb4",
-   "t": "LIVE : Azam Khan ko Akhilesh Yadav ki kami dikh gaee, chunav men hoga bhari nuksan! | UP E",
-   "since": "2026-12-20T06:11:34Z",
+   "id": "2zqU2TKagQU",
+   "t": "Asansol Coal Mine Blast Live Update: aasansol khadan hadsa men bara khulasa!, 42 shav mil,",
+   "since": "2026-12-20T06:27:36Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "5mypshnWQmc",
-   "t": "11 Baje LIVE : Asansol khadan kanpni dayrektar samet 3 ne kiya sarendar | Mine Accident In",
-   "since": "2026-12-20T05:29:10Z",
+   "id": "L87PJlFqfQI",
+   "t": "Vande Bharat LIVE : kheti men badlav kamaee men ijapha | DD News",
+   "since": "2026-12-20T06:29:56Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -79,9 +79,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "W_ooH-Fi3Vc",
-   "t": "LIVE: Senator Sheldon Whitehouse Claims \"Cover-Up\" | Trump, Epstein & Russia: \"It's All Co",
-   "since": "2026-12-19T20:13:00Z",
+   "id": "OUXumTSTqKw",
+   "t": "LIVE | Epstein's Russia Links, Trump's Past & Putin's Name: New DoJ Files Drop Bombshell D",
+   "since": "2026-12-20T06:32:06Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -109,6 +109,13 @@ const LIVE = {
    "lang": "hi"
   },
   {
+   "id": "g3Dc82z4ZzE",
+   "t": "Nagpur se 'bihar @ 2047 vijan kenklev (sijan 4) ! Let's Inspire Bihar se suniye Live | New",
+   "since": "2026-12-20T06:35:39Z",
+   "src": "News4Nation",
+   "lang": "hi"
+  },
+  {
    "id": "DgPhfPj3rbc",
    "t": "Magadh Conclave 2026 | magadh bolega, bihar sunega | LIVE",
    "since": "2026-12-20T06:14:19Z",
@@ -125,9 +132,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "xGN4MNuLQoo",
-   "t": "'Your Soldiers Will Die': Iran's Military Chief Sends Chilling Message To Trump As Hormuz ",
-   "since": "2026-12-20T02:44:28Z",
+   "id": "JpJwQ9S-NKA",
+   "t": "LIVE: Houthis Hit 3 Saudi Power Stations! Red Sea Ports Warned as Riyadh Braces for More A",
+   "since": "2026-12-20T04:18:19Z",
    "src": "Firstpost",
    "lang": "en"
   },
