@@ -14,7 +14,6 @@ import {readFile, writeFile} from "node:fs/promises";
 import {readFileSync} from "node:fs";
 import {roman} from "./roman.mjs";
 import {BHOJPURI, BIHAR_FOLK, SOUTH_TITLE, SOUTH_AUTHOR} from "./feed-rules.mjs";
-import {kidsByApi, kidsByPage} from "./kids.mjs";
 
 const ROOT = new URL("..", import.meta.url), OUT = new URL("js/latest.json", ROOT);
 const KEY = process.env.YT_API_KEY, API_BUDGET = 150, WINDOW = 2 * 86400e3, PER_CHANNEL = 3, PER_GROUP = 16, SPARES = 6;
@@ -84,7 +83,7 @@ if (KEY) {
   const all = [...fresh.keys()];
   for (let i = 0; i < all.length; i += 50) {
     const j = JSON.parse(await get("https://www.googleapis.com/youtube/v3/videos?part=snippet,contentDetails,status,statistics&key=" + KEY + "&id=" + all.slice(i, i + 50).join(",")));
-    for (const it of j.items || []) info.set(it.id, {kid: kidsByApi(it.status), sec: iso(it.contentDetails.duration), title: it.snippet.title, author: it.snippet.channelTitle, pub: it.snippet.publishedAt,
+    for (const it of j.items || []) info.set(it.id, {sec: iso(it.contentDetails.duration), title: it.snippet.title, author: it.snippet.channelTitle, pub: it.snippet.publishedAt,
       views: +(it.statistics?.viewCount || 0), text: (it.snippet.tags || []).join(", ") + " " + (it.snippet.description || ""),
       ok: it.status.embeddable && it.status.privacyStatus === "public" && it.snippet.liveBroadcastContent === "none" && !it.contentDetails.contentRating?.ytRating && inIndia(it.contentDetails.regionRestriction)});
   }
@@ -95,7 +94,7 @@ if (KEY) {
     try {
       const html = await get("https://www.youtube.com/watch?v=" + e.id), m = html.match(/ytInitialPlayerResponse\s*=\s*(\{.+?\});(?:var |<\/script>)/s);
       if (!m) return; const p = JSON.parse(m[1]), v = p.videoDetails || {}, ps = p.playabilityStatus || {}, mf = p.microformat?.playerMicroformatRenderer || {};
-      info.set(e.id, {kid: kidsByPage(p), sec: +v.lengthSeconds || 0, title: v.title || e.title, author: v.author || "", pub: e.pub, views: +v.viewCount || e.views,
+      info.set(e.id, {sec: +v.lengthSeconds || 0, title: v.title || e.title, author: v.author || "", pub: e.pub, views: +v.viewCount || e.views,
         text: (v.keywords || []).join(", ") + " " + (v.shortDescription || ""),
         ok: ps.status === "OK" && ps.playableInEmbed === true && !v.isLiveContent && !v.isUpcoming && mf.isFamilySafe !== false});
     } catch {}
@@ -122,7 +121,7 @@ const picked = [];
 for (const e of fresh.values()) {
   const d = info.get(e.id), f = takenBy(e, d); if (!f) continue;
   const t = clean(d.title); if (!t) continue;
-  picked.push({id: e.id, t, src: d.author || f.src.replace(/:.*$/, ""), g: groupOf.get(f.cat) || "Entertainment", cat: f.cat, lang: f.lang, min: Math.ceil(d.sec / 60), sec: d.sec, pub: new Date(Date.parse(d.pub || e.pub)).toISOString().slice(0, 19) + "Z", views: d.views, y: e.ch, ...(d.kid && {k: 1})}); // k: made for kids (scripts/kids.mjs)
+  picked.push({id: e.id, t, src: d.author || f.src.replace(/:.*$/, ""), g: groupOf.get(f.cat) || "Entertainment", cat: f.cat, lang: f.lang, min: Math.ceil(d.sec / 60), sec: d.sec, pub: new Date(Date.parse(d.pub || e.pub)).toISOString().slice(0, 19) + "Z", views: d.views, y: e.ch});
 }
 // a channel whose feed failed keeps last run's videos (still within the two days), without last run's "spare" mark: which are
 // spares is worked out again below. Kept, the mark left a group short of regulars and check.mjs threw the whole refresh away

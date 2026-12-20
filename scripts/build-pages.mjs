@@ -8,7 +8,6 @@ import {splitFeeds} from "./split-feeds.mjs";
 import ASKS from "./channel-asks.mjs";
 import {existsSync} from "node:fs";
 import {LOGOS} from "./channel-logos.mjs";
-import {handKids} from "./kids.mjs";
 
 const ROOT = new URL("..", import.meta.url);
 const SITE = "https://ogtv.co.in";
@@ -48,7 +47,7 @@ const S = new Function((await Promise.all(["catalog", "feeds", "live", "festival
 
 // The page fetches the videos a category at a time (js/data.js), so the first programme needn't wait for all ~20,000:
 // js/c/<category>.js and js/feedmap.js, from js/feeds.js (scripts/split-feeds.mjs)
-const SPLIT = splitFeeds(FEED, S.REFUSED, handKids());
+const SPLIT = splitFeeds(FEED, S.REFUSED);
 await mkdir(new URL("js/c/", ROOT), {recursive: true});
 for (const [f, text] of SPLIT.files) await writeFile(new URL(f, ROOT), text);
 for (const f of await readdir(new URL("js/c/", ROOT))) if (!SPLIT.files.has("js/c/" + f)) await rm(new URL(`js/c/${f}`, ROOT)); // a category no longer in the lists

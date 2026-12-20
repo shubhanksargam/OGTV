@@ -35,10 +35,6 @@ const refusedHere=()=>{try{return JSON.parse(localStorage.getItem(REFUSED_KEY)||
   if(typeof REFUSED==="string") REFUSED.split(" ").forEach(id=>id&&BAD.add(id));
   cache.clear()}
 function rememberRefused(id){const m=refusedHere(); m[id]=Date.now(); try{localStorage.setItem(REFUSED_KEY,JSON.stringify(m))}catch(e){}}
-// Videos made for kids (by request, 20 Dec 2026): nothing is counted while one plays, on any channel (js/analytics.js uncounted). The
-// feeds' carry a k; the hand-picked ones are listed in js/feedmap.js. Looked up each night (scripts/check-kids.mjs)
-const KIDS=new Set(typeof FEED_MAP!=="undefined"&&FEED_MAP.kids?FEED_MAP.kids.split(" "):[]);
-let playingKid=false; // the video on now is one
 let cur=Math.max(0,CHANNELS.findIndex(c=>c.menu)); // OGTV opens on Latest Mix (by request, 22 Nov 2026; it was Cricket Classics)
 // From start (by request, 21 Nov 2026): the programme on now plays again from its first second to its last, and then the
 // channel is live again. Meanwhile the channel stays on that programme and runs `shift` behind the clock (the player's own
@@ -254,9 +250,8 @@ function guideTick(){if(guideBuilt) renderGuide(); renderNowCard()}
 
 // A channel counts as watched after 10 s on it, so flicking past doesn't inflate it
 let watchTimer=0;
-function countChannel(){clearTimeout(watchTimer); const c=CHANNELS[cur], count=()=>{ // during a video made for kids it waits for the next one
-    if(typeof uncounted==="function"&&uncounted()){watchTimer=setTimeout(count,30e3); return} track("ch-"+String(c.n).padStart(2,"0")+"-"+c.key,c.n+" · "+c.name)};
-  watchTimer=setTimeout(count,10e3)}
+function countChannel(){clearTimeout(watchTimer); const c=CHANNELS[cur];
+  watchTimer=setTimeout(()=>track("ch-"+String(c.n).padStart(2,"0")+"-"+c.key,c.n+" · "+c.name),10e3)}
 let lastCh=null; // the channel before this one, for the TV app remote's last-channel key
 function tune(i){tuneFlip=false; held=handPaused=false; const to=(i+CHANNELS.length)%CHANNELS.length;
   if(startOver&&to!==cur){if(startOver.ch===cur&&soOn()) startOver.leftAt=Date.now(); // leaving its From start: kept 2 minutes
@@ -1350,7 +1345,7 @@ function tick(){
     if(playingKey&&DATA&&DATA.staged()){swapFeed(); return tick()}
     if(/^pending\|/.test(playingKey||"")) tuneFlip=false; // its videos have come: the static names what plays
     const card=$("card"), handover=!!playingKey&&!card.hidden&&card.classList.contains("interlude"); // the programme follows Coming up next
-    playingKey=key; playingId=s.v.id; playingKid=!!s.v.k||KIDS.has(s.v.id); playingEnd=s.end; ended=false; gapHushed=false; interlude.stop(); remote.meta(onAir(s),ch.n+" · "+ch.name); // next programme: the jingle fades out
+    playingKey=key; playingId=s.v.id; playingEnd=s.end; ended=false; gapHushed=false; interlude.stop(); remote.meta(onAir(s),ch.n+" · "+ch.name); // next programme: the jingle fades out
     if(hold) holdPaused(s);
     else if(MODE==="yt"){held=handPaused=false; hidePauseScreen(); if(handover) handOver(); else {handing=false;card.hidden=true;showStatic(); hidePanel()} // always cover the switch -- harmless and invisible if the intro splash is still up, but closes any gap if it isn't
       // A hidden page (another tab or app in front, or a phone's screen off) keeps its player for the next programme, on
@@ -1384,7 +1379,7 @@ function tuningIn(ch,real){
   if(MODE==="yt"&&player) try{if(player.getPlayerState()===YT.PlayerState.PLAYING) player.pauseVideo()}catch(e){}
   if(started&&!staticOn){showStatic(); hidePanel()}
   const key="pending|"+ch.key; if(playingKey===key) return;
-  playingKey=key; playingId=null; playingKid=false; playingEnd=0; ended=false; gapHushed=false; tuneFlip=true;
+  playingKey=key; playingId=null; playingEnd=0; ended=false; gapHushed=false; tuneFlip=true;
   clearTimeout(stallTimer); clearTimeout(bufTimer); clearTimeout(retryTimer); interlude.stop(); $("card").hidden=true; hidePauseScreen();
   $("nowTitle").textContent="Tuning in…"; $("why").innerHTML=""; $("next").innerHTML=$("next")._h=""; $("nowTime").textContent=""; $("nowBar").style.width="0%";
   updateStaticInfo(); renderNowCard(); startBtns(); if(radio) renderRadio()}
@@ -1425,7 +1420,7 @@ function latestItems(){if(!LATEST) return [];
 const LX_GROUPS=()=>[...new Set(CHANNELS.filter(c=>!c.menu).map(c=>c.group))];
 // What plays: a video of the mix, from its start (auto: the next one by itself)
 function playMix(id,auto){const v=latestItems().find(x=>x.id===id), i=CHANNELS.findIndex(c=>c.menu); if(!v||i<0) return;
-  lxPick={ch:i, v:{...v}, start:tvNow(), n:++pickN}; lastPick=id; playingEnd=0; playingKid=!!v.k||KIDS.has(v.id); if(!auto) track("latest-pick","Latest Mix: a video picked");
+  lxPick={ch:i, v:{...v}, start:tvNow(), n:++pickN}; lastPick=id; playingEnd=0; if(!auto) track("latest-pick","Latest Mix: a video picked");
   if(cur!==i) tune(i); else {playingKey=null; tick()}
   if(!player&&!pendingPlayer) firstPlayer(); startBtns(); renderMix(true)}
 const mixNext=()=>{const l=latestItems(); if(!l.length) return null; return l[(l.findIndex(v=>v.id===lastPick)+1)%l.length]};

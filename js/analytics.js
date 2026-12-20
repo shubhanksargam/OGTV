@@ -6,10 +6,9 @@ window.goatcounter = {no_onload: true}; // we count the visit ourselves, without
 const LANDING = location.pathname; // the page the visit opened on, before tuning rewrites the address to /<channel>/
 // Nothing is counted on the children's channel (by request, 20 Dec 2026), not even that its page was opened: YouTube's rules (Developer
 // Policies, III.E.4) want no tracking around videos made for kids. A visit that begins there is counted from the first other channel
-// on, and GoatCounter isn't fetched before that. Nor is anything counted while a video made for kids plays on another channel (playingKid,
-// js/app.js)
+// on, and GoatCounter isn't fetched before that
 const UNCOUNTED = ["bachche"], OPENS_ON = (document.querySelector('meta[name="ogtv-ch"]')||{}).content||"";
-function uncounted(){try{return playingKid||UNCOUNTED.includes(CHANNELS[cur].key)}catch(e){return UNCOUNTED.includes(OPENS_ON)}} // before js/app.js has a channel (cur), the page's own
+function uncounted(){try{return UNCOUNTED.includes(CHANNELS[cur].key)}catch(e){return UNCOUNTED.includes(OPENS_ON)}} // before js/app.js has a channel (cur), the page's own
 function track(name, title){ // events show up as paths in the GoatCounter dashboard
   if(!GC_CODE||uncounted()) return; loadCounter();
   const send=()=>window.goatcounter.count({path:name, title:title||name, event:true});

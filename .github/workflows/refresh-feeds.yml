@@ -22,10 +22,6 @@ jobs:
           node-version: 22
       - name: Every video still there and embeddable (the hand-picked ones every night, the rest once a week)
         run: node scripts/check-embeds.mjs || echo "embed check skipped"   # never stops the refresh; what it finds, fetch-feeds keeps out
-      - name: Which videos are made for kids (nothing is counted while one plays; the hand-picked ones every night, the rest once a week)
-        run: node scripts/check-kids.mjs || echo "kids check skipped"   # never stops the refresh; fetch-feeds marks what it finds
-        env:
-          YT_API_KEY: ${{ secrets.YT_API_KEY }}
       - run: node scripts/fetch-feeds.mjs
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
