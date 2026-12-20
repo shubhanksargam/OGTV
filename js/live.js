@@ -81,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "Kf-_pkuRzYQ",
-   "t": "Asansol Mine Accident LIVE Updates : aasansol khadan men aae maut ke taja aankre! | Rescue",
-   "since": "2026-12-20T15:29:52Z",
+   "id": "tfSimReVRlo",
+   "t": "Deepak Birua Last Rites : paitrik aavas parisar men daphnae gae dipak biruaa | Chaibasa Ne",
+   "since": "2026-12-20T11:28:32Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
