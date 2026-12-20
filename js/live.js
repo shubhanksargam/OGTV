@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "Z2G-N-JEhnw",
-   "t": "BJP Meeting | Piyush Goyal Addresses Media After BJP National Meet | NDTV LIVE",
-   "since": "2026-12-20T17:11:11Z",
+   "id": "bqpB4aW2Im8",
+   "t": "LIVE: India Summons Pakistan Diplomat After Attack On BSF Patrol Along Punjab Border | Bre",
+   "since": "2026-12-20T10:44:02Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "wsm0qhd5ONo",
-   "t": "Israel-France Relations In Focus As Foreign Ministers Hold Joint Press Briefing",
-   "since": "2026-12-20T16:10:27Z",
+   "id": "qYHIz-nfc3A",
+   "t": "Israel Protests LIVE: ISRAEL ERUPTS! Netanyahu Vows To Topple Eisenkot As Riots Rock Tel A",
+   "since": "2026-12-20T05:18:05Z",
    "src": "Mint",
    "lang": "en"
   },
