@@ -2,16 +2,16 @@
 const LIVE = {
  "news": [
   {
-   "id": "bifzIWdHZOw",
-   "t": "Sonia Gandhi Voter ID Case LIVE: Rouse Avenue Court ka bara phaisla | Congress | Citizensh",
-   "since": "2026-12-19T17:56:25Z",
+   "id": "0xI31qM5Hx4",
+   "t": "Aaj Tak LIVE TV: Sonia Gandhi | Asansol Mines | BJP’s National Executive Meeting | Virat K",
+   "since": "2026-12-20T01:18:39Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "Lq49QLq8vvk",
-   "t": "Sonia Gandhi FIR News LIVE: lo soniya gandhi par FIR, khali kangres daphtar, daure neta! |",
-   "since": "2026-12-20T00:30:55Z",
+   "id": "o2UkPk--cNo",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 20 December",
+   "since": "2026-12-19T23:47:46Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -23,23 +23,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "a6k8g-YLrh8",
-   "t": "Aaj Ki Taaza Khabar LIVE: Sonia Gandhi FIR | PM Modi| UP Election 2027| BJP Meeting| CM Yo",
-   "since": "2026-12-20T00:28:14Z",
+   "id": "35OxcFROimw",
+   "t": "Aaj Ki Badi Khabar LIVE: BJP Meeting | PM Modi | FIR Against Sonia Gandhi | Kharge Punjab ",
+   "since": "2026-12-20T01:04:47Z",
+   "src": "India TV",
+   "lang": "hi"
+  },
+  {
+   "id": "5YV-6P-swBY",
+   "t": "Today Big Breaking News LIVE:aaj ki 100 bari khabren LIVE |Sonia Gandhi FIR |BJP Meeting |",
+   "since": "2026-12-20T01:33:42Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "T44s7LlApDc",
-   "t": "Aman Chopra Debate Live: Rahul Gandhi | Akhilesh Yadav | 'Jinnah' | CM Yogi | UP Election ",
-   "since": "2026-12-19T16:24:49Z",
+   "id": "9Dd4aXCDRO8",
+   "t": "Top News : PM Modi | Rahul Gandhi | FIR on Sonia Gandhi | Asansol Coal Mine | UP Election ",
+   "since": "2026-12-19T23:53:45Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "XWwt92uxEws",
-   "t": "Sonia Gandhi FIR | Sonia Gandhi News Today | FIR Against Sonia Gandhi | NDTV LIVE",
-   "since": "2026-12-19T11:40:28Z",
+   "id": "xClz_RROprE",
+   "t": "NDTV LIVE: PM Modi | Asansol Mine Rescue | BJP Meeting | ODI Series | Vijay | Rahul | Russ",
+   "since": "2026-12-20T01:24:50Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -51,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "JOogD6r3hlk",
-   "t": "Saudi Under Attack LIVE: Houthis Unleash Massive Strike Wave On Oil And Energy Facilities ",
-   "since": "2026-12-19T01:32:02Z",
+   "id": "_VIJtnBGUNU",
+   "t": "Saudi Under Attack LIVE: Houthis Claim Strikes on Jazan Power Stations | WION",
+   "since": "2026-12-20T01:31:46Z",
    "src": "WION",
    "lang": "en"
   },
@@ -74,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "cD8rWhzVLdU",
-   "t": "CM Kamal Yojna Portal Launch Live: yupi men aise milega 20,000 hajar jaldi se kar len ye k",
-   "since": "2026-12-19T15:14:03Z",
+   "id": "GOth9WdROus",
+   "t": "CM Kamal Yojna Portal Launch Live : yupi men aise milega 20,000 hajar jaldi se kar len ye ",
+   "since": "2026-12-20T01:33:56Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -104,24 +111,17 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ndlcDnppZUM",
-   "t": "LIVE l 'We Will Never Forget Minab': Iran's Araghchi Sends Strong Message To US",
-   "since": "2026-12-19T11:36:06Z",
+   "id": "BQFKVAvlbIs",
+   "t": "Iran Claims U.S. Arming Rebels, Seizes 500 Weapons As Trump Vows To 'Finish The Job' | LIV",
+   "since": "2026-12-19T03:29:24Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "JOogD6r3hlk",
-   "t": "Saudi Under Attack LIVE: Houthis Unleash Massive Strike Wave On Oil And Energy Facilities ",
-   "since": "2026-12-19T01:32:02Z",
+   "id": "_VIJtnBGUNU",
+   "t": "Saudi Under Attack LIVE: Houthis Claim Strikes on Jazan Power Stations | WION",
+   "since": "2026-12-20T01:31:46Z",
    "src": "WION",
-   "lang": "en"
-  },
-  {
-   "id": "QLZvDU4KQwg",
-   "t": "Sonia Gandhi Voter List Row: Nishikant Dubey Addresses Court's FIR Order | BJP",
-   "since": "2026-12-19T14:33:15Z",
-   "src": "Mint",
    "lang": "en"
   },
   {
