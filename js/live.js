@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "OGWNiI3J-Pc",
-   "t": "AAJTAK 2 LIVE . WEATHER UPDATE . kal se mausam aur kharab hone vala hai? . AT2 LIVE .",
-   "since": "2026-12-20T13:52:14Z",
+   "id": "qpP7qONRnxw",
+   "t": "Rajeev Dhoundiyal LIVE: CM Kamal Yojana se UP men BJP ki haitrik? | UP Election 2027 | Wom",
+   "since": "2026-12-20T14:31:41Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,58 +16,65 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "pSuPdRCjwL8",
-   "t": "Kisi ko nahin pata tha is mamle men bura phans jaengin soniya gandhi? LIVE | FIR Against S",
-   "since": "2026-12-20T13:31:07Z",
+   "id": "IWW6IDlFLeM",
+   "t": "Bangladesh Protest LIVE: bhari baval! aagajni, hinsa aur mauton se dahshat| Sheikh Hasina ",
+   "since": "2026-12-20T13:54:27Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "ZHDapixnBp4",
-   "t": "FIR On Sonia Gandhi Case Live: chunav men vot chori, kangres parti ki histri? Rahul Gandhi",
-   "since": "2026-12-20T12:29:17Z",
+   "id": "q9KREt2QLfs",
+   "t": "PM Modi Speech Live : bijepi karyakarini baithak men piem modi ka sanbodhan LIVE",
+   "since": "2026-12-20T14:22:09Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "AQX7bYQVWPo",
-   "t": "Today Big Breaking News LIVE:aaj ki 100 bari khabren LIVE | Sonia Gandhi FIR |BJP Meeting ",
-   "since": "2026-12-20T14:01:45Z",
+   "id": "vsHu8qIXzbI",
+   "t": "Sheikh Hasina Return Big News LIVE : bangladesh men bhayankar baval! 9 jilon men dange shu",
+   "since": "2026-12-20T14:57:56Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "_Ii-Q1UVS_8",
-   "t": "Goonj With Arpita Arya Live: CM Yogi | UP Election 2027 | Akhilesh Yadav | Rahul Gandhi | ",
-   "since": "2026-12-20T11:12:31Z",
+   "id": "Ru02Q5jch5E",
+   "t": "Aar Paar with Rubika Liyaquat : Rahul Gandhi | Akhilesh Yadav | India Alliance | UP Electi",
+   "since": "2026-12-20T13:13:28Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "8FrETltzUR0",
-   "t": "UP Elections News Live: Congress-SP Alliance | Who Needs Whom More? | India Matters With S",
-   "since": "2026-12-20T12:30:10Z",
+   "id": "5Z4oCsDSsXA",
+   "t": "News Night LIVE: bijepi ki chunavi pathshala | BJP Strategy | Election Strategy | UP Elect",
+   "since": "2026-12-20T14:55:41Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "F64qZ8FeAiU",
+   "t": "PM Modi LIVE: PM Modi Participates In BJP’s National Executive Committee Meeting in Delhi|",
+   "since": "2026-12-20T14:21:06Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "mbYEDrsuXrc",
-   "t": "Live: India's Trade Deal Hattrick With US, EU & Canada, Congress Slams Modi Govt Over Trad",
-   "since": "2026-12-20T13:50:21Z",
+   "id": "uvt-dabJaAs",
+   "t": "PM Modi Live: Narendra Modi Addresses BJP National Executive Meeting | Watch",
+   "since": "2026-12-20T14:20:32Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "9thvK9M68oY",
-   "t": "LIVE: Israeli FM Lapid, French FM Barrot Deliver Joint Statements After Meeting | WION Liv",
-   "since": "2026-12-20T14:05:54Z",
+   "id": "_VIJtnBGUNU",
+   "t": "Saudi Under Attack LIVE: Houthis Claim Strikes on Jazan Power Stations | WION",
+   "since": "2026-12-20T01:31:46Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "rB3Q6iB_kh0",
-   "t": "US News LIVE: Trump Just Signed It! What Changes Are Coming Across America? BIG White Hous",
-   "since": "2026-12-20T13:05:26Z",
+   "id": "GmLWcVqzeJc",
+   "t": "Donald Trump LIVE: 'Lockdown Now' | Immediate Order Sends Shockwaves Across Nation | US Ne",
+   "since": "2026-12-20T08:29:09Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -81,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "6RHfqH59rvA",
-   "t": "CM Kamal Yojana Update LIVE : siem kamal yojna ki pahli kist men aise milegi 20 hajar rupy",
-   "since": "2026-12-20T13:27:52Z",
+   "id": "GA3Ye_kOr3c",
+   "t": "BJP rashtriy karyakarini se PM modi LIVE | samapan satr men PM ka sanbodhan | National Exe",
+   "since": "2026-12-20T13:36:54Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -95,9 +102,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "DlWU1Bvqt2k",
-   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 20 December | Break",
-   "since": "2026-12-20T04:52:19Z",
+   "id": "yn5ZlqQUUUg",
+   "t": "Vaishali Triple Murder: vaishali tripal mardar ka CCTV aaya samne |Tejashwi Yadav | CM Sam",
+   "since": "2026-12-20T05:26:48Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -111,23 +118,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "a6XIXvSxm2g",
-   "t": "LIVE: Houthis Claim Strikes on Saudi Power Stations | Cars Explode in Tehran Casualties Re",
-   "since": "2026-12-20T12:35:28Z",
+   "id": "JpJwQ9S-NKA",
+   "t": "LIVE: Houthis Hit 3 Saudi Power Stations! Red Sea Ports Warned as Riyadh Braces for More A",
+   "since": "2026-12-20T04:18:19Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "9thvK9M68oY",
-   "t": "LIVE: Israeli FM Lapid, French FM Barrot Deliver Joint Statements After Meeting | WION Liv",
-   "since": "2026-12-20T14:05:54Z",
+   "id": "_VIJtnBGUNU",
+   "t": "Saudi Under Attack LIVE: Houthis Claim Strikes on Jazan Power Stations | WION",
+   "since": "2026-12-20T01:31:46Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "qYHIz-nfc3A",
-   "t": "Israel Protests LIVE: ISRAEL ERUPTS! Netanyahu Vows To Topple Eisenkot As Riots Rock Tel A",
-   "since": "2026-12-20T05:18:05Z",
+   "id": "sSMdg-QOJiM",
+   "t": "BJP's National Executive Wraps Up! Piyush Goyal Speaks After Key Modi-Led Meet",
+   "since": "2026-12-20T15:06:58Z",
    "src": "Mint",
    "lang": "en"
   },
