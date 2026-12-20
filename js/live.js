@@ -30,16 +30,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "vsHu8qIXzbI",
-   "t": "Sheikh Hasina Return Big News LIVE : bangladesh men bhayankar baval! 9 jilon men dange shu",
-   "since": "2026-12-20T14:57:56Z",
+   "id": "l5ye23GgKPA",
+   "t": "Delhi Police FIR Against Sonia Gandhi LIVE:lo soniya par FIR hote hi priyanka gandhi ka ba",
+   "since": "2026-12-20T16:57:03Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "srUq9SyY8lU",
-   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode 184 | PM Modi | Par",
-   "since": "2026-12-20T15:19:59Z",
+   "id": "-xGroav8eZw",
+   "t": "Aman Chopra Debate: CM Yogi | UP Election 2027 | Akhilesh Yadav | Owaisi | 'Maulana' | UP ",
+   "since": "2026-12-20T16:20:05Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "k5EpPv5H75U",
-   "t": "Iran War LIVE: At Least 8 Oil Tankers Hit Across Middle East in 24 Hours | WION",
-   "since": "2026-12-20T01:53:10Z",
+   "id": "dIALb17Ko9Q",
+   "t": "Russia-Ukraine War LIVE: Putin Ramps Up Missile Threat, Kyiv Braces for New Strikes | WION",
+   "since": "2026-12-20T01:22:43Z",
    "src": "WION",
    "lang": "en"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "FqP2XVFlWew",
-   "t": "LIVE: Hakeem Jeffries' Major Announcement After Congress Overrides Trump's Epstein Veto | ",
-   "since": "2026-12-20T13:32:24Z",
+   "id": "JRFFpWsyt9o",
+   "t": "EPSTEIN FILES HEARING LIVE: Sheldon Whitehouse EXPOSES the Shocking Trump-Epstein-Russia C",
+   "since": "2026-12-20T16:45:56Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -95,9 +95,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "DlWU1Bvqt2k",
-   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 20 December | Break",
-   "since": "2026-12-20T04:52:19Z",
+   "id": "yn5ZlqQUUUg",
+   "t": "Vaishali Triple Murder: vaishali tripal mardar ka CCTV aaya samne |Tejashwi Yadav | CM Sam",
+   "since": "2026-12-20T05:26:48Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "k5EpPv5H75U",
-   "t": "Iran War LIVE: At Least 8 Oil Tankers Hit Across Middle East in 24 Hours | WION",
-   "since": "2026-12-20T01:53:10Z",
+   "id": "dIALb17Ko9Q",
+   "t": "Russia-Ukraine War LIVE: Putin Ramps Up Missile Threat, Kyiv Braces for New Strikes | WION",
+   "since": "2026-12-20T01:22:43Z",
    "src": "WION",
    "lang": "en"
   },
