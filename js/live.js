@@ -2,23 +2,23 @@
 const LIVE = {
  "news": [
   {
-   "id": "ZVZfssKi3ao",
-   "t": "Sonia Gandhi FIR News LIVE: 'na phorm-6, na dastavej', soniya ke khilaph FIR par Congress ",
-   "since": "2026-12-20T07:30:44Z",
+   "id": "QRz-O-2pO5Y",
+   "t": "LIVE: Bangladesh men Sheikh Hasina ki aahat aur France men Gen Z aandolan ka kahar | Benja",
+   "since": "2026-12-20T10:27:57Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "8023Y4lYR-A",
-   "t": "Congress-SP Alliance News LIVE: kangres ko 120 sit!, sapa ke phaisle se rahul chakrae, ghu",
-   "since": "2026-12-20T10:09:54Z",
+   "id": "LgHfZN1LW8A",
+   "t": "NDA Seat Sharing News LIVE: NDA se alag hogi, ye bari parti?, bijepi men machi khalabli! |",
+   "since": "2026-12-20T10:48:41Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "QaKIVIZTXWo",
-   "t": "Aasansol khadan hadse par chaunkane vala khulasa? hosh urane vali khabar LIVE | Asansol Co",
-   "since": "2026-12-20T03:55:50Z",
+   "id": "hm9zSk7WVH4",
+   "t": "Sapa-kangres men harkanp! UP men haitrik pakki?LIVE | SP Congress | Rahul | Akhilesh | UP ",
+   "since": "2026-12-20T10:56:13Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,16 +30,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "Wf_Fyzj7QL8",
-   "t": "Court Orders FIR Against Sonia Gandhi LIVE: soniya gandhi par FIR..sari kangres men machi ",
-   "since": "2026-12-20T10:14:20Z",
+   "id": "cAtUwr9pj38",
+   "t": "Bangladesh Blast LIVE: bangladesh men phir bharki hinsa,bhishan dhamake shuru...phunk dala",
+   "since": "2026-12-20T08:39:38Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "lh4ZYnntPYQ",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 20 December",
-   "since": "2026-12-20T06:55:50Z",
+   "id": "_Ii-Q1UVS_8",
+   "t": "Goonj With Arpita Arya Live: CM Yogi | UP Election 2027 | Akhilesh Yadav | Rahul Gandhi | ",
+   "since": "2026-12-20T11:12:31Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "_VIJtnBGUNU",
-   "t": "Saudi Under Attack LIVE: Houthis Claim Strikes on Jazan Power Stations | WION",
-   "since": "2026-12-20T01:31:46Z",
+   "id": "dIALb17Ko9Q",
+   "t": "Russia-Ukraine War LIVE: Putin Ramps Up Missile Threat, Kyiv Braces for New Strikes | WION",
+   "since": "2026-12-20T01:22:43Z",
    "src": "WION",
    "lang": "en"
   },
@@ -81,31 +81,17 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "0IYABgiONKA",
-   "t": "Asansol Coal Mine Explosion LIVE : aasansol khadan hadsa ke reskyu opreshan ki dahlane val",
-   "since": "2026-12-20T10:08:29Z",
+   "id": "qgpMkYAJfv4",
+   "t": "Asansol Mine Accident LIVE Updates : aasansol khadan hadse par chaunkane vala apdet! | Res",
+   "since": "2026-12-20T10:05:17Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "4zUx01kqDUE",
-   "t": "Zee Media Fashion Week 2026 Live: Two Days of Glamour, Fashion & Celebrity Collections | Z",
-   "since": "2026-12-19T19:30:06Z",
-   "src": "Zee Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "DlWU1Bvqt2k",
-   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 20 December | Break",
-   "since": "2026-12-20T04:52:19Z",
+   "id": "yn5ZlqQUUUg",
+   "t": "Vaishali Triple Murder: vaishali tripal mardar ka CCTV aaya samne |Tejashwi Yadav | CM Sam",
+   "since": "2026-12-20T05:26:48Z",
    "src": "ABP Bihar",
-   "lang": "hi"
-  },
-  {
-   "id": "XG8WZVoCju4",
-   "t": "Magadh Conclave 2026 | magadh bolega, bihar sunega | LIVE",
-   "since": "2026-12-20T10:03:48Z",
-   "src": "First Bihar Jharkhand",
    "lang": "hi"
   }
  ],
@@ -118,16 +104,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "xGN4MNuLQoo",
-   "t": "'Your Soldiers Will Die': Iran's Military Chief Sends Chilling Message To Trump As Hormuz ",
-   "since": "2026-12-20T02:44:28Z",
+   "id": "JpJwQ9S-NKA",
+   "t": "LIVE: Houthis Hit 3 Saudi Power Stations! Red Sea Ports Warned as Riyadh Braces for More A",
+   "since": "2026-12-20T04:18:19Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "_VIJtnBGUNU",
-   "t": "Saudi Under Attack LIVE: Houthis Claim Strikes on Jazan Power Stations | WION",
-   "since": "2026-12-20T01:31:46Z",
+   "id": "dIALb17Ko9Q",
+   "t": "Russia-Ukraine War LIVE: Putin Ramps Up Missile Threat, Kyiv Braces for New Strikes | WION",
+   "since": "2026-12-20T01:22:43Z",
    "src": "WION",
    "lang": "en"
   },
