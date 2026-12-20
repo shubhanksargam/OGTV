@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "3LfPOiX13fQ",
-   "t": "Delhi Police FIR Against Sonia Gandhi LIVE: soniya par FIR, priyanka ke kabulname ne BJP k",
-   "since": "2026-12-20T17:52:30Z",
+   "id": "JBSAc_CFJN0",
+   "t": "Sheikh Hasina Return Big News LIVE : bangladesh men bhayankar baval! 9 jilon men dange shu",
+   "since": "2026-12-20T17:39:40Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "bqpB4aW2Im8",
-   "t": "LIVE: India Summons Pakistan Diplomat After Attack On BSF Patrol Along Punjab Border | Bre",
-   "since": "2026-12-20T10:44:02Z",
+   "id": "Z2G-N-JEhnw",
+   "t": "BJP Meeting | Piyush Goyal Addresses Media After BJP National Meet | NDTV LIVE",
+   "since": "2026-12-20T17:11:11Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "NiofJRA0eAM",
-   "t": "LIVE: Vance Gets Mocked After Americafest Speech! His '3 Steps Forward' Line Sparks Intern",
-   "since": "2026-12-20T05:54:45Z",
+   "id": "wsm0qhd5ONo",
+   "t": "Israel-France Relations In Focus As Foreign Ministers Hold Joint Press Briefing",
+   "since": "2026-12-20T16:10:27Z",
    "src": "Mint",
    "lang": "en"
   },
