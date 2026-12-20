@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "w3OWZPfepNM",
-   "t": "Congress Broken Alliance In UP? kangres ka bara ailan? SP ko bara jhatka? | Akhilesh | Rah",
-   "since": "2026-12-20T02:27:33Z",
+   "id": "5YV-6P-swBY",
+   "t": "Today Big Breaking News LIVE:aaj ki 100 bari khabren LIVE |Sonia Gandhi FIR |BJP Meeting |",
+   "since": "2026-12-20T01:33:42Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "Mq6JhcYW3xY",
-   "t": "Naya Savera LIVE: BJP karyakarini baithak ka dusra din | PM Modi karenge samapan satr ko s",
-   "since": "2026-12-20T02:28:33Z",
+   "id": "NqhACEwTdSI",
+   "t": "Total Health LIVE : sardiyon men shvasan sankraman se kaise karen bachav? | | DD News",
+   "since": "2026-12-20T03:28:56Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -79,9 +79,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "gNvNjekjeI8",
-   "t": "JD Vance BOOED at AmericaFest: 'NEVER VANCE' and 'USA' Chants Drown Out VP's Speech | Crow",
-   "since": "2026-12-20T00:43:02Z",
+   "id": "W_ooH-Fi3Vc",
+   "t": "LIVE: Senator Sheldon Whitehouse Claims \"Cover-Up\" | Trump, Epstein & Russia: \"It's All Co",
+   "since": "2026-12-19T20:13:00Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -102,9 +102,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "UUCxEBaOjQA",
-   "t": "Bihar News: aaj ki taja 100 bari khabren Live | Bihar Politics | Headlines | 100 News | 19",
-   "since": "2026-12-19T04:58:35Z",
+   "id": "HeIHxzphDQk",
+   "t": "Asansol Coal Mine Blast: aasansol hadse men kaee bihariyon ki atki jan, hadse ki dardanank",
+   "since": "2026-12-18T13:32:52Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -132,9 +132,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "-KZkElvSBPs",
-   "t": "LIVE: JD Vance Faces Rebellion! Boos, \"Never Vance\" Chants At Turning Point USA",
-   "since": "2026-12-20T02:23:31Z",
+   "id": "qlApfvK4h-c",
+   "t": "LIVE: NETANYAHU'S BIG PROTEST! Thousands Take To Israel's Streets Against New Government",
+   "since": "2026-12-20T03:43:24Z",
    "src": "Mint",
    "lang": "en"
   },
