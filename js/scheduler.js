@@ -100,7 +100,8 @@ function heard(ch,list){
 /* Festivals: the row covering this day, if any */
 function festivalOn(dayStart){const d=new Date(dayStart+IST).toISOString().slice(0,10);
   return (typeof FESTIVALS==="undefined"?[]:FESTIVALS).find(x=>x.from<=d&&d<=x.to)||null}
-// A part with festival:true plays that festival's songs while one is on (e.g. Aangan's evening slot)
+// A part with festival:true plays that festival's songs while one is on (e.g. Aangan's evening slot): those its row's
+// match and exclude allow, if it has them (js/festivals.js)
 // A part with festivalNext:true (Bhakti) follows the Hindu festival that is on, or else the next one within two weeks,
 // with only its devotional songs: festival categories also hold film and party songs (Diwali's "Lamberghini"). Only
 // festivals with plenty of bhajans count; Karva Chauth, Raksha Bandhan and Lohri songs are film songs and folk.
@@ -115,7 +116,7 @@ const onFestival=(p,dayStart)=>{
   if(p.festivalNext){const b=bhaktiFestival(dayStart); if(!b) return p;
     return {...p,cat:b.f.cat,match:DEVOTIONAL,strict:true,src:undefined,srcSkip:undefined,alt:p.cat,maxMin:p.maxMin||FEST_MAX,label:b.on?`${b.f.name}: bhajans & aartis`:`Coming up, ${b.f.name}: bhajans & aartis`}}
   const f=p.festival&&festivalOn(dayStart);
-  return f?{...p,cat:f.cat,match:undefined,src:undefined,srcSkip:undefined,alt:p.cat,maxMin:p.maxMin||FEST_MAX,label:`${f.name} songs`}:p};
+  return f?{...p,cat:f.cat,match:f.match,exclude:f.exclude||p.exclude,src:undefined,srcSkip:undefined,alt:p.cat,maxMin:p.maxMin||FEST_MAX,label:`${f.name} songs`}:p};
 // The festival songs' sources have no time limit since Vibe went audio only (23 Nov 2026); other channels' festival hours keep one
 /* Vibe (the Festivals channel): today's festival from js/festivals.js, else the next one. ch.festival {skip, exclude,
    excludeSrc, min}: the festivals it passes over, the songs it never plays (devotional ones, by request), and how many

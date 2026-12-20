@@ -1,5 +1,7 @@
 /* ---------- Festival calendar for the Festivals channel (dates in IST) ----------
    from: songs start   day: the festival itself   to: songs end   cat: song category in scripts/feeds.json
+   match / exclude (optional): by title, the songs of cat that a channel's festival hour (Aangan's) may play. Holi's list
+   also has party songs with no Holi in them (Chaar Botal Vodka, Fevicol Se), not for a family channel (21 Dec 2026)
    Lunar dates from Drik Panchang; Eid dates are estimates until the moon is sighted. Add next year's rows before Oct 2027. */
 const FESTIVALS = [
   {"name":"Navratri & Durga Puja","cat":"fest-navratri","from":"2026-10-11","day":"2026-10-11","to":"2026-10-19"},
@@ -14,7 +16,7 @@ const FESTIVALS = [
   {"name":"Republic Day","cat":"fest-patriotic","from":"2027-01-24","day":"2027-01-26","to":"2027-01-26"},
   {"name":"Maha Shivratri","cat":"fest-shivratri","from":"2027-03-04","day":"2027-03-06","to":"2027-03-06"},
   {"name":"Eid ul-Fitr","cat":"fest-eid","from":"2027-03-08","day":"2027-03-10","to":"2027-03-11"},
-  {"name":"Holi","cat":"fest-holi","from":"2027-03-17","day":"2027-03-22","to":"2027-03-22"},
+  {"name":"Holi","cat":"fest-holi","from":"2027-03-17","day":"2027-03-22","to":"2027-03-23","match":"holi|hori|rang barse|pichkari|phag(u|a)n|gulal|jhanki|rasiya|shivshankar|ang se ang|soni soni|badri ki dulhania","exclude":"remix|mashup|aag laga di|\\b8k\\b"},
   {"name":"Ram Navami","cat":"fest-ram","from":"2027-04-12","day":"2027-04-14","to":"2027-04-14"},
   {"name":"Eid al-Adha","cat":"fest-eid","from":"2027-05-14","day":"2027-05-16","to":"2027-05-17"},
   {"name":"Independence Day","cat":"fest-patriotic","from":"2027-08-12","day":"2027-08-15","to":"2027-08-15"},
