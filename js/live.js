@@ -9,30 +9,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "bRutTEU-CuU",
-   "t": "CM Kamal Yojana News LIVE: aadhi rat siem kamal yojna ki vebsait haik? | CM Yogi | Akhiles",
-   "since": "2026-12-19T16:50:06Z",
+   "id": "Lq49QLq8vvk",
+   "t": "Sonia Gandhi FIR News LIVE: lo soniya gandhi par FIR, khali kangres daphtar, daure neta! |",
+   "since": "2026-12-20T00:30:55Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "EtvCp5eB53w",
-   "t": "Mushkil men Sonia Gandhi , hongin giraphtar? LIVE | Syed Suhail | Bharat Ki Baat Batata Ho",
-   "since": "2026-12-19T15:17:45Z",
+   "id": "xBjeSkb2GZo",
+   "t": "Aaj Ki Taaza Khabar : 20 December 2026 | CM Kamal Yojna | Sonia Gandhi | PM Modi | Pakista",
+   "since": "2026-12-19T23:47:36Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "Vlb0rUE0xLw",
-   "t": "Sonia Gandhi Electoral Roll Case LIVE : 'pharji vot' ki SIR, soniya gandhi par FIR ? Congr",
-   "since": "2026-12-19T12:31:28Z",
-   "src": "India TV",
-   "lang": "hi"
-  },
-  {
-   "id": "KTSPohSc8Jc",
-   "t": "SP Congress Alliance Big News LIVE: lo kangres ka sapa se gathbandhan par ho gaya tagra ai",
-   "since": "2026-12-19T18:34:42Z",
+   "id": "a6k8g-YLrh8",
+   "t": "Aaj Ki Taaza Khabar LIVE: Sonia Gandhi FIR | PM Modi| UP Election 2027| BJP Meeting| CM Yo",
+   "since": "2026-12-20T00:28:14Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,9 +37,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "LoyYWY4Puh0",
-   "t": "UP Elections | 'UP Ke Ladke' On The Rocks? Who Needs Whom More? | India Matters LIVE",
-   "since": "2026-12-19T14:46:38Z",
+   "id": "XWwt92uxEws",
+   "t": "Sonia Gandhi FIR | Sonia Gandhi News Today | FIR Against Sonia Gandhi | NDTV LIVE",
+   "since": "2026-12-19T11:40:28Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -72,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "W_ooH-Fi3Vc",
-   "t": "LIVE: Senator Sheldon Whitehouse Claims \"Cover-Up\" | Trump, Epstein & Russia: \"It's All Co",
-   "since": "2026-12-19T20:13:00Z",
+   "id": "gNvNjekjeI8",
+   "t": "JD Vance BOOED at AmericaFest: 'NEVER VANCE' and 'USA' Chants Drown Out VP's Speech | Crow",
+   "since": "2026-12-20T00:43:02Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -111,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "BQFKVAvlbIs",
-   "t": "Iran Claims U.S. Arming Rebels, Seizes 500 Weapons As Trump Vows To 'Finish The Job' | LIV",
-   "since": "2026-12-19T03:29:24Z",
+   "id": "ndlcDnppZUM",
+   "t": "LIVE l 'We Will Never Forget Minab': Iran's Araghchi Sends Strong Message To US",
+   "since": "2026-12-19T11:36:06Z",
    "src": "Firstpost",
    "lang": "en"
   },
