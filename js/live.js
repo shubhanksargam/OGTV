@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "PkMpL8SyN4s",
-   "t": "UP Election Seat Sharing Crisis LIVE: NDA se alag hone ka ailan? | RLD | Nishad | Kurmi | ",
-   "since": "2026-12-20T07:17:53Z",
+   "id": "8023Y4lYR-A",
+   "t": "Congress-SP Alliance News LIVE: kangres ko 120 sit!, sapa ke phaisle se rahul chakrae, ghu",
+   "since": "2026-12-20T10:09:54Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -30,24 +30,17 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "cAtUwr9pj38",
-   "t": "Bangladesh Blast LIVE: bangladesh men phir bharki hinsa,bhishan dhamake shuru...phunk dala",
-   "since": "2026-12-20T08:39:38Z",
+   "id": "Wf_Fyzj7QL8",
+   "t": "Court Orders FIR Against Sonia Gandhi LIVE: soniya gandhi par FIR..sari kangres men machi ",
+   "since": "2026-12-20T10:14:20Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "yahU2gKhFx8",
-   "t": "Akhilesh Yadav Press Conference Live : akhilesh yadav ki visphotak pres konphrens | UP Ele",
-   "since": "2026-12-20T08:27:47Z",
+   "id": "lh4ZYnntPYQ",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 20 December",
+   "since": "2026-12-20T06:55:50Z",
    "src": "News18 India",
-   "lang": "hi"
-  },
-  {
-   "id": "6DpWqpFlgd4",
-   "t": "Nation 2 Nation LIVE: bangladesh ki sarkon par 'bagavat' | Bangladesh Crisis | Bangladesh ",
-   "since": "2026-12-20T09:31:52Z",
-   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -58,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "4f8_u4lzw7w",
-   "t": "KT Rama Rao EXCLUSIVE LIVE: IVF Scam Row, Revanth Reddy & Rahul Gandhi's Poaching Claims",
-   "since": "2026-12-20T05:22:38Z",
+   "id": "lmkNhFjdgog",
+   "t": "LIVE: PM Modi's Big Nari Shakti Message At Mathru Shakthige Abhivandhane In Bengaluru | In",
+   "since": "2026-12-20T08:54:06Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -88,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "G3p_Yzf4O7M",
-   "t": "CM Kamal Yojana Update LIVE : siem kamal yojna ki pahli kist men aise milegi 20 hajar rupy",
-   "since": "2026-12-20T08:59:43Z",
+   "id": "0IYABgiONKA",
+   "t": "Asansol Coal Mine Explosion LIVE : aasansol khadan hadsa ke reskyu opreshan ki dahlane val",
+   "since": "2026-12-20T10:08:29Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -109,9 +102,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "JH_a_wk2BdE",
+   "id": "XG8WZVoCju4",
    "t": "Magadh Conclave 2026 | magadh bolega, bihar sunega | LIVE",
-   "since": "2026-12-20T08:36:56Z",
+   "since": "2026-12-20T10:03:48Z",
    "src": "First Bihar Jharkhand",
    "lang": "hi"
   }
@@ -139,9 +132,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "patJwY-E5Kc",
-   "t": "LIVE: PM Narendra Modi's Message at Mathrushakti Abhivandane in Karnataka | Bengaluru",
-   "since": "2026-12-20T08:43:11Z",
+   "id": "qYHIz-nfc3A",
+   "t": "Israel Protests LIVE: ISRAEL ERUPTS! Netanyahu Vows To Topple Eisenkot As Riots Rock Tel A",
+   "since": "2026-12-20T05:18:05Z",
    "src": "Mint",
    "lang": "en"
   },
