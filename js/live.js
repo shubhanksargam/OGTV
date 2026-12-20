@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ABLtUCpycN8",
-   "t": "Pirit parivaron ka gussa aur dard dekhkar kaleja kanp jaega!LIVE | Asansol Coal Mine Blast",
-   "since": "2026-12-20T09:05:23Z",
+   "id": "QaKIVIZTXWo",
+   "t": "Aasansol khadan hadse par chaunkane vala khulasa? hosh urane vali khabar LIVE | Asansol Co",
+   "since": "2026-12-20T03:55:50Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "9hpR-Qrjs2M",
-   "t": "Congress Broken Alliance In UP? subah hote hi kangres sapa gathbandhan tuta? kar diya bara",
-   "since": "2026-12-20T03:59:08Z",
+   "id": "cAtUwr9pj38",
+   "t": "Bangladesh Blast LIVE: bangladesh men phir bharki hinsa,bhishan dhamake shuru...phunk dala",
+   "since": "2026-12-20T08:39:38Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -41,6 +41,13 @@ const LIVE = {
    "t": "Akhilesh Yadav Press Conference Live : akhilesh yadav ki visphotak pres konphrens | UP Ele",
    "since": "2026-12-20T08:27:47Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "6DpWqpFlgd4",
+   "t": "Nation 2 Nation LIVE: bangladesh ki sarkon par 'bagavat' | Bangladesh Crisis | Bangladesh ",
+   "since": "2026-12-20T09:31:52Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -99,13 +106,6 @@ const LIVE = {
    "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 20 December | Break",
    "since": "2026-12-20T04:52:19Z",
    "src": "ABP Bihar",
-   "lang": "hi"
-  },
-  {
-   "id": "LdTeFaY_cys",
-   "t": "BIG BREAKING :Jharkhand Minister Deepak Birua Death LIVE | rajkiy samman ke sath di gaee b",
-   "since": "2026-12-20T09:19:39Z",
-   "src": "Kashish News",
    "lang": "hi"
   },
   {
