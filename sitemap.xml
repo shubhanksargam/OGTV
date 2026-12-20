@@ -3,15 +3,15 @@
   <url><loc>https://ogtv.co.in/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://ogtv.co.in/latest-mix/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq><priority>0.8</priority>
     <image:image><image:loc>https://ogtv.co.in/img/share/latest-mix.png</image:loc></image:image><image:image><image:loc>https://ogtv.co.in/img/logos/latest-mix.png</image:loc></image:image>
-    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/Pm3yVkm2h1Q/hqdefault.jpg</video:thumbnail_loc><video:title>Saturday Night Live Monologue Live Stream</video:title>
-      <video:description>Saturday Night Live Monologue Live Stream, now on Latest Mix, a free always-on channel on OGTV.</video:description>
-      <video:player_loc>https://www.youtube.com/embed/Pm3yVkm2h1Q</video:player_loc><video:duration>1020</video:duration><video:publication_date>2026-12-20T04:47:08.000Z</video:publication_date></video:video>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/7JxF235L5iE/hqdefault.jpg</video:thumbnail_loc><video:title>Reindeer - SNL</video:title>
+      <video:description>Reindeer - SNL, now on Latest Mix, a free always-on channel on OGTV.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/7JxF235L5iE</video:player_loc><video:duration>360</video:duration><video:publication_date>2026-12-20T05:40:25.000Z</video:publication_date></video:video>
   </url>
   <url><loc>https://ogtv.co.in/just-news/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq><priority>0.8</priority>
     <image:image><image:loc>https://ogtv.co.in/img/share/just-news.png</image:loc></image:image><image:image><image:loc>https://ogtv.co.in/img/logos/just-news.png</image:loc></image:image>
-    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/hGlOtefdtxA/hqdefault.jpg</video:thumbnail_loc><video:title>Satellite Images Reveal China&apos;s Preparations for War With Taiwan</video:title>
-      <video:description>Satellite Images Reveal China&apos;s Preparations for War With Taiwan, now on Just News, a free always-on channel on OGTV.</video:description>
-      <video:player_loc>https://www.youtube.com/embed/hGlOtefdtxA</video:player_loc><video:duration>720</video:duration><video:publication_date>2026-12-20T00:00:00.000Z</video:publication_date></video:video>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/6VabSz9ShxU/hqdefault.jpg</video:thumbnail_loc><video:title>&apos;You Don&apos;t Want Women&apos;s Sports To...&apos;: Schiff Schools Cruz, Rocks Senate With Fiery Clash</video:title>
+      <video:description>&apos;You Don&apos;t Want Women&apos;s Sports To...&apos;: Schiff Schools Cruz, Rocks Senate With Fiery Clash, now on Just News, a free always-on channel on OGTV.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/6VabSz9ShxU</video:player_loc><video:duration>1800</video:duration><video:publication_date>2026-12-20T00:00:00.000Z</video:publication_date></video:video>
   </url>
   <url><loc>https://ogtv.co.in/khabar/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq><priority>0.8</priority>
     <image:image><image:loc>https://ogtv.co.in/img/share/khabar.png</image:loc></image:image><image:image><image:loc>https://ogtv.co.in/img/logos/khabar.png</image:loc></image:image>
@@ -27,9 +27,9 @@
   </url>
   <url><loc>https://ogtv.co.in/newsroom/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq><priority>0.8</priority>
     <image:image><image:loc>https://ogtv.co.in/img/share/newsroom.png</image:loc></image:image><image:image><image:loc>https://ogtv.co.in/img/logos/newsroom.png</image:loc></image:image>
-    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/hGlOtefdtxA/hqdefault.jpg</video:thumbnail_loc><video:title>Satellite Images Reveal China&apos;s Preparations for War With Taiwan</video:title>
-      <video:description>Satellite Images Reveal China&apos;s Preparations for War With Taiwan, now on Newsroom, a free always-on channel on OGTV.</video:description>
-      <video:player_loc>https://www.youtube.com/embed/hGlOtefdtxA</video:player_loc><video:duration>720</video:duration><video:publication_date>2026-12-20T00:00:00.000Z</video:publication_date></video:video>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/6VabSz9ShxU/hqdefault.jpg</video:thumbnail_loc><video:title>&apos;You Don&apos;t Want Women&apos;s Sports To...&apos;: Schiff Schools Cruz, Rocks Senate With Fiery Clash</video:title>
+      <video:description>&apos;You Don&apos;t Want Women&apos;s Sports To...&apos;: Schiff Schools Cruz, Rocks Senate With Fiery Clash, now on Newsroom, a free always-on channel on OGTV.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/6VabSz9ShxU</video:player_loc><video:duration>1800</video:duration><video:publication_date>2026-12-20T00:00:00.000Z</video:publication_date></video:video>
   </url>
   <url><loc>https://ogtv.co.in/gyaan/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq><priority>0.8</priority>
     <image:image><image:loc>https://ogtv.co.in/img/share/gyaan.png</image:loc></image:image><image:image><image:loc>https://ogtv.co.in/img/logos/gyaan.png</image:loc></image:image>
@@ -93,21 +93,21 @@
   </url>
   <url><loc>https://ogtv.co.in/cricket/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq><priority>0.8</priority>
     <image:image><image:loc>https://ogtv.co.in/img/share/cricket.png</image:loc></image:image><image:image><image:loc>https://ogtv.co.in/img/logos/cricket.png</image:loc></image:image>
-    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/6B5PgHTYD-Y/hqdefault.jpg</video:thumbnail_loc><video:title>Kohli&apos;s Gesture For Gambhir, Naqvi&apos;s PSL-IPL Obsession, Messi&apos;s Lonely Season</video:title>
-      <video:description>Kohli&apos;s Gesture For Gambhir, Naqvi&apos;s PSL-IPL Obsession, Messi&apos;s Lonely Season, now on Cricket, a free always-on channel on OGTV.</video:description>
-      <video:player_loc>https://www.youtube.com/embed/6B5PgHTYD-Y</video:player_loc><video:duration>2400</video:duration><video:publication_date>2026-12-19T00:00:00.000Z</video:publication_date></video:video>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/DMuR4KzJ9xs/hqdefault.jpg</video:thumbnail_loc><video:title>Virat Kohli, Rohit Sharma &amp; Shubman Gill bag centuries vs SL</video:title>
+      <video:description>Virat Kohli, Rohit Sharma &amp; Shubman Gill bag centuries vs SL, now on Cricket, a free always-on channel on OGTV.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/DMuR4KzJ9xs</video:player_loc><video:duration>720</video:duration><video:publication_date>2026-12-20T00:00:00.000Z</video:publication_date></video:video>
   </url>
   <url><loc>https://ogtv.co.in/khel/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq><priority>0.8</priority>
     <image:image><image:loc>https://ogtv.co.in/img/share/khel.png</image:loc></image:image><image:image><image:loc>https://ogtv.co.in/img/logos/khel.png</image:loc></image:image>
-    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/QwSV_z_o4BE/hqdefault.jpg</video:thumbnail_loc><video:title>Khelo India Youth Games 2026 · 20 Dec 2026</video:title>
-      <video:description>Khelo India Youth Games 2026 · 20 Dec 2026, now on Khel, a free always-on channel on OGTV.</video:description>
-      <video:player_loc>https://www.youtube.com/embed/QwSV_z_o4BE</video:player_loc><video:duration>1920</video:duration><video:publication_date>2026-12-20T00:00:00.000Z</video:publication_date></video:video>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/WigeJ6qXDZQ/hqdefault.jpg</video:thumbnail_loc><video:title>Shri Hari Ranjan Rao, IAS on Khelo India Youth Games 2026 &amp; India&apos;s Sporting Vision</video:title>
+      <video:description>Shri Hari Ranjan Rao, IAS on Khelo India Youth Games 2026 &amp; India&apos;s Sporting Vision, now on Khel, a free always-on channel on OGTV.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/WigeJ6qXDZQ</video:player_loc><video:duration>120</video:duration><video:publication_date>2026-12-20T00:00:00.000Z</video:publication_date></video:video>
   </url>
   <url><loc>https://ogtv.co.in/cricket-classics/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq><priority>0.8</priority>
     <image:image><image:loc>https://ogtv.co.in/img/share/cricket-classics.png</image:loc></image:image><image:image><image:loc>https://ogtv.co.in/img/logos/cricket-classics.png</image:loc></image:image>
-    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/34RYq34ygds/hqdefault.jpg</video:thumbnail_loc><video:title>Delhi Superheros vs Chennai Singams · Match 22 Highlights</video:title>
-      <video:description>Delhi Superheros vs Chennai Singams · Match 22 Highlights, now on Cricket Classics, a free always-on channel on OGTV.</video:description>
-      <video:player_loc>https://www.youtube.com/embed/34RYq34ygds</video:player_loc><video:duration>720</video:duration><video:publication_date>2026-12-19T00:00:00.000Z</video:publication_date></video:video>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/DMuR4KzJ9xs/hqdefault.jpg</video:thumbnail_loc><video:title>Virat Kohli, Rohit Sharma &amp; Shubman Gill bag centuries vs SL</video:title>
+      <video:description>Virat Kohli, Rohit Sharma &amp; Shubman Gill bag centuries vs SL, now on Cricket Classics, a free always-on channel on OGTV.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/DMuR4KzJ9xs</video:player_loc><video:duration>720</video:duration><video:publication_date>2026-12-20T00:00:00.000Z</video:publication_date></video:video>
   </url>
   <url><loc>https://ogtv.co.in/football/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq><priority>0.8</priority>
     <image:image><image:loc>https://ogtv.co.in/img/share/football.png</image:loc></image:image><image:image><image:loc>https://ogtv.co.in/img/logos/football.png</image:loc></image:image>
@@ -117,9 +117,9 @@
   </url>
   <url><loc>https://ogtv.co.in/international-sports/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq><priority>0.8</priority>
     <image:image><image:loc>https://ogtv.co.in/img/share/international-sports.png</image:loc></image:image><image:image><image:loc>https://ogtv.co.in/img/logos/international-sports.png</image:loc></image:image>
-    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/QwSV_z_o4BE/hqdefault.jpg</video:thumbnail_loc><video:title>Khelo India Youth Games 2026 · 20 Dec 2026</video:title>
-      <video:description>Khelo India Youth Games 2026 · 20 Dec 2026, now on International Sports, a free always-on channel on OGTV.</video:description>
-      <video:player_loc>https://www.youtube.com/embed/QwSV_z_o4BE</video:player_loc><video:duration>1920</video:duration><video:publication_date>2026-12-20T00:00:00.000Z</video:publication_date></video:video>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/WigeJ6qXDZQ/hqdefault.jpg</video:thumbnail_loc><video:title>Shri Hari Ranjan Rao, IAS on Khelo India Youth Games 2026 &amp; India&apos;s Sporting Vision</video:title>
+      <video:description>Shri Hari Ranjan Rao, IAS on Khelo India Youth Games 2026 &amp; India&apos;s Sporting Vision, now on International Sports, a free always-on channel on OGTV.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/WigeJ6qXDZQ</video:player_loc><video:duration>120</video:duration><video:publication_date>2026-12-20T00:00:00.000Z</video:publication_date></video:video>
   </url>
   <url><loc>https://ogtv.co.in/sehat/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq><priority>0.8</priority>
     <image:image><image:loc>https://ogtv.co.in/img/share/sehat.png</image:loc></image:image><image:image><image:loc>https://ogtv.co.in/img/logos/sehat.png</image:loc></image:image>
