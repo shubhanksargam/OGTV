@@ -16,16 +16,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "xBjeSkb2GZo",
-   "t": "Aaj Ki Taaza Khabar : 20 December 2026 | CM Kamal Yojna | Sonia Gandhi | PM Modi | Pakista",
-   "since": "2026-12-19T23:47:36Z",
+   "id": "_kgiIJik9oE",
+   "t": "Sapa-kangres men harkanp! UP men haitrik pakki?LIVE | SP Congress | Rahul | Akhilesh | UP ",
+   "since": "2026-12-20T06:34:57Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "35OxcFROimw",
-   "t": "Aaj Ki Badi Khabar LIVE: BJP Meeting | PM Modi | FIR Against Sonia Gandhi | Kharge Punjab ",
-   "since": "2026-12-20T01:04:47Z",
+   "id": "pBOvrh7gsHs",
+   "t": "Kahani Kursi Ki LIVE : purab men mahilaen, pashchim men kisan, kya hai modi ka yupi plan? ",
+   "since": "2026-12-20T07:28:46Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -37,16 +37,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "2zqU2TKagQU",
-   "t": "Asansol Coal Mine Blast Live Update: aasansol khadan hadsa men bara khulasa!, 42 shav mil,",
-   "since": "2026-12-20T06:27:36Z",
+   "id": "lh4ZYnntPYQ",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 20 December",
+   "since": "2026-12-20T06:55:50Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "L87PJlFqfQI",
-   "t": "Vande Bharat LIVE : kheti men badlav kamaee men ijapha | DD News",
-   "since": "2026-12-20T06:29:56Z",
+   "id": "hfRNP1mkLPM",
+   "t": "Mid Day Prime LIVE: DD News",
+   "since": "2026-12-20T07:28:59Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -59,7 +59,7 @@ const LIVE = {
   },
   {
    "id": "WOccghnSkd0",
-   "t": "LIVE: Congress Press Briefing On Priyanka Gandhi FIR Row | Abhishek Singhvi & Pawan Khera",
+   "t": "LIVE: Congress Press Briefing On Sonia Gandhi FIR Row | Abhishek Singhvi & Pawan Khera",
    "since": "2026-12-20T05:48:37Z",
    "src": "India Today",
    "lang": "en"
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "rV9cpt8wZaw",
+   "id": "66oCzfOOcOE",
    "t": "CM Kamal Yojana Update LIVE : siem kamal yojna ki pahli kist men aise milegi 20 hajar rupy",
-   "since": "2026-12-20T05:46:27Z",
+   "since": "2026-12-20T07:34:42Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -102,15 +102,15 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "yn5ZlqQUUUg",
-   "t": "Vaishali Triple Murder: vaishali tripal mardar ka CCTV aaya samne |Tejashwi Yadav | CM Sam",
-   "since": "2026-12-20T05:26:48Z",
+   "id": "DlWU1Bvqt2k",
+   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 20 December | Break",
+   "since": "2026-12-20T04:52:19Z",
    "src": "ABP Bihar",
    "lang": "hi"
   },
   {
    "id": "g3Dc82z4ZzE",
-   "t": "Nagpur se 'bihar @ 2047 vijan kenklev (sijan 4) ! Let's Inspire Bihar se suniye Live | New",
+   "t": "'bihar vijan kenklev\"Let's Inspire Bihar; IPS Vikas Vaibhav ko suniye Live | News4Nation",
    "since": "2026-12-20T06:35:39Z",
    "src": "News4Nation",
    "lang": "hi"
@@ -132,9 +132,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "JpJwQ9S-NKA",
-   "t": "LIVE: Houthis Hit 3 Saudi Power Stations! Red Sea Ports Warned as Riyadh Braces for More A",
-   "since": "2026-12-20T04:18:19Z",
+   "id": "xGN4MNuLQoo",
+   "t": "'Your Soldiers Will Die': Iran's Military Chief Sends Chilling Message To Trump As Hormuz ",
+   "since": "2026-12-20T02:44:28Z",
    "src": "Firstpost",
    "lang": "en"
   },
