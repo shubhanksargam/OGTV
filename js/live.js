@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "6IzghtCbsfo",
-   "t": "Sandeep Chaudhary LIVE: yupi ka chunav kahan khara...kaun sa mudda sabse bara ? | UP Elect",
-   "since": "2026-12-20T13:27:48Z",
+   "id": "bGJ3yd1c4W8",
+   "t": "BJP Ex-Candidate Joined Samajwadi Party LIVE: kangres men aana tha bijepi ne diya ophar, s",
+   "since": "2026-12-20T15:25:36Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "mTdw5CD65-A",
-   "t": "Khatm huaa sapa-kangres gathbandhan? yupi se vali khabar LIVE | SP Congress Seat Sharing |",
-   "since": "2026-12-20T14:35:26Z",
+   "id": "iYtoJ4a97W4",
+   "t": "Bharat Ki Baat Batata Hoon With Syed Suhail LIVE : yogi lagaenge haitrik ya lautenge akhil",
+   "since": "2026-12-20T15:15:15Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -44,13 +44,6 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "5Z4oCsDSsXA",
-   "t": "News Night LIVE: bijepi ki chunavi pathshala | BJP Strategy | Election Strategy | UP Elect",
-   "since": "2026-12-20T14:55:41Z",
-   "src": "DD News",
-   "lang": "hi"
-  },
-  {
    "id": "F64qZ8FeAiU",
    "t": "PM Modi LIVE: PM Modi Participates In BJP’s National Executive Committee Meeting in Delhi|",
    "since": "2026-12-20T14:21:06Z",
@@ -58,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "uvt-dabJaAs",
-   "t": "PM Modi Live: Narendra Modi Addresses BJP National Executive Meeting | Watch",
-   "since": "2026-12-20T14:20:32Z",
+   "id": "_5D2Ctq0KqE",
+   "t": "Live: Congress-SP Alliance On The Brink? Seat-Sharing Rift Threatens INDIA Bloc Ahead Of U",
+   "since": "2026-12-20T15:38:06Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "GmLWcVqzeJc",
-   "t": "Donald Trump LIVE: 'Lockdown Now' | Immediate Order Sends Shockwaves Across Nation | US Ne",
-   "since": "2026-12-20T08:29:09Z",
+   "id": "wRYK_HHH7y8",
+   "t": "US NEWS LIVE: Trump Suddenly Escorted Out by Secret Service! Press Conference Takes Shocki",
+   "since": "2026-12-20T16:02:22Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "GA3Ye_kOr3c",
-   "t": "Today Top News LIVE : aaj ki bari khabren| Asansol Coal Mine Blast Update| CM Kamal Yojana",
-   "since": "2026-12-20T13:36:54Z",
+   "id": "Kf-_pkuRzYQ",
+   "t": "Asansol Mine Accident LIVE Updates : aasansol khadan men aae maut ke taja aankre! | Rescue",
+   "since": "2026-12-20T15:29:52Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -125,16 +118,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "_VIJtnBGUNU",
-   "t": "Saudi Under Attack LIVE: Houthis Claim Strikes on Jazan Power Stations | WION",
-   "since": "2026-12-20T01:31:46Z",
+   "id": "k5EpPv5H75U",
+   "t": "Iran War LIVE: At Least 8 Oil Tankers Hit Across Middle East in 24 Hours | WION",
+   "since": "2026-12-20T01:53:10Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "qYHIz-nfc3A",
-   "t": "Israel Protests LIVE: ISRAEL ERUPTS! Netanyahu Vows To Topple Eisenkot As Riots Rock Tel A",
-   "since": "2026-12-20T05:18:05Z",
+   "id": "wsm0qhd5ONo",
+   "t": "Israel-France Relations In Focus As Foreign Ministers Hold Joint Press Briefing",
+   "since": "2026-12-20T16:10:27Z",
    "src": "Mint",
    "lang": "en"
   },
