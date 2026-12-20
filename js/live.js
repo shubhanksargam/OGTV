@@ -23,16 +23,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "35OxcFROimw",
-   "t": "Aaj Ki Badi Khabar LIVE: BJP Meeting | PM Modi | FIR Against Sonia Gandhi | Kharge Punjab ",
-   "since": "2026-12-20T01:04:47Z",
+   "id": "uSU29dWMxm4",
+   "t": "Aaj Ka Rashifal, 20 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
+   "since": "2026-12-20T01:54:25Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "5YV-6P-swBY",
-   "t": "Today Big Breaking News LIVE:aaj ki 100 bari khabren LIVE |Sonia Gandhi FIR |BJP Meeting |",
-   "since": "2026-12-20T01:33:42Z",
+   "id": "w3OWZPfepNM",
+   "t": "Congress Broken Alliance In UP? kangres ka bara ailan? SP ko bara jhatka? | Akhilesh | Rah",
+   "since": "2026-12-20T02:27:33Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,6 +44,13 @@ const LIVE = {
    "lang": "hi"
   },
   {
+   "id": "Mq6JhcYW3xY",
+   "t": "Naya Savera LIVE: BJP karyakarini baithak ka dusra din | PM Modi karenge samapan satr ko s",
+   "since": "2026-12-20T02:28:33Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
    "id": "xClz_RROprE",
    "t": "NDTV LIVE: PM Modi | Asansol Mine Rescue | BJP Meeting | ODI Series | Vijay | Rahul | Russ",
    "since": "2026-12-20T01:24:50Z",
@@ -51,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "bv9UknGhJ7A",
-   "t": "Asansol Coal Mine Blast LIVE: 42 Bodies Accounted For | 3 More Accused Surrender | Probe I",
-   "since": "2026-12-19T18:13:26Z",
+   "id": "d2jCViP2mgM",
+   "t": "India Today LIVE: Asansol Coal Mine Blast | Sonia Gandhi Booked | PM Modi | Rahul Gandhi |",
+   "since": "2026-12-20T01:19:59Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -65,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "fzo6YbXqIlU",
-   "t": "BREAKING LIVE: Rubio Issues Massive Warning! America on High Alert Amid Rising Tensions | ",
-   "since": "2026-12-19T15:27:29Z",
+   "id": "fh3QnlZWikU",
+   "t": "US NEWS LIVE: Trump’s Briefing Takes Unexpected Turn, Rubio Suddenly Takes Podium! Where I",
+   "since": "2026-12-20T02:17:39Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -81,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "GOth9WdROus",
-   "t": "CM Kamal Yojna Portal Launch Live : yupi men aise milega 20,000 hajar jaldi se kar len ye ",
-   "since": "2026-12-20T01:33:56Z",
+   "id": "dKjL3f15kGc",
+   "t": "CM Kamal Yojana Update LIVE : siem kamal yojna ki pahli kist men aise milegi 20 hajar rupy",
+   "since": "2026-12-20T02:25:04Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -111,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "BQFKVAvlbIs",
-   "t": "Iran Claims U.S. Arming Rebels, Seizes 500 Weapons As Trump Vows To 'Finish The Job' | LIV",
-   "since": "2026-12-19T03:29:24Z",
+   "id": "xGN4MNuLQoo",
+   "t": "'Your Soldiers Will Die': Iran's Military Chief Sends Chilling Message To Trump As Hormuz ",
+   "since": "2026-12-20T02:44:28Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -122,6 +129,13 @@ const LIVE = {
    "t": "Saudi Under Attack LIVE: Houthis Claim Strikes on Jazan Power Stations | WION",
    "since": "2026-12-20T01:31:46Z",
    "src": "WION",
+   "lang": "en"
+  },
+  {
+   "id": "-KZkElvSBPs",
+   "t": "LIVE: JD Vance Faces Rebellion! Boos, \"Never Vance\" Chants At Turning Point USA",
+   "since": "2026-12-20T02:23:31Z",
+   "src": "Mint",
    "lang": "en"
   },
   {
