@@ -1501,7 +1501,7 @@ addEventListener("ogtv-data",guarded(()=>{firstPlayer(); tick(); renderNowCard()
   if(guideBuilt) renderGuide(); if($("screen").classList.contains("strip-on")) renderStrip(false)},"data"));
 // Watch-time milestones while the page is visible: how long people stay
 let watchedSec=0; const MILESTONES={300:"5m",900:"15m",1800:"30m",3600:"60m",7200:"2h"};
-setInterval(()=>{if(!started||document.hidden)return; watchedSec+=15; const m=MILESTONES[watchedSec]; if(m) track("watch-"+m,"Watched "+m)},15e3);
+setInterval(()=>{if(!started||document.hidden||typeof uncounted==="function"&&uncounted())return; watchedSec+=15; const m=MILESTONES[watchedSec]; if(m) track("watch-"+m,"Watched "+m)},15e3);
 setInterval(guarded(guideTick,"guide"),60e3);
 
 // Live streams start and stop all day. The live list is re-read every 10 minutes, so a set left on picks up a
