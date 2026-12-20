@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "JBSAc_CFJN0",
-   "t": "Sheikh Hasina Return Big News LIVE : bangladesh men bhayankar baval! 9 jilon men dange shu",
-   "since": "2026-12-20T17:39:40Z",
+   "id": "3LfPOiX13fQ",
+   "t": "Delhi Police FIR Against Sonia Gandhi LIVE: soniya par FIR, priyanka ke kabulname ne BJP k",
+   "since": "2026-12-20T17:52:30Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,16 +44,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "d8ch-sOOET8",
-   "t": "France Protest Live: Police Confront Protesters During France Demonstration | France Prote",
-   "since": "2026-12-20T12:17:46Z",
+   "id": "bqpB4aW2Im8",
+   "t": "LIVE: India Summons Pakistan Diplomat After Attack On BSF Patrol Along Punjab Border | Bre",
+   "since": "2026-12-20T10:44:02Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "Nbg9nk0DeoM",
-   "t": "Live: Telangana CM Revanth Excl On Delimitation, Modi Govt, BJP, Rahul Gandhi, INDIA Bloc ",
-   "since": "2026-12-20T18:15:38Z",
+   "id": "_5D2Ctq0KqE",
+   "t": "Live: Congress-SP Alliance On The Brink? Seat-Sharing Rift Threatens INDIA Bloc Ahead Of U",
+   "since": "2026-12-20T15:38:06Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "JRFFpWsyt9o",
-   "t": "EPSTEIN FILES HEARING LIVE: Sheldon Whitehouse EXPOSES the Shocking Trump-Epstein-Russia C",
-   "since": "2026-12-20T16:45:56Z",
+   "id": "Rcf-F4TQc9Y",
+   "t": "'Disqualify Him!' | Adam Schiff TORCHES Trump's Judicial Picks | Explosive Senate Floor Sh",
+   "since": "2026-12-20T19:53:41Z",
    "src": "CNN-News18",
    "lang": "en"
   }
