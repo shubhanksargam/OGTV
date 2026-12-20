@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "l5ye23GgKPA",
-   "t": "Delhi Police FIR Against Sonia Gandhi LIVE:lo soniya par FIR hote hi priyanka gandhi ka ba",
-   "since": "2026-12-20T16:57:03Z",
+   "id": "3LfPOiX13fQ",
+   "t": "Delhi Police FIR Against Sonia Gandhi LIVE: soniya par FIR, priyanka ke kabulname ne BJP k",
+   "since": "2026-12-20T17:52:30Z",
    "src": "Zee News",
    "lang": "hi"
   },
