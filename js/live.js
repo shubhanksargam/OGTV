@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "F64qZ8FeAiU",
-   "t": "PM Modi LIVE: PM Modi Participates In BJP’s National Executive Committee Meeting in Delhi|",
-   "since": "2026-12-20T14:21:06Z",
+   "id": "rzWOeK1Rfm0",
+   "t": "Manish Sisodia Interview | 'People Upset With BJP-Akali Dal Alliance': AAP Leader Manish S",
+   "since": "2026-12-20T17:22:34Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "dIALb17Ko9Q",
-   "t": "Russia-Ukraine War LIVE: Putin Ramps Up Missile Threat, Kyiv Braces for New Strikes | WION",
-   "since": "2026-12-20T01:22:43Z",
+   "id": "Qt7A0r8Fj18",
+   "t": "Iran War LIVE: 8 Oil Tankers Hit in 24 Hours as Middle East Shipping Crisis Deepens | WION",
+   "since": "2026-12-20T17:42:48Z",
    "src": "WION",
    "lang": "en"
   },
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "dIALb17Ko9Q",
-   "t": "Russia-Ukraine War LIVE: Putin Ramps Up Missile Threat, Kyiv Braces for New Strikes | WION",
-   "since": "2026-12-20T01:22:43Z",
+   "id": "Qt7A0r8Fj18",
+   "t": "Iran War LIVE: 8 Oil Tankers Hit in 24 Hours as Middle East Shipping Crisis Deepens | WION",
+   "since": "2026-12-20T17:42:48Z",
    "src": "WION",
    "lang": "en"
   },
