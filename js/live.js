@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "o2UkPk--cNo",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 20 December",
-   "since": "2026-12-19T23:47:46Z",
+   "id": "CM7B8CTylOk",
+   "t": "Hindi News LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 20 December | UP El",
+   "since": "2026-12-20T01:53:35Z",
    "src": "ABP News",
    "lang": "hi"
   },
