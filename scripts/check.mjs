@@ -9,6 +9,7 @@ import {splitFeeds} from "./split-feeds.mjs";
 import {LOGOS} from "./channel-logos.mjs";
 import {ERA_CATS, eraWhy} from "./era-check.mjs";
 import {DECADE_CATS, decadeOf, isListed} from "./decades.mjs";
+import {handKids, readKids} from "./kids.mjs";
 
 const ROOT = new URL("..", import.meta.url);
 const read = p => readFileSync(new URL(p, ROOT), "utf8");
@@ -93,7 +94,8 @@ if (S) {
 // split as scripts/build-pages.mjs splits it, and every page names the current ones
 const feedSrc = read("js/feeds.js"), FEED = JSON.parse(feedSrc.slice(feedSrc.indexOf("["), feedSrc.lastIndexOf("]") + 1));
 let split = null;
-try { split = splitFeeds(FEED, JSON.parse((feedSrc.match(/const REFUSED = ("[^"]*")/) || [, '""'])[1])); } catch (e) { fail(e.message); }
+try { split = splitFeeds(FEED, JSON.parse((feedSrc.match(/const REFUSED = ("[^"]*")/) || [, '""'])[1]), handKids()); } catch (e) { fail(e.message); }
+{ const odd = [...readKids().kids].filter(id => !/^[A-Za-z0-9_-]{11}$/.test(id)); if (odd.length) fail(`scripts/kids.json has ${odd.length} broken ID(s): ${odd.slice(0, 5).join(", ")}`); }
 if (split) {
   const disk = f => { try { return read(f).replace(/\r\n/g, "\n"); } catch { return null; } };
   const stale = [...split.files].filter(([f, text]) => disk(f) !== text).map(([f]) => f);

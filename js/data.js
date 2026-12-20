@@ -89,6 +89,7 @@ const OGTV_DATA=(()=>{try{
       for(const c of [...have.keys()]) if(!n.want.has(c)) have.delete(c); // a category no longer listed
       map=n.map; want=n.want;
       if(typeof map.refused==="string") map.refused.split(" ").forEach(id=>id&&BAD.add(id)); // newly refused videos
+      if(typeof map.kids==="string"&&typeof KIDS!=="undefined") map.kids.split(" ").forEach(id=>id&&KIDS.add(id)); // and hand-picked ones found to be made for kids
       rebuild(); for(let i=0;i<CHANNELS.length;i++) queue.push(...jobs(i,false)); pump(); // anything not yet in
       return true}
   };
