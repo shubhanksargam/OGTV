@@ -1,23 +1,23 @@
 {
  "news": [
   {
-   "id": "QRz-O-2pO5Y",
-   "t": "LIVE: Bangladesh men Sheikh Hasina ki aahat aur France men Gen Z aandolan ka kahar | Benja",
-   "since": "2026-12-20T10:27:57Z",
+   "id": "7OnVAEHhbYI",
+   "t": "Dangal With with Rajeev Dhoundiya LIVE: Sonia Gandhi par FIR se Winter Session men bhi hog",
+   "since": "2026-12-20T11:25:42Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "LgHfZN1LW8A",
-   "t": "NDA Seat Sharing News LIVE: NDA se alag hogi, ye bari parti?, bijepi men machi khalabli! |",
-   "since": "2026-12-20T10:48:41Z",
+   "id": "0DEunOwjKT8",
+   "t": "Azad Samaj Party Leaders Resign News LIVE: yupi se ek aur bara istipha! | Chandrashekhar A",
+   "since": "2026-12-20T12:08:21Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "hm9zSk7WVH4",
-   "t": "Sapa-kangres men harkanp! UP men haitrik pakki?LIVE | SP Congress | Rahul | Akhilesh | UP ",
-   "since": "2026-12-20T10:56:13Z",
+   "id": "x6MPTXQetJE",
+   "t": "Aasansol khadan hadse par chaunkane vala khulasa? hosh urane vali khabar LIVE | Asansol Co",
+   "since": "2026-12-20T12:04:30Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -43,6 +43,13 @@
    "lang": "hi"
   },
   {
+   "id": "pcbHGLXOUMY",
+   "t": "Rashtra Manch LIVE: soniya gandhi par FIR ... ghir gaee kangres | Sonia Gandhi | FIR | Con",
+   "since": "2026-12-20T11:28:51Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
    "id": "xClz_RROprE",
    "t": "NDTV LIVE: PM Modi | Asansol Mine Rescue | BJP Meeting | ODI Series | Vijay | Rahul | Russ",
    "since": "2026-12-20T01:24:50Z",
@@ -50,9 +57,9 @@
    "lang": "en"
   },
   {
-   "id": "lmkNhFjdgog",
-   "t": "LIVE: PM Modi's Big Nari Shakti Message At Mathru Shakthige Abhivandhane In Bengaluru | In",
-   "since": "2026-12-20T08:54:06Z",
+   "id": "4f8_u4lzw7w",
+   "t": "KT Rama Rao EXCLUSIVE LIVE: IVF Scam Row, Revanth Reddy & Rahul Gandhi's Poaching Claims",
+   "since": "2026-12-20T05:22:38Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -80,10 +87,17 @@
  ],
  "bihar": [
   {
-   "id": "qgpMkYAJfv4",
-   "t": "Asansol Mine Accident LIVE Updates : aasansol khadan hadse par chaunkane vala apdet! | Res",
-   "since": "2026-12-20T10:05:17Z",
+   "id": "kwjc-IeNqYM",
+   "t": "CM Kamal Yojna Portal Launch Live : yupi men aise milega 20,000 hajar jaldi se kar len ye ",
+   "since": "2026-12-20T10:11:23Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "pkXefHP8VVs",
+   "t": "Zee Media Fashion Week 2026 Live: Two Days of Glamour, Fashion & Celebrity Collections | Z",
+   "since": "2026-12-20T11:59:11Z",
+   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
