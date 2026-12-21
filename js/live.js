@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "xQlBR03MHyc",
-   "t": "Congress-SP Seat Sharing News LIVE: priyanka ka bara sarapraij! LIVE, aa gaee bari khabar ",
-   "since": "2026-12-21T08:07:03Z",
+   "id": "ozGRtKK-60g",
+   "t": "Delhi DTC Bus Accident News LIVE | dilli ki sarkon par maut, kitni jindgiyan hueen khatm? ",
+   "since": "2026-12-21T09:04:36Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -37,17 +37,10 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "kNCXabWpiOU",
-   "t": "Rahul Gandhi Protest: sansad ke get par rahul gandhi ka protest | Parliament Winter Sessio",
-   "since": "2026-12-21T07:56:53Z",
+   "id": "HE-qnAS-G5o",
+   "t": "LIVE: Parliament men Akhilesh Yadav aur Priyanka Gandhi ki baithak | India Alliance | Seat",
+   "since": "2026-12-21T09:10:21Z",
    "src": "News18 India",
-   "lang": "hi"
-  },
-  {
-   "id": "psnj46nWgF8",
-   "t": "Lok Sabha LIVE: Parliament Winter Session 2026 | Dr. S. Jaishankar | PM Modi | Rahul Gandh",
-   "since": "2026-12-21T08:29:44Z",
-   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -65,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "_Hl7AgkYBvc",
-   "t": "US-Iran War LIVE: US Test-Fires Nuclear-Capable ICBM Amid Rising Tensions | WION",
-   "since": "2026-12-21T01:18:17Z",
+   "id": "k5RxA-HqGJQ",
+   "t": "Saudi Arabia Under Attack LIVE: Back-To-Back Explosions Rock Riyadh After Houthi Missile S",
+   "since": "2026-12-21T01:30:03Z",
    "src": "WION",
    "lang": "en"
   },
@@ -79,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "C5wqJqIwslQ",
-   "t": "LIVE: Trump Drops Iran Bombshell: Fresh Warning, New Threat And Tensions On The Rise | New",
-   "since": "2026-12-21T08:23:25Z",
+   "id": "W6tBOgxKzAA",
+   "t": "Live | Deutsche Bank Leak: 15 Million Records Reveal Trump-Epstein Financial Links? | N18G",
+   "since": "2026-12-21T08:37:56Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -111,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "wPbNNdv1zKY",
-   "t": "Iran War LIVE: Tehran Says 3 Tankers Hit Sea Mines, Fires Rock Strait of Hormuz | Firstpos",
-   "since": "2026-12-21T06:29:41Z",
+   "id": "JpJwQ9S-NKA",
+   "t": "LIVE: Houthis Hit 3 Saudi Power Stations! Red Sea Ports Warned as Riyadh Braces for More A",
+   "since": "2026-12-20T04:18:19Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -125,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Q60Ue4vnWYU",
-   "t": "LIVE: Chinese Foreign Ministry Holds Daily News Conference in Beijing | World News",
-   "since": "2026-12-21T06:47:23Z",
+   "id": "EbgtF8J1Cos",
+   "t": "Lok Sabha Live: EAM Jaishankar On PM's Four-Nation Tour Of Czech Republic, Canada, US And ",
+   "since": "2026-12-21T09:11:43Z",
    "src": "Mint",
    "lang": "en"
   },
