@@ -23,9 +23,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "11kYrFt7QR0",
-   "t": "Aaj Ki Badi Khabar LIVE: Parliament Session | PM Modi | CM Yogi Latest News | Weather Upda",
-   "since": "2026-12-21T00:43:40Z",
+   "id": "dxdnt9xybZk",
+   "t": "Aaj Ka Rashifal, 21 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
+   "since": "2026-12-21T01:53:11Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -79,25 +79,25 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "nMY79o5a29w",
-   "t": "US-IRAN WAR LIVE: Trump's Major Iran War Announcement, US Military Plans & Hormuz Under Sp",
-   "since": "2026-12-21T01:15:12Z",
+   "id": "cdKaISv3Scw",
+   "t": "Jamie Raskin MOCKS Trump's 'Pathetic' Veto | Epstein Files Veto Defeated in Bipartisan Sho",
+   "since": "2026-12-21T00:27:20Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "R2cFokPy3WI",
-   "t": "CM Kamal Yojana Update LIVE : siem kamal yojna ki pahli kist men aise milegi 20 hajar rupy",
-   "since": "2026-12-21T01:33:46Z",
+   "id": "D0IJoyeYhSE",
+   "t": "Asansol Coal Mine Explosion LIVE : aasansol khadan hadsa ke reskyu opreshan ki dahlane val",
+   "since": "2026-12-21T01:31:22Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "6NHvQVW5b9M",
-   "t": "Parliament Winter Session : sansad men aaj se siyasi sangram, 3 mudde, sarkar ki gheraband",
-   "since": "2026-12-21T01:27:52Z",
+   "id": "pkXefHP8VVs",
+   "t": "Zee Media Fashion Week 2026 Live: Two Days of Glamour, Fashion & Celebrity Collections | Z",
+   "since": "2026-12-20T11:59:11Z",
    "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
