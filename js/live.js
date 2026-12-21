@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "CYa_AfSOtpQ",
-   "t": "AAJTAK 2 LIVE | FIR against Sonia Gandhi | dilli pulis ki janch jari | AT2 LIVE",
-   "since": "2026-12-21T07:56:00Z",
+   "id": "YbDA-cFT8vE",
+   "t": "Delhi Road Accident News LIVE: DTC Bus ne kaee logon ko kuchla, vahnon ko mari takkar, div",
+   "since": "2026-12-21T09:10:25Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -30,37 +30,44 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "O1soaWQzaqE",
-   "t": "Bangladesh Blast LIVE: bangladesh men phir bharki hinsa, bhayankar dhamake shuru...phunk d",
-   "since": "2026-12-21T06:42:09Z",
+   "id": "BJMXqbuaEbE",
+   "t": "FIR Against Sonia Gandhi LIVE: soniya gandhi ko bar jhatka,priyanka gandhi ka bara bayan |",
+   "since": "2026-12-21T09:42:32Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "HE-qnAS-G5o",
-   "t": "LIVE: Parliament men Akhilesh Yadav aur Priyanka Gandhi ki baithak | India Alliance | Seat",
-   "since": "2026-12-21T09:10:21Z",
+   "id": "K69tARBUWU4",
+   "t": "Rahul Gandhi Protest: sansad ke get par rahul gandhi ka protest | Parliament Winter Sessio",
+   "since": "2026-12-21T10:13:12Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "kzUOBlsiwy8",
-   "t": "Nirmala Sitharaman Live: 'What About Maharashtra?' Supriya Sule Asks Sitharaman In Parliam",
-   "since": "2026-12-21T08:55:09Z",
+   "id": "TGMfeK1UJvE",
+   "t": "Rajya Sabha LIVE: Parliament Winter Session 2026 | Piyush Goyal | PM Modi | Rahul Gandhi",
+   "since": "2026-12-21T09:29:11Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "nQF5QP8Jcvo",
+   "t": "Lok Sabha LIVE: Parliament Winter Session 2026 Live | Sansad TV Live | PM Modi | Rahul Gan",
+   "since": "2026-12-21T08:35:33Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "zQnd_QEDRVM",
-   "t": "India Today LIVE: FIR Against Sonia Gandhi | Bengal Mine Blast | Lok Sabha | PM Modi | Rah",
-   "since": "2026-12-21T01:27:57Z",
+   "id": "2yFqP_8XupI",
+   "t": "LIVE: Rahul Gandhi Leads Congress Protest Over Tribal Rights Outside Parliament | Congress",
+   "since": "2026-12-21T06:59:53Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "k5RxA-HqGJQ",
-   "t": "Saudi Arabia Under Attack LIVE: Back-To-Back Explosions Rock Riyadh After Houthi Missile S",
-   "since": "2026-12-21T01:30:03Z",
+   "id": "8bmb1Pyy4Zg",
+   "t": "Russia-Ukraine War LIVE: Putin Unleashes Monster Missile On Ukraine, Blasts Shake Kyiv | W",
+   "since": "2026-12-21T09:31:19Z",
    "src": "WION",
    "lang": "en"
   },
@@ -81,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "3U7DqYJ8jyI",
-   "t": "Parliament Winter Session LIVE: Lok Sabha ki karyavahi LIVE | PM Modi | Rahul Gandhi | Akh",
-   "since": "2026-12-21T08:33:10Z",
+   "id": "a6UdYnKjzwE",
+   "t": "CM Kamal Yojana Update LIVE : siem kamal yojna ki pahli kist men aise milegi 20 hajar rupy",
+   "since": "2026-12-21T09:29:00Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -111,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "k5RxA-HqGJQ",
-   "t": "Saudi Arabia Under Attack LIVE: Back-To-Back Explosions Rock Riyadh After Houthi Missile S",
-   "since": "2026-12-21T01:30:03Z",
+   "id": "8bmb1Pyy4Zg",
+   "t": "Russia-Ukraine War LIVE: Putin Unleashes Monster Missile On Ukraine, Blasts Shake Kyiv | W",
+   "since": "2026-12-21T09:31:19Z",
    "src": "WION",
    "lang": "en"
   },
