@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "CgcaW35ZrLI",
-   "t": "Dhaka Protests LIVE | Bangladesh on Edge: Violence Erupts Ahead of Sheikh Hasina's Return ",
-   "since": "2026-12-21T11:38:56Z",
+   "id": "k5RxA-HqGJQ",
+   "t": "Saudi Arabia Under Attack LIVE: Back-To-Back Explosions Rock Riyadh After Houthi Missile S",
+   "since": "2026-12-21T01:30:03Z",
    "src": "WION",
    "lang": "en"
   },
@@ -111,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "CgcaW35ZrLI",
-   "t": "Dhaka Protests LIVE | Bangladesh on Edge: Violence Erupts Ahead of Sheikh Hasina's Return ",
-   "since": "2026-12-21T11:38:56Z",
+   "id": "k5RxA-HqGJQ",
+   "t": "Saudi Arabia Under Attack LIVE: Back-To-Back Explosions Rock Riyadh After Houthi Missile S",
+   "since": "2026-12-21T01:30:03Z",
    "src": "WION",
    "lang": "en"
   },
