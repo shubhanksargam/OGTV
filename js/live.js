@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "-Ikn19kbMR4",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 21 December",
-   "since": "2026-12-20T23:36:33Z",
+   "id": "tZNqfmtZpSQ",
+   "t": "Top Hindi News Todat LIVE: subah ki taja bari khabren | Headlines | 100 News | 21 December",
+   "since": "2026-12-21T02:43:04Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "Ukh2tpZdG_0",
-   "t": "Soniya par bara ekshan lene vali hai pulis? kangres samet vipaksh hairan! LIVE | FIR Again",
-   "since": "2026-12-21T03:17:20Z",
+   "id": "kf8Thckdr7E",
+   "t": "Soniya gandhi par aaee hosh urane vali khabar pura desh hairan! LIVE | Citizenship Case | ",
+   "since": "2026-12-21T04:23:05Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -41,6 +41,13 @@ const LIVE = {
    "t": "Aaj Ki Taja Khabar LIVE : Asansol Coal Mine | Big Boss Winner | Rahul Gandhi | UP Election",
    "since": "2026-12-20T23:31:15Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "A75boUOUVKE",
+   "t": "News@ 10 LIVE : GST kanunon men sanshodhan ki taiyari | DD News",
+   "since": "2026-12-21T04:28:20Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -72,25 +79,25 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "cdKaISv3Scw",
-   "t": "Jamie Raskin MOCKS Trump's 'Pathetic' Veto | Epstein Files Veto Defeated in Bipartisan Sho",
-   "since": "2026-12-21T00:27:20Z",
+   "id": "tPM4nABGnhM",
+   "t": "LIVE: Kash Patel Faces Senate Showdown Over Epstein Files: Cover-Up Claims, FBI Response |",
+   "since": "2026-12-21T04:20:23Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "YuBc3cwjTO4",
-   "t": "CM Kamal Yojana Update LIVE : siem kamal yojna ki pahli kist men aise milegi 20 hajar rupy",
-   "since": "2026-12-21T02:57:39Z",
+   "id": "sU1dDL7LR64",
+   "t": "Asansol Mine Accident LIVE Updates : aasansol khadan men aae maut ke taja aankre! | Rescue",
+   "since": "2026-12-21T04:19:14Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "pkXefHP8VVs",
-   "t": "Zee Media Fashion Week 2026 Live: Two Days of Glamour, Fashion & Celebrity Collections | Z",
-   "since": "2026-12-20T11:59:11Z",
+   "id": "BG3lf6oBBMQ",
+   "t": "IRCTC Scam : lalu parivar par aaj tay honge aarop! LIVE | Lalu Yadav | Tejashwi Yadav",
+   "since": "2026-12-21T04:28:07Z",
    "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
