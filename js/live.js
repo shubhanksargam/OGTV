@@ -2,81 +2,11 @@
 const LIVE = {
  "news": [
   {
-   "id": "tC_VnZbxSOk",
-   "t": "Aaj Tak LIVE TV: Winter Session | Sonia Gandhi | PM Modi | Rahul Gandhi | Asansol Mines | ",
-   "since": "2026-12-21T01:16:13Z",
-   "src": "Aaj Tak",
-   "lang": "hi"
-  },
-  {
-   "id": "tZNqfmtZpSQ",
-   "t": "Top Hindi News Todat LIVE: subah ki taja bari khabren | Headlines | 100 News | 21 December",
-   "since": "2026-12-21T02:43:04Z",
+   "id": "-Ikn19kbMR4",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 21 December",
+   "since": "2026-12-20T23:36:33Z",
    "src": "ABP News",
    "lang": "hi"
-  },
-  {
-   "id": "kf8Thckdr7E",
-   "t": "Soniya gandhi par aaee hosh urane vali khabar pura desh hairan! LIVE | Citizenship Case | ",
-   "since": "2026-12-21T04:23:05Z",
-   "src": "NDTV India",
-   "lang": "hi"
-  },
-  {
-   "id": "11kYrFt7QR0",
-   "t": "Aaj Ki Badi Khabar LIVE: Parliament Session | PM Modi | CM Yogi Latest News | Weather Upda",
-   "since": "2026-12-21T00:43:40Z",
-   "src": "India TV",
-   "lang": "hi"
-  },
-  {
-   "id": "loinNa1bXk4",
-   "t": "Today Big Breaking News LIVE:aaj ki 100 bari khabren LIVE | Sonia Gandhi FIR |BJP Meeting ",
-   "since": "2026-12-21T01:28:30Z",
-   "src": "Zee News",
-   "lang": "hi"
-  },
-  {
-   "id": "B7apmUzF9W8",
-   "t": "Aaj Ki Taja Khabar LIVE : Asansol Coal Mine | Big Boss Winner | Rahul Gandhi | UP Election",
-   "since": "2026-12-20T23:31:15Z",
-   "src": "News18 India",
-   "lang": "hi"
-  },
-  {
-   "id": "A75boUOUVKE",
-   "t": "News@ 10 LIVE : GST kanunon men sanshodhan ki taiyari | DD News",
-   "since": "2026-12-21T04:28:20Z",
-   "src": "DD News",
-   "lang": "hi"
-  },
-  {
-   "id": "qJM-hEFsnw0",
-   "t": "NDTV LIVE: Parliament Winter Session | PM Modi | Rahul Gandhi | Asansol Mine Rescue | Soni",
-   "since": "2026-12-21T01:28:56Z",
-   "src": "NDTV 24x7",
-   "lang": "en"
-  },
-  {
-   "id": "zQnd_QEDRVM",
-   "t": "India Today LIVE: FIR Against Sonia Gandhi | Bengal Mine Blast | Lok Sabha | PM Modi | Rah",
-   "since": "2026-12-21T01:27:57Z",
-   "src": "India Today",
-   "lang": "en"
-  },
-  {
-   "id": "k5RxA-HqGJQ",
-   "t": "Saudi Arabia Under Attack LIVE: Back-To-Back Explosions Rock Riyadh After Houthi Missile S",
-   "since": "2026-12-21T01:30:03Z",
-   "src": "WION",
-   "lang": "en"
-  },
-  {
-   "id": "j64af7uwY2A",
-   "t": "US News Live: Trump's SHOCK Iran Decision Sparks Global Alarm! Is the World on the Brink o",
-   "since": "2026-12-21T02:30:01Z",
-   "src": "Times Now",
-   "lang": "en"
   },
   {
    "id": "tPM4nABGnhM",
@@ -86,57 +16,6 @@ const LIVE = {
    "lang": "en"
   }
  ],
- "bihar": [
-  {
-   "id": "sU1dDL7LR64",
-   "t": "Asansol Mine Accident LIVE Updates : aasansol khadan men aae maut ke taja aankre! | Rescue",
-   "since": "2026-12-21T04:19:14Z",
-   "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "BG3lf6oBBMQ",
-   "t": "IRCTC Scam : lalu parivar par aaj tay honge aarop! LIVE | Lalu Yadav | Tejashwi Yadav",
-   "since": "2026-12-21T04:28:07Z",
-   "src": "Zee Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "yn5ZlqQUUUg",
-   "t": "Vaishali Triple Murder: vaishali tripal mardar ka CCTV aaya samne |Tejashwi Yadav | CM Sam",
-   "since": "2026-12-20T05:26:48Z",
-   "src": "ABP Bihar",
-   "lang": "hi"
-  }
- ],
- "newsroom": [
-  {
-   "id": "slJZ5Ciov1Y",
-   "t": "LIVE | India-US Deal: Who Wins? | AI vs The Internet | Goa Losing Its Charm? | The Palki S",
-   "since": "2026-12-19T16:11:36Z",
-   "src": "IGR",
-   "lang": "en"
-  },
-  {
-   "id": "JpJwQ9S-NKA",
-   "t": "LIVE: Houthis Hit 3 Saudi Power Stations! Red Sea Ports Warned as Riyadh Braces for More A",
-   "since": "2026-12-20T04:18:19Z",
-   "src": "Firstpost",
-   "lang": "en"
-  },
-  {
-   "id": "k5RxA-HqGJQ",
-   "t": "Saudi Arabia Under Attack LIVE: Back-To-Back Explosions Rock Riyadh After Houthi Missile S",
-   "since": "2026-12-21T01:30:03Z",
-   "src": "WION",
-   "lang": "en"
-  },
-  {
-   "id": "QB5BNdBFujE",
-   "t": "Howard Lutnick Hearing | Bloomberg Business News Live",
-   "since": "2026-06-14T10:32:22Z",
-   "src": "Bloomberg",
-   "lang": "en"
-  }
- ]
+ "bihar": [],
+ "newsroom": []
 };
