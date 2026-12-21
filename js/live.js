@@ -16,16 +16,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "YYNosk_iT_8",
-   "t": "Aaj Ki Taaza Khabar : 21 December 2026 | CM Kamal Yojna | Sonia Gandhi | PM Modi | Pakista",
-   "since": "2026-12-20T23:51:01Z",
+   "id": "Ukh2tpZdG_0",
+   "t": "Soniya par bara ekshan lene vali hai pulis? kangres samet vipaksh hairan! LIVE | FIR Again",
+   "since": "2026-12-21T03:17:20Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "dxdnt9xybZk",
-   "t": "Aaj Ka Rashifal, 21 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
-   "since": "2026-12-21T01:53:11Z",
+   "id": "11kYrFt7QR0",
+   "t": "Aaj Ki Badi Khabar LIVE: Parliament Session | PM Modi | CM Yogi Latest News | Weather Upda",
+   "since": "2026-12-21T00:43:40Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -41,13 +41,6 @@ const LIVE = {
    "t": "Aaj Ki Taja Khabar LIVE : Asansol Coal Mine | Big Boss Winner | Rahul Gandhi | UP Election",
    "since": "2026-12-20T23:31:15Z",
    "src": "News18 India",
-   "lang": "hi"
-  },
-  {
-   "id": "M4fG-tqi-8Q",
-   "t": "Naya Savera LIVE : sansad ka shitkalin satr | DD News",
-   "since": "2026-12-21T02:28:49Z",
-   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -88,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "tlZm11d84ko",
-   "t": "🔴Bihar Jharkhand News LIVE : Sonia Gandhi FIR | PM Modi | CM Kamal Yojana | Asansol Coal ",
-   "since": "2026-12-21T01:13:52Z",
+   "id": "YuBc3cwjTO4",
+   "t": "CM Kamal Yojana Update LIVE : siem kamal yojna ki pahli kist men aise milegi 20 hajar rupy",
+   "since": "2026-12-21T02:57:39Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
