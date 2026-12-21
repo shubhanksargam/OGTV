@@ -9,81 +9,81 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "bGJ3yd1c4W8",
-   "t": "BJP Ex-Candidate Joined Samajwadi Party LIVE: kangres men aana tha bijepi ne diya ophar, s",
-   "since": "2026-12-20T15:25:36Z",
+   "id": "-Ikn19kbMR4",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 21 December",
+   "since": "2026-12-20T23:36:33Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "wGYS4XJVM_0",
-   "t": "Syed Suhail LIVE: 27 ki baji, akhilesh ya jitenge yogi ? Bharat Ki Baat Batata Hoon | UP E",
-   "since": "2026-12-20T15:15:25Z",
+   "id": "YYNosk_iT_8",
+   "t": "Aaj Ki Taaza Khabar : 21 December 2026 | CM Kamal Yojna | Sonia Gandhi | PM Modi | Pakista",
+   "since": "2026-12-20T23:51:01Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "q9KREt2QLfs",
-   "t": "PM Modi Speech Live : bijepi karyakarini baithak men piem modi ka sanbodhan LIVE",
-   "since": "2026-12-20T14:22:09Z",
+   "id": "11kYrFt7QR0",
+   "t": "Aaj Ki Badi Khabar LIVE: Parliament Session | PM Modi | CM Yogi Latest News | Weather Upda",
+   "since": "2026-12-21T00:43:40Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "3LfPOiX13fQ",
-   "t": "Delhi Police FIR Against Sonia Gandhi LIVE: soniya par FIR, priyanka ke kabulname ne BJP k",
-   "since": "2026-12-20T17:52:30Z",
+   "id": "RcW5HVwKdsw",
+   "t": "Aaj Ki Taaza Khabar LIVE : Sonia Gandhi FIR | BJP Meeting | PM Modi, Shah | UP Election 20",
+   "since": "2026-12-21T00:26:36Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "-xGroav8eZw",
-   "t": "Aman Chopra Debate: CM Yogi | UP Election 2027 | Akhilesh Yadav | Owaisi | 'Maulana' | UP ",
-   "since": "2026-12-20T16:20:05Z",
+   "id": "B7apmUzF9W8",
+   "t": "Aaj Ki Taja Khabar LIVE : Asansol Coal Mine | Big Boss Winner | Rahul Gandhi | UP Election",
+   "since": "2026-12-20T23:31:15Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "Z2G-N-JEhnw",
-   "t": "BJP Meeting | Piyush Goyal Addresses Media After BJP National Meet | NDTV LIVE",
-   "since": "2026-12-20T17:11:11Z",
+   "id": "8FrETltzUR0",
+   "t": "UP Elections News Live: Congress-SP Alliance | Who Needs Whom More? | India Matters With S",
+   "since": "2026-12-20T12:30:10Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "Nbg9nk0DeoM",
-   "t": "Live: Telangana CM Revanth Excl On Delimitation, Modi Govt, BJP, Rahul Gandhi, INDIA Bloc ",
-   "since": "2026-12-20T18:15:38Z",
+   "id": "_5D2Ctq0KqE",
+   "t": "Live: Congress-SP Alliance On The Brink? Seat-Sharing Rift Threatens INDIA Bloc Ahead Of U",
+   "since": "2026-12-20T15:38:06Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "dIALb17Ko9Q",
-   "t": "Russia-Ukraine War LIVE: Putin Ramps Up Missile Threat, Kyiv Braces for New Strikes | WION",
-   "since": "2026-12-20T01:22:43Z",
+   "id": "_VIJtnBGUNU",
+   "t": "Saudi Under Attack LIVE: Houthis Claim Strikes on Jazan Power Stations | WION",
+   "since": "2026-12-20T01:31:46Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "wRYK_HHH7y8",
-   "t": "US NEWS LIVE: Trump Suddenly Escorted Out by Secret Service! Press Conference Takes Shocki",
-   "since": "2026-12-20T16:02:22Z",
+   "id": "NzG60vRfMOI",
+   "t": "BREAKING LIVE: Trump Says YES to Iran? Netanyahu STUNNED as Potential Peace Deal Sends Sho",
+   "since": "2026-12-20T23:53:45Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "Rcf-F4TQc9Y",
-   "t": "'Disqualify Him!' | Adam Schiff TORCHES Trump's Judicial Picks | Explosive Senate Floor Sh",
-   "since": "2026-12-20T19:53:41Z",
+   "id": "cdKaISv3Scw",
+   "t": "Jamie Raskin MOCKS Trump's 'Pathetic' Veto | Epstein Files Veto Defeated in Bipartisan Sho",
+   "since": "2026-12-21T00:27:20Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "6RHfqH59rvA",
-   "t": "CM Kamal Yojana Update LIVE : siem kamal yojna ki pahli kist men aise milegi 20 hajar rupy",
-   "since": "2026-12-20T13:27:52Z",
+   "id": "Kf-_pkuRzYQ",
+   "t": "Asansol Mine Accident LIVE Updates : aasansol khadan men aae maut ke taja aankre! | Rescue",
+   "since": "2026-12-20T15:29:52Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -95,9 +95,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "DlWU1Bvqt2k",
-   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 20 December | Break",
-   "since": "2026-12-20T04:52:19Z",
+   "id": "yn5ZlqQUUUg",
+   "t": "Vaishali Triple Murder: vaishali tripal mardar ka CCTV aaya samne |Tejashwi Yadav | CM Sam",
+   "since": "2026-12-20T05:26:48Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -118,17 +118,10 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "dIALb17Ko9Q",
-   "t": "Russia-Ukraine War LIVE: Putin Ramps Up Missile Threat, Kyiv Braces for New Strikes | WION",
-   "since": "2026-12-20T01:22:43Z",
+   "id": "Qt7A0r8Fj18",
+   "t": "Iran War LIVE: 8 Oil Tankers Hit in 24 Hours as Middle East Shipping Crisis Deepens | WION",
+   "since": "2026-12-20T17:42:48Z",
    "src": "WION",
-   "lang": "en"
-  },
-  {
-   "id": "wsm0qhd5ONo",
-   "t": "Israel-France Relations In Focus As Foreign Ministers Hold Joint Press Briefing",
-   "since": "2026-12-20T16:10:27Z",
-   "src": "Mint",
    "lang": "en"
   },
   {
