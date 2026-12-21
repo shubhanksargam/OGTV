@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "TljbUKmT6Zg",
-   "t": "Superfast News LIVE: bari khabren phataphat andaj men | Parliament Winter Session | PM Mod",
-   "since": "2026-12-21T01:31:46Z",
+   "id": "tC_VnZbxSOk",
+   "t": "Aaj Tak LIVE TV: Winter Session | Sonia Gandhi | PM Modi | Rahul Gandhi | Asansol Mines | ",
+   "since": "2026-12-21T01:16:13Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "RcW5HVwKdsw",
-   "t": "Aaj Ki Taaza Khabar LIVE : Sonia Gandhi FIR | BJP Meeting | PM Modi, Shah | UP Election 20",
-   "since": "2026-12-21T00:26:36Z",
+   "id": "loinNa1bXk4",
+   "t": "Today Big Breaking News LIVE:aaj ki 100 bari khabren LIVE | Sonia Gandhi FIR |BJP Meeting ",
+   "since": "2026-12-21T01:28:30Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -41,6 +41,13 @@ const LIVE = {
    "t": "Aaj Ki Taja Khabar LIVE : Asansol Coal Mine | Big Boss Winner | Rahul Gandhi | UP Election",
    "since": "2026-12-20T23:31:15Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "M4fG-tqi-8Q",
+   "t": "Naya Savera LIVE : sansad ka shitkalin satr | DD News",
+   "since": "2026-12-21T02:28:49Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -65,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "cy6m2mX-2JY",
-   "t": "US News LIVE: Trump's LOCKDOWN BOMBSHELL! America on Edge as Middle East Crisis Explodes",
-   "since": "2026-12-21T01:21:51Z",
+   "id": "j64af7uwY2A",
+   "t": "US News Live: Trump's SHOCK Iran Decision Sparks Global Alarm! Is the World on the Brink o",
+   "since": "2026-12-21T02:30:01Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -81,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "jsErOFl2ZRA",
-   "t": "CM Kamal Yojna Portal Launch Live : yupi men aise milega 20,000 hajar jaldi se kar len ye ",
-   "since": "2026-12-21T01:46:25Z",
+   "id": "tlZm11d84ko",
+   "t": "🔴Bihar Jharkhand News LIVE : Sonia Gandhi FIR | PM Modi | CM Kamal Yojana | Asansol Coal ",
+   "since": "2026-12-21T01:13:52Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
