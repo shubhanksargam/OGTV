@@ -44,16 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ELkMoOFGoqA",
-   "t": "LIVE Do Took: soniya par sangram, votar list men 'videshi nam'? Sonia Gandhi Voter List Ca",
-   "since": "2026-12-21T16:32:28Z",
-   "src": "DD News",
-   "lang": "hi"
-  },
-  {
-   "id": "WJlGWbeorCU",
-   "t": "Sangam Vihar DTC Bus Crash : Videos Show DTC Bus Runs Over Pedestrians | Delhi DTC Bus Acc",
-   "since": "2026-12-21T14:21:40Z",
+   "id": "X3don725iHc",
+   "t": "India Matters LIVE | PM Modi's 'Naraz Fufa' Remark Steals Spotlight Amid Heated Winter Ses",
+   "since": "2026-12-21T15:30:41Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -65,16 +58,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "8bmb1Pyy4Zg",
-   "t": "Russia-Ukraine War LIVE: Putin Unleashes Monster Missile On Ukraine, Blasts Shake Kyiv | W",
-   "since": "2026-12-21T09:31:19Z",
+   "id": "CgcaW35ZrLI",
+   "t": "Dhaka Protests LIVE | Bangladesh on Edge: Violence Erupts Ahead of Sheikh Hasina's Return ",
+   "since": "2026-12-21T11:38:56Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "PEmWTZafDRg",
-   "t": "World News LIVE: US Declares Nuclear Emergency? | America On High Alert | Trump LIVE | US ",
-   "since": "2026-12-21T13:07:28Z",
+   "id": "YxQcmhsvbEY",
+   "t": "TRUMP IMPEACHMENT LIVE: House Votes on Historic Articles – What Happens Next for US Politi",
+   "since": "2026-12-21T17:09:21Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -118,16 +111,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "8bmb1Pyy4Zg",
-   "t": "Russia-Ukraine War LIVE: Putin Unleashes Monster Missile On Ukraine, Blasts Shake Kyiv | W",
-   "since": "2026-12-21T09:31:19Z",
+   "id": "CgcaW35ZrLI",
+   "t": "Dhaka Protests LIVE | Bangladesh on Edge: Violence Erupts Ahead of Sheikh Hasina's Return ",
+   "since": "2026-12-21T11:38:56Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "ccEuU-4YTQM",
-   "t": "LIVE: US House Floor Debate: Lawmakers Take Up Aviation Security, AI Chip Controls and Key",
-   "since": "2026-12-21T15:58:39Z",
+   "id": "G0YXmc7p7V8",
+   "t": "LIVE | PM Modi Speaks At Parliament As Winter Session Kicks Off | Watch",
+   "since": "2026-12-21T05:08:40Z",
    "src": "Mint",
    "lang": "en"
   },
