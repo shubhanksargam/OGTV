@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ZGiKyh1rwbo",
-   "t": "US-Iran LIVE: Trump's Attack Plan Shakes The World! | Trump To Strike Against Iran | Russi",
-   "since": "2026-12-21T18:02:33Z",
+   "id": "PEmWTZafDRg",
+   "t": "World News LIVE: US Declares Nuclear Emergency? | America On High Alert | Trump LIVE | US ",
+   "since": "2026-12-21T13:07:28Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -81,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "nVNiEBXtK6c",
-   "t": "CM Kamal Yojana Update LIVE : CM kamal yojna men bara apdet! | CM Yogi | UP Election 2027 ",
-   "since": "2026-12-21T18:08:13Z",
+   "id": "sMqGMH2HwZU",
+   "t": "Aaj Ki Taaja Khabar LIVE : aaj ki bari khabren| Parliament Winter Session 2026 | PM Modi |",
+   "since": "2026-12-21T17:19:15Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
