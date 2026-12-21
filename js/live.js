@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "kM3H7Mj47d0",
-   "t": "Black & White With Anjana Om Kashyap LIVE: Rahul gandhi | Epstein files | Trump | Guru Ran",
-   "since": "2026-12-20T15:24:44Z",
+   "id": "TljbUKmT6Zg",
+   "t": "Superfast News LIVE: bari khabren phataphat andaj men | Parliament Winter Session | PM Mod",
+   "since": "2026-12-21T01:31:46Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -37,60 +37,67 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "B7apmUzF9W8",
-   "t": "Aaj Ki Taja Khabar LIVE : Asansol Coal Mine | Big Boss Winner | Rahul Gandhi | UP Election",
-   "since": "2026-12-20T23:31:15Z",
+   "id": "Pt_YYmIrWk4",
+   "t": "Top News : PM Modi | Rahul Gandhi | FIR on Sonia Gandhi | Asansol | Heavy Snowfall | Weath",
+   "since": "2026-12-21T00:03:40Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "8FrETltzUR0",
-   "t": "UP Elections News Live: Congress-SP Alliance | Who Needs Whom More? | India Matters With S",
-   "since": "2026-12-20T12:30:10Z",
+   "id": "cMZO7CjtZrQ",
+   "t": "Suprabhatam LIVE : dhyan manushy ko aantrik shakti se jorta hai | DD News",
+   "since": "2026-12-21T01:28:43Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "qJM-hEFsnw0",
+   "t": "NDTV LIVE: Parliament Winter Session | PM Modi | Rahul Gandhi | Asansol Mine Rescue | Soni",
+   "since": "2026-12-21T01:28:56Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "_5D2Ctq0KqE",
-   "t": "Live: Congress-SP Alliance On The Brink? Seat-Sharing Rift Threatens INDIA Bloc Ahead Of U",
-   "since": "2026-12-20T15:38:06Z",
+   "id": "zQnd_QEDRVM",
+   "t": "India Today LIVE: FIR Against Sonia Gandhi | Bengal Mine Blast | Lok Sabha | PM Modi | Rah",
+   "since": "2026-12-21T01:27:57Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "_VIJtnBGUNU",
-   "t": "Saudi Under Attack LIVE: Houthis Claim Strikes on Jazan Power Stations | WION",
-   "since": "2026-12-20T01:31:46Z",
+   "id": "k5RxA-HqGJQ",
+   "t": "Saudi Arabia Under Attack LIVE: Back-To-Back Explosions Rock Riyadh After Houthi Missile S",
+   "since": "2026-12-21T01:30:03Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "NzG60vRfMOI",
-   "t": "BREAKING LIVE: Trump Says YES to Iran? Netanyahu STUNNED as Potential Peace Deal Sends Sho",
-   "since": "2026-12-20T23:53:45Z",
+   "id": "cy6m2mX-2JY",
+   "t": "US News LIVE: Trump's LOCKDOWN BOMBSHELL! America on Edge as Middle East Crisis Explodes",
+   "since": "2026-12-21T01:21:51Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "cdKaISv3Scw",
-   "t": "Jamie Raskin MOCKS Trump's 'Pathetic' Veto | Epstein Files Veto Defeated in Bipartisan Sho",
-   "since": "2026-12-21T00:27:20Z",
+   "id": "nMY79o5a29w",
+   "t": "US-IRAN WAR LIVE: Trump's Major Iran War Announcement, US Military Plans & Hormuz Under Sp",
+   "since": "2026-12-21T01:15:12Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "Kf-_pkuRzYQ",
-   "t": "Asansol Mine Accident LIVE Updates : aasansol khadan men aae maut ke taja aankre! | Rescue",
-   "since": "2026-12-20T15:29:52Z",
+   "id": "R2cFokPy3WI",
+   "t": "CM Kamal Yojana Update LIVE : siem kamal yojna ki pahli kist men aise milegi 20 hajar rupy",
+   "since": "2026-12-21T01:33:46Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "pkXefHP8VVs",
-   "t": "Zee Media Fashion Week 2026 Live: Two Days of Glamour, Fashion & Celebrity Collections | Z",
-   "since": "2026-12-20T11:59:11Z",
+   "id": "6NHvQVW5b9M",
+   "t": "Parliament Winter Session : sansad men aaj se siyasi sangram, 3 mudde, sarkar ki gheraband",
+   "since": "2026-12-21T01:27:52Z",
    "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
@@ -118,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Qt7A0r8Fj18",
-   "t": "Iran War LIVE: 8 Oil Tankers Hit in 24 Hours as Middle East Shipping Crisis Deepens | WION",
-   "since": "2026-12-20T17:42:48Z",
+   "id": "k5RxA-HqGJQ",
+   "t": "Saudi Arabia Under Attack LIVE: Back-To-Back Explosions Rock Riyadh After Houthi Missile S",
+   "since": "2026-12-21T01:30:03Z",
    "src": "WION",
    "lang": "en"
   },
