@@ -2,23 +2,23 @@
 const LIVE = {
  "news": [
   {
-   "id": "LzS2wSPoZzU",
-   "t": "AAJTAK 2 LIVE | bekabu DTC bas ka tandav, kuchalne se 6 ki maut, kaee ghayal | AT2 LIVE",
-   "since": "2026-12-21T10:48:39Z",
+   "id": "_PlWHMJ2qww",
+   "t": "AAJTAK 2 LIVE | Bangladesh Violence | 9 logon ki maut, kyon bharka baval? | AT2 LIVE",
+   "since": "2026-12-21T11:37:10Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "y852e4ywplg",
-   "t": "Delhi DTC Bus Accident News LIVE: 'maut' vali bas!,ek jhatke men 6 ki maut, ekshan men pie",
-   "since": "2026-12-21T11:05:40Z",
+   "id": "5UPyboIFz-0",
+   "t": "SP-Congress Seat Sharing News LIVE: band kamre men sit bantvare ko lekar sapa-kangres men ",
+   "since": "2026-12-21T12:08:06Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "Reun8TQp1xI",
-   "t": "Bangladesh Protest LIVE: bhari baval! aagajni, hinsa aur mauton se dahshat| Sheikh Hasina ",
-   "since": "2026-12-21T11:02:58Z",
+   "id": "yOmlqKrkTaQ",
+   "t": "Soniya gandhi par aaee hosh urane vali khabar pura desh hairan! LIVE | Citizenship Case | ",
+   "since": "2026-12-21T11:29:58Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "-pszE2gOp9M",
-   "t": "Delhi Police FIR Against Sonia Gandhi LIVE:soniya gandhi par FIR hote hi priyanka ke kabul",
-   "since": "2026-12-21T10:50:35Z",
+   "id": "0pQhTvrq32I",
+   "t": "SP Congress Alliance Big News LIVE:kangres ne sapa se gathbandhan par kar dala ailan! LIVE",
+   "since": "2026-12-21T11:51:41Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,16 +44,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "rtyNoZq8dsU",
-   "t": "Delhi DTC Bus Accident News LIVE: 6 Dead, Over 30 Injured As DTC Bus Runs Over Pedestrians",
-   "since": "2026-12-21T10:45:33Z",
+   "id": "g_OCV48H2jQ",
+   "t": "5 Ki Panchayat LIVE: modi chahte muskan,naraz phupha pareshan | PM Modi | Parliament Winte",
+   "since": "2026-12-21T11:28:53Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "mnh5IM65rHk",
+   "t": "S Jaishankar Speech Live: 'WORLD TREATS INDIA DIFFERENTLY' EAM On PM's 4-Nation Tour | Lok",
+   "since": "2026-12-21T11:49:33Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "hgwkUQhaRJM",
-   "t": "Live: Delhi Bus Accident Updates-- 6 Dead, 30+ Injured As DTC Electric Bus Runs Over Pedes",
-   "since": "2026-12-21T10:50:48Z",
+   "id": "2yFqP_8XupI",
+   "t": "LIVE: Rahul Gandhi Leads Congress Protest Over Tribal Rights Outside Parliament | Congress",
+   "since": "2026-12-21T06:59:53Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -65,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "cy6m2mX-2JY",
-   "t": "US News LIVE: Trump's LOCKDOWN BOMBSHELL! America on Edge as Middle East Crisis Explodes",
-   "since": "2026-12-21T01:21:51Z",
+   "id": "j64af7uwY2A",
+   "t": "US News Live: Trump's SHOCK Iran Decision Sparks Global Alarm! Is the World on the Brink o",
+   "since": "2026-12-21T02:30:01Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -81,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "WO5K6eXBumc",
-   "t": "CM Kamal Yojana Update LIVE : CM kamal yojna par aaya naya apdet ! | CM Yogi | UP Election",
-   "since": "2026-12-21T11:08:14Z",
+   "id": "514EgaPxN1o",
+   "t": "Today Top News LIVE : aaj ki bari khabren| Parliament Session 2026| Anil Agrawal | PM Modi",
+   "since": "2026-12-21T11:40:40Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -118,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "3RF4otNbn7k",
-   "t": "Space Live: Astronauts Shift Dragon Spacecraft To New Docking Port For NASA's Boeing Starl",
-   "since": "2026-12-21T11:00:53Z",
+   "id": "Wn6KaCJsy1E",
+   "t": "LIVE: Tulsi Gabbard Attacks Anthropic Over AI Consciousness as Debate Over Claude Intensif",
+   "since": "2026-12-21T12:03:05Z",
    "src": "Mint",
    "lang": "en"
   },
