@@ -2,30 +2,30 @@
 const LIVE = {
  "news": [
   {
-   "id": "_PlWHMJ2qww",
-   "t": "AAJTAK 2 LIVE | Bangladesh Violence | 9 logon ki maut, kyon bharka baval? | AT2 LIVE",
-   "since": "2026-12-21T11:37:10Z",
+   "id": "6DM4FJzL25M",
+   "t": "Hallabol With Anjana Om Kashyap LIVE : ab 'naraj phupha' ko hansana hai! | UP Election | B",
+   "since": "2026-12-21T12:20:41Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "5UPyboIFz-0",
-   "t": "SP-Congress Seat Sharing News LIVE: band kamre men sit bantvare ko lekar sapa-kangres men ",
-   "since": "2026-12-21T12:08:06Z",
+   "id": "iFQV5-rz4bU",
+   "t": "SP-Congress UP Seat Sharing News LIVE: sapa-kangres ka di lavala letar vayral?, dekhti rah",
+   "since": "2026-12-21T13:08:17Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "yOmlqKrkTaQ",
-   "t": "Soniya gandhi par aaee hosh urane vali khabar pura desh hairan! LIVE | Citizenship Case | ",
-   "since": "2026-12-21T11:29:58Z",
+   "id": "AltPfxmh1RA",
+   "t": "Soniya par FIR darj nishikant dube ne kiya bara khulasa? LIVE | FIR Against Sonia Gandhi |",
+   "since": "2026-12-21T12:34:33Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "NWJ5NKOewlQ",
-   "t": "🔴PM Modi Speech LIVE: piem modi ka bhashan LIVE | Winter Session Of Parliament",
-   "since": "2026-12-21T05:14:31Z",
+   "id": "AbjFDBbfCBU",
+   "t": "Coffee Par Kurukshetra Live: kya naraz phupha ko desh ki tarakki napsand ? PM Modi | Rahul",
+   "since": "2026-12-21T12:58:09Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -37,30 +37,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "fSBDxhQlQ4g",
-   "t": "Goonj With Arpita Arya Live: Parliament Winter Session 2026 | Rahul Gandhi | INDIA Allianc",
-   "since": "2026-12-21T11:12:22Z",
+   "id": "-OiqyX6tceQ",
+   "t": "Bhaiyaji Kahin with Prateek Trivedi Live: UP Election 2027 | Rahul Gandhi | Akhilesh Yadav",
+   "since": "2026-12-21T12:10:44Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "g_OCV48H2jQ",
-   "t": "5 Ki Panchayat LIVE: modi chahte muskan,naraz phupha pareshan | PM Modi | Parliament Winte",
-   "since": "2026-12-21T11:28:53Z",
+   "id": "ucS35LwUrAE",
+   "t": "LIVE Khabar Duniya Ki: Houthis ki aaphat, saoodi ke lie bani qayamat | Saudi | Netanyahu |",
+   "since": "2026-12-21T12:59:07Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "mnh5IM65rHk",
-   "t": "S Jaishankar Speech Live: 'WORLD TREATS INDIA DIFFERENTLY' EAM On PM's 4-Nation Tour | Lok",
-   "since": "2026-12-21T11:49:33Z",
+   "id": "tbiKO-SdQq0",
+   "t": "Delhi DTC Bus Accident News LIVE: 6 Dead, Over 30 Injured As DTC Bus Runs Over Pedestrians",
+   "since": "2026-12-21T13:10:31Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "2yFqP_8XupI",
-   "t": "LIVE: Rahul Gandhi Leads Congress Protest Over Tribal Rights Outside Parliament | Congress",
-   "since": "2026-12-21T06:59:53Z",
+   "id": "jKQivAgd7bI",
+   "t": "Live: Congress-SP Seat-Sharing Talks In UP | Priyanka Steps In, Alliance Deadlock Likely T",
+   "since": "2026-12-21T12:50:20Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "j64af7uwY2A",
-   "t": "US News Live: Trump's SHOCK Iran Decision Sparks Global Alarm! Is the World on the Brink o",
-   "since": "2026-12-21T02:30:01Z",
+   "id": "Kg05FjvFUY0",
+   "t": "Rubio's Shocking Warning Live | Rubio's Iran Warning Stuns America | Trump Iran Showdown |",
+   "since": "2026-12-21T11:58:36Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "514EgaPxN1o",
-   "t": "Today Top News LIVE : aaj ki bari khabren| Parliament Session 2026| Anil Agrawal | PM Modi",
-   "since": "2026-12-21T11:40:40Z",
+   "id": "18h5vokjFMQ",
+   "t": "Asansol Mine Accident Updates : aasansol khadan men majduron ki talash ab bhi jari! Rescue",
+   "since": "2026-12-21T12:42:15Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
