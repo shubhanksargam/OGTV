@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "dIpnwPbmSuA",
-   "t": "Sandeep Chaudhary LIVE: akhilesh-priyanka ki mulakat..sit par ban gaee bat? | UP Election ",
-   "since": "2026-12-21T13:28:56Z",
+   "id": "ZEg3drlYJck",
+   "t": "CM Kamal Yojana 1st Installment News LIVE: not kar lo taimai sa tarikh ko aaenge 10000, ho",
+   "since": "2026-12-21T16:27:30Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "HsImDcqT7K8",
-   "t": "Bharat Ki Baat Batata Hoon With Syed Suhail LIVE : bageshvar ke manch par yogi..badlegi ha",
-   "since": "2026-12-21T15:16:17Z",
+   "id": "mkbo7KyS6SE",
+   "t": "Syed Suhail LIVE: hasina ki entri..bangladesh men 'markat'! | Bharat Ki Baat Batata Hoon |",
+   "since": "2026-12-21T15:21:48Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,44 +30,44 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "KntJUf_edXU",
-   "t": "DNA LIVE: 'naraj phupha'..aaj kyon sansad ki charcha men raha? DNA daylog men siem devendr",
-   "since": "2026-12-21T15:20:33Z",
+   "id": "TzZX8cYQ7BI",
+   "t": "Israel Protets Big News LIVE : ijrayal men hamle shuru! netanyahu..sarkon par lakhon ne ka",
+   "since": "2026-12-21T16:48:32Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "xOtufDo4O2M",
-   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode 185 | PM Modi | Par",
-   "since": "2026-12-21T15:16:42Z",
+   "id": "lT3xVtEeJyg",
+   "t": "Sau Baat Ki Ek Baat with Kishore Ajwani Live: Asansol Coal Mine | Parliament | RahulGandhi",
+   "since": "2026-12-21T14:10:43Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "n8--BOJSA0c",
-   "t": "DECODE Live: Sudhir Chaudhary | Sonia Gandhi FIR | Delhi DTC Bus Tragedy | King Vs Avenger",
-   "since": "2026-12-21T15:26:45Z",
+   "id": "ELkMoOFGoqA",
+   "t": "LIVE Do Took: soniya par sangram, votar list men 'videshi nam'? Sonia Gandhi Voter List Ca",
+   "since": "2026-12-21T16:32:28Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "X3don725iHc",
-   "t": "India Matters LIVE | PM Modi's 'Naraz Fufa' Remark Steals Spotlight Amid Heated Winter Ses",
-   "since": "2026-12-21T15:30:41Z",
+   "id": "WJlGWbeorCU",
+   "t": "Sangam Vihar DTC Bus Crash : Videos Show DTC Bus Runs Over Pedestrians | Delhi DTC Bus Acc",
+   "since": "2026-12-21T14:21:40Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "1BpSewSakcc",
-   "t": "Live: Parliament Winter Session-- PM Modi's 'Naraz Fufa' Jibe, Congress Calls Session 'For",
-   "since": "2026-12-21T14:45:57Z",
+   "id": "WfRSIt_8dYo",
+   "t": "Rajdeep Show LIVE: INDIA Bloc Staretegy Fargmented In Parliament On Day 1 Of Winter Sessio",
+   "since": "2026-12-21T16:02:00Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "sFjAwE9Asqc",
-   "t": "China's Virus Warning: Is the World Prepared? | Gravitas Live",
-   "since": "2026-12-21T15:29:22Z",
+   "id": "8bmb1Pyy4Zg",
+   "t": "Russia-Ukraine War LIVE: Putin Unleashes Monster Missile On Ukraine, Blasts Shake Kyiv | W",
+   "since": "2026-12-21T09:31:19Z",
    "src": "WION",
    "lang": "en"
   },
@@ -79,18 +79,18 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "W6tBOgxKzAA",
-   "t": "Live | Deutsche Bank Leak: 15 Million Records Reveal Trump-Epstein Financial Links? | N18G",
-   "since": "2026-12-21T08:37:56Z",
+   "id": "9qMaz5pZeDQ",
+   "t": "LIVE | Jensen Huang Loses Cool in Fiery Senate Hearing Over Nvidia-China Chip Scandal | Tr",
+   "since": "2026-12-21T16:40:28Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "KjwiFRoB3Mw",
-   "t": "CM Kamal Yojana Update LIVE : CM kamal yojna men bara apdet! | CM Yogi | UP Election 2027 ",
-   "since": "2026-12-21T15:40:59Z",
+   "id": "lQ6dC_J9FDg",
+   "t": "Asansol Coal Mine Explosion LIVE : aasansol khadan hadsa ke reskyu opreshan ki dahlane val",
+   "since": "2026-12-21T16:06:12Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -111,16 +111,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ardfLdLlO7k",
-   "t": "LIVE: 'Say Sorry Or Else': Iran Threatens UAE, Releases Video Showing F-16 Shot Down | Van",
-   "since": "2026-12-21T15:27:53Z",
+   "id": "gUtoGzum7t0",
+   "t": "LIVE: Russian Laser Weapon Burns, Blows Up Ukrainian Aircraft on Cam | Vantage",
+   "since": "2026-12-21T15:27:52Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "sFjAwE9Asqc",
-   "t": "China's Virus Warning: Is the World Prepared? | Gravitas Live",
-   "since": "2026-12-21T15:29:22Z",
+   "id": "8bmb1Pyy4Zg",
+   "t": "Russia-Ukraine War LIVE: Putin Unleashes Monster Missile On Ukraine, Blasts Shake Kyiv | W",
+   "since": "2026-12-21T09:31:19Z",
    "src": "WION",
    "lang": "en"
   },
