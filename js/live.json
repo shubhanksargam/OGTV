@@ -1,5 +1,141 @@
 {
- "news": [],
- "bihar": [],
- "newsroom": []
+ "news": [
+  {
+   "id": "CYa_AfSOtpQ",
+   "t": "AAJTAK 2 LIVE | FIR against Sonia Gandhi | dilli pulis ki janch jari | AT2 LIVE",
+   "since": "2026-12-21T07:56:00Z",
+   "src": "Aaj Tak",
+   "lang": "hi"
+  },
+  {
+   "id": "E7FJvCVSFkE",
+   "t": "Akhilesh-Priyanka Meeting on SP Congress Alliance LIVE: sapa-kangres gathbandhan par aaee ",
+   "since": "2026-12-21T07:12:48Z",
+   "src": "ABP News",
+   "lang": "hi"
+  },
+  {
+   "id": "xQlBR03MHyc",
+   "t": "Congress-SP Seat Sharing News LIVE: priyanka ka bara sarapraij! LIVE, aa gaee bari khabar ",
+   "since": "2026-12-21T08:07:03Z",
+   "src": "NDTV India",
+   "lang": "hi"
+  },
+  {
+   "id": "x5J_RAv4G1g",
+   "t": "Kahani Kursi Ki Live : akhilesh-priyanka ki shuru bat...dil hogi lok? SP-Congress Seat Sha",
+   "since": "2026-12-21T07:29:42Z",
+   "src": "India TV",
+   "lang": "hi"
+  },
+  {
+   "id": "O1soaWQzaqE",
+   "t": "Bangladesh Blast LIVE: bangladesh men phir bharki hinsa, bhayankar dhamake shuru...phunk d",
+   "since": "2026-12-21T06:42:09Z",
+   "src": "Zee News",
+   "lang": "hi"
+  },
+  {
+   "id": "kNCXabWpiOU",
+   "t": "Rahul Gandhi Protest: sansad ke get par rahul gandhi ka protest | Parliament Winter Sessio",
+   "since": "2026-12-21T07:56:53Z",
+   "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "UfsXotp2cfE",
+   "t": "Mid Day Prime LIVE : sansad ke shitkalin satr | PM Modi ke bare sandesh | Parliament Winte",
+   "since": "2026-12-21T07:27:36Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "qJM-hEFsnw0",
+   "t": "NDTV LIVE: Parliament Winter Session | PM Modi | Rahul Gandhi | Asansol Mine Rescue | Soni",
+   "since": "2026-12-21T01:28:56Z",
+   "src": "NDTV 24x7",
+   "lang": "en"
+  },
+  {
+   "id": "zQnd_QEDRVM",
+   "t": "India Today LIVE: FIR Against Sonia Gandhi | Bengal Mine Blast | Lok Sabha | PM Modi | Rah",
+   "since": "2026-12-21T01:27:57Z",
+   "src": "India Today",
+   "lang": "en"
+  },
+  {
+   "id": "k5RxA-HqGJQ",
+   "t": "Saudi Arabia Under Attack LIVE: Back-To-Back Explosions Rock Riyadh After Houthi Missile S",
+   "since": "2026-12-21T01:30:03Z",
+   "src": "WION",
+   "lang": "en"
+  },
+  {
+   "id": "j64af7uwY2A",
+   "t": "US News Live: Trump's SHOCK Iran Decision Sparks Global Alarm! Is the World on the Brink o",
+   "since": "2026-12-21T02:30:01Z",
+   "src": "Times Now",
+   "lang": "en"
+  },
+  {
+   "id": "tPM4nABGnhM",
+   "t": "LIVE: Kash Patel Faces Senate Showdown Over Epstein Files: Cover-Up Claims, FBI Response |",
+   "since": "2026-12-21T04:20:23Z",
+   "src": "CNN-News18",
+   "lang": "en"
+  }
+ ],
+ "bihar": [
+  {
+   "id": "QNtkAGwzDAc",
+   "t": "CM Kamal Yojana Update LIVE : kamal yojna men huaa bara badlav! | CM Yogi | UP Election 20",
+   "since": "2026-12-21T07:58:57Z",
+   "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "rflLZsEiH78",
+   "t": "Breaking News Live: IRCTC mani londring kes men rabri, tejasvi par aarop tay LIVE | Bihar ",
+   "since": "2026-12-21T07:09:36Z",
+   "src": "ABP Bihar",
+   "lang": "hi"
+  }
+ ],
+ "newsroom": [
+  {
+   "id": "slJZ5Ciov1Y",
+   "t": "LIVE | India-US Deal: Who Wins? | AI vs The Internet | Goa Losing Its Charm? | The Palki S",
+   "since": "2026-12-19T16:11:36Z",
+   "src": "IGR",
+   "lang": "en"
+  },
+  {
+   "id": "JpJwQ9S-NKA",
+   "t": "LIVE: Houthis Hit 3 Saudi Power Stations! Red Sea Ports Warned as Riyadh Braces for More A",
+   "since": "2026-12-20T04:18:19Z",
+   "src": "Firstpost",
+   "lang": "en"
+  },
+  {
+   "id": "k5RxA-HqGJQ",
+   "t": "Saudi Arabia Under Attack LIVE: Back-To-Back Explosions Rock Riyadh After Houthi Missile S",
+   "since": "2026-12-21T01:30:03Z",
+   "src": "WION",
+   "lang": "en"
+  },
+  {
+   "id": "hd2JwvZb-z0",
+   "t": "LIVE | Lok Sabha Discusses Anti-Doping Law, SIR And Tribal Rights During Winter Session",
+   "since": "2026-12-21T05:43:27Z",
+   "src": "Mint",
+   "lang": "en"
+  },
+  {
+   "id": "QB5BNdBFujE",
+   "t": "Howard Lutnick Hearing | Bloomberg Business News Live",
+   "since": "2026-06-14T10:32:22Z",
+   "src": "Bloomberg",
+   "lang": "en"
+  }
+ ]
 }
