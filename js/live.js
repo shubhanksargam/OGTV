@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "WfRSIt_8dYo",
-   "t": "Rajdeep Show LIVE: INDIA Bloc Staretegy Fargmented In Parliament On Day 1 Of Winter Sessio",
-   "since": "2026-12-21T16:02:00Z",
+   "id": "TkuWZZKmUAQ",
+   "t": "Live: Congress-Samajwadi Party UP Seat-Sharing Nears End? Kharge, Priyanka Steps In Amid D",
+   "since": "2026-12-21T18:14:30Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ccEuU-4YTQM",
-   "t": "LIVE: US House Floor Debate: Lawmakers Take Up Aviation Security, AI Chip Controls and Key",
-   "since": "2026-12-21T15:58:39Z",
+   "id": "Wn6KaCJsy1E",
+   "t": "LIVE: Tulsi Gabbard Attacks Anthropic Over AI Consciousness as Debate Over Claude Intensif",
+   "since": "2026-12-21T12:03:05Z",
    "src": "Mint",
    "lang": "en"
   },
