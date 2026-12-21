@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "Tm-ho9aE8F8",
-   "t": "AAJTAK 2 LIVE | VOTER LIST men pharjivare ka aarop, darj huee FIR, ab SONIA GANDHI ka aaya",
-   "since": "2026-12-21T13:17:38Z",
+   "id": "em_R2bWhnA8",
+   "t": "Khabardar With Sweta Singh LIVE : 'naraj phupha' se tred dil tak, phrunt phut par sarkar |",
+   "since": "2026-12-21T14:22:33Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,58 +16,58 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "AltPfxmh1RA",
-   "t": "Soniya par FIR darj nishikant dube ne kiya bara khulasa? LIVE | FIR Against Sonia Gandhi |",
-   "since": "2026-12-21T12:34:33Z",
+   "id": "wlcsmIN5578",
+   "t": "Kisi ko nahin pata tha is mamle men bura phans jaengin soniya gandhi? LIVE | FIR Against S",
+   "since": "2026-12-21T14:03:12Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "AbjFDBbfCBU",
-   "t": "Coffee Par Kurukshetra Live: kya naraz phupha ko desh ki tarakki napsand ? PM Modi | Rahul",
-   "since": "2026-12-21T12:58:09Z",
+   "id": "i9wRMYkLLKU",
+   "t": "Aaj Ki Baat LIVE | Rajat Sharma : modi ko 'naraz phupha' kyon yad aae ? | Parliament Winte",
+   "since": "2026-12-21T14:59:51Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "R2sOUUbE2zk",
-   "t": "Israel Protets Big News LIVE : ijrayal men hamle shuru! netanyahu..sarkon par lakhon ne ka",
-   "since": "2026-12-21T13:43:34Z",
+   "id": "CoeAJau5Xmw",
+   "t": "SP Congress Alliance Big News LIVE : lo kangres ne sapa se gathbandhan par kar diya bara a",
+   "since": "2026-12-21T14:09:16Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "FJdB1dzs9CM",
-   "t": "Aar Paar With Rubika Liyaquat LIVE: Rahul Gandhi | Parliament | Congress | Chhattisgarh | ",
-   "since": "2026-12-21T13:17:33Z",
+   "id": "lT3xVtEeJyg",
+   "t": "Sau Baat Ki Ek Baat with Kishore Ajwani Live: Asansol Coal Mine | Parliament | RahulGandhi",
+   "since": "2026-12-21T14:10:43Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "XD9QFPiidks",
-   "t": "LIVE Poora Sach: sansad men mudda naya... hangama vahi purana! | Parliament Session | Cong",
-   "since": "2026-12-21T13:58:20Z",
+   "id": "lkTgSmlKo8k",
+   "t": "LIVE News Night: 'botam 5 se top 5 men pahuncha bharat' | UP Politics | SP | Congress | La",
+   "since": "2026-12-21T14:27:56Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "JSkTbHjoPGI",
-   "t": "Nirmala Sitharaman Live: 'What About Maharashtra?' Supriya Sule Asks Sitharaman In Parliam",
-   "since": "2026-12-21T14:07:40Z",
+   "id": "WJlGWbeorCU",
+   "t": "Sangam Vihar DTC Bus Crash : Videos Show DTC Bus Runs Over Pedestrians | Delhi DTC Bus Acc",
+   "since": "2026-12-21T14:21:40Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "-o6AYU5H-DQ",
-   "t": "Live: SP-Congress UP Seat-Sharing Nears Breakthrough? | Priyanka Gandhi Steps In Amid Dead",
-   "since": "2026-12-21T13:32:22Z",
+   "id": "1BpSewSakcc",
+   "t": "Live: Parliament Winter Session-- PM Modi's 'Naraz Fufa' Jibe, Congress Calls Session 'For",
+   "since": "2026-12-21T14:45:57Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "8bmb1Pyy4Zg",
-   "t": "Russia-Ukraine War LIVE: Putin Unleashes Monster Missile On Ukraine, Blasts Shake Kyiv | W",
-   "since": "2026-12-21T09:31:19Z",
+   "id": "7F1e5c1cAeM",
+   "t": "LIVE: Winter Session Gets a Stormy Start: Disruptions & Protests Dominate Day 1 of Parliam",
+   "since": "2026-12-21T14:29:20Z",
    "src": "WION",
    "lang": "en"
   },
@@ -88,10 +88,17 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "18h5vokjFMQ",
-   "t": "Asansol Mine Accident Updates : aasansol khadan men majduron ki talash ab bhi jari! Rescue",
-   "since": "2026-12-21T12:42:15Z",
+   "id": "yaJIt8lLjKk",
+   "t": "Bahas Bihar Ki Live : aakhir kaise manenge 'naraj phupha'? | PM Modi | Rahul Gandhi | Parl",
+   "since": "2026-12-21T14:23:24Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "UfUBwvCdwQk",
+   "t": "IRCTC Money Laundering Case: tejasvi yadav aur rabri devi par aarop tay",
+   "since": "2026-12-21T14:28:35Z",
+   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -104,23 +111,16 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "slJZ5Ciov1Y",
-   "t": "LIVE | India-US Deal: Who Wins? | AI vs The Internet | Goa Losing Its Charm? | The Palki S",
-   "since": "2026-12-19T16:11:36Z",
-   "src": "IGR",
-   "lang": "en"
-  },
-  {
-   "id": "c7s-lNZYJMQ",
-   "t": "US IRAN WAR LIVE: US Forces Divert 174 Vessels to Block Hormuz, Tehran Dares with Breach B",
-   "since": "2026-12-21T10:51:37Z",
+   "id": "3jQsV-gs_kg",
+   "t": "LIVE: 'Hell on Earth' Awaits US Invaders? Cuba Sends Trump a Stark Warning | Firstpost Ame",
+   "since": "2026-12-21T14:30:02Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "8bmb1Pyy4Zg",
-   "t": "Russia-Ukraine War LIVE: Putin Unleashes Monster Missile On Ukraine, Blasts Shake Kyiv | W",
-   "since": "2026-12-21T09:31:19Z",
+   "id": "7F1e5c1cAeM",
+   "t": "LIVE: Winter Session Gets a Stormy Start: Disruptions & Protests Dominate Day 1 of Parliam",
+   "since": "2026-12-21T14:29:20Z",
    "src": "WION",
    "lang": "en"
   },
