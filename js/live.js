@@ -2,23 +2,23 @@
 const LIVE = {
  "news": [
   {
-   "id": "9IyV-mqjHzg",
-   "t": "Halla Bol With Anjana Om Kashyap LIVE: UP ki aadhi aabadi par BJP ka danv! | CM Kamal Yoja",
-   "since": "2026-12-22T12:24:22Z",
+   "id": "s9_RiDcWD9M",
+   "t": "AAJTAK 2 LIVE | BANGLADESH VIOLENCE | SHEIKH HASEENA ne bataee vapsi ki tarikh! huaa baval",
+   "since": "2026-12-22T13:25:11Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "1FcuXXb7LEU",
-   "t": "Congress-SP Seat Sharing News LIVE: ho gaya sit bantvara! man gae akhilesh 300 sapa, kangr",
-   "since": "2026-12-22T08:08:47Z",
+   "id": "Dmyg7LQNOZ0",
+   "t": "Sandeep Chaudhary LIVE: priyanka ka liphapha..Akhilesh Yadav ne majmun bhanpa? | UP Electi",
+   "since": "2026-12-22T13:28:21Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "pHXFUzKes54",
-   "t": "Soniya par FIR darj nishikant dube ne kiya bara khulasa? LIVE | FIR Against Sonia Gandhi |",
-   "since": "2026-12-22T12:38:29Z",
+   "id": "eULIXm7GY7Y",
+   "t": "Aasansol khadan hadse par chaunkane vala khulasa? hosh urane vali khabar LIVE | Asansol Co",
+   "since": "2026-12-22T13:33:21Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,16 +30,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "j3S_LOvebWw",
+   "id": "rUagzDj8SOo",
    "t": "Today Big News LIVE : abhi ki sabse bari khabren LIVE | PM Modi | CM Kamal Yojana| Yogi | ",
-   "since": "2026-12-22T12:27:54Z",
+   "since": "2026-12-22T13:35:06Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "0Ico6jxf4LI",
-   "t": "Goonj With Arpita Arya Live: Parliament Winter Session | Akhielsh Yadav | Priyanka | Rahul",
-   "since": "2026-12-22T11:11:36Z",
+   "id": "vBgyXur3PBI",
+   "t": "Aar Paar With Rubika Liyaquat LIVE: PM Modi | CM Yogi | UP Election 2027 | CM Kamal Yojana",
+   "since": "2026-12-22T13:10:22Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -51,16 +51,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "OVXjvruwInc",
+   "id": "HuuoZTS1UkQ",
    "t": "SP-Congress Alliance LIVE News: UP Seat-Sharing Talk | Akhilesh Meets Priyanka Gandhi | UP",
-   "since": "2026-12-22T10:39:58Z",
+   "since": "2026-12-22T13:42:28Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "Vdn9wIQy3-M",
-   "t": "Live: Dhanush's Political Countdown Begins? Actor's Divine Connect Sparks Buzz Over Politi",
-   "since": "2026-12-22T12:37:50Z",
+   "id": "EUS1_xnFCLA",
+   "t": "Live: BJP's Women Gambit For UP Elections 2027 | PM Modi Launches CM Kamal Yojana In Varan",
+   "since": "2026-12-22T13:37:25Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "7B7EuoAF9tw",
-   "t": "BREAKING LIVE: Trump Eyes Elon Musk for Cabinet Comeback Again! Major Washington Bombshell",
-   "since": "2026-12-22T12:58:02Z",
+   "id": "Ru8XuNSdSmc",
+   "t": "US NEWS LIVE: Oval Office Emergency Broadcast, Trump Drops Historic White House Bombshell",
+   "since": "2026-12-22T13:44:04Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -95,13 +95,6 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "SKW04Etlf6Q",
-   "t": "Zi sanvad LIVE: 26 sal ka yuva jharkhand aur badlav ke do sal | Zee Sanvad",
-   "since": "2026-12-22T12:28:28Z",
-   "src": "Zee Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
    "id": "bfvSAbVTzKE",
    "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 22 December | Break",
    "since": "2026-12-22T05:31:29Z",
@@ -111,9 +104,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "Oje_soqgNM0",
-   "t": "LIVE: Bangladesh Tightens Security Ahead of Sheikh Hasina’s Possible Return | IGR",
-   "since": "2026-12-22T12:32:47Z",
+   "id": "OboJNs6see8",
+   "t": "LIVE: Putin Hosts Eurasian Leaders in St. Petersburg for Annual Economic Summit | IGR",
+   "since": "2026-12-22T13:43:55Z",
    "src": "IGR",
    "lang": "en"
   },
@@ -125,16 +118,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Zg_p_rJNVDQ",
-   "t": "US-Iran War LIVE: Iran's DEADLY Missile Pound US Sites In Kuwait, West Asia War Widens | W",
-   "since": "2026-12-22T01:56:32Z",
+   "id": "mOSL9ACJwOo",
+   "t": "US-Iran War LIVE: Iran Unleashes Massive Missile Attack On US Bases In Kuwait | WION",
+   "since": "2026-12-22T02:17:31Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "K0jz1rYXeDE",
-   "t": "LIVE: Israel's Arab Citizens Targeted as Netanyahu Backs Protests Against New Government i",
-   "since": "2026-12-22T10:56:29Z",
+   "id": "qkErh3D0zAs",
+   "t": "'Putin, Trump Involved...': Sen. Sheldon Whitehouse Drops New Bombshell In Epstein Probe",
+   "since": "2026-12-22T07:00:54Z",
    "src": "Mint",
    "lang": "en"
   },
