@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "QHjNDMii_4E",
-   "t": "LIVE: CM Kamal Yojana: PM Modi ne jari ki pahli kist, mahilaon ke khate men aae ₹10,000 | ",
-   "since": "2026-12-22T10:13:26Z",
+   "id": "hU2QepAC48E",
+   "t": "Dangal With Sahil Joshi LIVE: Akhilesh Yadav ko Congress ki siton ki list! BJP ki kya hai ",
+   "since": "2026-12-22T11:26:00Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,30 +16,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "CemL-eebPig",
-   "t": "Parliament Winter Session LIVE: Lok Sabha | Sansad | PM Modi | Rahul Gandhi | Amit Shah | ",
-   "since": "2026-12-22T07:22:23Z",
+   "id": "T95u4JMyVlY",
+   "t": "Aasansol khadan hadse par chaunkane vala khulasa? hosh urane vali khabar LIVE | Asansol Co",
+   "since": "2026-12-22T11:56:21Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "xszWrje8mcA",
-   "t": "CM Yogi-PM Modi LIVE: modi ne dabaya batan, pahunch gae 10 hajar | UP Election 2027 | Kama",
-   "since": "2026-12-22T08:47:58Z",
+   "id": "POCJYZ-4DOc",
+   "t": "UP Ka Muqabla LIVE : modi ne batan dabaya, 2027 men KAMAL lonch ! | CM Kamal Yojana | PM M",
+   "since": "2026-12-22T11:28:58Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "AjOLNR0K_sw",
-   "t": "CM Kamal Yojana, PM Modi Big Announcement LIVE: PM modi ke nae ailan ne sabko chaunka dala",
-   "since": "2026-12-22T10:58:35Z",
+   "id": "hDFp2c_hklE",
+   "t": "PM Modi Varanasi Visit LIVE : yupi men mahilaon ko mile 10 hajar, piem modi ka naya ailan!",
+   "since": "2026-12-22T11:50:42Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "jSXU6-3gyf8",
-   "t": "CM Kamal Yojana 1st installment LIVE: batan dabate hi mahilaon ke khate men aae ₹10,000 | ",
-   "since": "2026-12-22T08:03:00Z",
+   "id": "0Ico6jxf4LI",
+   "t": "Goonj With Arpita Arya Live: Parliament Winter Session | Akhielsh Yadav | Priyanka | Rahul",
+   "since": "2026-12-22T11:11:36Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "5CIaIYyFEYo",
-   "t": "LIVE: Rajya Sabha Live | Parliament Winter Session 2026 | Modi Govt | BJP vs Oppn | India ",
-   "since": "2026-12-22T08:38:52Z",
+   "id": "5TGiQwSQuKM",
+   "t": "Live: UP Congress-SP Seat Sharing Deadlock | Congress Cuts Demand, Akhilesh Yadav Yet To A",
+   "since": "2026-12-22T11:32:06Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "OWSat3hDDPU",
-   "t": "Asansol Mine Accident Updates LIVE : khadan hadse men maut ke aankron ne chaunkaya! | Resc",
-   "since": "2026-12-22T09:21:55Z",
+   "id": "PT10iSM5N-4",
+   "t": "Asansol Coal Mine Explosion LIVE : aasansol khadan hadsa ke reskyu opreshan ki dahlane val",
+   "since": "2026-12-22T11:21:21Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -111,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "axPoJOJIv6Q",
-   "t": "IRAN WAR LIVE: US Bombs Tehran-Backed Militia in Iraq; Anti-America Protests Erupt | First",
-   "since": "2026-12-22T06:29:41Z",
+   "id": "jP4i3EWs0jM",
+   "t": "LIVE: 2 Oil Tankers Ablaze in Hormuz After Iran Mine Strikes | Trump's Safe Passage Plan a",
+   "since": "2026-12-22T09:59:32Z",
    "src": "Firstpost",
    "lang": "en"
   },
