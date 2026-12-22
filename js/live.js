@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "k9vrmtqNszI",
-   "t": "SP Congress Alliance Big News LIVE : lo sapa se gathbandhan par kangres ka phainal phaisla",
-   "since": "2026-12-21T18:31:48Z",
+   "id": "1Uh9_MSJxeE",
+   "t": "Aaj Ki Taaza Khabar LIVE: Parliament Winter Session |PM Modi | Rahul| Israel Protest |Up E",
+   "since": "2026-12-22T00:28:31Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -58,16 +58,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "8bmb1Pyy4Zg",
-   "t": "Russia-Ukraine War LIVE: Putin Unleashes Monster Missile On Ukraine, Blasts Shake Kyiv | W",
-   "since": "2026-12-21T09:31:19Z",
+   "id": "k5RxA-HqGJQ",
+   "t": "Saudi Arabia Under Attack LIVE: Back-To-Back Explosions Rock Riyadh After Houthi Missile S",
+   "since": "2026-12-21T01:30:03Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "ZGiKyh1rwbo",
-   "t": "US-Iran LIVE: Trump's Attack Plan Shakes The World! | Trump To Strike Against Iran | Russi",
-   "since": "2026-12-21T18:02:33Z",
+   "id": "RN1xiqC5-Is",
+   "t": "WORLD NEWS LIVE | Trump Drops NUCLEAR Bombshell On Iran, Russia, China | Declares EMERGENC",
+   "since": "2026-12-21T23:51:55Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -111,16 +111,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "8bmb1Pyy4Zg",
-   "t": "Russia-Ukraine War LIVE: Putin Unleashes Monster Missile On Ukraine, Blasts Shake Kyiv | W",
-   "since": "2026-12-21T09:31:19Z",
+   "id": "k5RxA-HqGJQ",
+   "t": "Saudi Arabia Under Attack LIVE: Back-To-Back Explosions Rock Riyadh After Houthi Missile S",
+   "since": "2026-12-21T01:30:03Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "ccEuU-4YTQM",
-   "t": "LIVE: US House Floor Debate: Lawmakers Take Up Aviation Security, AI Chip Controls and Key",
-   "since": "2026-12-21T15:58:39Z",
+   "id": "EOLnMRVOHa4",
+   "t": "SpaceX LIVE | 'Elon Musk One Step Close To Mars?': Giant Starship Roars Into Sky In 16th F",
+   "since": "2026-12-22T00:30:59Z",
    "src": "Mint",
    "lang": "en"
   },
