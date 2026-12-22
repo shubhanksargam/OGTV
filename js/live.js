@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "NNx7sHxabSs",
-   "t": "BREAKING LIVE: Trump’s Lockdown Bombshell! America Braces for Major Alert Amid Middle East",
-   "since": "2026-12-22T18:07:45Z",
+   "id": "Ru8XuNSdSmc",
+   "t": "US NEWS LIVE: Oval Office Emergency Broadcast, Trump Drops Historic White House Bombshell",
+   "since": "2026-12-22T13:44:04Z",
    "src": "Times Now",
    "lang": "en"
   },
