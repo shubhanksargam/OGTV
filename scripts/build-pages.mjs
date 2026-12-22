@@ -24,7 +24,7 @@ const slug = chSlug; // js/channels.js: the same name the app puts in ?ch= links
 // the page for people and, by request (14 Dec 2026), so that ChatGPT and search engines have a picture of the channel itself:
 // ChatGPT had shown another company's logo beside Purvaiya, its page having only OGTV's general picture. A channel without them yet has that one
 // OGTV's own accounts (by request, 18 Dec 2026): the same OGTV, for search engines and AI tools (sameAs) and in llms.txt
-const SOCIAL = ["https://www.instagram.com/ogtv.co.in/", "https://x.com/ogtvindia"];
+const SOCIAL = ["https://www.instagram.com/ogtvindia/", "https://x.com/ogtvindia"];
 const artOf = c => { const s = slug(c), l = LOGOS[c.name]; if (!l || !existsSync(new URL(`img/logos/${s}.png`, ROOT)) || !existsSync(new URL(`img/share/${s}.png`, ROOT))) return null;
   return {logo: `${SITE}/img/logos/${s}.png`, share: `${SITE}/img/share/${s}.png`, logoAlt: `${c.name} logo. ${c.name} is a free channel on OGTV`, shareAlt: `${c.name} on OGTV: ${l.line}. Free, always on.`}; };
 
