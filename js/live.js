@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "K0jz1rYXeDE",
-   "t": "LIVE: Israel's Arab Citizens Targeted as Netanyahu Backs Protests Against New Government i",
-   "since": "2026-12-22T10:56:29Z",
+   "id": "qkErh3D0zAs",
+   "t": "'Putin, Trump Involved...': Sen. Sheldon Whitehouse Drops New Bombshell In Epstein Probe",
+   "since": "2026-12-22T07:00:54Z",
    "src": "Mint",
    "lang": "en"
   },
