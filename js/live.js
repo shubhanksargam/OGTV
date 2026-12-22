@@ -23,13 +23,6 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "i9wRMYkLLKU",
-   "t": "Aaj Ki Baat LIVE | Rajat Sharma : modi ko 'naraz phupha' kyon yad aae ? | Parliament Winte",
-   "since": "2026-12-21T14:59:51Z",
-   "src": "India TV",
-   "lang": "hi"
-  },
-  {
    "id": "1Uh9_MSJxeE",
    "t": "Aaj Ki Taaza Khabar LIVE: Parliament Winter Session |PM Modi | Rahul| Israel Protest |Up E",
    "since": "2026-12-22T00:28:31Z",
@@ -37,16 +30,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "lT3xVtEeJyg",
-   "t": "Sau Baat Ki Ek Baat with Kishore Ajwani Live: Asansol Coal Mine | Parliament | RahulGandhi",
-   "since": "2026-12-21T14:10:43Z",
+   "id": "0h21QNfyeMM",
+   "t": "Today's Morning Headlines: Parliament Winter Session | Rahul Gandhi | UP Election | Big Bo",
+   "since": "2026-12-22T00:44:08Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "X3don725iHc",
-   "t": "India Matters LIVE | PM Modi's 'Naraz Fufa' Remark Steals Spotlight Amid Heated Winter Ses",
-   "since": "2026-12-21T15:30:41Z",
+   "id": "WJlGWbeorCU",
+   "t": "Sangam Vihar DTC Bus Crash : Videos Show DTC Bus Runs Over Pedestrians | Delhi DTC Bus Acc",
+   "since": "2026-12-21T14:21:40Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -72,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "9qMaz5pZeDQ",
-   "t": "LIVE | Jensen Huang Loses Cool in Fiery Senate Hearing Over Nvidia-China Chip Scandal | Tr",
-   "since": "2026-12-21T16:40:28Z",
+   "id": "17GKt60GMxU",
+   "t": "U.S Senate Live | OSSOFF vs HEGSETH: Iran War Claims, $67 Billion Funding & Pentagon Under",
+   "since": "2026-12-21T17:43:49Z",
    "src": "CNN-News18",
    "lang": "en"
   }
