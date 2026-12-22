@@ -2,23 +2,23 @@
 const LIVE = {
  "news": [
   {
-   "id": "9gWLTiopkTw",
-   "t": "PM Modi Road Show In Varanasi LIVE: varansi men piem modi ka rod sho, logon ne kiya bhavy ",
-   "since": "2026-12-22T07:46:12Z",
+   "id": "3lEC4jCSOkY",
+   "t": "PM Modi Varanasi Visit LIVE: apne sansdiy kshetr varansi men piem modi, logon ko denge sau",
+   "since": "2026-12-22T04:47:50Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "37EeHSDzxhU",
-   "t": "CM Kamal Yojana 1st installment News LIVE: 12 bajte hi khate men 10000 ki pahli kist aana ",
-   "since": "2026-12-22T05:37:46Z",
+   "id": "1FcuXXb7LEU",
+   "t": "Congress-SP Sear Sharing News LIVE: ho gaya sit bantvara! man gae akhilesh 300 sapa, kangr",
+   "since": "2026-12-22T08:08:47Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "jKrwcWMXNAU",
-   "t": "Bangladesh Protest LIVE: phir sulga bangladesh bhayankar baval shurutaja halat LIVE | Shei",
-   "since": "2026-12-22T07:43:59Z",
+   "id": "CemL-eebPig",
+   "t": "Parliament Winter Session LIVE: Lok Sabha | Sansad | PM Modi | Rahul Gandhi | Amit Shah | ",
+   "since": "2026-12-22T07:22:23Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -37,16 +37,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "rWzQb4iRYiQ",
-   "t": "PM Modi LIVE: kamal yojna ki pahli kist jari karenge piem modi | CM Kamal Yojana | CM Yogi",
-   "since": "2026-12-22T04:25:19Z",
+   "id": "jSXU6-3gyf8",
+   "t": "CM Kamal Yojana 1st installment LIVE: batan dabate hi mahilaon ke khate men aae ₹10,000 | ",
+   "since": "2026-12-22T08:03:00Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "m1X4_cdWHCE",
-   "t": "LIVE: PM Modi Addresses Nari Shakti Vandan Samaroh in Varanasi, Uttar Pradesh",
-   "since": "2026-12-22T07:51:37Z",
+   "id": "cCRlsupJPb4",
+   "t": "Lok Sabha LIVE: Parliament Winter Session 2026 | PM Modi | Amit Shah | Rahul Gandhi",
+   "since": "2026-12-22T08:31:43Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -88,16 +88,16 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "IQK5xdYAKQ4",
-   "t": "Parliament Winter Session LIVE: Lok Sabha ki karyavahi LIVE | PM Modi | Rahul Gandhi | Akh",
-   "since": "2026-12-22T06:01:22Z",
+   "id": "ykocugogZl0",
+   "t": "CM Kamal Yojana Update LIVE : siem kamal yojna ki pahli kist men aise milegi 20 hajar rupy",
+   "since": "2026-12-22T08:28:30Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "rflLZsEiH78",
-   "t": "Breaking News Live: IRCTC mani londring kes men rabri, tejasvi par aarop tay LIVE | Bihar ",
-   "since": "2026-12-21T07:09:36Z",
+   "id": "bfvSAbVTzKE",
+   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 22 December | Break",
+   "since": "2026-12-22T05:31:29Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "lTfb4meQKx4",
-   "t": "LIVE: Lok Sabha Winter Session Sees Key Debates as Government and Opposition Face Off | PM",
-   "since": "2026-12-22T06:03:17Z",
+   "id": "D7vx3JwxqD0",
+   "t": "Bernie Sanders Unveils 2027 Plan To Take On Trump, Calls For Bold Agenda From Democrats",
+   "since": "2026-12-22T08:33:52Z",
    "src": "Mint",
    "lang": "en"
   },
