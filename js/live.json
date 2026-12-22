@@ -2,15 +2,15 @@
  "news": [
   {
    "id": "gUP42S6mWAk",
-   "t": "Aaj Tak LIVE TV: CM Kamal Yojna | Parliament Winter Session | UP Election 2027 | PM Modi |",
+   "t": "Aaj Tak LIVE TV: PM Modi Varanasi Visit | CM Kamal Yojana | CM Yogi | SP-Congress Alliance",
    "since": "2026-12-22T00:33:42Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "rGha2PVYdTE",
-   "t": "Delhi DTC Bus Accident News LIVE: subah-subah 7 logon ki maut se dahla desh !charon or mac",
-   "since": "2026-12-22T01:24:04Z",
+   "id": "h7YyI5_XSLM",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 22 December",
+   "since": "2026-12-22T01:43:19Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -22,9 +22,9 @@
    "lang": "hi"
   },
   {
-   "id": "z3HZp-LEkY0",
-   "t": "Aaj Ki Badi Khabar LIVE: PM Modi Varanasi Visit | CM Yogi | Parliament Session | SP-Congre",
-   "since": "2026-12-22T01:05:20Z",
+   "id": "yPNtFg4iDCg",
+   "t": "Aaj Ka Rashifal, 22 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
+   "since": "2026-12-22T01:52:45Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -43,9 +43,9 @@
    "lang": "hi"
   },
   {
-   "id": "TwyYhF-PGlI",
-   "t": "Suprabhatam LIVE : | Indian Culture | Meditation | Yog 360",
-   "since": "2026-12-22T01:28:35Z",
+   "id": "GGuUO_HUW7c",
+   "t": "Naya Savera LIVE : | DD News",
+   "since": "2026-12-22T02:28:38Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -64,9 +64,9 @@
    "lang": "en"
   },
   {
-   "id": "k5RxA-HqGJQ",
-   "t": "Saudi Arabia Under Attack LIVE: Back-To-Back Explosions Rock Riyadh After Houthi Missile S",
-   "since": "2026-12-21T01:30:03Z",
+   "id": "Zg_p_rJNVDQ",
+   "t": "US-Iran War LIVE: Iran's DEADLY Missile Pound US Sites In Kuwait, West Asia War Widens | W",
+   "since": "2026-12-22T01:56:32Z",
    "src": "WION",
    "lang": "en"
   },
@@ -87,17 +87,10 @@
  ],
  "bihar": [
   {
-   "id": "8I1U9WwXISA",
-   "t": "CM Kamal Yojana Update LIVE : CM kamal yojna men bara apdet! | CM Yogi | UP Election 2027 ",
-   "since": "2026-12-22T01:10:58Z",
+   "id": "IXBpP5UZNsY",
+   "t": "CM Kamal Yojana Update LIVE : siem kamal yojna ki pahli kist men aise milegi 20 hajar rupy",
+   "since": "2026-12-22T02:08:55Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "2yP95_j0_hE",
-   "t": "Parliament Winter Session : sansad ke shit satr ka aaj dusra din, hangame ki aashanka LIVE",
-   "since": "2026-12-22T01:27:59Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -117,23 +110,23 @@
    "lang": "en"
   },
   {
-   "id": "gUtoGzum7t0",
-   "t": "LIVE: Russian Laser Weapon Burns, Blows Up Ukrainian Aircraft on Cam | Vantage",
-   "since": "2026-12-21T15:27:52Z",
+   "id": "IvAxxTEadqQ",
+   "t": "US-IRAN WAR LIVE: IRGC Claims Strike on US Patriot System in Kuwait | Ali al-Salem Air Bas",
+   "since": "2026-12-22T02:24:19Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "k5RxA-HqGJQ",
-   "t": "Saudi Arabia Under Attack LIVE: Back-To-Back Explosions Rock Riyadh After Houthi Missile S",
-   "since": "2026-12-21T01:30:03Z",
+   "id": "Zg_p_rJNVDQ",
+   "t": "US-Iran War LIVE: Iran's DEADLY Missile Pound US Sites In Kuwait, West Asia War Widens | W",
+   "since": "2026-12-22T01:56:32Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "ZPFlHUbvYY4",
-   "t": "Congress Holds Last Republicans Session As Democrats To Take Over In January | US News Tod",
-   "since": "2026-12-22T00:55:52Z",
+   "id": "out7e7CExXo",
+   "t": "Democrats Outline First 100 Days In Congress, Target Trump's Policies On Iran, Healthcare ",
+   "since": "2026-12-22T02:26:41Z",
    "src": "Mint",
    "lang": "en"
   },
