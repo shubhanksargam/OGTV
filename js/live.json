@@ -1,9 +1,9 @@
 {
  "news": [
   {
-   "id": "hU2QepAC48E",
-   "t": "Dangal With Sahil Joshi LIVE: Akhilesh Yadav ko Congress ki siton ki list! BJP ki kya hai ",
-   "since": "2026-12-22T11:26:00Z",
+   "id": "9IyV-mqjHzg",
+   "t": "Halla Bol With Anjana Om Kashyap LIVE: UP ki aadhi aabadi par BJP ka danv! | CM Kamal Yoja",
+   "since": "2026-12-22T12:24:22Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -15,23 +15,23 @@
    "lang": "hi"
   },
   {
-   "id": "T95u4JMyVlY",
-   "t": "Aasansol khadan hadse par chaunkane vala khulasa? hosh urane vali khabar LIVE | Asansol Co",
-   "since": "2026-12-22T11:56:21Z",
+   "id": "pHXFUzKes54",
+   "t": "Soniya par FIR darj nishikant dube ne kiya bara khulasa? LIVE | FIR Against Sonia Gandhi |",
+   "since": "2026-12-22T12:38:29Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "POCJYZ-4DOc",
-   "t": "UP Ka Muqabla LIVE : modi ne batan dabaya, 2027 men KAMAL lonch ! | CM Kamal Yojana | PM M",
-   "since": "2026-12-22T11:28:58Z",
+   "id": "pm1PRumJLfU",
+   "t": "Coffee Par Kurukshetra LIVE | Saurav Sharma : yupi men bijepi ke 50 phisdi vot pakke ? | K",
+   "since": "2026-12-22T12:57:44Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "hDFp2c_hklE",
-   "t": "PM Modi Varanasi Visit LIVE : yupi men mahilaon ko mile 10 hajar, piem modi ka naya ailan!",
-   "since": "2026-12-22T11:50:42Z",
+   "id": "j3S_LOvebWw",
+   "t": "Today Big News LIVE : abhi ki sabse bari khabren LIVE | PM Modi | CM Kamal Yojana| Yogi | ",
+   "since": "2026-12-22T12:27:54Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -57,9 +57,9 @@
    "lang": "en"
   },
   {
-   "id": "5TGiQwSQuKM",
-   "t": "Live: UP Congress-SP Seat Sharing Deadlock | Congress Cuts Demand, Akhilesh Yadav Yet To A",
-   "since": "2026-12-22T11:32:06Z",
+   "id": "Vdn9wIQy3-M",
+   "t": "Live: Dhanush's Political Countdown Begins? Actor's Divine Connect Sparks Buzz Over Politi",
+   "since": "2026-12-22T12:37:50Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -71,26 +71,33 @@
    "lang": "en"
   },
   {
-   "id": "RN1xiqC5-Is",
-   "t": "WORLD NEWS LIVE | Trump Drops NUCLEAR Bombshell On Iran, Russia, China | Declares EMERGENC",
-   "since": "2026-12-21T23:51:55Z",
+   "id": "7B7EuoAF9tw",
+   "t": "BREAKING LIVE: Trump Eyes Elon Musk for Cabinet Comeback Again! Major Washington Bombshell",
+   "since": "2026-12-22T12:58:02Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "oXAV3FUmRf0",
-   "t": "LIVE: Spain’s Christmas Lottery: Millions Watch as ‘El Gordo’ Draw Takes Centre Stage | N1",
-   "since": "2026-12-22T08:03:55Z",
+   "id": "wqLFn6DyWes",
+   "t": "Live | NVIDIA CEO Jensen Huang’s Awkward Pause At US Senate Hearing Goes Viral | NVIDIA | ",
+   "since": "2026-12-22T11:16:59Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "PT10iSM5N-4",
-   "t": "Asansol Coal Mine Explosion LIVE : aasansol khadan hadsa ke reskyu opreshan ki dahlane val",
-   "since": "2026-12-22T11:21:21Z",
+   "id": "Rqga3X0qyuI",
+   "t": "Aaj Ki Taaja Khabar LIVE: aaj ki bari khabren| Parliament Winter Session | PM Modi | Asans",
+   "since": "2026-12-22T11:10:57Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "SKW04Etlf6Q",
+   "t": "Zi sanvad LIVE: 26 sal ka yuva jharkhand aur badlav ke do sal | Zee Sanvad",
+   "since": "2026-12-22T12:28:28Z",
+   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -103,9 +110,9 @@
  ],
  "newsroom": [
   {
-   "id": "qXxQ4_7-qcw",
-   "t": "Parliament Winter Session LIVE: EAM Jaishankar Hails India’s Trade Deal Hat-Trick | Piyush",
-   "since": "2026-12-22T05:30:16Z",
+   "id": "Oje_soqgNM0",
+   "t": "LIVE: Bangladesh Tightens Security Ahead of Sheikh Hasina’s Possible Return | IGR",
+   "since": "2026-12-22T12:32:47Z",
    "src": "IGR",
    "lang": "en"
   },
