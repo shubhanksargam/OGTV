@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "s9_RiDcWD9M",
-   "t": "AAJTAK 2 LIVE | BANGLADESH VIOLENCE | SHEIKH HASEENA ne bataee vapsi ki tarikh! huaa baval",
-   "since": "2026-12-22T13:25:11Z",
+   "id": "rZpqPR1ofrg",
+   "t": "AAJTAK 2 LIVE | VARANASI PM MODI ROAD SHOW | jabardast bhir ke samne piem ka damdar bhasha",
+   "since": "2026-12-22T14:41:17Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -30,16 +30,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "rUagzDj8SOo",
-   "t": "Today Big News LIVE : abhi ki sabse bari khabren LIVE | PM Modi | CM Kamal Yojana| Yogi | ",
-   "since": "2026-12-22T13:35:06Z",
+   "id": "Cwl5DvYuSXA",
+   "t": "PM Modi On Election LIVE: UP men chunav se pahle piem modi ne palta sara khel! LIVE | CM Y",
+   "since": "2026-12-22T14:03:51Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "vBgyXur3PBI",
-   "t": "Aar Paar With Rubika Liyaquat LIVE: PM Modi | CM Yogi | UP Election 2027 | CM Kamal Yojana",
-   "since": "2026-12-22T13:10:22Z",
+   "id": "T5g_q4L8GM8",
+   "t": "Sau Baat Ki Ek Baat with Kishore Ajwani Live: CM Kamal Yojana UP | Asansol Coal Mine | Par",
+   "since": "2026-12-22T14:14:21Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Zg_p_rJNVDQ",
-   "t": "US-Iran War LIVE: Iran's DEADLY Missile Pound US Sites In Kuwait, West Asia War Widens | W",
-   "since": "2026-12-22T01:56:32Z",
+   "id": "mOSL9ACJwOo",
+   "t": "US-Iran War LIVE: Iran Unleashes Massive Missile Attack On US Bases In Kuwait | WION",
+   "since": "2026-12-22T02:17:31Z",
    "src": "WION",
    "lang": "en"
   },
@@ -95,6 +95,13 @@ const LIVE = {
    "lang": "hi"
   },
   {
+   "id": "eSfFJxUy_5I",
+   "t": "Zi sanvad LIVE: 26 sal ka yuva jharkhand aur badlav ke do sal | Zee Sanvad",
+   "since": "2026-12-22T14:30:04Z",
+   "src": "Zee Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
    "id": "bfvSAbVTzKE",
    "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 22 December | Break",
    "since": "2026-12-22T05:31:29Z",
@@ -104,16 +111,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "OboJNs6see8",
-   "t": "LIVE: Putin Hosts Eurasian Leaders in St. Petersburg for Annual Economic Summit | IGR",
-   "since": "2026-12-22T13:43:55Z",
-   "src": "IGR",
-   "lang": "en"
-  },
-  {
-   "id": "jP4i3EWs0jM",
-   "t": "LIVE: 2 Oil Tankers Ablaze in Hormuz After Iran Mine Strikes | Trump's Safe Passage Plan a",
-   "since": "2026-12-22T09:59:32Z",
+   "id": "bSNWl1VhFqg",
+   "t": "LIVE: Trump and Eisenkot's Big Iran Test: What Will Israel Do Next As War 2.0 Looms | Firs",
+   "since": "2026-12-22T14:31:26Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "qkErh3D0zAs",
-   "t": "'Putin, Trump Involved...': Sen. Sheldon Whitehouse Drops New Bombshell In Epstein Probe",
-   "since": "2026-12-22T07:00:54Z",
+   "id": "K0jz1rYXeDE",
+   "t": "LIVE: Israel's Arab Citizens Targeted as Netanyahu Backs Protests Against New Government i",
+   "since": "2026-12-22T10:56:29Z",
    "src": "Mint",
    "lang": "en"
   },
