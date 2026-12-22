@@ -10,15 +10,15 @@ const LIVE = {
   },
   {
    "id": "37EeHSDzxhU",
-   "t": "CM Kamal Yojana 1st installment News LIVE: 11 bajte hi khate men 10000 ki pahli kist aana ",
+   "t": "CM Kamal Yojana 1st installment News LIVE: 12 bajte hi khate men 10000 ki pahli kist aana ",
    "since": "2026-12-22T05:37:46Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "A3lCYwmOqKc",
+   "id": "tmDYvmkAHGU",
    "t": "Sansad men bhayankar hangama LIVE | Lok Sabha LIVE |Sansad LIVE | Winter Session LIVE |Tri",
-   "since": "2026-12-22T06:14:39Z",
+   "since": "2026-12-22T06:53:35Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "MNVy2DqjY2M",
-   "t": "Parliament Winter Session 2026 Live: sidhe lokasbha se LIVE | PM Modi | India Bloc |Rahul ",
-   "since": "2026-12-22T05:33:05Z",
+   "id": "ckJL7INL1K4",
+   "t": "CM Kamal Yojana Big News LIVE : CM Yogi ki Kamal Yojana par muslim mahilaon ne jo kaha sun",
+   "since": "2026-12-22T06:49:16Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "_iuRBGZhFJs",
-   "t": "DOJ Briefing LIVE: New Details in Alleged Trump Assassination Plot | Kash Patel | US News",
-   "since": "2026-12-22T02:40:13Z",
+   "id": "RN1xiqC5-Is",
+   "t": "WORLD NEWS LIVE | Trump Drops NUCLEAR Bombshell On Iran, Russia, China | Declares EMERGENC",
+   "since": "2026-12-21T23:51:55Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -111,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "mBJxIcY5d5I",
-   "t": "Iran Claims Missile System Hit Kuwait, US Clears Saudi Deal Amid Houthi Threat | BIG HEADL",
-   "since": "2026-12-22T03:25:00Z",
+   "id": "axPoJOJIv6Q",
+   "t": "IRAN WAR LIVE: US Bombs Tehran-Backed Militia in Iraq; Anti-America Protests Erupt | First",
+   "since": "2026-12-22T06:29:41Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "fEPLsOnKbw0",
-   "t": "Watch LIVE | PM Modi Opens 100-Bed Eye Hospital To Boost Affordable Healthcare In Varanasi",
-   "since": "2026-12-22T05:56:45Z",
+   "id": "qkErh3D0zAs",
+   "t": "'Putin, Trump Involved...': Sen. Sheldon Whitehouse Drops New Bombshell In Epstein Probe",
+   "since": "2026-12-22T07:00:54Z",
    "src": "Mint",
    "lang": "en"
   },
