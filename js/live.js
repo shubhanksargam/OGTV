@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "EDTG0Kuf1sU",
-   "t": "Live: BJP's Big Women Vote Bet In Uttar Pradesh Ahead Of 2027 Assembly Elections",
-   "since": "2026-12-22T16:36:31Z",
+   "id": "Gb7YUEsz2CQ",
+   "t": "Rajdeep Show Live: FIR Against Sonia Gandhi Over Voter List Row, Congress Vs BJP Erupts",
+   "since": "2026-12-22T16:05:19Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "s-DMGwwsmwk",
+   "id": "Ru8XuNSdSmc",
    "t": "US NEWS LIVE: Oval Office Emergency Broadcast, Trump Drops Historic White House Bombshell",
-   "since": "2026-12-22T16:10:41Z",
+   "since": "2026-12-22T13:44:04Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -81,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "ODEBTv5FQMk",
-   "t": "Asansol Mine Accident Updates LIVE : khadan hadse men maut ke aankron ne chaunkaya! | Resc",
-   "since": "2026-12-22T18:03:34Z",
+   "id": "1yhUd1O4TKM",
+   "t": "Bihar Liquor Ban Live: bihar men phir khulengi sharab ki dukanen? | Bihar Sharab Bandi | L",
+   "since": "2026-12-22T16:32:50Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "qkErh3D0zAs",
-   "t": "'Putin, Trump Involved...': Sen. Sheldon Whitehouse Drops New Bombshell In Epstein Probe",
-   "since": "2026-12-22T07:00:54Z",
+   "id": "K0jz1rYXeDE",
+   "t": "LIVE: Israel's Arab Citizens Targeted as Netanyahu Backs Protests Against New Government i",
+   "since": "2026-12-22T10:56:29Z",
    "src": "Mint",
    "lang": "en"
   },
