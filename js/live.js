@@ -23,9 +23,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "yPNtFg4iDCg",
-   "t": "Aaj Ka Rashifal, 22 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
-   "since": "2026-12-22T01:52:45Z",
+   "id": "z3HZp-LEkY0",
+   "t": "Aaj Ki Badi Khabar LIVE: PM Modi Varanasi Visit | CM Yogi | Parliament Session | SP-Congre",
+   "since": "2026-12-22T01:05:20Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -41,13 +41,6 @@ const LIVE = {
    "t": "Today's Morning Headlines: Parliament Winter Session | Rahul Gandhi | UP Election | Big Bo",
    "since": "2026-12-22T00:44:08Z",
    "src": "News18 India",
-   "lang": "hi"
-  },
-  {
-   "id": "GGuUO_HUW7c",
-   "t": "Naya Savera LIVE : | DD News",
-   "since": "2026-12-22T02:28:38Z",
-   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -72,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "k3KRztsxm-8",
-   "t": "LIVE | ‘World War 3 In…’: Trump STUNNING Nuclear Warning Shocks Europe, Middle East | FULL",
-   "since": "2026-12-22T01:26:50Z",
+   "id": "_iuRBGZhFJs",
+   "t": "DOJ Briefing LIVE: New Details in Alleged Trump Assassination Plot | Kash Patel | US News",
+   "since": "2026-12-22T02:40:13Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "IXBpP5UZNsY",
-   "t": "CM Kamal Yojana Update LIVE : siem kamal yojna ki pahli kist men aise milegi 20 hajar rupy",
-   "since": "2026-12-22T02:08:55Z",
+   "id": "hMdOiAniXMs",
+   "t": "Asansol Coal Mine Blast Rescue Operation Update LIVE : aasansol khadan men majduron ki tal",
+   "since": "2026-12-22T03:05:05Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -111,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "IvAxxTEadqQ",
-   "t": "US-IRAN WAR LIVE: IRGC Claims Strike on US Patriot System in Kuwait | Ali al-Salem Air Bas",
-   "since": "2026-12-22T02:24:19Z",
+   "id": "mBJxIcY5d5I",
+   "t": "Iran Claims Missile System Hit Kuwait, US Clears Saudi Deal Amid Houthi Threat | BIG HEADL",
+   "since": "2026-12-22T03:25:00Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -125,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "out7e7CExXo",
-   "t": "Democrats Outline First 100 Days In Congress, Target Trump's Policies On Iran, Healthcare ",
-   "since": "2026-12-22T02:26:41Z",
+   "id": "Le-RBdl7jQE",
+   "t": "Lawmakers Raise Alarm Over Russian Attacks, Question Trump's Strategy For Ending Ukraine W",
+   "since": "2026-12-22T02:54:17Z",
    "src": "Mint",
    "lang": "en"
   },
