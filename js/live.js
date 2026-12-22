@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "rib3u4E6bSg",
-   "t": "Siem kamal yojna ki pahli kisht par mahilaon ka chaunkane vala bayan!LIVE | Yogi | Akhiles",
-   "since": "2026-12-22T15:51:44Z",
+   "id": "7tyb1Kd7LRo",
+   "t": "Syed Suhail LIVE:akhilesh ko priyanka ki dil manjur? | Bharat Ki Baat Batata Hoon | UP Ele",
+   "since": "2026-12-22T15:22:03Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "1k3EqUHwNxM",
-   "t": "Iran Massive Attack on US Air Base LIVE : eeran ka ameriki eyar bes par bhishan hamla! cha",
-   "since": "2026-12-22T17:18:58Z",
+   "id": "adEvviROGyA",
+   "t": "Today Big News LIVE : abhi ki sabse bari khabren LIVE | PM Modi | CM Kamal Yojana| Yogi | ",
+   "since": "2026-12-22T18:29:02Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Gb7YUEsz2CQ",
-   "t": "Rajdeep Show Live: FIR Against Sonia Gandhi Over Voter List Row, Congress Vs BJP Erupts",
-   "since": "2026-12-22T16:05:19Z",
+   "id": "EDTG0Kuf1sU",
+   "t": "Live: BJP's Big Women Vote Bet In Uttar Pradesh Ahead Of 2027 Assembly Elections",
+   "since": "2026-12-22T16:36:31Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -65,25 +65,25 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Ru8XuNSdSmc",
+   "id": "s-DMGwwsmwk",
    "t": "US NEWS LIVE: Oval Office Emergency Broadcast, Trump Drops Historic White House Bombshell",
-   "since": "2026-12-22T13:44:04Z",
+   "since": "2026-12-22T16:10:41Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "0DLIDgGFh5U",
-   "t": "Epstein Files LIVE: Hakeem Jeffries Hits Back After Congress Overrides Trump's Epstein Vet",
-   "since": "2026-12-22T17:43:56Z",
+   "id": "oSDrukkZ44k",
+   "t": "LIVE: Lutnick Faces Fiery Senate Grilling Over Nvidia Chips, China Diversions & Megaspeed ",
+   "since": "2026-12-22T18:01:26Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "1yhUd1O4TKM",
-   "t": "Bihar Liquor Ban Live: bihar men phir khulengi sharab ki dukanen? | Bihar Sharab Bandi | L",
-   "since": "2026-12-22T16:32:50Z",
+   "id": "ODEBTv5FQMk",
+   "t": "Asansol Mine Accident Updates LIVE : khadan hadse men maut ke aankron ne chaunkaya! | Resc",
+   "since": "2026-12-22T18:03:34Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "GtVtivIQm-I",
-   "t": "LIVE: Trump Accounts Cross $13 Billion in Contributions | Musk and SpaceX Join Investment ",
-   "since": "2026-12-22T08:45:54Z",
+   "id": "qkErh3D0zAs",
+   "t": "'Putin, Trump Involved...': Sen. Sheldon Whitehouse Drops New Bombshell In Epstein Probe",
+   "since": "2026-12-22T07:00:54Z",
    "src": "Mint",
    "lang": "en"
   },
