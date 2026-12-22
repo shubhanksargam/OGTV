@@ -10,15 +10,15 @@ const LIVE = {
   },
   {
    "id": "1FcuXXb7LEU",
-   "t": "Congress-SP Sear Sharing News LIVE: ho gaya sit bantvara! man gae akhilesh 300 sapa, kangr",
+   "t": "Congress-SP Seat Sharing News LIVE: ho gaya sit bantvara! man gae akhilesh 300 sapa, kangr",
    "since": "2026-12-22T08:08:47Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "XBuc7FsM9Bc",
-   "t": "Bangladesh Protest LIVE: bhari baval! aagajni, hinsa aur mauton se dahshat| Sheikh Hasina ",
-   "since": "2026-12-22T06:36:11Z",
+   "id": "CemL-eebPig",
+   "t": "Parliament Winter Session LIVE: Lok Sabha | Sansad | PM Modi | Rahul Gandhi | Amit Shah | ",
+   "since": "2026-12-22T07:22:23Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "B7OBeQSX4P4",
-   "t": "CM Kamal Yojana Big News LIVE : Varanasi se PM modi ne jari ki CM kamal yojna ki pahli kis",
-   "since": "2026-12-22T08:06:22Z",
+   "id": "ckJL7INL1K4",
+   "t": "CM Kamal Yojana Big News LIVE : CM Yogi ki Kamal Yojana par muslim mahilaon ne jo kaha sun",
+   "since": "2026-12-22T06:49:16Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "j2FLJzTR_8A",
-   "t": "Asansol Coal Mine Explosion LIVE : aasansol khadan hadsa ke reskyu opreshan ki dahlane val",
-   "since": "2026-12-22T08:41:20Z",
+   "id": "OWSat3hDDPU",
+   "t": "Asansol Mine Accident Updates LIVE : khadan hadse men maut ke aankron ne chaunkaya! | Resc",
+   "since": "2026-12-22T09:21:55Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "D7vx3JwxqD0",
-   "t": "Bernie Sanders Unveils 2027 Plan To Take On Trump, Calls For Bold Agenda From Democrats",
-   "since": "2026-12-22T08:33:52Z",
+   "id": "8yMDSaDk1cE",
+   "t": "LIVE: Delhi Legislative Assembly Continues Winter Session Proceedings | Rekha Gupta | BJP ",
+   "since": "2026-12-22T10:03:41Z",
    "src": "Mint",
    "lang": "en"
   },
