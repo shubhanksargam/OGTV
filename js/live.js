@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "SKljO9wWjJE",
-   "t": "UP Elections NDA Seat Sharing News LIVE: BJP ki barhi tenshan! | OP Rajbhar | Sanjay Nisha",
-   "since": "2026-12-22T15:46:07Z",
+   "id": "7cJJsFtopgk",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 23 December",
+   "since": "2026-12-22T22:45:14Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "q9CTeuTWID8",
-   "t": "SP-Congress Alliance News LIVE: Battleground UP Begins | Akhilesh Meets Priyanka | Shiv Ar",
-   "since": "2026-12-22T16:16:08Z",
+   "id": "ZiKxOTfWGSM",
+   "t": "NDTV LIVE: Pakistan Rebuilds LeT Base? Vishnu Som Decodes Satellite Images | Operation Sin",
+   "since": "2026-12-22T17:51:04Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
