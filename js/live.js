@@ -81,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "ODEBTv5FQMk",
-   "t": "Asansol Mine Accident Updates LIVE : khadan hadse men maut ke aankron ne chaunkaya! | Resc",
-   "since": "2026-12-22T18:03:34Z",
+   "id": "vQ4AekajCAs",
+   "t": "Aaj Ki Taaja Khabar LIVE: aaj ki bari khabren| Parliament Winter Session | PM Modi | Asans",
+   "since": "2026-12-22T17:56:04Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "qkErh3D0zAs",
-   "t": "'Putin, Trump Involved...': Sen. Sheldon Whitehouse Drops New Bombshell In Epstein Probe",
-   "since": "2026-12-22T07:00:54Z",
+   "id": "K0jz1rYXeDE",
+   "t": "LIVE: Israel's Arab Citizens Targeted as Netanyahu Backs Protests Against New Government i",
+   "since": "2026-12-22T10:56:29Z",
    "src": "Mint",
    "lang": "en"
   },
