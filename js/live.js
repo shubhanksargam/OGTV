@@ -95,9 +95,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "bfvSAbVTzKE",
-   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 22 December | Break",
-   "since": "2026-12-22T05:31:29Z",
+   "id": "rflLZsEiH78",
+   "t": "Breaking News Live: IRCTC mani londring kes men rabri, tejasvi par aarop tay LIVE | Bihar ",
+   "since": "2026-12-21T07:09:36Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
