@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "npQYC7Mb-wc",
-   "t": "Black & White With Anjana Om Kashyap LIVE: CM Kamal Yojana | PM Modi | Delhi Bus | Muse AI",
-   "since": "2026-12-22T15:23:14Z",
+   "id": "_g9hcsX3Bt8",
+   "t": "Aaj Tak LIVE TV: CM Kamal Yojana | PM Modi | Winter Session | CM Yogi | UP Election | Rahu",
+   "since": "2026-12-23T01:07:20Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -23,6 +23,13 @@ const LIVE = {
    "lang": "hi"
   },
   {
+   "id": "3t9ntbJOrcA",
+   "t": "Aaj Ki Badi Khabar LIVE: PM Modi | CM Kamal Yojana | CM Yogi | UP Election 2026 | Amit Sha",
+   "since": "2026-12-23T01:21:14Z",
+   "src": "India TV",
+   "lang": "hi"
+  },
+  {
    "id": "pf_-JMHp4LY",
    "t": "Aaj Ki Taaza Khabar LIVE: Parliament Winter Session | PM Modi | Sonia Gandhi | Asansol | A",
    "since": "2026-12-23T00:27:26Z",
@@ -37,9 +44,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ZiKxOTfWGSM",
-   "t": "NDTV LIVE: Pakistan Rebuilds LeT Base? Vishnu Som Decodes Satellite Images | Operation Sin",
-   "since": "2026-12-22T17:51:04Z",
+   "id": "JcvLwnjQtKM",
+   "t": "Suprabhatam LIVE : | Indian Culture | Yog 360",
+   "since": "2026-12-23T01:28:34Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "F6Gnr-uryU0",
+   "t": "SP-Congress Seat-Sharing LIVE: Akhilesh Says Alliance Candidates Will Represent Both Parti",
+   "since": "2026-12-23T01:23:57Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -58,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Ru8XuNSdSmc",
-   "t": "US NEWS LIVE: Oval Office Emergency Broadcast, Trump Drops Historic White House Bombshell",
-   "since": "2026-12-22T13:44:04Z",
+   "id": "dSY1sf5i4Uc",
+   "t": "WORLD NEWS LIVE | Trump Drops NUCLEAR Bombshell On Iran, Russia, China | Declares EMERGENC",
+   "since": "2026-12-23T01:23:01Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -74,10 +88,17 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "vQ4AekajCAs",
-   "t": "Aaj Ki Taaja Khabar LIVE: aaj ki bari khabren| Parliament Winter Session | PM Modi | Asans",
-   "since": "2026-12-22T17:56:04Z",
+   "id": "K0x40lBcCH4",
+   "t": "🔴Bihar Jharkhand News LIVE : Sonia Gandhi FIR | PM Modi | CM Kamal Yojana | Asansol Coal ",
+   "since": "2026-12-23T01:16:00Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "ZqGXK6FczBc",
+   "t": "Dhanbad Mine Blast:aasansol ke bad ab dhanbad ki khadan men dhamaka LIVE | Good Moring",
+   "since": "2026-12-23T01:29:25Z",
+   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
