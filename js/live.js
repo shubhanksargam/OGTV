@@ -2,16 +2,16 @@
 const LIVE = {
  "news": [
   {
-   "id": "2axkOY0CWR0",
-   "t": "Dangal With Sahil Joshi LIVE : akele- akele kahan ja rahe ho..| Rahul Gandhi |Congress |RJ",
-   "since": "2026-12-23T11:22:35Z",
+   "id": "lj1XkCxn6Ic",
+   "t": "AAJTAK 2 LIVE | WEATHER UPDATE | naya WESTERN DISTURBANCE sakriy, tagri chetavni jari! | A",
+   "since": "2026-12-23T12:24:18Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "L5yh2ndgrwU",
-   "t": "Rahul Gandhi Clash with Police in Asansol LIVE: pulis se bhire rahul! | Kolkata | Breaking",
-   "since": "2026-12-23T11:54:11Z",
+   "id": "L2WeBBu3Q-Y",
+   "t": "CM Kamal Yojana Installment Braking News LIVE: nahin aae 10000? kamal yojna par bari khaba",
+   "since": "2026-12-23T12:25:16Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ZPkpPifT1tQ",
-   "t": "Taal Thok Ke LIVE: 'arajakta' par 'drama' abhi shuru huaa hai? | Adivasi Adhikar | Rahul |",
-   "since": "2026-12-23T11:26:31Z",
+   "id": "91a_Qn5v0Ds",
+   "t": "PM Modi On Congress LIVE : yupi men chunav.. piem modi ka ailan.. sapa-kangres men machi b",
+   "since": "2026-12-23T12:48:43Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -51,30 +51,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "Xb9fjFZcpu0",
-   "t": "NDTV Live: Rahul Gandhi In Asansol | High Drama In Asansol As Convoy Stopped Near Mine Bla",
-   "since": "2026-12-23T11:36:37Z",
+   "id": "LMxQgsN2yO4",
+   "t": "NDTV Live: Sonia Gandhi's 1980 Voter Entry | Maneka Gandhi's Magazine, 'Surya', In Focus",
+   "since": "2026-12-23T12:52:31Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "4B53dmnqXtI",
-   "t": "India Today LIVE: Amit Shah Ayodhya Visit | Parliament Winter Session | PM Modi | Rahul Ga",
-   "since": "2026-12-23T01:30:50Z",
+   "id": "zdErWYk0V5U",
+   "t": "Live: Sabarimala Pilgrimage Chaos Sparks Row In Keralam As Ayyappa Devotees Face Disruptio",
+   "since": "2026-12-23T12:32:36Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "YbDoRMg3Xb0",
-   "t": "US-Iran War LIVE: Iran Unleashes Massive Missile Attack On US Bases In Kuwait | WION",
-   "since": "2026-12-23T01:38:22Z",
+   "id": "c0YwjVzXXAU",
+   "t": "Russia-Ukraine War LIVE: Putin Unleashes Deadly Missile Barrage on Kyiv Ahead of Christmas",
+   "since": "2026-12-23T12:14:20Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "3WEDDbblFqk",
-   "t": "US-Iran War LIVE: US Test-Fires Nuclear-Capable ICBM Amid Rising Tensions | Trump Live | U",
-   "since": "2026-12-23T02:33:28Z",
+   "id": "eIrFED0labY",
+   "t": "Donald Trump LIVE: 'Lockdown Now' | Immediate Order Sends Shockwaves Across Nation | US Ne",
+   "since": "2026-12-23T09:22:54Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "y62IVyopkyk",
-   "t": "CM Kamal Yojana Second Installment : dusri kist bhi chahie to jan lo pura proses! PM Modi ",
-   "since": "2026-12-23T11:43:44Z",
+   "id": "N1JbFFPqxcw",
+   "t": "Bihar Liquor Ban News Live : nae sal se pahle bihar men khulengi sharab ki dukanen ? | Bih",
+   "since": "2026-12-23T11:09:22Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -111,16 +111,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "uXRenDSjzqs",
-   "t": "Iran Vows ‘Harsh Response’ After Iraq Attack, Trump Calls Israel Peace Talks | BIG HEADLIN",
-   "since": "2026-12-23T04:18:58Z",
+   "id": "JRM7I1nDXHk",
+   "t": "LIVE: Munir's Airmen Killing Afghan Children? Pak-Afghanistan Crisis Intensifies | Spotlig",
+   "since": "2026-12-23T12:29:35Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "YbDoRMg3Xb0",
-   "t": "US-Iran War LIVE: Iran Unleashes Massive Missile Attack On US Bases In Kuwait | WION",
-   "since": "2026-12-23T01:38:22Z",
+   "id": "c0YwjVzXXAU",
+   "t": "Russia-Ukraine War LIVE: Putin Unleashes Deadly Missile Barrage on Kyiv Ahead of Christmas",
+   "since": "2026-12-23T12:14:20Z",
    "src": "WION",
    "lang": "en"
   },
