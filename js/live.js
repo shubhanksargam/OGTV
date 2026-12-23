@@ -3,15 +3,15 @@ const LIVE = {
  "news": [
   {
    "id": "488ZpGnorVM",
-   "t": "PM Modi Hapur Visit LIVE Updates: hapur daure par piem modi, sath najar aaenge Mohammad Sh",
+   "t": "PM Modi Hapur Visit LIVE Updates: hapur daure par piem modi, manch par sath najar aae Moha",
    "since": "2026-12-23T05:19:23Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "A5m09Yf0hdI",
-   "t": "Mohammed Shami Joins RLD News LIVE: jayant chaudhri ka 'tranp kard' | PM Modi | Hapur | Br",
-   "since": "2026-12-23T07:46:10Z",
+   "id": "KVLQnKG-l6Q",
+   "t": "Rahul Gandhi Asansol Visit LIVE: rahul ki pulis se ‘bhidant’! | Kolkata | Breaking News | ",
+   "since": "2026-12-23T08:50:22Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "gBb243v-RvY",
-   "t": "NDTV LIVE: Amit Shah In Ayodhya | Parliament Winter Session | PM Modi | SP-Congress Allian",
-   "since": "2026-12-23T01:35:34Z",
+   "id": "DLYf8jYMpvM",
+   "t": "Rahul Gandhi Asansol Visit Live: Rahul Gandhi Stopped by Police on Way to Asansol Mine Acc",
+   "since": "2026-12-23T08:15:15Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -79,18 +79,18 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "plXdjrH4e9A",
-   "t": "'I Let You Down': Huang's Shock Apology to Nvidia Staff | Loses Cool in Fiery Senate Heari",
-   "since": "2026-12-23T00:44:55Z",
+   "id": "3UZovTalIdQ",
+   "t": "LIVE: WE'VE GOT THE EMAILS | Dems Corners Tech Billionaire | Trump Ties After Denial | REP",
+   "since": "2026-12-23T03:06:44Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "Ccb_c_YezWg",
-   "t": "CM Kamal Yojana Second Installment : 10 hajar khate men nahin aae to turant karo ye kam! P",
-   "since": "2026-12-23T07:40:13Z",
+   "id": "pbKbxA-4xko",
+   "t": "Bihar Sharabbandi Update LIVE : bihar men sharabbandi hatane ko lekar bahut bara apdet ! |",
+   "since": "2026-12-23T06:15:46Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
