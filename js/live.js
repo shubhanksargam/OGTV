@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "Ap_hscV73-s",
-   "t": "Pakistan LIVE Breaking: dophar hote hi pakistan se aaee buri khabar LIVE | Balochistan | M",
-   "since": "2026-12-23T07:18:27Z",
+   "id": "Z6Ql0njgUtg",
+   "t": "PM Modi Hapur Visit LIVE: hapur se piem modi LIVE | UP Election | CM Yogi | Chaudhary Char",
+   "since": "2026-12-23T10:01:29Z",
    "src": "Zee News",
    "lang": "hi"
   },
