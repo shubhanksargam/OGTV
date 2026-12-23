@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "2axkOY0CWR0",
-   "t": "Dangal With Sahil Joshi LIVE : akele- akele kahan ja rahe ho..| Rahul Gandhi |Congress |RJ",
-   "since": "2026-12-23T11:22:35Z",
+   "id": "QNYYNNhMdwI",
+   "t": "Khabardar With Sweta Singh LIVE : haitrik ke lie BJP ka plan purab men shriram, pashchim m",
+   "since": "2026-12-23T14:27:58Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "OHamW564J3s",
-   "t": "Aasansol khadan hadse par chaunkane vala khulasa? hosh urane vali khabar LIVE | Asansol Co",
-   "since": "2026-12-23T14:16:23Z",
+   "id": "myplX5zo3mA",
+   "t": "Rahul Gandhi Asansol Visit : rahul gandhi ka daura,bhayankar baval | Asansol Coal Mine Bla",
+   "since": "2026-12-23T14:29:29Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ix15CDKLX84",
-   "t": "Lok Sabha LIVE: Parliament Winter Session 2026 | PM Modi | Amit Shah | Rahul Gandhi",
-   "since": "2026-12-23T05:29:45Z",
+   "id": "gz9zc1k4mCQ",
+   "t": "LIVE News Night: ayodhya se bijepi sadhegi 2027 ka lakshy! | Amit Shah | PM Modi | Parliam",
+   "since": "2026-12-23T14:29:25Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -111,9 +111,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "uXRenDSjzqs",
-   "t": "Iran Vows ‘Harsh Response’ After Iraq Attack, Trump Calls Israel Peace Talks | BIG HEADLIN",
-   "since": "2026-12-23T04:18:58Z",
+   "id": "lctJmFH9ob8",
+   "t": "LIVE: Trump Signals End to Israel Aid, Drops 'NO' Bomb on PM Eisenkot | Awkward Moment Cau",
+   "since": "2026-12-23T14:45:19Z",
    "src": "Firstpost",
    "lang": "en"
   },
