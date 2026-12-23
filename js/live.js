@@ -3,22 +3,22 @@ const LIVE = {
  "news": [
   {
    "id": "_g9hcsX3Bt8",
-   "t": "Aaj Tak LIVE TV: CM Kamal Yojana | PM Modi | Winter Session | CM Yogi | UP Election | Rahu",
+   "t": "Aaj Tak LIVE TV: PM Modi | Amit Shah | Rahul Gandhi | Winter Session | UP Election | Weath",
    "since": "2026-12-23T01:07:20Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "7cJJsFtopgk",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 23 December",
-   "since": "2026-12-22T22:45:14Z",
+   "id": "kq-YxPz6jaY",
+   "t": "Top Hindi News Today LIVE: subah ki taja bari khabren | Headlines | 100 News | 23 December",
+   "since": "2026-12-23T02:18:58Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "gYVuY3cX38M",
-   "t": "Today Breaking News LIVE | UP CM Kamal Yojna | Yogi | PM Modi | UP Election 2027 | Congres",
-   "since": "2026-12-22T23:47:59Z",
+   "id": "-4AimY4JZaE",
+   "t": "Khate men aae 10000, muslim mahilaon ka chaunkane vala bayan! LIVE | CM Kamal Yojana 1st I",
+   "since": "2026-12-23T03:12:16Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -44,6 +44,13 @@ const LIVE = {
    "lang": "hi"
   },
   {
+   "id": "8XTy0qjX3RY",
+   "t": "Naya Savera LIVE : Hapur men Chaudhary Charan Singh ki pratima ka anavran karenge PM Modi ",
+   "since": "2026-12-23T02:29:16Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
    "id": "gBb243v-RvY",
    "t": "NDTV LIVE: Parliament Winter Session | PM Modi | SP-Congress Alliance | UP Elections | CM ",
    "since": "2026-12-23T01:35:34Z",
@@ -65,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "dSY1sf5i4Uc",
-   "t": "WORLD NEWS LIVE | Trump Drops NUCLEAR Bombshell On Iran, Russia, China | Declares EMERGENC",
-   "since": "2026-12-23T01:23:01Z",
+   "id": "3WEDDbblFqk",
+   "t": "US-Iran War LIVE: US Test-Fires Nuclear-Capable ICBM Amid Rising Tensions | Trump Live | U",
+   "since": "2026-12-23T02:33:28Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -81,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "GtM38kPcnUA",
-   "t": "Aaj Ki Taaja Khabar LIVE: aaj ki bari khabren| Parliament Winter Session | PM Modi | Asans",
-   "since": "2026-12-23T01:37:53Z",
+   "id": "K0x40lBcCH4",
+   "t": "🔴Bihar Jharkhand News LIVE : Sonia Gandhi FIR | PM Modi | CM Kamal Yojana | Asansol Coal ",
+   "since": "2026-12-23T01:16:00Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -104,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "tJnEz_cYTsQ",
-   "t": "LIVE: Did Trump Plan a Greenland Takeover After Maduro Operation? | Vantage on Firstpost",
-   "since": "2026-12-22T15:27:46Z",
+   "id": "dh-q1R136Kk",
+   "t": "LIVE: 17 Killed in Yemen! Houthis Blame Saudi Arabia, Claim Retaliatory Strikes On Riyadh",
+   "since": "2026-12-23T00:24:11Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -118,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "K0jz1rYXeDE",
-   "t": "LIVE: Israel's Arab Citizens Targeted as Netanyahu Backs Protests Against New Government i",
-   "since": "2026-12-22T10:56:29Z",
+   "id": "GtVtivIQm-I",
+   "t": "LIVE: Trump Accounts Cross $13 Billion in Contributions | Musk and SpaceX Join Investment ",
+   "since": "2026-12-22T08:45:54Z",
    "src": "Mint",
    "lang": "en"
   },
