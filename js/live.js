@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "-4AimY4JZaE",
+   "id": "KaI8b6D8Jpc",
    "t": "Khate men aae 10000, muslim mahilaon ka chaunkane vala bayan! LIVE | CM Kamal Yojana 1st I",
-   "since": "2026-12-23T03:12:16Z",
+   "since": "2026-12-23T04:48:34Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,17 +30,24 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "pf_-JMHp4LY",
-   "t": "Aaj Ki Taaza Khabar LIVE: Parliament Winter Session | PM Modi | Sonia Gandhi | Asansol | A",
-   "since": "2026-12-23T00:27:26Z",
+   "id": "oQYU68EjgRg",
+   "t": "Charminar Bhagyalakshmi Temple News LIVE : mandir men aarti hote dekh, bharke musalman.. k",
+   "since": "2026-12-23T01:46:36Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "uD_L9UX-JIA",
-   "t": "Superfast News LIVE: khabren phataphat andaj men | PM Modi | Amit Shah | Parliament Sessio",
-   "since": "2026-12-23T02:05:54Z",
+   "id": "l53zpK3UZBU",
+   "t": "PM Modi LIVE : Hapur men piem modi ki dhamakedar raili | RLD | NDA | CM Yogi | Charan Sing",
+   "since": "2026-12-23T04:49:38Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "Ojth5kc6Rus",
+   "t": "News Punch LIVE : ayodhya men amit shah ramnagri se bara sandesh! | DD News",
+   "since": "2026-12-23T04:59:06Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -72,25 +79,25 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "plXdjrH4e9A",
-   "t": "'I Let You Down': Huang's Shock Apology to Nvidia Staff | Loses Cool in Fiery Senate Heari",
-   "since": "2026-12-23T00:44:55Z",
+   "id": "a1UMMfmsqPA",
+   "t": "LIVE: Trump's Accused | R*p* in Epstein File | Dems expose SHOCKING Detail | Russia | Isra",
+   "since": "2026-12-23T03:34:22Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "GtM38kPcnUA",
-   "t": "Aaj Ki Taaja Khabar LIVE: aaj ki bari khabren| Parliament Winter Session | PM Modi | Asans",
-   "since": "2026-12-23T01:37:53Z",
+   "id": "Lc3f6SNfXwg",
+   "t": "Bihar Sharabbandi Update LIVE : bihar men sharabbandi hatane ko lekar bahut bara apdet ! |",
+   "since": "2026-12-23T03:42:08Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "rflLZsEiH78",
-   "t": "Breaking News Live: IRCTC mani londring kes men rabri, tejasvi par aarop tay LIVE | Bihar ",
-   "since": "2026-12-21T07:09:36Z",
+   "id": "bfvSAbVTzKE",
+   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 22 December | Break",
+   "since": "2026-12-22T05:31:29Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
