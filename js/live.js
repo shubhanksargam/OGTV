@@ -9,23 +9,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "KVLQnKG-l6Q",
-   "t": "Rahul Gandhi Asansol Visit LIVE: rahul ki pulis se ‘bhidant’! | Kolkata | Breaking News | ",
-   "since": "2026-12-23T08:50:22Z",
+   "id": "-MF72vGwto4",
+   "t": "Congress Seat Sharing Controversy LIVE: kangres se 3 bare istiphe? | Imran Masood | Rahul ",
+   "since": "2026-12-23T06:52:02Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "4QbbttMas8Y",
-   "t": "Bangladesh Protest LIVE: phir sulga bangladesh bhayankar baval shurutaja halat LIVE | Shei",
-   "since": "2026-12-23T06:41:20Z",
+   "id": "uhZ6a2vQ1nI",
+   "t": "Aaj Ki Taaza Khabar : 23 December 2026 | CM Kamal Yojna | Yogi | Modi | Akhilesh | Rahul |",
+   "since": "2026-12-23T09:00:33Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "7kVYgjYlqVQ",
-   "t": "Kahani Kursi Ki LIVE |Saurav Sharma: narendr modi ka 'eest-vest', yupi men haitrik ka phor",
-   "since": "2026-12-23T07:28:26Z",
+   "id": "OyhbKG5WMW8",
+   "t": "PM Modi Hapur Speech LIVE: hapur men piem modi ka bhashan | UP Election 2027 | CM Yogi",
+   "since": "2026-12-23T09:45:12Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -37,9 +37,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "t0gbm6u_-wo",
-   "t": "PM Modi Live : Chaudhary Charan Singh ki 125vin jayanti par piem modi ki raili | RLD | BJP",
-   "since": "2026-12-23T07:52:50Z",
+   "id": "kCLqIsxChhI",
+   "t": "PM Modi Live : Chaudhary Charan Singh ki 125vin jayanti par piem modi ki hapur men raili |",
+   "since": "2026-12-23T09:46:15Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "DLYf8jYMpvM",
-   "t": "Rahul Gandhi Asansol Visit Live: Rahul Gandhi Stopped by Police on Way to Asansol Mine Acc",
-   "since": "2026-12-23T08:15:15Z",
+   "id": "YtX7lYsamZI",
+   "t": "LIVE: Sonia Gandhi Voter List Row | Delhi Police Probes 1980, 1983 Entries | Sonia To Be Q",
+   "since": "2026-12-23T09:21:36Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "pbKbxA-4xko",
-   "t": "Bihar Sharabbandi Update LIVE : bihar men sharabbandi hatane ko lekar bahut bara apdet ! |",
-   "since": "2026-12-23T06:15:46Z",
+   "id": "Bt5ZZhbGdpE",
+   "t": "CM Kamal Yojana Second Installment : 10 hajar khate men nahin aae to turant karo ye kam! P",
+   "since": "2026-12-23T09:44:56Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
