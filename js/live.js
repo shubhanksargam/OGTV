@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "WzreVZ_g5tg",
-   "t": "Sandeep Chaudhary LIVE: Akhilesh Yadav Vs Yogi Adityanath...jit kiski hogi? | UP Election ",
-   "since": "2026-12-23T13:28:26Z",
+   "id": "UYymk1uzG3A",
+   "t": "Rahul Gandhi Clash with Police in Asansol LIVE: rahul ki pulis se bhirant | Kolkata | Brea",
+   "since": "2026-12-23T17:57:42Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "CCYBaAxfCP8",
-   "t": "Bharat Ki Baat Batata Hoon With Syed Suhail LIVE : yogi ko bandhak banane ka ailan,macha g",
-   "since": "2026-12-23T15:16:04Z",
+   "id": "NcDYJxboHqQ",
+   "t": "Aaj Ki Taaza Khabar : 23 December 2026 | CM Kamal Yojna | Yogi | Modi | Akhilesh | Rahul |",
+   "since": "2026-12-23T16:18:56Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "82xG7UznOM0",
-   "t": "Rahul Gandhi on Chhattisgarh Assembly Live: chhattisgarh vidhanasbha baval par BJP ne rahu",
-   "since": "2026-12-23T16:21:10Z",
+   "id": "7bhawEysHN0",
+   "t": "Pm Modi On Rahul Gandhi LIVE : yupi chunav..piem modi ki raili ne palti sari baji..macha h",
+   "since": "2026-12-23T18:13:35Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "elu1uA9gFDA",
-   "t": "LIVE| 'Ilhan Omar In Jail!' | Trump's Brutal Takedown Of Omar After Shock Raid! | US News ",
-   "since": "2026-12-23T14:01:54Z",
+   "id": "OD6cdrvHb78",
+   "t": "Trump Speech LIVE: Christmas Message to Iran | Trump Latest Live | World News | US Breakin",
+   "since": "2026-12-23T17:58:01Z",
    "src": "Times Now",
    "lang": "en"
   },
