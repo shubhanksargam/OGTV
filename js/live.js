@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "p13WuVH5D94",
-   "t": "UP Election Congress-SP Seat Sharing LIVE: nahin mane akhilesh? | Rahul Gandhi | Akhilesh ",
-   "since": "2026-12-23T05:20:09Z",
+   "id": "A5m09Yf0hdI",
+   "t": "Mohammed Shami Joins RLD News LIVE: jayant chaudhri ka 'tranp kard' | PM Modi | Hapur | Br",
+   "since": "2026-12-23T07:46:10Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -23,23 +23,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "io3ATlV1_rg",
-   "t": "Parliament Winter Session LIVE: sansad se sidha vipaksh ka hangama | PM Modi | Rahul Gandh",
-   "since": "2026-12-23T05:58:45Z",
+   "id": "7kVYgjYlqVQ",
+   "t": "Kahani Kursi Ki LIVE |Saurav Sharma: narendr modi ka 'eest-vest', yupi men haitrik ka phor",
+   "since": "2026-12-23T07:28:26Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "HkTd5GfmI8A",
-   "t": "CM Kamal Yojana Big News LIVE : CM Yogi ki Kamal Yojana par muslim mahilaon ne jo kaha sun",
-   "since": "2026-12-23T05:49:52Z",
+   "id": "Ap_hscV73-s",
+   "t": "Pakistan LIVE Breaking: dophar hote hi pakistan se aaee buri khabar LIVE | Balochistan | M",
+   "since": "2026-12-23T07:18:27Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "l53zpK3UZBU",
-   "t": "PM Modi LIVE : Hapur men piem modi ki dhamakedar raili | RLD | NDA | CM Yogi | Charan Sing",
-   "since": "2026-12-23T04:49:38Z",
+   "id": "t0gbm6u_-wo",
+   "t": "PM Modi Live : Chaudhary Charan Singh ki 125vin jayanti par piem modi ki raili | RLD | BJP",
+   "since": "2026-12-23T07:52:50Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -52,7 +52,7 @@ const LIVE = {
   },
   {
    "id": "gBb243v-RvY",
-   "t": "NDTV LIVE: Parliament Winter Session | PM Modi | SP-Congress Alliance | UP Elections | CM ",
+   "t": "NDTV LIVE: Amit Shah In Ayodhya | Parliament Winter Session | PM Modi | SP-Congress Allian",
    "since": "2026-12-23T01:35:34Z",
    "src": "NDTV 24x7",
    "lang": "en"
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "YbDoRMg3Xb0",
-   "t": "US-Iran War LIVE: Iran Unleashes Massive Missile Attack On US Bases In Kuwait | WION",
-   "since": "2026-12-23T01:38:22Z",
+   "id": "Qze4NG76ogY",
+   "t": "Russia-Ukraine War LIVE: Russia Attacks Kyiv With Ballistic Missiles, Blasts Reported Acro",
+   "since": "2026-12-23T01:48:23Z",
    "src": "WION",
    "lang": "en"
   },
@@ -88,16 +88,16 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "LNLfB6VY_ac",
-   "t": "Asansol Coal Mine Explosion LIVE : aasansol khadan hadsa ke reskyu opreshan ki dahlane val",
-   "since": "2026-12-23T07:03:13Z",
+   "id": "Ccb_c_YezWg",
+   "t": "CM Kamal Yojana Second Installment : 10 hajar khate men nahin aae to turant karo ye kam! P",
+   "since": "2026-12-23T07:40:13Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "rflLZsEiH78",
-   "t": "Breaking News Live: IRCTC mani londring kes men rabri, tejasvi par aarop tay LIVE | Bihar ",
-   "since": "2026-12-21T07:09:36Z",
+   "id": "bfvSAbVTzKE",
+   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 22 December | Break",
+   "since": "2026-12-22T05:31:29Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -118,17 +118,10 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "YbDoRMg3Xb0",
-   "t": "US-Iran War LIVE: Iran Unleashes Massive Missile Attack On US Bases In Kuwait | WION",
-   "since": "2026-12-23T01:38:22Z",
+   "id": "Qze4NG76ogY",
+   "t": "Russia-Ukraine War LIVE: Russia Attacks Kyiv With Ballistic Missiles, Blasts Reported Acro",
+   "since": "2026-12-23T01:48:23Z",
    "src": "WION",
-   "lang": "en"
-  },
-  {
-   "id": "GtVtivIQm-I",
-   "t": "LIVE: Trump Accounts Cross $13 Billion in Contributions | Musk and SpaceX Join Investment ",
-   "since": "2026-12-22T08:45:54Z",
-   "src": "Mint",
    "lang": "en"
   },
   {
