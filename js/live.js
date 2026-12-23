@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "acfCUzZ_N_c",
-   "t": "Today Big Breaking News LIVE : PM Modi Hapur Visit | CM Yogi | Amit Shah In Ayodhya | UP E",
-   "since": "2026-12-23T16:52:50Z",
+   "id": "82xG7UznOM0",
+   "t": "Rahul Gandhi on Chhattisgarh Assembly Live: chhattisgarh vidhanasbha baval par BJP ne rahu",
+   "since": "2026-12-23T16:21:10Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -41,13 +41,6 @@ const LIVE = {
    "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode187 | PM Modi | UP E",
    "since": "2026-12-23T15:10:13Z",
    "src": "News18 India",
-   "lang": "hi"
-  },
-  {
-   "id": "LRJs0Q5CQRM",
-   "t": "LIVE Do Took: yupi ka sangram, kahin kisan kahin napharti paigam! | PM Modi | Rahul Gandhi",
-   "since": "2026-12-23T16:33:13Z",
-   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -65,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "8nCnj_78m3s",
-   "t": "Saudi Arabia Under Attack Live: Fresh Explosions Shake Riyadh Amid Houthi Strikes | WION",
-   "since": "2026-12-23T13:55:22Z",
+   "id": "c0YwjVzXXAU",
+   "t": "Russia-Ukraine War LIVE: Putin Unleashes Deadly Missile Barrage on Kyiv Ahead of Christmas",
+   "since": "2026-12-23T12:14:20Z",
    "src": "WION",
    "lang": "en"
   },
@@ -111,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "8nCnj_78m3s",
-   "t": "Saudi Arabia Under Attack Live: Fresh Explosions Shake Riyadh Amid Houthi Strikes | WION",
-   "since": "2026-12-23T13:55:22Z",
+   "id": "c0YwjVzXXAU",
+   "t": "Russia-Ukraine War LIVE: Putin Unleashes Deadly Missile Barrage on Kyiv Ahead of Christmas",
+   "since": "2026-12-23T12:14:20Z",
    "src": "WION",
    "lang": "en"
   },
