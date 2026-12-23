@@ -88,16 +88,16 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "XqLyuQAytXM",
-   "t": "Asansol Mine Blast Rescue Operation LIVE : khadan hadse men maut ke aankron ne chaunkaya !",
-   "since": "2026-12-23T06:31:34Z",
+   "id": "LNLfB6VY_ac",
+   "t": "Asansol Coal Mine Explosion LIVE : aasansol khadan hadsa ke reskyu opreshan ki dahlane val",
+   "since": "2026-12-23T07:03:13Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "bfvSAbVTzKE",
-   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 22 December | Break",
-   "since": "2026-12-22T05:31:29Z",
+   "id": "rflLZsEiH78",
+   "t": "Breaking News Live: IRCTC mani londring kes men rabri, tejasvi par aarop tay LIVE | Bihar ",
+   "since": "2026-12-21T07:09:36Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
