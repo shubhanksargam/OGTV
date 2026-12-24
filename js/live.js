@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "IbKrDbFoewc",
-   "t": "LIVE: Rahul Gandhi ka var, Akhilesh se aar-par? | INDIA Alliance | Halla Bol With Anjana O",
-   "since": "2026-12-24T12:22:37Z",
+   "id": "nVffUqOjyQo",
+   "t": "Black & White With Anjana Om Kashyap LIVE: Punjab | Gaddar Controversy | Rahul Gandhi | UP",
+   "since": "2026-12-24T15:23:09Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,51 +16,51 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "WcmcxU6N_Yg",
-   "t": "Rahul Gandhi Asansol Visit : rahul gandhi ka daura,bhayankar baval | Asansol Coal Mine Bla",
-   "since": "2026-12-24T13:11:59Z",
+   "id": "VnKzJVXsVdg",
+   "t": "Bharat Ki Baat Batata Hoon With Syed Suhail LIVE : masjid bachane ke lie buldojar se bhire",
+   "since": "2026-12-24T15:15:46Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "AloaHgJytNI",
-   "t": "Coffee Par Kurukshetra LIVE | Saurav Sharma : rahul ko kisi par yakin nahin? Rahul Gandhi ",
-   "since": "2026-12-24T13:00:58Z",
+   "id": "V3NKV3yumBE",
+   "t": "Aaj Ki Baat LIVE: kya rahul ki niti 'maee ve or haive'? | Rahul Gandhi Gaddar Remark | PM ",
+   "since": "2026-12-24T14:59:20Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "GlkKH7HDjX0",
-   "t": "CM Kamal Yojana Big News LIVE: khushkhabri.. ab in mahilaon ko milega 10000 rupae! | UP Ne",
-   "since": "2026-12-24T14:00:03Z",
+   "id": "PF3xTAbg1bA",
+   "t": "DNA LIVE: jo nishpaksh hai..vo rahul ke lie 'gaddar' hai? | panjab men is bar AAP ko kitni",
+   "since": "2026-12-24T15:22:02Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "wj9wUNYjjH4",
-   "t": "Sau Baat Ki Ek Baat with Kishore Ajwani Live: Rahul Gandhi Gaddar Row | Akhilesh | UP Elec",
-   "since": "2026-12-24T14:11:08Z",
+   "id": "dJTu82PWWvY",
+   "t": "Live: Desh Ki Pathshala | desh ki pathshala Episode188 | Akhilesh Vs Rahul Gandhi | UPElec",
+   "since": "2026-12-24T15:10:01Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "doMybhpMi4I",
-   "t": "LIVE News Night: sansad virodh ki jagah, avrodh ki nahin | Parliament | Rahul Gandhi | Akh",
-   "since": "2026-12-24T14:29:42Z",
+   "id": "RUUOZiHkrZc",
+   "t": "DECODE Live: Sudhir Chaudhary | Gulmarg Viral Video | PM Modi | Akhilesh Vs Rahul | Gaddar",
+   "since": "2026-12-24T15:29:54Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "CZUxUbpM5rk",
-   "t": "Uttar Pradesh | 'Gaddar' War: Congress Vs The Rest? | Rahul Gandhi | Akhilesh Yadav | LIVE",
-   "since": "2026-12-24T14:30:03Z",
+   "id": "KBKiRFLfMpE",
+   "t": "Uttar Pradesh | 'Gaddar!': Rahul Doesn't 'Care' What Akhilesh 'Thinks'? | India Matters LI",
+   "since": "2026-12-24T15:25:54Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "L_Ag-mDqQqo",
-   "t": "Live: SP-Congress Seat-Sharing Deadlock Continues, Is All Well Between Uttar Pradesh Ke La",
-   "since": "2026-12-24T13:51:06Z",
+   "id": "l3OFIendxcw",
+   "t": "Live: Akhilesh-Rahul Rift Over 'Gaddar' Jibe, Is INDIA Bloc Cracking As Oppn Unity Faces T",
+   "since": "2026-12-24T14:42:45Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -79,26 +79,19 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "IVYwb_wzRYI",
-   "t": "LIVE: Epstein Survivors Fight for Justice | Robert Garcia Leads House Field Hearing | N18G",
-   "since": "2026-12-24T11:27:31Z",
+   "id": "cEiT6VVWmyo",
+   "t": "YOU ARE DISQUALIFIED!' | Michael LoSapio Faces Blumenthal's Fiery Questions in Senate Hear",
+   "since": "2026-12-24T15:21:52Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "3OW__Xd3Utw",
-   "t": "🔴Bihar Jharkhand News LIVE : Asansol Coal Mine Blast | PM Modi | CM Kamal Yojana | UP Ele",
-   "since": "2026-12-24T08:55:57Z",
+   "id": "vZEniJssmT4",
+   "t": "CM Kamal Yojana Second Installment Live: nipta len ye kam varna atak jaegi CM kamal yojna ",
+   "since": "2026-12-24T15:27:45Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "HT0T1c-rems",
-   "t": "Rahul Gandhi Gaddar Remark : rishte men darar....kaun gaddar ? | Tejashwi Yadav Vs Rahul G",
-   "since": "2026-12-24T14:27:20Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -111,16 +104,16 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "COzeiA7ISuM",
-   "t": "LIVE: Pakistan Bombs Afghanistan, Kabul Strikes Back | Is a Wider War Looming? | IGR",
-   "since": "2026-12-24T13:06:39Z",
+   "id": "Bj9UbYm9_Lc",
+   "t": "LIVE | Cyberattacks Hit Banks and Governments: How to Protect Yourself | The Palki Sharma ",
+   "since": "2026-12-24T15:29:10Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "xlRigZM-rEI",
-   "t": "Gulf on HIGH ALERT! Saudi Arabia, Bahrain Issue Christmas Eve Warnings | FIRSTPOST LIVE TO",
-   "since": "2026-12-24T13:29:48Z",
+   "id": "CkII1Eehzkg",
+   "t": "LIVE: 'Burn in H**l': Russia Uses Flamethrower Tanks on Ukraine Ahead of Christmas | Vanta",
+   "since": "2026-12-24T15:27:16Z",
    "src": "Firstpost",
    "lang": "en"
   },
