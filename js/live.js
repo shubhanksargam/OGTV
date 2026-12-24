@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "tnkGQNpk7yg",
-   "t": "CM Kamal Yojana Installment Braking News LIVE: kamal yojna ka tohpha | PM Modi | Yogi | Ak",
-   "since": "2026-12-24T08:49:15Z",
+   "id": "jZgGMJiTyr4",
+   "t": "Akhilesh Yadav vs Rahul Gandhi LIVE: yupi men tuta gathbandhan! | Seat Sharing | UP Electi",
+   "since": "2026-12-24T09:01:50Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "MlecqbWDH_Y",
-   "t": "Rahul Gandhi Asansol Visit : rahul gandhi ka daura,bhayankar baval | Asansol Coal Mine Bla",
-   "since": "2026-12-24T08:50:31Z",
+   "id": "DUEU8p3hSek",
+   "t": "Aasansol khadan hadse par chaunkane vala khulasa? hosh urane vali khabar LIVE | Asansol Co",
+   "since": "2026-12-24T09:37:21Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -37,9 +37,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "jnRKywYW6Uk",
-   "t": "Sheikh Hasina Bangladesh Return News LIVE : shekh hasina ki vapsi par bara khulasa! bordar",
-   "since": "2026-12-24T08:29:50Z",
+   "id": "viY31Gc2kEk",
+   "t": "Sheikh Hasina Bangladesh Return News LIVE : suraksha ke lie shekh hasina ne logon ko borda",
+   "since": "2026-12-24T09:41:15Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -65,16 +65,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "5V4B3KwJgnc",
-   "t": "Russia-Ukraine War LIVE: Putin's TERRIFYING Monster Missile Hits Ukraine, Blasts Shake Kyi",
-   "since": "2026-12-24T01:52:46Z",
+   "id": "8iBLUs-McGw",
+   "t": "US-Iran War LIVE: Iran Unleashes Massive Missile Attack On US Bases In Kuwait | WION",
+   "since": "2026-12-24T09:22:16Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "AJcDVsO6Jy4",
-   "t": "TRUMP IMPEACHMENT LIVE: House Votes on Historic Articles – What Happens Next for US Politi",
-   "since": "2026-12-24T02:35:27Z",
+   "id": "8eBqQg4G-s4",
+   "t": "Donald Trump LIVE: 'Lockdown Now' | Immediate Order Sends Shockwaves Across Nation | US Ne",
+   "since": "2026-12-24T07:04:27Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,10 +88,17 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "86Zt9h6j9I8",
-   "t": "CM Kamal Yojana Second Installment : dusri kist bhi chahie to jan lo pura proses! PM Modi ",
-   "since": "2026-12-24T08:05:54Z",
+   "id": "0TRBHbTGZqI",
+   "t": "Iran America War LIVE : eeran amerika yuddh ka bara apdet ! | Trump | Netanyahu | Gadi Eis",
+   "since": "2026-12-24T07:22:05Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "vZBVqIfdlPw",
+   "t": "Rohini Acharya Exclusive Interview : Tejashwi Yadav aur Misa Bharti ko gaddar batakar, jam",
+   "since": "2026-12-24T09:54:21Z",
+   "src": "ABP Bihar",
    "lang": "hi"
   }
  ],
@@ -104,23 +111,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "8h5kiMAMtfM",
-   "t": "LIVE: Trump Extends China Trade Deal by 6 Months: Will US Invade Cuba? | BIG HEADLINES TOD",
-   "since": "2026-12-24T04:16:07Z",
+   "id": "K7HP9BPAS7E",
+   "t": "Pakistan: ‘Suicide Bomb Attack’ Kills At Least 13 in Khyber Pakhtunkhwa | Firstpost Live",
+   "since": "2026-12-24T09:30:43Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "5V4B3KwJgnc",
-   "t": "Russia-Ukraine War LIVE: Putin's TERRIFYING Monster Missile Hits Ukraine, Blasts Shake Kyi",
-   "since": "2026-12-24T01:52:46Z",
+   "id": "8iBLUs-McGw",
+   "t": "US-Iran War LIVE: Iran Unleashes Massive Missile Attack On US Bases In Kuwait | WION",
+   "since": "2026-12-24T09:22:16Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "lz8Pd3kndH8",
-   "t": "Christmas 2026 LIVE: From Jerusalem To Bethlehem! Latin Patriarch Arrives For Christmas Ce",
-   "since": "2026-12-24T07:57:37Z",
+   "id": "ptxVBsMQkrQ",
+   "t": "LIVE: Jaishankar Speaks on Migration Partnerships with US and UK, Student Visas | Parliame",
+   "since": "2026-12-24T07:53:34Z",
    "src": "Mint",
    "lang": "en"
   },
