@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "pIQqcHd1_28",
-   "t": "Today Breaking News LIVE | Baba Bageshwar | Yogi | PM Modi | Rahul | Akhilesh | Sheikh Has",
-   "since": "2026-12-23T23:05:30Z",
+   "id": "vzpJQdqpAMw",
+   "t": "Aaj Ki Taaza Khabar : Baba Bageshwar | CM Yogi | Rahul Gandhi | Akhilesh | Modi | Sheikh H",
+   "since": "2026-12-24T00:43:14Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -37,10 +37,17 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "qZ2dFMigAO4",
-   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode187 | PM Modi | UP E",
-   "since": "2026-12-23T15:10:13Z",
+   "id": "kh4hqmMun6s",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 24 December",
+   "since": "2026-12-24T01:03:00Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "xRaw5nTXwpQ",
+   "t": "Naya Savera LIVE : NDA sansdiy dal ki baithak | DD News",
+   "since": "2026-12-24T02:28:14Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -58,23 +65,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "5V4B3KwJgnc",
-   "t": "Russia-Ukraine War LIVE: Putin's TERRIFYING Monster Missile Hits Ukraine, Blasts Shake Kyi",
-   "since": "2026-12-24T01:52:46Z",
+   "id": "JApvggMWgNw",
+   "t": "US-Iran War LIVE: US Test-Fires Nuclear-Capable ICBM Amid Rising Tensions | WION",
+   "since": "2026-12-24T02:06:42Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "tyohInj-8c4",
-   "t": "US-Iran War LIVE: US Sends 40,000 Heavy Bombs To Israel, Massive Joint Strike On Iran Soon",
-   "since": "2026-12-24T01:34:30Z",
+   "id": "AJcDVsO6Jy4",
+   "t": "TRUMP IMPEACHMENT LIVE: House Votes on Historic Articles – What Happens Next for US Politi",
+   "since": "2026-12-24T02:35:27Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "poazfgJKljg",
-   "t": "LIVE: Lutnick Faces Fiery Senate Grilling Over Nvidia Chips, China Diversions & Megaspeed ",
-   "since": "2026-12-24T00:44:16Z",
+   "id": "mtMjLKG_vII",
+   "t": "LIVE: Pam Bondi's Epstein Files Testimony | House Hearing | Lawmakers Grill | Congress Eru",
+   "since": "2026-12-24T01:05:42Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -97,16 +104,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "uyXtgkld0js",
-   "t": "US-Iran War Live: Iran Said To Be Powering Drones with Nvidia Chips to Target US Troops | ",
-   "since": "2026-12-23T15:27:41Z",
+   "id": "faP_T_Nne9I",
+   "t": "Santa Tracker 2026 LIVE: Christmas Is Here! Follow Santa's Magical Journey Around the Worl",
+   "since": "2026-12-23T19:22:38Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "5V4B3KwJgnc",
-   "t": "Russia-Ukraine War LIVE: Putin's TERRIFYING Monster Missile Hits Ukraine, Blasts Shake Kyi",
-   "since": "2026-12-24T01:52:46Z",
+   "id": "JApvggMWgNw",
+   "t": "US-Iran War LIVE: US Test-Fires Nuclear-Capable ICBM Amid Rising Tensions | WION",
+   "since": "2026-12-24T02:06:42Z",
    "src": "WION",
    "lang": "en"
   },
