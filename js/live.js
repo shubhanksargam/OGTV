@@ -2,16 +2,16 @@
 const LIVE = {
  "news": [
   {
-   "id": "PMMpyXYYj8I",
-   "t": "AAJTAK 2 LIVE | UP ELECTIONS | sapa se gathbandhan ko lekar jhuk gaee kangres? | AT2 LIVE",
-   "since": "2026-12-24T10:27:28Z",
+   "id": "8KVI2XiUH9o",
+   "t": "AAJTAK 2 LIVE | 'gaddar' par macha siyasi gadar! | Rahul Gandhi | PM MODI | AT2 LIVE",
+   "since": "2026-12-24T11:27:19Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "jZgGMJiTyr4",
-   "t": "Akhilesh Yadav vs Rahul Gandhi LIVE: yupi men tuta gathbandhan! | Seat Sharing | UP Electi",
-   "since": "2026-12-24T09:01:50Z",
+   "id": "cxXFsd89zCE",
+   "t": "Akhilesh Yadav on SP Congress Alliance LIVE: akele chunav laregi sapa? | Rahul | UP News |",
+   "since": "2026-12-24T11:39:06Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -30,16 +30,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "JKBrpM9mk_w",
-   "t": "Afghanistan Attack On Pakistan Live: AFG ka PAK par hamla!taliban ne machaee bhayankar tab",
-   "since": "2026-12-24T08:17:45Z",
+   "id": "WAfVD40vm18",
+   "t": "Charminar Bhagyalakshmi Temple News LIVE: mandir men aarti dekh, muslimon men macha harkan",
+   "since": "2026-12-24T11:34:38Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "zGcQ3MiiyVc",
-   "t": "Sheikh Hasina Return News Live : shekh hasina ke pahunchne se pahle bangladesh men aagajni",
-   "since": "2026-12-24T10:27:12Z",
+   "id": "XGPlyNQWffA",
+   "t": "Goonj With Shivani Pandey Live: Rahul Gandhi | Akhilesh Yadav | UP Election 2027 | PDA | C",
+   "since": "2026-12-24T11:11:40Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -79,19 +79,26 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Aws_wMJ066A",
-   "t": "LIVE: Hakeem Jeffries Announcement | Congress Overrides Trump's Epstein Veto | Reps VS Dem",
-   "since": "2026-12-24T06:37:20Z",
+   "id": "IVYwb_wzRYI",
+   "t": "LIVE: Epstein Survivors Fight for Justice | Robert Garcia Leads House Field Hearing | N18G",
+   "since": "2026-12-24T11:27:31Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "0TRBHbTGZqI",
-   "t": "Iran America War LIVE : eeran amerika yuddh ka bara apdet ! | Trump | Netanyahu | Gadi Eis",
-   "since": "2026-12-24T07:22:05Z",
+   "id": "p6W3QQEL1hE",
+   "t": "Asansol Mine Blast Rescue Operation LIVE : khadan hadse men maut ke aankron ne chaunkaya !",
+   "since": "2026-12-24T11:00:25Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "6pj8rLWC8MU",
+   "t": "RJD Vs Congress On Cross Voting: kangres aur RJD men talkhi | Tejashwi Yadav Vs Rahul Gand",
+   "since": "2026-12-24T11:34:15Z",
+   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -111,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "K7HP9BPAS7E",
-   "t": "Pakistan: ‘Suicide Bomb Attack’ Kills At Least 13 in Khyber Pakhtunkhwa | Firstpost Live",
-   "since": "2026-12-24T09:30:43Z",
+   "id": "iTTa2D1fDgo",
+   "t": "LIVE: Trump Signals End to Israel Aid, Drops 'NO' Bomb on PM Eisenkot | Awkward Moment Cau",
+   "since": "2026-12-24T11:04:00Z",
    "src": "Firstpost",
    "lang": "en"
   },
