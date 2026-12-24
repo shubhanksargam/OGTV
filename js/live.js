@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "_t2hpQF2Igo",
-   "t": "CM Kamal Yojana Installment LIVE: kamal yojna se aaenge 20 hajar rupye | PM Modi | Yogi | ",
-   "since": "2026-12-24T18:12:05Z",
+   "id": "SiKUjZg4SvE",
+   "t": "CM Kamal Yojana Installment LIVE: kamal yojna par dusra bara ailan! | PM Modi | CM Yogi | ",
+   "since": "2026-12-24T17:31:42Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "QwEDizQForw",
-   "t": "Aasansol khadan hadse par chaunkane vala khulasa? hosh urane vali khabar LIVE | Asansol Co",
-   "since": "2026-12-24T16:26:45Z",
+   "id": "L6m29HirUic",
+   "t": "Pakistan men aatmaghati hamla, lashon ka laga dher! LIVE | Afghanistan | Pakistan Blast | ",
+   "since": "2026-12-24T16:59:41Z",
    "src": "NDTV India",
    "lang": "hi"
   },
