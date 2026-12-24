@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "i15TdPVBX14",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 24 December",
-   "since": "2026-12-23T23:15:02Z",
+   "id": "FCnwEScu2Sg",
+   "t": "Top Hindi News Today LIVE: subah ki taja bari khabren | Headlines | 100 News | 24 December",
+   "since": "2026-12-24T01:12:55Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -45,7 +45,7 @@ const LIVE = {
   },
   {
    "id": "xRaw5nTXwpQ",
-   "t": "Naya Savera LIVE : NDA sansdiy dal ki baithak | DD News",
+   "t": "Naya Savera LIVE : NDA sansdiy dal ki baithak aaj | PM Modi aur Amit Shah honge shamil | B",
    "since": "2026-12-24T02:28:14Z",
    "src": "DD News",
    "lang": "hi"
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "JApvggMWgNw",
-   "t": "US-Iran War LIVE: US Test-Fires Nuclear-Capable ICBM Amid Rising Tensions | WION",
-   "since": "2026-12-24T02:06:42Z",
+   "id": "5V4B3KwJgnc",
+   "t": "Russia-Ukraine War LIVE: Putin's TERRIFYING Monster Missile Hits Ukraine, Blasts Shake Kyi",
+   "since": "2026-12-24T01:52:46Z",
    "src": "WION",
    "lang": "en"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "nTJbmSV-yKQ",
-   "t": "Asansol Mine Blast Rescue Operation LIVE : khadan hadse men maut ke aankron ne chaunkaya !",
-   "since": "2026-12-24T01:38:20Z",
+   "id": "xnDkxpg8g_I",
+   "t": "Khan Sir Returns to Patna : aspatal se discharj hokar patna pahunche khan sar | Khan Sir H",
+   "since": "2026-12-24T03:08:25Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
@@ -104,16 +104,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "faP_T_Nne9I",
-   "t": "Santa Tracker 2026 LIVE: Christmas Is Here! Follow Santa's Magical Journey Around the Worl",
-   "since": "2026-12-23T19:22:38Z",
+   "id": "73Tl8scfFmg",
+   "t": "Trump Announces Russia-Ukraine Christmas Truce: Putin's Missiles Hit Ukraine Before Ceasef",
+   "since": "2026-12-24T03:05:34Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "JApvggMWgNw",
-   "t": "US-Iran War LIVE: US Test-Fires Nuclear-Capable ICBM Amid Rising Tensions | WION",
-   "since": "2026-12-24T02:06:42Z",
+   "id": "5V4B3KwJgnc",
+   "t": "Russia-Ukraine War LIVE: Putin's TERRIFYING Monster Missile Hits Ukraine, Blasts Shake Kyi",
+   "since": "2026-12-24T01:52:46Z",
    "src": "WION",
    "lang": "en"
   },
