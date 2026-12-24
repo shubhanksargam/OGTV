@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "yZWxvBTeCh8",
-   "t": "Rahul Gandhi Clash with Police in Asansol LIVE: rahul ki pulis se bhirant | Kolkata | Brea",
-   "since": "2026-12-23T23:25:26Z",
+   "id": "RfwpYTEeaZQ",
+   "t": "Akhilesh Yadav on SP Congress Alliance LIVE: akhilesh ne kangres ko diya naya ophar! | Rah",
+   "since": "2026-12-24T00:05:19Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "57JJYJ_Y0do",
-   "t": "Pakistan On Noida Big News LIVE : achanak pakistan ne 'noeda' ka nam lekar jo bataya sun c",
-   "since": "2026-12-23T18:22:25Z",
+   "id": "acfCUzZ_N_c",
+   "t": "Today Big Breaking News LIVE : PM Modi Hapur Visit | CM Yogi | Amit Shah In Ayodhya | UP E",
+   "since": "2026-12-23T16:52:50Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "OD6cdrvHb78",
-   "t": "Trump Speech LIVE: Christmas Message to Iran | Trump Latest Live | World News | US Breakin",
-   "since": "2026-12-23T17:58:01Z",
+   "id": "6B3dgwT3ez0",
+   "t": "LIVE: 'World WAR III...', Trump's HUGE WARNING To IRAN | Trump's Big Announcements LIVE | ",
+   "since": "2026-12-24T00:04:19Z",
    "src": "Times Now",
    "lang": "en"
   },
