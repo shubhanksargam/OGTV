@@ -2,58 +2,58 @@
 const LIVE = {
  "news": [
   {
-   "id": "IbKrDbFoewc",
-   "t": "Halla Bol With Anjana Om Kashyap LIVE: Rahul Gandhi ka var, Akhilesh se aar-par? | INDIA A",
-   "since": "2026-12-24T12:22:37Z",
+   "id": "QCiiFzBYboc",
+   "t": "LIVE: Sunny Leone se mange ₹10 karor, Lawrence Bishnoi Gang ke nam par dhamki! | Bollywood",
+   "since": "2026-12-24T13:26:39Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "wn99X-SkXjs",
-   "t": "CM Kamal Yojana Installment Braking News LIVE: nahin aae 10000? kamal yojna par bari khaba",
-   "since": "2026-12-24T12:26:50Z",
+   "id": "YslUoCmMNOc",
+   "t": "Sandeep Chaudhary LIVE: Rahul Gandhi kahen gaddar..vipaksh men aar-par! | Akhilesh Yadav |",
+   "since": "2026-12-24T13:28:43Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "vwu92R7CJ1g",
-   "t": "Sawal India Ka With Sucherita Kukreti LIVE : 'gaddar' par rahul-akhilesh lare?Akhilesh | R",
-   "since": "2026-12-24T12:27:39Z",
+   "id": "WcmcxU6N_Yg",
+   "t": "Rahul Gandhi Asansol Visit : rahul gandhi ka daura,bhayankar baval | Asansol Coal Mine Bla",
+   "since": "2026-12-24T13:11:59Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "QR-kiyNcZT4",
-   "t": "SP-Congress Seat Sharing Updates LIVE : sapa-kangres ke sit bantvare par bara apedat! | Ak",
-   "since": "2026-12-24T12:35:15Z",
+   "id": "AloaHgJytNI",
+   "t": "Coffee Par Kurukshetra LIVE | Saurav Sharma : rahul ko kisi par yakin nahin? Rahul Gandhi ",
+   "since": "2026-12-24T13:00:58Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "oyfWNozBPW4",
-   "t": "CM Kamal Yojana Big News LIVE: khushkhabri.. ab in mahilaon ko milega 10000 rupae! | UP Ne",
-   "since": "2026-12-24T12:44:31Z",
+   "id": "8KquIRzkPBE",
+   "t": "Today Big Breaking News LIVE : sham 7 baje ki bari khabren | Rahul Gandhi | CM Yogi | UP E",
+   "since": "2026-12-24T13:34:12Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "_XELcAejyyM",
-   "t": "Bhaiyaji Kahin with Prateek Trivedi Live: Rahul Gandhi | Akhilesh Yadav | UP Election | Co",
-   "since": "2026-12-24T12:09:46Z",
+   "id": "E-wkTjlvmlM",
+   "t": "Aar Paar With Rubika Liyaquat LIVE : Rahul Gandhi | Akhilesh Yadav | Gaddar Row | INDIA | ",
+   "since": "2026-12-24T13:10:49Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "HHdUWE43gFg",
-   "t": "LIVE Charcha Me: jago grahak jago | National Consumer Day 2026 | Consumer Rights | DD News",
-   "since": "2026-12-24T12:29:53Z",
+   "id": "ESRpa5m8Ox0",
+   "t": "LIVE Creator's Corner: | DD News",
+   "since": "2026-12-24T13:31:21Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "BmUqim2oeyM",
-   "t": "NDTV LIVE: Parliament Winter Session | PM Modi | Delhi | Sheikh Hasina | Sonia Gandhi Vote",
-   "since": "2026-12-24T01:24:51Z",
+   "id": "pl2vP56I-cY",
+   "t": "Dhurandhar Movie | Naseer Goes Nuclear On Dhurandhar | NDTV Chai Stop LIVE",
+   "since": "2026-12-24T13:39:50Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Kd-XqDGCIa0",
-   "t": "Pakistan-Afghanistan War LIVE: Kabul Strikes Back As Border Conflict Explodes | WION",
-   "since": "2026-12-24T12:26:13Z",
+   "id": "8iBLUs-McGw",
+   "t": "US-Iran War LIVE: Iran Unleashes Massive Missile Attack On US Bases In Kuwait | WION",
+   "since": "2026-12-24T09:22:16Z",
    "src": "WION",
    "lang": "en"
   },
@@ -104,23 +104,23 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "NGyfU4CSjLc",
-   "t": "Santa Tracker 2026 LIVE: NORAD Tracks Santa Claus on Christmas Eve | Norad Santa Tracker |",
-   "since": "2026-12-24T11:01:09Z",
+   "id": "COzeiA7ISuM",
+   "t": "LIVE: Pakistan Bombs Afghanistan, Kabul Strikes Back | Is a Wider War Looming? | IGR",
+   "since": "2026-12-24T13:06:39Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "iTTa2D1fDgo",
-   "t": "LIVE: Trump Signals End to Israel Aid, Drops 'NO' Bomb on PM Eisenkot | Awkward Moment Cau",
-   "since": "2026-12-24T11:04:00Z",
+   "id": "xlRigZM-rEI",
+   "t": "Gulf on HIGH ALERT! Saudi Arabia, Bahrain Issue Christmas Eve Warnings | FIRSTPOST LIVE TO",
+   "since": "2026-12-24T13:29:48Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "Kd-XqDGCIa0",
-   "t": "Pakistan-Afghanistan War LIVE: Kabul Strikes Back As Border Conflict Explodes | WION",
-   "since": "2026-12-24T12:26:13Z",
+   "id": "8iBLUs-McGw",
+   "t": "US-Iran War LIVE: Iran Unleashes Massive Missile Attack On US Bases In Kuwait | WION",
+   "since": "2026-12-24T09:22:16Z",
    "src": "WION",
    "lang": "en"
   },
