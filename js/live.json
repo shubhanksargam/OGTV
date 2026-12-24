@@ -8,9 +8,9 @@
    "lang": "hi"
   },
   {
-   "id": "29_ZQtisLCw",
-   "t": "Congress-SP Seat Sharing News LIVE: nahin mane akhilesh? | Rahul Gandhi | Akhilesh Yadav |",
-   "since": "2026-12-24T01:00:08Z",
+   "id": "i15TdPVBX14",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 24 December",
+   "since": "2026-12-23T23:15:02Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -22,9 +22,9 @@
    "lang": "hi"
   },
   {
-   "id": "pkDP1a7JOiY",
-   "t": "Aaj Ki Badi Khabar LIVE: Delhi NCR Fog Alert | Asansol Mine Blast | PM Modi Meets Smit Mac",
-   "since": "2026-12-24T01:16:30Z",
+   "id": "-Wx9flWgr0o",
+   "t": "Aaj Ka Rashifal, 24 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
+   "since": "2026-12-24T01:52:59Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -36,49 +36,57 @@
    "lang": "hi"
   },
   {
-   "id": "obvx7EXOSWU",
-   "t": "Sau Baat Ki Ek Baat with Kishore Ajwani Live: PM Modi Hapur Visit | CMYogi | Rahul Gandhi ",
-   "since": "2026-12-23T14:12:56Z",
+   "id": "qZ2dFMigAO4",
+   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode187 | PM Modi | UP E",
+   "since": "2026-12-23T15:10:13Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "P2oCz_PYd4s",
-   "t": "Padmaja Joshi Live: Modi-Shah's Double Barrel Push: A Bigger UP 2027 Tally In Sight? | UP ",
-   "since": "2026-12-23T16:15:42Z",
+   "id": "BmUqim2oeyM",
+   "t": "NDTV LIVE: Parliament Winter Session | PM Modi | Delhi | Sheikh Hasina | Sonia Gandhi Vote",
+   "since": "2026-12-24T01:24:51Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "Uo8hmgSHp5g",
-   "t": "Live: BJP's Top Guns Lead UP Poll Blitz From Kashi To Hapur As PM Modi Drives East-To-West",
-   "since": "2026-12-23T16:30:37Z",
+   "id": "NqLLvQ6mEpo",
+   "t": "India Today LIVE: PM Modi | Amit Shah | UP Elections 2027 | Parliament Winter Session | Ra",
+   "since": "2026-12-24T01:29:56Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "c0YwjVzXXAU",
-   "t": "Russia-Ukraine War LIVE: Putin Unleashes Deadly Missile Barrage on Kyiv Ahead of Christmas",
-   "since": "2026-12-23T12:14:20Z",
+   "id": "5V4B3KwJgnc",
+   "t": "Russia-Ukraine War LIVE: Putin's TERRIFYING Monster Missile Hits Ukraine, Blasts Shake Kyi",
+   "since": "2026-12-24T01:52:46Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "elu1uA9gFDA",
-   "t": "LIVE| 'Ilhan Omar In Jail!' | Trump's Brutal Takedown Of Omar After Shock Raid! | US News ",
-   "since": "2026-12-23T14:01:54Z",
+   "id": "tyohInj-8c4",
+   "t": "US-Iran War LIVE: US Sends 40,000 Heavy Bombs To Israel, Massive Joint Strike On Iran Soon",
+   "since": "2026-12-24T01:34:30Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "mtMjLKG_vII",
-   "t": "LIVE: Pam Bondi's Epstein Files Testimony | House Hearing | Lawmakers Grill | Congress Eru",
-   "since": "2026-12-24T01:05:42Z",
+   "id": "poazfgJKljg",
+   "t": "LIVE: Lutnick Faces Fiery Senate Grilling Over Nvidia Chips, China Diversions & Megaspeed ",
+   "since": "2026-12-24T00:44:16Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
- "bihar": [],
+ "bihar": [
+  {
+   "id": "nTJbmSV-yKQ",
+   "t": "Asansol Mine Blast Rescue Operation LIVE : khadan hadse men maut ke aankron ne chaunkaya !",
+   "since": "2026-12-24T01:38:20Z",
+   "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  }
+ ],
  "newsroom": [
   {
    "id": "Muh_H1oN9pQ",
@@ -95,9 +103,9 @@
    "lang": "en"
   },
   {
-   "id": "c0YwjVzXXAU",
-   "t": "Russia-Ukraine War LIVE: Putin Unleashes Deadly Missile Barrage on Kyiv Ahead of Christmas",
-   "since": "2026-12-23T12:14:20Z",
+   "id": "5V4B3KwJgnc",
+   "t": "Russia-Ukraine War LIVE: Putin's TERRIFYING Monster Missile Hits Ukraine, Blasts Shake Kyi",
+   "since": "2026-12-24T01:52:46Z",
    "src": "WION",
    "lang": "en"
   },
