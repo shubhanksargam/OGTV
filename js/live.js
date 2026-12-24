@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "btd0y84hhds",
-   "t": "Aaj Tak LIVE TV: UP Election 2027 | Delhi- NCR Fog | PM Modi | CM Yogi | Rahul Gandhi | Co",
-   "since": "2026-12-24T01:10:53Z",
+   "id": "zggWhhHtOM4",
+   "t": "Superfast News LIVE: bari khabren phataphat andaj men | UP Elections | PM Modi | Rahul Gan",
+   "since": "2026-12-24T01:23:55Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,31 +16,38 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "meTa-92UvA8",
-   "t": "Pakistan ki eyrastraik aphganistan men lashon ka laga rher, macha harankap LIVE | Pakistan",
-   "since": "2026-12-24T03:53:18Z",
+   "id": "xfWn4S99NEw",
+   "t": "Rahul Gandhi Asansol Visit : rahul gandhi ka daura,bhayankar baval | Asansol Coal Mine Bla",
+   "since": "2026-12-24T04:55:45Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "pkDP1a7JOiY",
-   "t": "Aaj Ki Badi Khabar LIVE: Delhi NCR Fog Alert | Asansol Mine Blast | PM Modi Meets Smit Mac",
-   "since": "2026-12-24T01:16:30Z",
+   "id": "6wpLofpr9G0",
+   "t": "Damdar 10 LIVE: 5 stet men ilekshan, dilli men NDA ka mega manthan | PM Modi | 5 State Ele",
+   "since": "2026-12-24T04:35:57Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "VRarwqbUfnE",
-   "t": "Today Big Breaking News LIVE : PM Modi Hapur Visit | CM Yogi | Train Cancelled| UP Electio",
-   "since": "2026-12-24T01:20:09Z",
+   "id": "LEpoW2dokmU",
+   "t": "Pakistan Terrorists Killed LIVE: lashkar ke khunkhar aatankiyon ka THE END! bharat ke dush",
+   "since": "2026-12-24T02:20:32Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "fLsh1oZOPrs",
-   "t": "UP Election Live : Modi-Yogi-Shah aur Baba Bageshwar ke chakravyuh men phanse Akhilesh! | ",
-   "since": "2026-12-24T04:11:41Z",
+   "id": "lXFjnhjld9k",
+   "t": "Top News : PM Modi | Rahul Gandhi | Parliament Winter Session | Dense Fog In Delhi NCR | L",
+   "since": "2026-12-24T04:17:37Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "Q-HPk6OQcWg",
+   "t": "News Punch LIVE : girapht men rohingya muslim avaidh ghuspaith par 'ACTION' | bina pasport",
+   "since": "2026-12-24T04:58:31Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -81,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "JCPKzAzc2L0",
-   "t": "Khan Sir Health Update : khan sar dilli se pahunche patna LIVE | Khan Sir Returns to Patna",
-   "since": "2026-12-24T03:41:35Z",
+   "id": "8N-kSusrmpQ",
+   "t": "Asansol Mine Blast Rescue Operation LIVE : khadan hadse men maut ke aankron ne chaunkaya !",
+   "since": "2026-12-24T04:38:05Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
@@ -97,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "akAyQCc0FCU",
-   "t": "TRUMP'S VISA CRACKDOWN LIVE: 55 Million US Visa Holders Under Review, Students Fear Travel",
-   "since": "2026-12-24T03:32:43Z",
+   "id": "8h5kiMAMtfM",
+   "t": "LIVE: Trump Extends China Trade Deal by 6 Months: Will US Invade Cuba? | BIG HEADLINES TOD",
+   "since": "2026-12-24T04:16:07Z",
    "src": "Firstpost",
    "lang": "en"
   },
