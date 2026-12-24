@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "mDm_k2efj-o",
-   "t": "Sheikh Hasina Bangladesh Return: shekh hasina ki bangladesh vapsi par bari khabar, sarak k",
-   "since": "2026-12-24T04:40:38Z",
+   "id": "PMMpyXYYj8I",
+   "t": "AAJTAK 2 LIVE | UP ELECTIONS | sapa se gathbandhan ko lekar jhuk gaee kangres? | AT2 LIVE",
+   "since": "2026-12-24T10:27:28Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "DUEU8p3hSek",
-   "t": "Aasansol khadan hadse par chaunkane vala khulasa? hosh urane vali khabar LIVE | Asansol Co",
-   "since": "2026-12-24T09:37:21Z",
+   "id": "XWA3bCvgrBk",
+   "t": "Dhamakon se dahla pakistan! lashon ka laga dher! LIVE | Pakistan | Afghanistan | Pakistan ",
+   "since": "2026-12-24T09:20:11Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -37,9 +37,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "MLKYh635KiI",
-   "t": "Sheikh Hasina Bangladesh Return LIVE | Sheikh Hasina Plans Return | Bangladesh | Banglades",
-   "since": "2026-12-24T10:08:13Z",
+   "id": "zGcQ3MiiyVc",
+   "t": "Sheikh Hasina Return News Live : shekh hasina ke pahunchne se pahle bangladesh men aagajni",
+   "since": "2026-12-24T10:27:12Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "AJcDVsO6Jy4",
-   "t": "TRUMP IMPEACHMENT LIVE: House Votes on Historic Articles – What Happens Next for US Politi",
-   "since": "2026-12-24T02:35:27Z",
+   "id": "mPqkW-LvyF8",
+   "t": "TRUMP ANNOUNCEMENT LIVE: Major New Decision Revealed | Christmas 2026 | World News Live | ",
+   "since": "2026-12-24T10:11:39Z",
    "src": "Times Now",
    "lang": "en"
   },
