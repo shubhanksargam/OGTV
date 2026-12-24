@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "zggWhhHtOM4",
-   "t": "Superfast News LIVE: bari khabren phataphat andaj men | UP Elections | PM Modi | Rahul Gan",
-   "since": "2026-12-24T01:23:55Z",
+   "id": "MhUl39J4rwc",
+   "t": "SP-Congress Seat Sharing LIVE Updates: 100 se jyada siton ki mang chhor kangres ne badla r",
+   "since": "2026-12-24T06:02:10Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,37 +16,37 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "xfWn4S99NEw",
-   "t": "Rahul Gandhi Asansol Visit : rahul gandhi ka daura,bhayankar baval | Asansol Coal Mine Bla",
-   "since": "2026-12-24T04:55:45Z",
+   "id": "fcIIju3PhxQ",
+   "t": "CM Kamal Yojana LIVE | 10000 ki dusri kist khate men is din aaegi? LIVE | CM Yogi | PM Mod",
+   "since": "2026-12-24T05:45:45Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "6wpLofpr9G0",
-   "t": "Damdar 10 LIVE: 5 stet men ilekshan, dilli men NDA ka mega manthan | PM Modi | 5 State Ele",
-   "since": "2026-12-24T04:35:57Z",
+   "id": "PSRLF4wSo4M",
+   "t": "Parliament Winter Session LIVE: sansad se sidha vipaksh ka hangama | PM Modi | Rahul Gandh",
+   "since": "2026-12-24T05:31:12Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "LEpoW2dokmU",
-   "t": "Pakistan Terrorists Killed LIVE: lashkar ke khunkhar aatankiyon ka THE END! bharat ke dush",
-   "since": "2026-12-24T02:20:32Z",
+   "id": "ucTXQtcR1uI",
+   "t": "CM Kamal Yojana First Installment LIVE: batan dabate hi mahilaon ke khate men aae 10,000 |",
+   "since": "2026-12-24T05:54:50Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "lXFjnhjld9k",
-   "t": "Top News : PM Modi | Rahul Gandhi | Parliament Winter Session | Dense Fog In Delhi NCR | L",
-   "since": "2026-12-24T04:17:37Z",
+   "id": "CNi395B5yRs",
+   "t": "Lok Sabha LIVE : lokasbha ki karyavahi sidhe LIVE | Parliament Winter Session | PM Modi vs",
+   "since": "2026-12-24T05:31:24Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "Q-HPk6OQcWg",
-   "t": "News Punch LIVE : girapht men rohingya muslim avaidh ghuspaith par 'ACTION' | bina pasport",
-   "since": "2026-12-24T04:58:31Z",
+   "id": "ewuNqndFcmo",
+   "t": "Lok Sabha LIVE: Parliament Winter Session 2026 | PM Modi | Amit Shah | Rahul Gandhi",
+   "since": "2026-12-24T05:29:55Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -88,25 +88,32 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "8N-kSusrmpQ",
-   "t": "Asansol Mine Blast Rescue Operation LIVE : khadan hadse men maut ke aankron ne chaunkaya !",
-   "since": "2026-12-24T04:38:05Z",
+   "id": "4FVGSBco0MI",
+   "t": "CM Kamal Yojana Second Installment : dusri kist bhi chahie to jan lo pura proses! PM Modi ",
+   "since": "2026-12-24T06:03:05Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "rFEgM33E43E",
+   "t": "Pappu Yadav ke dvara aayojit, mega job pheyar 2026 dekhie lIVE | Bihar news | News4nation",
+   "since": "2026-12-24T06:04:03Z",
+   "src": "News4Nation",
    "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "Muh_H1oN9pQ",
-   "t": "The Palki Sharma Show | December 23, 2026 | IGR | India Global Review",
-   "since": "2026-12-23T15:29:22Z",
+   "id": "-Vy1n8kufaE",
+   "t": "The Palki Sharma Show LIVE: Will China Protect Cuba from Trump? | Are Humans Losing Contro",
+   "since": "2026-12-24T03:48:55Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "8h5kiMAMtfM",
-   "t": "LIVE: Trump Extends China Trade Deal by 6 Months: Will US Invade Cuba? | BIG HEADLINES TOD",
-   "since": "2026-12-24T04:16:07Z",
+   "id": "YPXo0S0lKTk",
+   "t": "Fresh Threats Rock Gulf: Saudi Arabia, Bahrain Issue Alerts Briefly | Firstpost Live",
+   "since": "2026-12-24T04:29:58Z",
    "src": "Firstpost",
    "lang": "en"
   },
