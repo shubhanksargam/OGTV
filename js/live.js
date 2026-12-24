@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "_t2hpQF2Igo",
-   "t": "CM Kamal Yojana Installment LIVE: kamal yojna se aaenge 20 hajar rupye | PM Modi | Yogi | ",
-   "since": "2026-12-24T18:12:05Z",
+   "id": "DrV2AmkYSg0",
+   "t": "CM Kamal Yojana Installment LIVE: kalam yojna par aaee bari khabar! | PM Modi | Yogi | Bra",
+   "since": "2026-12-24T15:47:48Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -81,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "3SE3bV1LCzE",
-   "t": "Aaj Ki Taaja Khabar LIVE: aaj ki bari khabren| Rahul Gandhi | UP Election 2027 | Khan Sir ",
-   "since": "2026-12-24T17:48:51Z",
+   "id": "TXmGqzoqqGY",
+   "t": "Asansol Mine Blast Rescue Operation LIVE : khadan hadse men maut ke aankron ne chaunkaya !",
+   "since": "2026-12-24T16:15:10Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
