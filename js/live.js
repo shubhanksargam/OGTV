@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "orSog_m3pq0",
-   "t": "Sandeep Chaudhary LIVE: 'gaddar' ka tarana..2029 ko BIPOLAR hai banana? | Akhilesh Yadav |",
-   "since": "2026-12-24T13:35:30Z",
+   "id": "DrV2AmkYSg0",
+   "t": "CM Kamal Yojana Installment LIVE: kalam yojna par aaee bari khabar! | PM Modi | Yogi | Bra",
+   "since": "2026-12-24T15:47:48Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "PF3xTAbg1bA",
-   "t": "DNA LIVE: jo nishpaksh hai..vo rahul ke lie 'gaddar' hai? | panjab men is bar AAP ko kitni",
-   "since": "2026-12-24T15:22:02Z",
+   "id": "5MtBSsrcfdE",
+   "t": "CM Kamal Yojana Big News LIVE: khushkhabri.. ab in mahilaon ko milega 10000 rupae! | UP Ne",
+   "since": "2026-12-24T16:03:57Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "RUUOZiHkrZc",
-   "t": "DECODE Live: Sudhir Chaudhary | Gulmarg Viral Video | PM Modi | Akhilesh Vs Rahul | Gaddar",
-   "since": "2026-12-24T15:29:54Z",
+   "id": "4hEvv0b5qJg",
+   "t": "LIVE Do Took: 'gaddar' par rar, gathbandhan men darar | Rahul Gandhi | Akhilesh Yadav | IN",
+   "since": "2026-12-24T16:32:52Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "l3OFIendxcw",
-   "t": "Live: Akhilesh-Rahul Rift Over 'Gaddar' Jibe, Is INDIA Bloc Cracking As Oppn Unity Faces T",
-   "since": "2026-12-24T14:42:45Z",
+   "id": "My-VcoCIMHM",
+   "t": "Live: Modi vs Rahul In 2029? 'Gaddar' Row Sharpens Political Battle, Ideology Takes Centre",
+   "since": "2026-12-24T15:36:31Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -79,18 +79,18 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "cEiT6VVWmyo",
-   "t": "YOU ARE DISQUALIFIED!' | Michael LoSapio Faces Blumenthal's Fiery Questions in Senate Hear",
-   "since": "2026-12-24T15:21:52Z",
+   "id": "O5EGeHbNQRI",
+   "t": "Vatican LIVE: Pope Leo XIV Presides Over Christmas Eve Mass at St. Peter's Basilica | Chri",
+   "since": "2026-12-24T15:45:19Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "vZEniJssmT4",
-   "t": "CM Kamal Yojana Second Installment Live: nipta len ye kam varna atak jaegi CM kamal yojna ",
-   "since": "2026-12-24T15:27:45Z",
+   "id": "TXmGqzoqqGY",
+   "t": "Asansol Mine Blast Rescue Operation LIVE : khadan hadse men maut ke aankron ne chaunkaya !",
+   "since": "2026-12-24T16:15:10Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -104,9 +104,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "Bj9UbYm9_Lc",
-   "t": "LIVE | Cyberattacks Hit Banks and Governments: How to Protect Yourself | The Palki Sharma ",
-   "since": "2026-12-24T15:29:10Z",
+   "id": "ZIXIA6rV1t8",
+   "t": "The Palki Sharma Show | December 24, 2026 | IGR | India Global Review",
+   "since": "2026-12-24T15:29:33Z",
    "src": "IGR",
    "lang": "en"
   },
