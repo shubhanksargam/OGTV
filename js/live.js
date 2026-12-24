@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "oxtf6xhatXI",
-   "t": "10000 hajar milte hi muslim mahilaen siem yogi ki tariph men kya boli? LIVE | CM Kamal Yoj",
-   "since": "2026-12-24T06:23:05Z",
+   "id": "Rm0-AZpyNso",
+   "t": "Khate men aae 10000, muslim mahilaon ka chaunkane vala bayan! LIVE | CM Kamal Yojana 1st I",
+   "since": "2026-12-24T06:59:48Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -111,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "QjpEzU2p1As",
-   "t": "Japan Earthquake LIVE: Megaquake Fears Intensify After Powerful 7.4 Tremor Off Hokkaido Co",
-   "since": "2026-12-24T03:08:38Z",
+   "id": "5V4B3KwJgnc",
+   "t": "Russia-Ukraine War LIVE: Putin's TERRIFYING Monster Missile Hits Ukraine, Blasts Shake Kyi",
+   "since": "2026-12-24T01:52:46Z",
    "src": "WION",
    "lang": "en"
   },
