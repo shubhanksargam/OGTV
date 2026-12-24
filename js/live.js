@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "DrV2AmkYSg0",
-   "t": "CM Kamal Yojana Installment LIVE: kalam yojna par aaee bari khabar! | PM Modi | Yogi | Bra",
-   "since": "2026-12-24T15:47:48Z",
+   "id": "_t2hpQF2Igo",
+   "t": "CM Kamal Yojana Installment LIVE: kamal yojna se aaenge 20 hajar rupye | PM Modi | Yogi | ",
+   "since": "2026-12-24T18:12:05Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "PF3xTAbg1bA",
-   "t": "DNA LIVE: jo nishpaksh hai..vo rahul ke lie 'gaddar' hai? | panjab men is bar AAP ko kitni",
-   "since": "2026-12-24T15:22:02Z",
+   "id": "uAUKXx3DmrI",
+   "t": "Today Big Breaking News LIVE : rat 10 baje ki bari khabren | Rahul Gandhi | CM Yogi | UP E",
+   "since": "2026-12-24T16:35:43Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "xQpEocRuIXw",
-   "t": "Ashwini Vaishnaw To NDTV: Social Media Platforms Must Be Accountable For Online Safety | L",
-   "since": "2026-12-24T17:40:45Z",
+   "id": "ORQa86RBXxc",
+   "t": "Christmas LIVE | Ukraine-Russia Christmas Truce: Kyiv Residents Doubt Peace As War Continu",
+   "since": "2026-12-24T18:28:41Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
