@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "mPqkW-LvyF8",
-   "t": "TRUMP ANNOUNCEMENT LIVE: Major New Decision Revealed | Christmas 2026 | World News Live | ",
-   "since": "2026-12-24T10:11:39Z",
+   "id": "nKoHRzAzEcM",
+   "t": "LIVE | Trump Signs Secret Deal With Zeelensky Putin Goes In Shock | World News Live | Trum",
+   "since": "2026-12-24T13:42:59Z",
    "src": "Times Now",
    "lang": "en"
   },
