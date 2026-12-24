@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "acfCUzZ_N_c",
-   "t": "Today Big Breaking News LIVE : PM Modi Hapur Visit | CM Yogi | Amit Shah In Ayodhya | UP E",
-   "since": "2026-12-23T16:52:50Z",
+   "id": "57JJYJ_Y0do",
+   "t": "Pakistan On Noida Big News LIVE : achanak pakistan ne 'noeda' ka nam lekar jo bataya sun c",
+   "since": "2026-12-23T18:22:25Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Uo8hmgSHp5g",
-   "t": "Live: BJP's Top Guns Lead UP Poll Blitz From Kashi To Hapur As PM Modi Drives East-To-West",
-   "since": "2026-12-23T16:30:37Z",
+   "id": "GmzAz1KXVxM",
+   "t": "Rajdeep Show Live: Rahul Gandhi BJP's Sole National Challenger As Regional Satraps Fade Fr",
+   "since": "2026-12-23T15:31:37Z",
    "src": "India Today",
    "lang": "en"
   },
