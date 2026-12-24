@@ -9,45 +9,38 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "FCnwEScu2Sg",
-   "t": "Top Hindi News Today LIVE: subah ki taja bari khabren | Headlines | 100 News | 24 December",
-   "since": "2026-12-24T01:12:55Z",
+   "id": "n20-oe8GCog",
+   "t": "CM Kamal Yojana Installment Update LIVE: dusri kist ki tarikh... | PM Modi | Yogi | Akhile",
+   "since": "2026-12-24T03:28:06Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "vzpJQdqpAMw",
-   "t": "Aaj Ki Taaza Khabar : Baba Bageshwar | CM Yogi | Rahul Gandhi | Akhilesh | Modi | Sheikh H",
-   "since": "2026-12-24T00:43:14Z",
+   "id": "meTa-92UvA8",
+   "t": "Pakistan ki eyrastraik aphganistan men lashon ka laga rher, macha harankap LIVE | Pakistan",
+   "since": "2026-12-24T03:53:18Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "-Wx9flWgr0o",
-   "t": "Aaj Ka Rashifal, 24 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
-   "since": "2026-12-24T01:52:59Z",
+   "id": "pkDP1a7JOiY",
+   "t": "Aaj Ki Badi Khabar LIVE: Delhi NCR Fog Alert | Asansol Mine Blast | PM Modi Meets Smit Mac",
+   "since": "2026-12-24T01:16:30Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "kFRsKvO6Hc0",
-   "t": "Aaj Ki Taaza Khabar LIVE: PM Modi Hapur Visit | CM Yogi | Amit Shah In Ayodhya | UP Electi",
-   "since": "2026-12-24T00:35:49Z",
+   "id": "VRarwqbUfnE",
+   "t": "Today Big Breaking News LIVE : PM Modi Hapur Visit | CM Yogi | Train Cancelled| UP Electio",
+   "since": "2026-12-24T01:20:09Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "kh4hqmMun6s",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 24 December",
-   "since": "2026-12-24T01:03:00Z",
+   "id": "fLsh1oZOPrs",
+   "t": "UP Election Live : Modi-Yogi-Shah aur Baba Bageshwar ke chakravyuh men phanse Akhilesh! | ",
+   "since": "2026-12-24T04:11:41Z",
    "src": "News18 India",
-   "lang": "hi"
-  },
-  {
-   "id": "xRaw5nTXwpQ",
-   "t": "Naya Savera LIVE : NDA sansdiy dal ki baithak aaj | PM Modi aur Amit Shah honge shamil | B",
-   "since": "2026-12-24T02:28:14Z",
-   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -65,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "5V4B3KwJgnc",
-   "t": "Russia-Ukraine War LIVE: Putin's TERRIFYING Monster Missile Hits Ukraine, Blasts Shake Kyi",
-   "since": "2026-12-24T01:52:46Z",
+   "id": "QjpEzU2p1As",
+   "t": "Japan Earthquake LIVE: Megaquake Fears Intensify After Powerful 7.4 Tremor Off Hokkaido Co",
+   "since": "2026-12-24T03:08:38Z",
    "src": "WION",
    "lang": "en"
   },
@@ -79,18 +72,18 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "mtMjLKG_vII",
-   "t": "LIVE: Pam Bondi's Epstein Files Testimony | House Hearing | Lawmakers Grill | Congress Eru",
-   "since": "2026-12-24T01:05:42Z",
+   "id": "YU1fE0sXhdM",
+   "t": "Senate Hearing Live | Warren vs Jensen Huang | Nvidia CEO Grilled Over China Chip Smugglin",
+   "since": "2026-12-24T03:27:14Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "xnDkxpg8g_I",
-   "t": "Khan Sir Returns to Patna : aspatal se discharj hokar patna pahunche khan sar | Khan Sir H",
-   "since": "2026-12-24T03:08:25Z",
+   "id": "JCPKzAzc2L0",
+   "t": "Khan Sir Health Update : khan sar dilli se pahunche patna LIVE | Khan Sir Returns to Patna",
+   "since": "2026-12-24T03:41:35Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
@@ -104,16 +97,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "73Tl8scfFmg",
-   "t": "Trump Announces Russia-Ukraine Christmas Truce: Putin's Missiles Hit Ukraine Before Ceasef",
-   "since": "2026-12-24T03:05:34Z",
+   "id": "akAyQCc0FCU",
+   "t": "TRUMP'S VISA CRACKDOWN LIVE: 55 Million US Visa Holders Under Review, Students Fear Travel",
+   "since": "2026-12-24T03:32:43Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "5V4B3KwJgnc",
-   "t": "Russia-Ukraine War LIVE: Putin's TERRIFYING Monster Missile Hits Ukraine, Blasts Shake Kyi",
-   "since": "2026-12-24T01:52:46Z",
+   "id": "QjpEzU2p1As",
+   "t": "Japan Earthquake LIVE: Megaquake Fears Intensify After Powerful 7.4 Tremor Off Hokkaido Co",
+   "since": "2026-12-24T03:08:38Z",
    "src": "WION",
    "lang": "en"
   },
