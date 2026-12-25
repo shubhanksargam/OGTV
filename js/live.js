@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "6OQTpk0qbwc",
-   "t": "CM Yogi News LIVE: yogi ka chehra hatte hi BJP khatm? neta ke bayan se bhuchal! | Udaybhan",
-   "since": "2026-12-25T14:20:43Z",
+   "id": "l9whNUGssmo",
+   "t": "Akhilesh Yadav Next PM?, News LIVE: ahir banega deshka agla piem?, akhilesh ne thoka dava!",
+   "since": "2026-12-25T18:05:09Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "vOzuLKZtqqE",
-   "t": "LIVE | Britain's Royal Family Attends Traditional Christmas Morning Service At Sandringham",
-   "since": "2026-12-25T12:02:58Z",
+   "id": "egodJx0hk5U",
+   "t": "LIVE: India's Banking Liquidity Crunch Hits Record ₹3.8 Lakh Crore! RBI Steps In | Sanjay ",
+   "since": "2026-12-25T08:31:08Z",
    "src": "Mint",
    "lang": "en"
   },
