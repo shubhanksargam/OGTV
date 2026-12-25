@@ -1,9 +1,9 @@
 {
  "news": [
   {
-   "id": "9GdBHP2Eeek",
-   "t": "LIVE: Khyber men dikha pakistan ke ant ka Trailer! kya tutne ki kagar par hai Pakistan? | ",
-   "since": "2026-12-25T10:28:28Z",
+   "id": "tUsfKGM8DO8",
+   "t": "PM Modi LIVE | UP Election 2027 | BJP Jan Ashirwad Yatra | UP Politics | Atal Bihari Vajpa",
+   "since": "2026-12-25T14:10:49Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -15,9 +15,9 @@
    "lang": "hi"
   },
   {
-   "id": "qtTHgmBqnss",
-   "t": "Aaj Ki Taaza Khabar LIVE : Lawrence Shooter Encounter | Sunny Leone | Rahul | Akhilesh | Y",
-   "since": "2026-12-25T10:44:41Z",
+   "id": "x1_RCK0Gi5k",
+   "t": "Shekh hasina ki bangladesh vapsi? bordar se sidha LIVE | Sheikh Hasina Return | Bangladesh",
+   "since": "2026-12-25T12:09:54Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -29,16 +29,16 @@
    "lang": "hi"
   },
   {
-   "id": "mjCYqaGm12g",
-   "t": "Sheikh Hasina Bangladesh Return LIVE: shekh hasina ko lene ke lie bharatke bordar par pahu",
-   "since": "2026-12-25T12:46:46Z",
+   "id": "mL_rAMWjrro",
+   "t": "Sheikh Hasina Bangladesh Return LIVE: lo shekh hasina ki vapsi par ho gaya bara ailan! Tar",
+   "since": "2026-12-25T14:02:33Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "Iq23HWhfx0E",
-   "t": "Aar Paar With Rubika Liyaquat LIVE : NaseeruddinShah | Dhurandhar Controversy | Dhurandhar",
-   "since": "2026-12-25T13:16:31Z",
+   "id": "juVffeDFRjY",
+   "t": "Sau Baat Ki Ek Baat with Kishore Ajwani Live: Rahul Gandhi | UP Election | PM Modi | Chris",
+   "since": "2026-12-25T14:11:41Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -50,30 +50,30 @@
    "lang": "hi"
   },
   {
-   "id": "iVWaMNMy9ao",
-   "t": "LIVE: Cong-SP Seat News | Rahul Gandhi Snubs Akhilesh Yadav, His Party Fumes, Alliance On ",
-   "since": "2026-12-25T12:03:24Z",
+   "id": "r_2jzc83yMA",
+   "t": "NDTV Live: CM Yogi's Fiery Attack on Akhilesh Yadav | Up Politics Heats Up Ahead of 2027 E",
+   "since": "2026-12-25T14:21:36Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "vdisXsYQIX4",
-   "t": "Coimbatore Techie Murder Case News Live: -CCTV Shows Swathi With Suspect Sanjay | WhatsApp",
-   "since": "2026-12-25T11:55:49Z",
+   "id": "itGuIhWEkk4",
+   "t": "Live: PM Modi Interacts With BJP Cadre | BJP Workers | 'Seva Doots' | Elections | India To",
+   "since": "2026-12-25T14:15:19Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "8iBLUs-McGw",
-   "t": "US-Iran War LIVE: Iran Unleashes Massive Missile Attack On US Bases In Kuwait | WION",
-   "since": "2026-12-24T09:22:16Z",
+   "id": "ypryGhfYhMA",
+   "t": "Pakistan-Afghanistan Attack LIVE: Kabul Launches Revenge STRIKE As Cross-Border Strikes Es",
+   "since": "2026-12-25T01:14:52Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "skH4PIVuuKI",
-   "t": "Trump Executive Order LIVE: Christmas Eve Federal Office Closure Explained | US News | WOR",
-   "since": "2026-12-25T08:59:45Z",
+   "id": "rL6KYYH4APM",
+   "t": "US News LIVE: Trump's LOCKDOWN BOMBSHELL! America on Edge as Middle East Crisis Explodes",
+   "since": "2026-12-25T14:06:32Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -87,10 +87,17 @@
  ],
  "bihar": [
   {
-   "id": "pwf_JQRU51g",
-   "t": "Aaj Ki Taaja Khabar LIVE : aaj ki bari khabren | Rahul Gandhi | UP Election 2027 | PM Modi",
-   "since": "2026-12-25T12:38:04Z",
+   "id": "C-lwZ9zohwY",
+   "t": "Asansol Mine Blast Rescue Operation LIVE : khadan hadse men maut ke aankron ne chaunkaya !",
+   "since": "2026-12-25T14:16:57Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "h3lfrTMddy0",
+   "t": "Rahul Gandhi Gaddar Remark : rahul gandhi ke bayan par kohram | Akhilesh Yadav | RJD | NCP",
+   "since": "2026-12-25T14:26:51Z",
+   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -103,9 +110,9 @@
  ],
  "newsroom": [
   {
-   "id": "-zE5v3SCNsk",
-   "t": "Russia Ukraine War LIVE: Several Injured in Strikes on Ukraine's Zaporizhzhia | IGR",
-   "since": "2026-12-25T13:03:39Z",
+   "id": "57T3rW5Z3aA",
+   "t": "LIVE: Trump Says He Will Approve Crackdown on China’s Access to Advanced AI Chips",
+   "since": "2026-12-25T13:29:07Z",
    "src": "IGR",
    "lang": "en"
   },
@@ -117,16 +124,16 @@
    "lang": "en"
   },
   {
-   "id": "8iBLUs-McGw",
-   "t": "US-Iran War LIVE: Iran Unleashes Massive Missile Attack On US Bases In Kuwait | WION",
-   "since": "2026-12-24T09:22:16Z",
+   "id": "ypryGhfYhMA",
+   "t": "Pakistan-Afghanistan Attack LIVE: Kabul Launches Revenge STRIKE As Cross-Border Strikes Es",
+   "since": "2026-12-25T01:14:52Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "egodJx0hk5U",
-   "t": "LIVE: India's Banking Liquidity Crunch Hits Record ₹3.8 Lakh Crore! RBI Steps In | Sanjay ",
-   "since": "2026-12-25T08:31:08Z",
+   "id": "K3EQGBAUHJY",
+   "t": "LIVE: Rewind 2026: Trump Warns Iran, Targets UN and Makes Bold Claims on Ukraine & Russia ",
+   "since": "2026-12-25T13:14:59Z",
    "src": "Mint",
    "lang": "en"
   },
