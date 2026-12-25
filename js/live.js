@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "LUqvClYsHwc",
-   "t": "Today Big Breaking News LIVE: PM Modi| BJP Jan Ashirwad Yatra| UP Election | Yogi| Rahul |",
-   "since": "2026-12-25T15:00:30Z",
+   "id": "QbgWUJXC26Y",
+   "t": "DNA LIVE:muslim desh ne krismas ke jashn par rok kyon lagaee?shekh hasina ki 'ghar vapsi' ",
+   "since": "2026-12-25T15:20:39Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,30 +44,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "IHCKN8TN6bI",
-   "t": "DECODE Live: Sudhir Chaudhary | Sheikh Hasina Bangladesh Return | Swathi Murder | INDI All",
-   "since": "2026-12-25T15:27:12Z",
+   "id": "rMPkKQqjcH0",
+   "t": "Do Took LIVE: rahul Vs akhilesh kursi vala klesh! | Rahul Gandhi | Akhilesh Yadav | INDI A",
+   "since": "2026-12-25T16:31:06Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "iVWaMNMy9ao",
-   "t": "LIVE: Cong-SP Seat News | Rahul Gandhi Snubs Akhilesh Yadav, His Party Fumes, Alliance On ",
-   "since": "2026-12-25T12:03:24Z",
+   "id": "EPJ-GKh3NIA",
+   "t": "NORAD SANTA TRACKER 2026 LIVE 🎅 | Where Is Santa Claus Right Now? Track Santa's Christmas",
+   "since": "2026-12-25T15:19:30Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "D96Wrg4Zhxw",
-   "t": "Pakistan Army Chief Asim Munir Losing His Grip? Pakistan Army Faces Students Anger | Pesha",
-   "since": "2026-12-25T14:39:52Z",
+   "id": "6cmuAjPT2Lo",
+   "t": "Rajdeep Sardesai Show Live: 'Gaddar' Row: Fearless or Foolhardy? Rahul Gandhi | DMK | RJD ",
+   "since": "2026-12-25T15:31:48Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "g1Ye7ylunf0",
-   "t": "LIVE: Christmas Banking Nightmare: India's Banks Under Attack, Canada Runs Out of Cash | G",
-   "since": "2026-12-25T15:28:59Z",
+   "id": "e-OCfCYVc4I",
+   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
+   "since": "2026-12-25T12:06:15Z",
    "src": "WION",
    "lang": "en"
   },
@@ -79,9 +79,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Kjwp3FH7R_s",
-   "t": "King Charles LIVE: UK Royals Christmas at Sandringham | Queen Camilla, William, Kate Middl",
-   "since": "2026-12-25T10:21:16Z",
+   "id": "nNVNuiBrTbU",
+   "t": "US-IRAN WAR LIVE: Trump’s Major Iran War Announcement | US Military Options, Hormuz & Pete",
+   "since": "2026-12-25T15:44:37Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -111,23 +111,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "FBIQlT-IbY4",
-   "t": "LIVE: Hasina's Dec 28 Return Confirmed| Tarique's Big Test | Bangladesh Showdown | Vantage",
-   "since": "2026-12-25T15:27:12Z",
+   "id": "L0wJdLMUIT4",
+   "t": "LIVE: 'Ready For Ground War': Iran Deploys Troops Killer Drones, Dares Israel and Trump | ",
+   "since": "2026-12-25T15:27:13Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "g1Ye7ylunf0",
-   "t": "LIVE: Christmas Banking Nightmare: India's Banks Under Attack, Canada Runs Out of Cash | G",
-   "since": "2026-12-25T15:28:59Z",
+   "id": "e-OCfCYVc4I",
+   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
+   "since": "2026-12-25T12:06:15Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "egodJx0hk5U",
-   "t": "LIVE: India's Banking Liquidity Crunch Hits Record ₹3.8 Lakh Crore! RBI Steps In | Sanjay ",
-   "since": "2026-12-25T08:31:08Z",
+   "id": "K3EQGBAUHJY",
+   "t": "LIVE: Rewind 2026: Trump Warns Iran, Targets UN and Makes Bold Claims on Ukraine & Russia ",
+   "since": "2026-12-25T13:14:59Z",
    "src": "Mint",
    "lang": "en"
   },
