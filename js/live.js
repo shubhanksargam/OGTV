@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "vCUR25uA59U",
-   "t": "LIVE: Bangladesh men Lockdown ka tuphan, Sheikh Hasina ki vapsi par sarkon par mahasangram",
-   "since": "2026-12-25T10:02:46Z",
+   "id": "DHuLJeBownY",
+   "t": "AAJTAK 2 LIVE | 'gaddar' par gadar, sapa-kangres gathbandhan par ban aaee?| Rahul Gandhi| ",
+   "since": "2026-12-25T10:34:48Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -30,16 +30,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "QDsyhU24ie0",
-   "t": "Sheikh Hasina Bangladesh Return LIVE : shekh ki bangladesh men vapsi? PM tarik ki parti me",
-   "since": "2026-12-25T09:40:48Z",
+   "id": "eZDrjprVJ-o",
+   "t": "India's Enemy Killed In Pakistan LIVE: bharat ka dushman pakistan men dher! | India Vs Pak",
+   "since": "2026-12-25T10:20:37Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "Nth_9eK9K-g",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 25 December",
-   "since": "2026-12-25T08:44:55Z",
+   "id": "IHzQpdpHbfs",
+   "t": "Command Centre With Major Gaurav Arya LIVE: Pakistan Crisis | Balochistan | Bangladesh | A",
+   "since": "2026-12-25T10:15:45Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -105,7 +105,7 @@ const LIVE = {
   },
   {
    "id": "rgP8qWEkLX4",
-   "t": "Christmas 2026 LIVE: Pope Leo XIV Leads Mass, Delivers Christmas Message to the World",
+   "t": "Christmas 2026 LIVE: Pope Leo XIV Presides Over Mass at St Peter’s Basilica | Vatican Chri",
    "since": "2026-12-25T10:24:52Z",
    "src": "Firstpost",
    "lang": "en"
