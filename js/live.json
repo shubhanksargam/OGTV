@@ -1,45 +1,52 @@
 {
  "news": [
   {
-   "id": "-BF1H84KP98",
-   "t": "Sheikh Hasina Bangladesh Return: shekh hasina ki vatan vapsi se pahle 48 ghante lokdaun ka",
-   "since": "2026-12-25T05:16:22Z",
+   "id": "lCenvZH6ylk",
+   "t": "Lockdown In Bangladesh LIVE Updates: shekh hasina ki vapsi se pahle bangladesh men hinsa j",
+   "since": "2026-12-25T07:39:47Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "XIbnuD3gk4U",
-   "t": "Mumbai Youth Congress Protest LIVE: pradarshan vali jagah se sidha | Rahul Gandhi | Anupam",
-   "since": "2026-12-25T06:39:01Z",
+   "id": "k-2Je5y5M5A",
+   "t": "CM Kamal Yojana Installment LIVE: khate men nahin aae 10000? | PM Modi | CM Yogi | Breakin",
+   "since": "2026-12-25T07:21:27Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "KInkDAp22j0",
-   "t": "Bangladesh Protest LIVE: bharat sarkar ka bahut bara phaisla | Sheikh Hasina Return",
-   "since": "2026-12-25T05:55:12Z",
+   "id": "SbJtNXqu1qc",
+   "t": "Bangladesh Protest LIVE: bhari baval! har taraph dahshat| Sheikh Hasina Return | India | I",
+   "since": "2026-12-25T07:14:26Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "_ErnratUtZw",
-   "t": "PM Modi on Atal Bihari Vajpayee Jayanti LIVE: atal ji ki jayanti par piem modi",
-   "since": "2026-12-25T04:01:31Z",
+   "id": "o2Yk4Y7pR5Y",
+   "t": "Kahani Kursi Ki LIVE | Saurav Sharma: gaddar par rahul se klesh, mitr akhilesh ka updesh! ",
+   "since": "2026-12-25T07:28:14Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "eQ3uOddgOvU",
-   "t": "CM Kamal Yojana Big News LIVE: pahli kist ke bad ab dusra bara ailan! aaenge 20000? |PM Mo",
-   "since": "2026-12-25T06:51:18Z",
+   "id": "8hFe0WfpqB4",
+   "t": "Lashkar Commander Killed LIVE: bharat ke dushmanon par kahar! lashkar ke aatankiyon ki mau",
+   "since": "2026-12-25T07:28:51Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "zJxEhbDzPlA",
-   "t": "LIVE : ram-krishn-kashi ka rath, kis or yupi ka path? | UP Election | Jan Ashirwad Yatra |",
-   "since": "2026-12-25T06:29:02Z",
+   "id": "Jj8iut3e3cs",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 25 December",
+   "since": "2026-12-25T05:08:56Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "MlQ-0nVVNTE",
+   "t": "Mid Day Prime LIVE: yupi men BJP ka jan aashirvad abhiyan | 2027 chunav ki taiyari | DD Ne",
+   "since": "2026-12-25T07:28:18Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -50,16 +57,16 @@
    "lang": "en"
   },
   {
-   "id": "HOQIFV2PZGQ",
-   "t": "LIVE: 24-Year-Old Swati Murdered In Coimbatore,Boyfriend Sanjay On The Run | Police Intens",
-   "since": "2026-12-25T06:09:17Z",
+   "id": "NTCx00HqOPg",
+   "t": "LIVE: 'Gaddar' Graffiti At Anupam Kher's Office Sparks Row | Congress | India Today",
+   "since": "2026-12-25T06:55:20Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "ypryGhfYhMA",
-   "t": "Pakistan-Afghanistan Attack LIVE: Kabul Launches Revenge STRIKE As Cross-Border Strikes Es",
-   "since": "2026-12-25T01:14:52Z",
+   "id": "8iBLUs-McGw",
+   "t": "US-Iran War LIVE: Iran Unleashes Massive Missile Attack On US Bases In Kuwait | WION",
+   "since": "2026-12-24T09:22:16Z",
    "src": "WION",
    "lang": "en"
   },
@@ -80,9 +87,9 @@
  ],
  "bihar": [
   {
-   "id": "BqX7tsc6QlA",
-   "t": "Aaj Ki Taaja Khabar LIVE : aaj ki bari khabren | Rahul Gandhi | UP Election 2027 | PM Modi",
-   "since": "2026-12-25T06:00:56Z",
+   "id": "I677esY_JI0",
+   "t": "CM Kamal Yojana Second Installment LIVE : CM kamal yojna ki dusri kist ke lie pura proses!",
+   "since": "2026-12-25T07:31:25Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -110,9 +117,9 @@
    "lang": "en"
   },
   {
-   "id": "ypryGhfYhMA",
-   "t": "Pakistan-Afghanistan Attack LIVE: Kabul Launches Revenge STRIKE As Cross-Border Strikes Es",
-   "since": "2026-12-25T01:14:52Z",
+   "id": "8iBLUs-McGw",
+   "t": "US-Iran War LIVE: Iran Unleashes Massive Missile Attack On US Bases In Kuwait | WION",
+   "since": "2026-12-24T09:22:16Z",
    "src": "WION",
    "lang": "en"
   },
