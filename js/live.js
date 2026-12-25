@@ -16,16 +16,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "4TKsE4Y5XH0",
-   "t": "Aaj Ki Taaza Khabar LIVE : Lawrence Shooter Encounter | Sunny Leone | Rahul | Akhilesh | Y",
-   "since": "2026-12-25T01:04:07Z",
+   "id": "SNrVG2-n38g",
+   "t": "Top News | 25 disanbar 2026 ki 50 bari khabren LIVE | aaj ki taja khabren | Top 50 News To",
+   "since": "2026-12-25T01:52:48Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "ahtaEfjIrpg",
-   "t": "Aaj Ki Badi Khabar LIVE: UP Election 2027 | CM Yogi | Rahul Gandhi On Gaddar Row | Akhiles",
-   "since": "2026-12-25T01:03:19Z",
+   "id": "9Xq3ErAwuYQ",
+   "t": "Aaj Ka Rashifal, 25 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
+   "since": "2026-12-25T01:54:05Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -44,37 +44,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "UOPIhUmIS_k",
-   "t": "LIVE: Sringaar Aarti of Prabhu Shri Ram Lalla from Ram Janmabhoomi, Ayodhya | 25th Decembe",
-   "since": "2026-12-25T01:00:06Z",
-   "src": "DD News",
-   "lang": "hi"
-  },
-  {
-   "id": "ORQa86RBXxc",
-   "t": "Christmas LIVE | Ukraine-Russia Christmas Truce: Kyiv Residents Doubt Peace As War Continu",
-   "since": "2026-12-24T18:28:41Z",
+   "id": "Zd1_4nCwsLM",
+   "t": "NDTV LIVE: US-Iran War | PM Modi | SP-Congress Alliance | Spicejet Crisis | Sheikh Hasina ",
+   "since": "2026-12-25T01:28:40Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "VkHvdAdzBes",
-   "t": "Live: Pakistan's Terror Blowback? Suicide Blast Rocks Khyber As Pak-Afghan Tensions Escala",
-   "since": "2026-12-24T17:42:59Z",
+   "id": "XFBkxY_UsG0",
+   "t": "LIVE: Pakistan-Afghanistan Tensions Escalate | TTP, Balochistan & Durand Line Explained",
+   "since": "2026-12-25T01:58:20Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "8iBLUs-McGw",
-   "t": "US-Iran War LIVE: Iran Unleashes Massive Missile Attack On US Bases In Kuwait | WION",
-   "since": "2026-12-24T09:22:16Z",
+   "id": "G6B8ki0BzMw",
+   "t": "Japan Earthquake LIVE: Megaquake Fears Intensify After Powerful 7.4 Tremor Off Hokkaido Co",
+   "since": "2026-12-25T01:23:24Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "QB0zKZoRy90",
-   "t": "Donald Trump LIVE: 'Lockdown Now' | Immediate Order Sends Shockwaves Across Nation | US Ne",
-   "since": "2026-12-25T01:08:16Z",
+   "id": "2EeYa0tFwrk",
+   "t": "World News LIVE: US Declares Nuclear Emergency? | America On High Alert | Trump LIVE | US ",
+   "since": "2026-12-25T01:57:19Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "3SE3bV1LCzE",
-   "t": "Aaj Ki Taaja Khabar LIVE: aaj ki bari khabren| Rahul Gandhi | UP Election 2027 | Khan Sir ",
-   "since": "2026-12-24T17:48:51Z",
+   "id": "E3R5BjUUas8",
+   "t": "CM Kamal Yojana Second Installment : 10 hajar khate men nahin aae to turant karo ye kam! P",
+   "since": "2026-12-25T01:50:42Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
@@ -111,16 +104,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "8iBLUs-McGw",
-   "t": "US-Iran War LIVE: Iran Unleashes Massive Missile Attack On US Bases In Kuwait | WION",
-   "since": "2026-12-24T09:22:16Z",
+   "id": "G6B8ki0BzMw",
+   "t": "Japan Earthquake LIVE: Megaquake Fears Intensify After Powerful 7.4 Tremor Off Hokkaido Co",
+   "since": "2026-12-25T01:23:24Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "8kg4zIf9kUY",
-   "t": "LIVE: Santa Claus Travels Across the Globe as NORAD Shares Special Christmas Eve Tracking ",
-   "since": "2026-12-24T12:02:54Z",
+   "id": "YnxCWc-2438",
+   "t": "Christmas 2026 LIVE: Bethlehem's Grand Christmas March! Scouts Parade Through Jesus' Birth",
+   "since": "2026-12-25T01:29:36Z",
    "src": "Mint",
    "lang": "en"
   },
