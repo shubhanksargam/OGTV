@@ -37,16 +37,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "dJTu82PWWvY",
-   "t": "Live: Desh Ki Pathshala | desh ki pathshala Episode188 | Akhilesh Vs Rahul Gandhi | UPElec",
-   "since": "2026-12-24T15:10:01Z",
+   "id": "kyLsFEOaLd8",
+   "t": "Top News : Rahul Gandhi | Akhilesh Yadav | UP Election 2027 | PM Modi | CM Yogi | Asansol ",
+   "since": "2026-12-25T00:00:24Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "ORQa86RBXxc",
-   "t": "Christmas LIVE | Ukraine-Russia Christmas Truce: Kyiv Residents Doubt Peace As War Continu",
-   "since": "2026-12-24T18:28:41Z",
+   "id": "4YD87HGYC_A",
+   "t": "Santa Tracker 2026 LIVE | Christmas 2026 | NORAD tracks Santa on Christmas Eve",
+   "since": "2026-12-24T17:21:41Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "H8U6Zd5UDV8",
-   "t": "TRUMP LIVE | Trump Declares EMERGENCY From Whitehouse; Drops Christmas Bombshell On Iran |",
-   "since": "2026-12-24T17:41:19Z",
+   "id": "2owaggGq3As",
+   "t": "Trump LIVE: Trump's Christmas 2026 Message to Americans | US News LIVE | Donald Trump Spee",
+   "since": "2026-12-24T18:04:18Z",
    "src": "Times Now",
    "lang": "en"
   },
