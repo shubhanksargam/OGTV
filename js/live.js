@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "EWqNgSTJZYM",
-   "t": "Lockdown In Bangladesh LIVE Updates: shekh hasina ki vapsi se pahle bangladesh men lokdaun",
-   "since": "2026-12-25T08:52:26Z",
+   "id": "vCUR25uA59U",
+   "t": "LIVE: Bangladesh men Lockdown ka tuphan, Sheikh Hasina ki vapsi par sarkon par mahasangram",
+   "since": "2026-12-25T10:02:46Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,23 +16,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "KInkDAp22j0",
-   "t": "Bangladesh Protest LIVE: bharat sarkar ka bahut bara phaisla | Sheikh Hasina Return",
-   "since": "2026-12-25T05:55:12Z",
+   "id": "ScSPk1DnJD4",
+   "t": "Shekh hasina ki bangladesh vapsi? bordar se sidha LIVE | Sheikh Hasina Return | Bangladesh",
+   "since": "2026-12-25T10:07:04Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "o2Yk4Y7pR5Y",
-   "t": "Kahani Kursi Ki LIVE | Saurav Sharma: gaddar par rahul se klesh, mitr akhilesh ka updesh! ",
-   "since": "2026-12-25T07:28:14Z",
+   "id": "wetYPtL6T5k",
+   "t": "UP Election 2027 Survey LIVE: kya kahta hai UP ka sarve? CM Yogi | PM Modi",
+   "since": "2026-12-25T09:10:59Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "Qdi8CLbv9Fs",
-   "t": "BOI Cyber Attack LIVE: baink oph indiya ke grahkon ko bara jhatka! dijital tranjaikshan ba",
-   "since": "2026-12-25T07:25:13Z",
+   "id": "QDsyhU24ie0",
+   "t": "Sheikh Hasina Bangladesh Return LIVE : shekh ki bangladesh men vapsi? PM tarik ki parti me",
+   "since": "2026-12-25T09:40:48Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -41,13 +41,6 @@ const LIVE = {
    "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 25 December",
    "since": "2026-12-25T08:44:55Z",
    "src": "News18 India",
-   "lang": "hi"
-  },
-  {
-   "id": "S9NMN1tKCh8",
-   "t": "Iss Waqt LIVE: DD News",
-   "since": "2026-12-25T09:28:34Z",
-   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -79,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "kZJBSjndR1U",
-   "t": "LIVE | DOJ's Epstein Handling Under Fire: 2019 Memo And Todd Blanche's Role Face Scrutiny ",
-   "since": "2026-12-25T08:05:54Z",
+   "id": "aQMRE-Mhi_E",
+   "t": "Urbi Et Orbi 2026 Live | Pope Leo XIV's Christmas Day Blessing From St Peter's Basilica, V",
+   "since": "2026-12-25T08:54:04Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -111,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ikxO3Dk9q38",
-   "t": "Trump on Cuba LIVE: 'Nobody Know...' US Military Action Could Topple Communist Leadership?",
-   "since": "2026-12-25T09:19:00Z",
+   "id": "rgP8qWEkLX4",
+   "t": "Christmas 2026 LIVE: Pope Leo XIV Leads Mass, Delivers Christmas Message to the World",
+   "since": "2026-12-25T10:24:52Z",
    "src": "Firstpost",
    "lang": "en"
   },
