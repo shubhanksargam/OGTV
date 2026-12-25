@@ -2,23 +2,23 @@
 const LIVE = {
  "news": [
   {
-   "id": "bGSVoo2z3K8",
-   "t": "Aaj Tak LIVE TV: Atal Bihari Vajpayee | Christmas | PM Modi | Rahul Gandhi | Winter Sessio",
-   "since": "2026-12-25T01:04:47Z",
+   "id": "nGtoZafQ2Dg",
+   "t": "Superfast News LIVE: bari khabren phataphat andaj men | UP Elections | PM Modi | Rahul Gan",
+   "since": "2026-12-25T01:20:35Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "-OS4wi0hzNg",
-   "t": "Top Hindi News Today LIVE: subah ki khabren | Headlines | 100 News | 25 December | Breakin",
-   "since": "2026-12-25T02:08:32Z",
+   "id": "OUvw715js4o",
+   "t": "CM Kamal Yojana 2026 Update LIVE: aaee dusri kist ki tarikh? | Second Installment Date | C",
+   "since": "2026-12-25T05:02:00Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "ykryVnBMseA",
-   "t": "Today Breaking News | Sunny Leone | Lawrence Shooter Encounter | Rahul | Akhilesh | Yogi |",
-   "since": "2026-12-25T02:39:18Z",
+   "id": "KInkDAp22j0",
+   "t": "Bangladesh Protest LIVE: bharat sarkar ka bahut bara phaisla | Sheikh Hasina Return",
+   "since": "2026-12-25T05:55:12Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,23 +30,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "gwR_Rt_vrqg",
-   "t": "Anupam Kher Row LIVE: anupam kher ke isi bayan se munbaee men macha baval! | Rahul Gandhi ",
-   "since": "2026-12-25T04:34:35Z",
+   "id": "ELZPSUlcFrM",
+   "t": "Lockdown In Bangladesh LIVE Updates: shekh hasina ki vapsi se pahle bangladesh men 48 ghan",
+   "since": "2026-12-25T05:54:01Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "l-rMSrTOQCE",
-   "t": "Sau Baat Ki Ek Baat with Kishore Ajwani Live: Rahul Gandhi Gaddar Row | Akhilesh | UP Elec",
-   "since": "2026-12-25T01:35:00Z",
+   "id": "Jj8iut3e3cs",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 25 December",
+   "since": "2026-12-25T05:08:56Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "GjOAIz6UTA8",
-   "t": "LIVE: Sashastra Seema Bal (SSB) Raising Day Ceremony",
-   "since": "2026-12-25T04:52:26Z",
+   "id": "2rq0YfF4tGc",
+   "t": "11 Baje LIVE : Cyber Crime par sarkar ka mega plan | Online pletphorm ki javabdehi tay hog",
+   "since": "2026-12-25T05:34:44Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -58,16 +58,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "JnVJ3drws9E",
-   "t": "LIVE: PM Modi Pays Tribute To Atal Bihari Vajpayee On His Birth Anniversary | India Today",
-   "since": "2026-12-25T04:04:45Z",
+   "id": "30bonQlNyPg",
+   "t": "LIVE: Sheikh Hasina's Dec 27 Return Plan Sparks Border Tension | Bangladesh News | India T",
+   "since": "2026-12-25T05:09:40Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "G6B8ki0BzMw",
-   "t": "Japan Earthquake LIVE: Megaquake Fears Intensify After Powerful 7.4 Tremor Off Hokkaido Co",
-   "since": "2026-12-25T01:23:24Z",
+   "id": "8iBLUs-McGw",
+   "t": "US-Iran War LIVE: Iran Unleashes Massive Missile Attack On US Bases In Kuwait | WION",
+   "since": "2026-12-24T09:22:16Z",
    "src": "WION",
    "lang": "en"
   },
@@ -79,18 +79,18 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "GSueBQAud9A",
-   "t": "LIVE: Trump's Accused | R*p* in Epstein File | Dems expose SHOCKING Detail | Russia | Isra",
-   "since": "2026-12-25T02:53:27Z",
+   "id": "OIByZ6D2JIE",
+   "t": "US House LIVE: Floor Proceedings December 24 | Epstein Files Vote | DOJ | Trump | US-Cuba ",
+   "since": "2026-12-24T16:04:44Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "igOqSl656CM",
-   "t": "Asansol Coal Mine Explosion LIVE : aasansol khadan hadsa ke reskyu opreshan ki dahlane val",
-   "since": "2026-12-25T03:55:06Z",
+   "id": "rKX3YFy0EBc",
+   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
+   "since": "2026-12-25T05:07:45Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -118,16 +118,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "G6B8ki0BzMw",
-   "t": "Japan Earthquake LIVE: Megaquake Fears Intensify After Powerful 7.4 Tremor Off Hokkaido Co",
-   "since": "2026-12-25T01:23:24Z",
+   "id": "8iBLUs-McGw",
+   "t": "US-Iran War LIVE: Iran Unleashes Massive Missile Attack On US Bases In Kuwait | WION",
+   "since": "2026-12-24T09:22:16Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "RqPFyexIv-U",
-   "t": "Vatican LIVE: Pope Leo XIV Celebrates Christmas Eve Mass At St. Peter's Basilica | Christm",
-   "since": "2026-12-25T03:09:41Z",
+   "id": "IKH4Kl2VuRI",
+   "t": "Santa Tracker 2026 LIVE Stream | Santa Claus Starts His Annual Journey Around The World | ",
+   "since": "2026-12-25T02:22:19Z",
    "src": "Mint",
    "lang": "en"
   },
