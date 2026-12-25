@@ -29,23 +29,23 @@
    "lang": "hi"
   },
   {
-   "id": "RYWH-gaGszs",
-   "t": "Anupam Kher Row LIVE: anupam kher ke isi bayan se munbaee men macha baval ! | Rahul Gandhi",
-   "since": "2026-12-25T01:35:27Z",
+   "id": "n6g_qlf4VX8",
+   "t": "Aaj Ki Taaza Khabar LIVE: PM Modi | Rahul Gandhi | 25 Dec 2026 | Delhi Fog | UP Election |",
+   "since": "2026-12-25T00:33:00Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "eMxT3iHHVNM",
-   "t": "Aaj Ki Taja Khabar LIVE : PM Modi | UP Election 2027 | Rahul Gandhi | CM Yogi | Parliament",
-   "since": "2026-12-24T23:30:22Z",
+   "id": "l-rMSrTOQCE",
+   "t": "Sau Baat Ki Ek Baat with Kishore Ajwani Live: Rahul Gandhi Gaddar Row | Akhilesh | UP Elec",
+   "since": "2026-12-25T01:35:00Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "vKb4UK2Vsu0",
-   "t": "Naya Savera LIVE : Atal Bihari Vajpayee ki jayanti aaj | Sushasan Diwas | Bharat Ratna | F",
-   "since": "2026-12-25T02:28:57Z",
+   "id": "LqzWteHPeFg",
+   "t": "LIVE: PM Modi Pays Floral Tributes to Atal Bihari Vajpayee at Sadaiv Atal",
+   "since": "2026-12-25T03:55:06Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -57,9 +57,9 @@
    "lang": "en"
   },
   {
-   "id": "1ZZWcLhJAr8",
-   "t": "LIVE: Afghanistan-Pakistan Tensions Escalate | Taliban Counterattacks, Deadly Explosion In",
-   "since": "2026-12-25T02:19:21Z",
+   "id": "vdPbiT_IhDc",
+   "t": "LIVE: INDIA Bloc Rift Deepens Over Rahul Gandhi's 'Gaddar' Remark | Congress | INDIA Bloc",
+   "since": "2026-12-25T03:55:35Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -71,16 +71,16 @@
    "lang": "en"
   },
   {
-   "id": "sMK6Sk2-vVI",
-   "t": "TRUMP'S IRAN ULTIMATUM LIVE | President Trump Warns Khamenei: 'Iran Will Be Wiped Off'",
-   "since": "2026-12-25T02:52:05Z",
+   "id": "2EeYa0tFwrk",
+   "t": "World News LIVE: US Declares Nuclear Emergency? | America On High Alert | Trump LIVE | US ",
+   "since": "2026-12-25T01:57:19Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "OIByZ6D2JIE",
-   "t": "US House LIVE: Floor Proceedings December 24 | Epstein Files Vote | DOJ | Trump | US-Cuba ",
-   "since": "2026-12-24T16:04:44Z",
+   "id": "GSueBQAud9A",
+   "t": "LIVE: Trump's Accused | R*p* in Epstein File | Dems expose SHOCKING Detail | Russia | Isra",
+   "since": "2026-12-25T02:53:27Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -92,20 +92,27 @@
    "since": "2026-12-25T01:20:23Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
+  },
+  {
+   "id": "EcmvYkdItOo",
+   "t": "Atal Bihari Vajpayee 102nd Birth Anniversary: atal bihari vajpeyi ki jayanti par vishesh L",
+   "since": "2026-12-25T04:04:38Z",
+   "src": "Zee Bihar Jharkhand",
+   "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "ZIXIA6rV1t8",
-   "t": "The Palki Sharma Show | December 24, 2026 | IGR | India Global Review",
-   "since": "2026-12-24T15:29:33Z",
+   "id": "OnN8tLR84ok",
+   "t": "The Palki Sharma Show LIVE: UAE Dumps Trump's Crypto Firm | Sheikh Hasina Sets Return Date",
+   "since": "2026-12-25T03:16:27Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "J1UT-Ne7Dho",
-   "t": "LIVE: When Senator Schiff Tore into Kash Patel Over FBI Scandals & Media Attacks | Recap 2",
-   "since": "2026-12-25T01:10:11Z",
+   "id": "tAhdcXz1caA",
+   "t": "VATICAN MASS LIVE: Pope Leo Delivers Blessings | Christmas 2026 | Vatican | Jesus | Pope L",
+   "since": "2026-12-25T03:30:34Z",
    "src": "Firstpost",
    "lang": "en"
   },
