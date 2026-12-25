@@ -2,72 +2,72 @@
 const LIVE = {
  "news": [
   {
-   "id": "NKlM82IdbOs",
-   "t": "LIVE: khaibar men Pakistan ki barhi mushkilen, kya tutne ki kagar par desh? | Khyber Crisi",
-   "since": "2026-12-25T14:03:31Z",
+   "id": "W6EtopF3mvE",
+   "t": "Black & White With Anjana Om Kashyap LIVE: Rahul Gandhi | Akhilesh Yadav | Bangladesh | Ja",
+   "since": "2026-12-25T15:23:56Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "6OQTpk0qbwc",
-   "t": "CM Yogi News LIVE: yogi ka chehra hatte hi BJP khatm? neta ke bayan se bhuchal! | Udaybhan",
-   "since": "2026-12-25T14:20:43Z",
+   "id": "xA3p7AVemzU",
+   "t": "Sandeep Chaudhary LIVE: NDA men bhi 'mahabharat'...anupriya naraj, nishad aahat! | UP Elec",
+   "since": "2026-12-25T13:36:42Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "x1_RCK0Gi5k",
-   "t": "Shekh hasina ki bangladesh vapsi? bordar se sidha LIVE | Sheikh Hasina Return | Bangladesh",
-   "since": "2026-12-25T12:09:54Z",
+   "id": "HTJCb2u_RZw",
+   "t": "Bharat Ki Baat Batata Hoon With Syed Suhail LIVE : gaddar par klesh, Rahul Vs Akhilesh! Sh",
+   "since": "2026-12-25T15:16:00Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "Kt3eg1cLEN0",
-   "t": "Coffee Par Kurukshetra LIVE | Saurav Sharma: kya yupi men yogi ne bari lid le li ? | Kamal",
-   "since": "2026-12-25T12:57:48Z",
+   "id": "ryMdDMZ4-es",
+   "t": "Aaj Ki Baat LIVE | Rajat Sharma : kya baink men aapka paisa surakshit hai? | Cyber Attack ",
+   "since": "2026-12-25T14:59:47Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "mL_rAMWjrro",
-   "t": "Sheikh Hasina Bangladesh Return LIVE: lo shekh hasina ki vapsi par ho gaya bara ailan! Tar",
-   "since": "2026-12-25T14:02:33Z",
+   "id": "LUqvClYsHwc",
+   "t": "Today Big Breaking News LIVE: PM Modi| BJP Jan Ashirwad Yatra| UP Election | Yogi| Rahul |",
+   "since": "2026-12-25T15:00:30Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "juVffeDFRjY",
-   "t": "Sau Baat Ki Ek Baat with Kishore Ajwani Live: Rahul Gandhi | UP Election | PM Modi | Chris",
-   "since": "2026-12-25T14:11:41Z",
+   "id": "5MTjW8TLf6g",
+   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode189 | PM Modi | Rahu",
+   "since": "2026-12-25T15:10:37Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "mJsNqS6DpVE",
-   "t": "LIVE: PM Modi addresses a webinar on Seva Doot Abhiyan",
-   "since": "2026-12-25T13:29:42Z",
+   "id": "IHCKN8TN6bI",
+   "t": "DECODE Live: Sudhir Chaudhary | Sheikh Hasina Bangladesh Return | Swathi Murder | INDI All",
+   "since": "2026-12-25T15:27:12Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "F3_YLBvadQA",
-   "t": "Padmaja Joshi LIVE: Congress-SP Seat Sharing | 'With Us Or Against Us | Akhilesh Yadav |Ra",
-   "since": "2026-12-25T14:26:38Z",
+   "id": "iVWaMNMy9ao",
+   "t": "LIVE: Cong-SP Seat News | Rahul Gandhi Snubs Akhilesh Yadav, His Party Fumes, Alliance On ",
+   "since": "2026-12-25T12:03:24Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "vdisXsYQIX4",
-   "t": "Coimbatore Techie Murder Case News Live: -CCTV Shows Swathi With Suspect Sanjay | WhatsApp",
-   "since": "2026-12-25T11:55:49Z",
+   "id": "D96Wrg4Zhxw",
+   "t": "Pakistan Army Chief Asim Munir Losing His Grip? Pakistan Army Faces Students Anger | Pesha",
+   "since": "2026-12-25T14:39:52Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "e-OCfCYVc4I",
-   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
-   "since": "2026-12-25T12:06:15Z",
+   "id": "g1Ye7ylunf0",
+   "t": "LIVE: Christmas Banking Nightmare: India's Banks Under Attack, Canada Runs Out of Cash | G",
+   "since": "2026-12-25T15:28:59Z",
    "src": "WION",
    "lang": "en"
   },
@@ -88,17 +88,10 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "C-lwZ9zohwY",
-   "t": "Asansol Mine Blast Rescue Operation LIVE : khadan hadse men maut ke aankron ne chaunkaya !",
-   "since": "2026-12-25T14:16:57Z",
+   "id": "RAf_8S_jWg4",
+   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
+   "since": "2026-12-25T14:50:39Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "h3lfrTMddy0",
-   "t": "Rahul Gandhi Gaddar Remark : rahul gandhi ke bayan par kohram | Akhilesh Yadav | RJD | NCP",
-   "since": "2026-12-25T14:26:51Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -111,23 +104,23 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "57T3rW5Z3aA",
-   "t": "LIVE: Trump Says He Will Approve Crackdown on China’s Access to Advanced AI Chips",
-   "since": "2026-12-25T13:29:07Z",
+   "id": "l6PqXtGkQ-Q",
+   "t": "The Palki Sharma Show | December 25, 2026 | IGR | India Global Review",
+   "since": "2026-12-25T15:29:17Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "Hw4zmCMmZpE",
-   "t": "LIVE: ‘DON'T THREATEN CUBA!’ China, Russia Warn Trump As Caribbean Tensions Rise | US News",
-   "since": "2026-12-25T12:48:26Z",
+   "id": "FBIQlT-IbY4",
+   "t": "LIVE: Hasina's Dec 28 Return Confirmed| Tarique's Big Test | Bangladesh Showdown | Vantage",
+   "since": "2026-12-25T15:27:12Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "e-OCfCYVc4I",
-   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
-   "since": "2026-12-25T12:06:15Z",
+   "id": "g1Ye7ylunf0",
+   "t": "LIVE: Christmas Banking Nightmare: India's Banks Under Attack, Canada Runs Out of Cash | G",
+   "since": "2026-12-25T15:28:59Z",
    "src": "WION",
    "lang": "en"
   },
