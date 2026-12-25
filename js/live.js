@@ -2,23 +2,23 @@
 const LIVE = {
  "news": [
   {
-   "id": "9GdBHP2Eeek",
-   "t": "LIVE: Khyber men dikha pakistan ke ant ka Trailer! kya tutne ki kagar par hai Pakistan? | ",
-   "since": "2026-12-25T10:28:28Z",
+   "id": "74CKw1HZOkg",
+   "t": "Hallabol With Anjana Om Kashyap LIVE: tisri bar satta men aaegi BJP? | PM Modi | CM Yogi |",
+   "since": "2026-12-25T12:25:35Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "TiJXy_b5YXI",
-   "t": "Chitra Tripathi LIVE: do mitron ka man 'main banunga PM'! | Akhilesh Yadav | Rahul Gandhi ",
-   "since": "2026-12-25T11:21:45Z",
+   "id": "o3C0BXCRHwQ",
+   "t": "Anupriya Patel News LIVE: bijepi se 'naraj' anupriya, gusse men sanjay nishad! kuchh bara ",
+   "since": "2026-12-25T11:49:41Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "ScSPk1DnJD4",
-   "t": "Shekh hasina ki bangladesh vapsi? bordar se sidha LIVE | Sheikh Hasina Return | Bangladesh",
-   "since": "2026-12-25T10:07:04Z",
+   "id": "d4o67F3iDdQ",
+   "t": "Bangladesh Protest LIVE: bharat sarkar ka bahut bara phaisla | Sheikh Hasina Return",
+   "since": "2026-12-25T12:18:06Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,37 +30,37 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "lRsxeBopKZ8",
-   "t": "Today Big Breaking News LIVE: PM Modi| BJP Jan Ashirwad Yatra| UP Election | Yogi| Rahul |",
-   "since": "2026-12-25T10:48:09Z",
+   "id": "Dlp2_KdSxQ0",
+   "t": "Sheikh Hasina Bangladesh Return Big News LIVE: bharat ke bordar par pahunche shekh hasina ",
+   "since": "2026-12-25T12:05:36Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "LcKZD6SVVts",
-   "t": "Goonj With Arpita Arya Live: Rahul Gandhi | Akhilesh Yadav | Gaddar Row | UP Election | Co",
-   "since": "2026-12-25T11:12:59Z",
+   "id": "rdZ-YiEOweQ",
+   "t": "Bhaiyaji Kahin with Prateek Trivedi Live: UP Election 2027 | Akhilesh Yadav | Rahul Gandhi",
+   "since": "2026-12-25T12:11:43Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "KXXyG4COy10",
-   "t": "5 Ki Panchayat LIVE: gathbandhan men rar...kaun gaddar, kaun vaphadar | Akhilesh Yadav | R",
-   "since": "2026-12-25T11:28:41Z",
+   "id": "mvl6lngV1_Q",
+   "t": "Charcha Me LIVE: DD News",
+   "since": "2026-12-25T12:29:15Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "Zd1_4nCwsLM",
-   "t": "NDTV LIVE: Christmas 2026 | US-Iran War | PM Modi | SP-Congress Alliance | Spicejet | Shei",
-   "since": "2026-12-25T01:28:40Z",
+   "id": "iVWaMNMy9ao",
+   "t": "LIVE: Cong-SP Seat News | Rahul Gandhi Snubs Akhilesh Yadav, His Party Fumes, Alliance On ",
+   "since": "2026-12-25T12:03:24Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "BbXbm6uoaww",
-   "t": "LIVE: Coimbatore Murder Case-CCTV Shows Swathi With Suspect Sanjay | India Today",
-   "since": "2026-12-25T03:37:55Z",
+   "id": "vdisXsYQIX4",
+   "t": "Coimbatore Techie Murder Case News Live: -CCTV Shows Swathi With Suspect Sanjay | WhatsApp",
+   "since": "2026-12-25T11:55:49Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "rgP8qWEkLX4",
-   "t": "Christmas 2026 LIVE: Pope Leo XIV Presides Over Mass at St Peter’s Basilica | Vatican Chri",
-   "since": "2026-12-25T10:24:52Z",
+   "id": "2B-_j5CKSwA",
+   "t": "LIVE: Trump Raises Offshoring Alarm For India's $100 Bn GCC Industry | Spotlight",
+   "since": "2026-12-25T12:29:16Z",
    "src": "Firstpost",
    "lang": "en"
   },
