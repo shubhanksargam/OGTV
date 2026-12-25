@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "lCenvZH6ylk",
-   "t": "Lockdown In Bangladesh LIVE Updates: shekh hasina ki vapsi se pahle bangladesh men hinsa j",
-   "since": "2026-12-25T07:39:47Z",
+   "id": "npvvLG98zSA",
+   "t": "Rahul Gandhi's Gaddar Remark Controversy: rahul gandhi ke bayan par kya bele Akhilesh Yada",
+   "since": "2026-12-25T08:08:00Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "SbJtNXqu1qc",
-   "t": "Bangladesh Protest LIVE: bhari baval! har taraph dahshat| Sheikh Hasina Return | India | I",
-   "since": "2026-12-25T07:14:26Z",
+   "id": "KInkDAp22j0",
+   "t": "Bangladesh Protest LIVE: bharat sarkar ka bahut bara phaisla | Sheikh Hasina Return",
+   "since": "2026-12-25T05:55:12Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,23 +30,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "8hFe0WfpqB4",
-   "t": "Lashkar Commander Killed LIVE: bharat ke dushmanon par kahar! lashkar ke aatankiyon ki mau",
-   "since": "2026-12-25T07:28:51Z",
+   "id": "Qdi8CLbv9Fs",
+   "t": "BOI Cyber Attack LIVE: baink oph indiya ke grahkon ko bara jhatka! dijital tranjaikshan ba",
+   "since": "2026-12-25T07:25:13Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "Jj8iut3e3cs",
+   "id": "Nth_9eK9K-g",
    "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 25 December",
-   "since": "2026-12-25T05:08:56Z",
+   "since": "2026-12-25T08:44:55Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "MlQ-0nVVNTE",
-   "t": "Mid Day Prime LIVE: yupi men BJP ka jan aashirvad abhiyan | 2027 chunav ki taiyari | DD Ne",
-   "since": "2026-12-25T07:28:18Z",
+   "id": "VJ1y9WShOK8",
+   "t": "News Punch LIVE : CM shubhendu ka ekshan rubel shekh ka enkauntar | DD News",
+   "since": "2026-12-25T08:28:31Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "NTCx00HqOPg",
-   "t": "LIVE: 'Gaddar' Graffiti At Anupam Kher's Office Sparks Row | Congress | India Today",
-   "since": "2026-12-25T06:55:20Z",
+   "id": "BbXbm6uoaww",
+   "t": "LIVE: Coimbatore Murder Case-CCTV Shows Swathi With Suspect Sanjay | India Today",
+   "since": "2026-12-25T03:37:55Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -79,18 +79,18 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "RkCkYkEs3Nc",
-   "t": "Nvidia AI Chips Diverted To China? Howard Lutnick Faces Bipartisan Grilling In US Senate |",
-   "since": "2026-12-25T05:04:06Z",
+   "id": "kZJBSjndR1U",
+   "t": "LIVE | DOJ's Epstein Handling Under Fire: 2019 Memo And Todd Blanche's Role Face Scrutiny ",
+   "since": "2026-12-25T08:05:54Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "I677esY_JI0",
-   "t": "CM Kamal Yojana Second Installment LIVE : CM kamal yojna ki dusri kist ke lie pura proses!",
-   "since": "2026-12-25T07:31:25Z",
+   "id": "xUwSO70jUY0",
+   "t": "CM Kamal Yojana Second Installment : 10 hajar khate men nahin aae to turant karo ye kam! P",
+   "since": "2026-12-25T08:03:59Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "IKH4Kl2VuRI",
-   "t": "Santa Tracker 2026 LIVE Stream | Santa Claus Starts His Annual Journey Around The World | ",
-   "since": "2026-12-25T02:22:19Z",
+   "id": "egodJx0hk5U",
+   "t": "LIVE: India's Banking Liquidity Crunch Hits Record ₹3.8 Lakh Crore! RBI Steps In | Sanjay ",
+   "since": "2026-12-25T08:31:08Z",
    "src": "Mint",
    "lang": "en"
   },
