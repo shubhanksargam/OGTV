@@ -23,16 +23,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "LSIdjTnLcxM",
-   "t": "Prahar LIVE: gujrat men akhilesh, 'gaddar' par rahul ko sidha sandesh! Rahul Gandhi | INDI",
-   "since": "2026-12-25T06:30:30Z",
+   "id": "_ErnratUtZw",
+   "t": "PM Modi on Atal Bihari Vajpayee Jayanti LIVE: atal ji ki jayanti par piem modi",
+   "since": "2026-12-25T04:01:31Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "w5zZmSPzm_c",
-   "t": "Today Big Breaking News LIVE : PM Modi | CM Yogi | Rahul Gandhi | UP Election |Top100 news",
-   "since": "2026-12-25T06:14:31Z",
+   "id": "eQ3uOddgOvU",
+   "t": "CM Kamal Yojana Big News LIVE: pahli kist ke bad ab dusra bara ailan! aaenge 20000? |PM Mo",
+   "since": "2026-12-25T06:51:18Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "8iBLUs-McGw",
-   "t": "US-Iran War LIVE: Iran Unleashes Massive Missile Attack On US Bases In Kuwait | WION",
-   "since": "2026-12-24T09:22:16Z",
+   "id": "ypryGhfYhMA",
+   "t": "Pakistan-Afghanistan Attack LIVE: Kabul Launches Revenge STRIKE As Cross-Border Strikes Es",
+   "since": "2026-12-25T01:14:52Z",
    "src": "WION",
    "lang": "en"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "OIByZ6D2JIE",
-   "t": "US House LIVE: Floor Proceedings December 24 | Epstein Files Vote | DOJ | Trump | US-Cuba ",
-   "since": "2026-12-24T16:04:44Z",
+   "id": "RkCkYkEs3Nc",
+   "t": "Nvidia AI Chips Diverted To China? Howard Lutnick Faces Bipartisan Grilling In US Senate |",
+   "since": "2026-12-25T05:04:06Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -111,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "8iBLUs-McGw",
-   "t": "US-Iran War LIVE: Iran Unleashes Massive Missile Attack On US Bases In Kuwait | WION",
-   "since": "2026-12-24T09:22:16Z",
+   "id": "ypryGhfYhMA",
+   "t": "Pakistan-Afghanistan Attack LIVE: Kabul Launches Revenge STRIKE As Cross-Border Strikes Es",
+   "since": "2026-12-25T01:14:52Z",
    "src": "WION",
    "lang": "en"
   },
