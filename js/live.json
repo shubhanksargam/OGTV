@@ -1,16 +1,16 @@
 {
  "news": [
   {
-   "id": "DHuLJeBownY",
-   "t": "AAJTAK 2 LIVE | 'gaddar' par gadar, sapa-kangres gathbandhan par ban aaee?| Rahul Gandhi| ",
-   "since": "2026-12-25T10:34:48Z",
+   "id": "9GdBHP2Eeek",
+   "t": "LIVE: Khyber men dikha pakistan ke ant ka Trailer! kya tutne ki kagar par hai Pakistan? | ",
+   "since": "2026-12-25T10:28:28Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "t6hl22q4ePU",
-   "t": "Akhilesh Yadav Name Reveal on Prime Minister LIVE: akhilesh ne PM banne ka kiya ailan | SP",
-   "since": "2026-12-25T08:35:32Z",
+   "id": "TiJXy_b5YXI",
+   "t": "Chitra Tripathi LIVE: do mitron ka man 'main banunga PM'! | Akhilesh Yadav | Rahul Gandhi ",
+   "since": "2026-12-25T11:21:45Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -29,17 +29,24 @@
    "lang": "hi"
   },
   {
-   "id": "eZDrjprVJ-o",
-   "t": "India's Enemy Killed In Pakistan LIVE: bharat ka dushman pakistan men dher! | India Vs Pak",
-   "since": "2026-12-25T10:20:37Z",
+   "id": "lRsxeBopKZ8",
+   "t": "Today Big Breaking News LIVE: PM Modi| BJP Jan Ashirwad Yatra| UP Election | Yogi| Rahul |",
+   "since": "2026-12-25T10:48:09Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "IHzQpdpHbfs",
-   "t": "Command Centre With Major Gaurav Arya LIVE: Pakistan Crisis | Balochistan | Bangladesh | A",
-   "since": "2026-12-25T10:15:45Z",
+   "id": "LcKZD6SVVts",
+   "t": "Goonj With Arpita Arya Live: Rahul Gandhi | Akhilesh Yadav | Gaddar Row | UP Election | Co",
+   "since": "2026-12-25T11:12:59Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "KXXyG4COy10",
+   "t": "5 Ki Panchayat LIVE: gathbandhan men rar...kaun gaddar, kaun vaphadar | Akhilesh Yadav | R",
+   "since": "2026-12-25T11:28:41Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -64,41 +71,48 @@
    "lang": "en"
   },
   {
-   "id": "2EeYa0tFwrk",
-   "t": "World News LIVE: US Declares Nuclear Emergency? | America On High Alert | Trump LIVE | US ",
-   "since": "2026-12-25T01:57:19Z",
+   "id": "skH4PIVuuKI",
+   "t": "Trump Executive Order LIVE: Christmas Eve Federal Office Closure Explained | US News | WOR",
+   "since": "2026-12-25T08:59:45Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "aQMRE-Mhi_E",
-   "t": "Urbi Et Orbi 2026 Live | Pope Leo XIV's Christmas Day Blessing From St Peter's Basilica, V",
-   "since": "2026-12-25T08:54:04Z",
+   "id": "Kjwp3FH7R_s",
+   "t": "King Charles LIVE: UK Royals Christmas at Sandringham | Queen Camilla, William, Kate Middl",
+   "since": "2026-12-25T10:21:16Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "xUwSO70jUY0",
-   "t": "CM Kamal Yojana Second Installment : 10 hajar khate men nahin aae to turant karo ye kam! P",
-   "since": "2026-12-25T08:03:59Z",
+   "id": "DQTSJIyQdAU",
+   "t": "Asansol Coal Mine Explosion LIVE : aasansol khadan hadsa ke reskyu opreshan ki dahlane val",
+   "since": "2026-12-25T11:16:52Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "CUI6PtJPsvE",
-   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 25 December | Break",
-   "since": "2026-12-25T04:20:15Z",
+   "id": "OnegxjVwhAU",
+   "t": "Irfan Ansari On CM Yogi: CM yogi par irphan ka prahar | Irfan Ansari Controversy",
+   "since": "2026-12-25T11:29:28Z",
+   "src": "Zee Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "gyvxWlmg8pE",
+   "t": "Breaking News: Triple Murder Case ke aaropi Gautam Kumar ke ghar chala buldojar LIVE | Bih",
+   "since": "2026-12-25T11:31:17Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "OnN8tLR84ok",
-   "t": "The Palki Sharma Show LIVE: UAE Dumps Trump's Crypto Firm | Sheikh Hasina Sets Return Date",
-   "since": "2026-12-25T03:16:27Z",
+   "id": "gXSqd_qZ4zU",
+   "t": "China MoFA Briefing LIVE: China Warns of Retaliation Over Trump's New Chip Bill | Donald T",
+   "since": "2026-12-25T11:33:48Z",
    "src": "IGR",
    "lang": "en"
   },
