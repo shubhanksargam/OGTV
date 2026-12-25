@@ -23,16 +23,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "9Xq3ErAwuYQ",
-   "t": "Aaj Ka Rashifal, 25 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
-   "since": "2026-12-25T01:54:05Z",
+   "id": "_ErnratUtZw",
+   "t": "PM Modi on Atal Bihari Vajpayee Jayanti LIVE: atal ji ki jayanti par piem modi",
+   "since": "2026-12-25T04:01:31Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "n6g_qlf4VX8",
-   "t": "Aaj Ki Taaza Khabar LIVE: PM Modi | Rahul Gandhi | 25 Dec 2026 | Delhi Fog | UP Election |",
-   "since": "2026-12-25T00:33:00Z",
+   "id": "gwR_Rt_vrqg",
+   "t": "Anupam Kher Row LIVE: anupam kher ke isi bayan se munbaee men macha baval! | Rahul Gandhi ",
+   "since": "2026-12-25T04:34:35Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "LqzWteHPeFg",
-   "t": "LIVE: PM Modi Pays Floral Tributes to Atal Bihari Vajpayee at Sadaiv Atal",
-   "since": "2026-12-25T03:55:06Z",
+   "id": "GjOAIz6UTA8",
+   "t": "LIVE: Sashastra Seema Bal (SSB) Raising Day Ceremony",
+   "since": "2026-12-25T04:52:26Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "vdPbiT_IhDc",
-   "t": "LIVE: INDIA Bloc Rift Deepens Over Rahul Gandhi's 'Gaddar' Remark | Congress | INDIA Bloc",
-   "since": "2026-12-25T03:55:35Z",
+   "id": "JnVJ3drws9E",
+   "t": "LIVE: PM Modi Pays Tribute To Atal Bihari Vajpayee On His Birth Anniversary | India Today",
+   "since": "2026-12-25T04:04:45Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -88,17 +88,17 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "1NHTyBHOY5Y",
-   "t": "Iran America War LIVE : eeran amerika yuddh ka bara apdet ! | Trump | Netanyahu | Gadi Eis",
-   "since": "2026-12-25T01:20:23Z",
+   "id": "igOqSl656CM",
+   "t": "Asansol Coal Mine Explosion LIVE : aasansol khadan hadsa ke reskyu opreshan ki dahlane val",
+   "since": "2026-12-25T03:55:06Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "EcmvYkdItOo",
-   "t": "Atal Bihari Vajpayee 102nd Birth Anniversary: atal bihari vajpeyi ki jayanti par vishesh L",
-   "since": "2026-12-25T04:04:38Z",
-   "src": "Zee Bihar Jharkhand",
+   "id": "CUI6PtJPsvE",
+   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 25 December | Break",
+   "since": "2026-12-25T04:20:15Z",
+   "src": "ABP Bihar",
    "lang": "hi"
   }
  ],
@@ -111,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "tAhdcXz1caA",
-   "t": "VATICAN MASS LIVE: Pope Leo Delivers Blessings | Christmas 2026 | Vatican | Jesus | Pope L",
-   "since": "2026-12-25T03:30:34Z",
+   "id": "9ZNN2HaHzhE",
+   "t": "CHRISTMAS 2026 LIVE: Celebrations Around The World | Midnight Mass, Festive Lights & Globa",
+   "since": "2026-12-25T04:21:36Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "IKH4Kl2VuRI",
-   "t": "Santa Tracker 2026 LIVE Stream | Santa Claus Starts His Annual Journey Around The World | ",
-   "since": "2026-12-25T02:22:19Z",
+   "id": "RqPFyexIv-U",
+   "t": "Vatican LIVE: Pope Leo XIV Celebrates Christmas Eve Mass At St. Peter's Basilica | Christm",
+   "since": "2026-12-25T03:09:41Z",
    "src": "Mint",
    "lang": "en"
   },
