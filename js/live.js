@@ -2,51 +2,51 @@
 const LIVE = {
  "news": [
   {
-   "id": "74CKw1HZOkg",
-   "t": "Hallabol With Anjana Om Kashyap LIVE: tisri bar satta men aaegi BJP? | PM Modi | CM Yogi |",
-   "since": "2026-12-25T12:25:35Z",
+   "id": "9GdBHP2Eeek",
+   "t": "LIVE: Khyber men dikha pakistan ke ant ka Trailer! kya tutne ki kagar par hai Pakistan? | ",
+   "since": "2026-12-25T10:28:28Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "o3C0BXCRHwQ",
-   "t": "Anupriya Patel News LIVE: bijepi se 'naraj' anupriya, gusse men sanjay nishad! kuchh bara ",
-   "since": "2026-12-25T11:49:41Z",
+   "id": "q7ysU6LxJnM",
+   "t": "Sandeep Chaudhary LIVE: Akhilesh Yadav ka 'gita gyan'..thamega SP-kangres men ghamasan? | ",
+   "since": "2026-12-25T13:28:21Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "d4o67F3iDdQ",
-   "t": "Bangladesh Protest LIVE: bharat sarkar ka bahut bara phaisla | Sheikh Hasina Return",
-   "since": "2026-12-25T12:18:06Z",
+   "id": "qtTHgmBqnss",
+   "t": "Aaj Ki Taaza Khabar LIVE : Lawrence Shooter Encounter | Sunny Leone | Rahul | Akhilesh | Y",
+   "since": "2026-12-25T10:44:41Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "wetYPtL6T5k",
-   "t": "UP Election 2027 Survey LIVE: kya kahta hai UP ka sarve? CM Yogi | PM Modi",
-   "since": "2026-12-25T09:10:59Z",
+   "id": "Kt3eg1cLEN0",
+   "t": "Coffee Par Kurukshetra LIVE | Saurav Sharma: kya yupi men yogi ne bari lid le li ? | Kamal",
+   "since": "2026-12-25T12:57:48Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "Dlp2_KdSxQ0",
-   "t": "Sheikh Hasina Bangladesh Return Big News LIVE: bharat ke bordar par pahunche shekh hasina ",
-   "since": "2026-12-25T12:05:36Z",
+   "id": "mjCYqaGm12g",
+   "t": "Sheikh Hasina Bangladesh Return LIVE: shekh hasina ko lene ke lie bharatke bordar par pahu",
+   "since": "2026-12-25T12:46:46Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "rdZ-YiEOweQ",
-   "t": "Bhaiyaji Kahin with Prateek Trivedi Live: UP Election 2027 | Akhilesh Yadav | Rahul Gandhi",
-   "since": "2026-12-25T12:11:43Z",
+   "id": "Iq23HWhfx0E",
+   "t": "Aar Paar With Rubika Liyaquat LIVE : NaseeruddinShah | Dhurandhar Controversy | Dhurandhar",
+   "since": "2026-12-25T13:16:31Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "mvl6lngV1_Q",
-   "t": "Charcha Me LIVE: DD News",
-   "since": "2026-12-25T12:29:15Z",
+   "id": "mJsNqS6DpVE",
+   "t": "LIVE: PM Modi addresses a webinar on Seva Doot Abhiyan",
+   "since": "2026-12-25T13:29:42Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -88,17 +88,10 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "DQTSJIyQdAU",
-   "t": "Asansol Coal Mine Explosion LIVE : aasansol khadan hadsa ke reskyu opreshan ki dahlane val",
-   "since": "2026-12-25T11:16:52Z",
+   "id": "pwf_JQRU51g",
+   "t": "Aaj Ki Taaja Khabar LIVE : aaj ki bari khabren | Rahul Gandhi | UP Election 2027 | PM Modi",
+   "since": "2026-12-25T12:38:04Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "OnegxjVwhAU",
-   "t": "Irfan Ansari On CM Yogi: CM yogi par irphan ka prahar | Irfan Ansari Controversy",
-   "since": "2026-12-25T11:29:28Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -111,16 +104,16 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "gXSqd_qZ4zU",
-   "t": "China MoFA Briefing LIVE: China Warns of Retaliation Over Trump's New Chip Bill | Donald T",
-   "since": "2026-12-25T11:33:48Z",
+   "id": "-zE5v3SCNsk",
+   "t": "Russia Ukraine War LIVE: Several Injured in Strikes on Ukraine's Zaporizhzhia | IGR",
+   "since": "2026-12-25T13:03:39Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "2B-_j5CKSwA",
-   "t": "LIVE: Trump Raises Offshoring Alarm For India's $100 Bn GCC Industry | Spotlight",
-   "since": "2026-12-25T12:29:16Z",
+   "id": "Hw4zmCMmZpE",
+   "t": "LIVE: ‘DON'T THREATEN CUBA!’ China, Russia Warn Trump As Caribbean Tensions Rise | US News",
+   "since": "2026-12-25T12:48:26Z",
    "src": "Firstpost",
    "lang": "en"
   },
