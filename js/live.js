@@ -2,16 +2,16 @@
 const LIVE = {
  "news": [
   {
-   "id": "nGtoZafQ2Dg",
-   "t": "Superfast News LIVE: bari khabren phataphat andaj men | UP Elections | PM Modi | Rahul Gan",
-   "since": "2026-12-25T01:20:35Z",
+   "id": "-BF1H84KP98",
+   "t": "Sheikh Hasina Bangladesh Return: shekh hasina ki vatan vapsi se pahle 48 ghante lokdaun ka",
+   "since": "2026-12-25T05:16:22Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "OUvw715js4o",
-   "t": "CM Kamal Yojana 2026 Update LIVE: aaee dusri kist ki tarikh? | Second Installment Date | C",
-   "since": "2026-12-25T05:02:00Z",
+   "id": "XIbnuD3gk4U",
+   "t": "Mumbai Youth Congress Protest LIVE: pradarshan vali jagah se sidha | Rahul Gandhi | Anupam",
+   "since": "2026-12-25T06:39:01Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -23,31 +23,24 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "_ErnratUtZw",
-   "t": "PM Modi on Atal Bihari Vajpayee Jayanti LIVE: atal ji ki jayanti par piem modi",
-   "since": "2026-12-25T04:01:31Z",
+   "id": "LSIdjTnLcxM",
+   "t": "Prahar LIVE: gujrat men akhilesh, 'gaddar' par rahul ko sidha sandesh! Rahul Gandhi | INDI",
+   "since": "2026-12-25T06:30:30Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "ELZPSUlcFrM",
-   "t": "Lockdown In Bangladesh LIVE Updates: shekh hasina ki vapsi se pahle bangladesh men 48 ghan",
-   "since": "2026-12-25T05:54:01Z",
+   "id": "w5zZmSPzm_c",
+   "t": "Today Big Breaking News LIVE : PM Modi | CM Yogi | Rahul Gandhi | UP Election |Top100 news",
+   "since": "2026-12-25T06:14:31Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "Jj8iut3e3cs",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 25 December",
-   "since": "2026-12-25T05:08:56Z",
+   "id": "zJxEhbDzPlA",
+   "t": "LIVE : ram-krishn-kashi ka rath, kis or yupi ka path? | UP Election | Jan Ashirwad Yatra |",
+   "since": "2026-12-25T06:29:02Z",
    "src": "News18 India",
-   "lang": "hi"
-  },
-  {
-   "id": "2rq0YfF4tGc",
-   "t": "11 Baje LIVE : Cyber Crime par sarkar ka mega plan | Online pletphorm ki javabdehi tay hog",
-   "since": "2026-12-25T05:34:44Z",
-   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -58,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "30bonQlNyPg",
-   "t": "LIVE: Sheikh Hasina's Dec 27 Return Plan Sparks Border Tension | Bangladesh News | India T",
-   "since": "2026-12-25T05:09:40Z",
+   "id": "HOQIFV2PZGQ",
+   "t": "LIVE: 24-Year-Old Swati Murdered In Coimbatore,Boyfriend Sanjay On The Run | Police Intens",
+   "since": "2026-12-25T06:09:17Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -88,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "rKX3YFy0EBc",
-   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
-   "since": "2026-12-25T05:07:45Z",
+   "id": "BqX7tsc6QlA",
+   "t": "Aaj Ki Taaja Khabar LIVE : aaj ki bari khabren | Rahul Gandhi | UP Election 2027 | PM Modi",
+   "since": "2026-12-25T06:00:56Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
