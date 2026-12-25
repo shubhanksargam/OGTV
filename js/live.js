@@ -97,9 +97,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "l6PqXtGkQ-Q",
-   "t": "The Palki Sharma Show | December 25, 2026 | IGR | India Global Review",
-   "since": "2026-12-25T15:29:17Z",
+   "id": "57T3rW5Z3aA",
+   "t": "LIVE: Trump Says He Will Approve Crackdown on China’s Access to Advanced AI Chips",
+   "since": "2026-12-25T13:29:07Z",
    "src": "IGR",
    "lang": "en"
   },
