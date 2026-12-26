@@ -3,22 +3,22 @@ const LIVE = {
  "news": [
   {
    "id": "8paKX9jOPm0",
-   "t": "Halla Bol With Anjana Om Kashyap LIVE: BJP Mission 2027 ka plan taiyar! | Amit Shah | PM M",
+   "t": "LIVE: BJP Mission 2027 ka plan taiyar! | Amit Shah | PM Modi | RLD |Halla Bol With Anjana ",
    "since": "2026-12-26T12:24:52Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "cLkZMROKi14",
-   "t": "Chandigarh Nagar Nigam Election Results LIVE: jiti BJP, kangres ne manaya jashn!chunav men",
-   "since": "2026-12-26T12:07:45Z",
+   "id": "AvIF4QoWYI0",
+   "t": "Sheikh Hasina News LIVE: 28 disanbar ko kuchh bara hone vala hai!, bordar par sena ki tain",
+   "since": "2026-12-26T12:01:49Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "5-olRCQ4j8g",
-   "t": "AAP ko bara jhatka! BJP ne mari baji! | Chandigarh Result | Chandigarh Municipal Corporati",
-   "since": "2026-12-26T11:57:14Z",
+   "id": "8Naqf757HLk",
+   "t": "Shekh hasina ki bangladesh vapsi? bordar se sidha LIVE | Sheikh Hasina Return | Bangladesh",
+   "since": "2026-12-26T12:56:01Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,16 +30,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "it17z2O7efs",
+   "id": "DgLh9DsisYc",
    "t": "Today Big Breaking News LIVE: abhi 100 bari khabren LIVE | PM Modi| UP Election | Yogi | R",
-   "since": "2026-12-26T12:17:09Z",
+   "since": "2026-12-26T13:03:21Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "gkgHoTPLZJo",
-   "t": "Goonj with Arpita Aarya Live: UP Election | CM Yogi vs Akhilesh Yadav | PDA | BJP | UP Chu",
-   "since": "2026-12-26T11:12:27Z",
+   "id": "ZMsYbWzJiDM",
+   "t": "Aar Paar with Rubika Liyaquat Live: PM Modi | CM Yogi | Akhilesh Yadav | Rahul Gandhi | UP",
+   "since": "2026-12-26T13:17:56Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "vOveSNm-lQ4",
-   "t": "Chandigarh Election Results LIVE: BJP-SAD Alliance Secures 18 Seats, AAP Reduced To Just 2",
-   "since": "2026-12-26T10:48:27Z",
+   "id": "opQwZCgGS04",
+   "t": "Chandigarh Civic Polls LIVE: Chandigarh Elections | BJP Leads, AAP Suffers Major Electoral",
+   "since": "2026-12-26T12:39:37Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -65,25 +65,18 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "zSqzTpSY050",
-   "t": "World News LIVE: US Declares Nuclear Emergency? | America On High Alert | Trump LIVE | US ",
-   "since": "2026-12-26T02:23:45Z",
-   "src": "Times Now",
-   "lang": "en"
-  },
-  {
-   "id": "Pu4UCBkxnoA",
-   "t": "US-IRAN WAR LIVE: Trump’s Major Iran War Announcement | US Military Options, Hormuz & Pete",
-   "since": "2026-12-26T08:20:33Z",
+   "id": "jUo0uPrmM6g",
+   "t": "US-Iran War LIVE: Trump's Iran Warning, Hormuz Crisis & Pete Hegseth Under Scrutiny | Live",
+   "since": "2026-12-26T12:36:28Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "RAMTwaNUTeE",
-   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
-   "since": "2026-12-26T12:00:33Z",
+   "id": "nhbTq31hWNw",
+   "t": "Today Top News LIVE : aaj ki bari khabren| Rahul Gandhi | CM Kamal Yojana| UP Election 202",
+   "since": "2026-12-26T12:34:25Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -118,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "LZcIaG4nsw4",
-   "t": "LIVE: America's Military Move Near Cuba! Warship Spotted Just 12 Km From Coast",
-   "since": "2026-12-26T07:18:16Z",
+   "id": "bXTBB8VNfrc",
+   "t": "Trump Eyes Cuba After Iran War; 'Taking Cuba' Remark Caught On Camera; US Warships Reach C",
+   "since": "2026-12-26T11:02:05Z",
    "src": "Mint",
    "lang": "en"
   },
