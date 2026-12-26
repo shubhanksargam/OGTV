@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "e97V0fe5X2A",
-   "t": "CM Kamal Yojana Installment LIVE: khate men nahin aae 10000? | PM Modi | CM Yogi | Breakin",
-   "since": "2026-12-26T00:58:04Z",
+   "id": "j3tgsLB3RNE",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 26 December",
+   "since": "2026-12-26T01:10:51Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "Jte1HSK4qb0",
-   "t": "Aaj Ki Taaza Khabar LIVE : BJP Jan Ashirwad Yatra | Yogi | Akhilesh | Rahul | Sheikh Hasin",
-   "since": "2026-12-26T00:41:09Z",
+   "id": "kQeVvb2lUkY",
+   "t": "Today Breaking News | Rahul | Akhilesh | Yogi | Bengal Encounter | Sheikh Hasina | Modi | ",
+   "since": "2026-12-26T00:53:43Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "laT-5Bm-5tA",
-   "t": "BOI Cyber Attack LIVE: baink oph indiya ke grahkon ko bara jhatka! dijital tranjaikshan ba",
-   "since": "2026-12-26T01:37:20Z",
+   "id": "uwKFWOYDKd8",
+   "t": "Today Big Breaking News LIVE: PM Modi| BJP Jan Ashirwad Yatra| UP Election | Yogi| Rahul |",
+   "since": "2026-12-26T01:35:11Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,46 +44,53 @@ const LIVE = {
    "lang": "hi"
   },
   {
+   "id": "denPmWJ2WGY",
+   "t": "Naya Savera LIVE : rashtriy mukhy sachiv sammelan aaj se | PM Modi karenge adhyakshata | D",
+   "since": "2026-12-26T02:28:46Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
    "id": "XWFQn1hakNc",
-   "t": "NDTV LIVE: Coimbatore Murder | PM Modi | UP Elections | Congress-SP Alliance | Rahul Gandh",
+   "t": "NDTV LIVE: Coimbatore Murder | PM Modi | UP Elections | Sheikh Hasina | Rahul Gandhi | Meg",
    "since": "2026-12-26T01:26:59Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "CUs6MJfeMxQ",
-   "t": "India Today LIVE: Meghalaya Mine Blast, Coimbatore Murder, Srinagar Snowfall, Sheikh Hasin",
-   "since": "2026-12-26T01:56:00Z",
+   "id": "rchaJdx2jLk",
+   "t": "LIVE: Coimbatore Murder Case | Prime Accused Sanjay Arrested In Goa | Swathi Case | India ",
+   "since": "2026-12-26T02:10:38Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "-UcIlsF1zVc",
-   "t": "LIVE | Hasina's Return Security Heightened at Border | Kataeb Hezbollah Claims Kuwait Atta",
-   "since": "2026-12-26T02:00:19Z",
+   "id": "G6B8ki0BzMw",
+   "t": "Japan Earthquake LIVE: Megaquake Fears Intensify After Powerful 7.4 Tremor Off Hokkaido Co",
+   "since": "2026-12-25T01:23:24Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "aC1IxQnQKGU",
-   "t": "Donald Trump LIVE: 'Lockdown Now' | Immediate Order Sends Shockwaves Across Nation | US Ne",
-   "since": "2026-12-26T01:39:15Z",
+   "id": "zSqzTpSY050",
+   "t": "World News LIVE: US Declares Nuclear Emergency? | America On High Alert | Trump LIVE | US ",
+   "since": "2026-12-26T02:23:45Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "gtOT98SIaOk",
-   "t": "Royal Christmas 2026: King Charles, Prince William & Kate Attend Christmas Service at Sand",
-   "since": "2026-12-26T00:20:46Z",
+   "id": "CSF1uX-PCsM",
+   "t": "Trump, Epstein & Russia: What Do the Newly Released Documents Reveal? | Explosive Claims |",
+   "since": "2026-12-26T02:53:47Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "myeu3ac_kV0",
-   "t": "CM Kamal Yojana Second Installment LIVE : CM kamal yojna ki dusri kist ke lie pura proses!",
-   "since": "2026-12-26T01:36:14Z",
+   "id": "Ezm-qTEVWwM",
+   "t": "Iran America War LIVE : eeran amerika yuddh ka bara apdet ! | Trump | Netanyahu | Gadi Eis",
+   "since": "2026-12-26T01:09:02Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -97,9 +104,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "l6PqXtGkQ-Q",
-   "t": "The Palki Sharma Show | December 25, 2026 | IGR | India Global Review",
-   "since": "2026-12-25T15:29:17Z",
+   "id": "57T3rW5Z3aA",
+   "t": "LIVE: Trump Says He Will Approve Crackdown on China’s Access to Advanced AI Chips",
+   "since": "2026-12-25T13:29:07Z",
    "src": "IGR",
    "lang": "en"
   },
@@ -111,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "-UcIlsF1zVc",
-   "t": "LIVE | Hasina's Return Security Heightened at Border | Kataeb Hezbollah Claims Kuwait Atta",
-   "since": "2026-12-26T02:00:19Z",
+   "id": "G6B8ki0BzMw",
+   "t": "Japan Earthquake LIVE: Megaquake Fears Intensify After Powerful 7.4 Tremor Off Hokkaido Co",
+   "since": "2026-12-25T01:23:24Z",
    "src": "WION",
    "lang": "en"
   },
