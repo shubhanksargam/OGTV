@@ -1,23 +1,23 @@
 {
  "news": [
   {
-   "id": "dJNL3B6uExM",
-   "t": "LIVE: Sheikh Hasina ki vapsi ki ghoshna se Bangladesh men halchal | Awami League | Decembe",
-   "since": "2026-12-26T13:59:45Z",
+   "id": "1Q3E-CJ8CpU",
+   "t": "Bharat-bangladesh bordar se LIVE | Sheikh Hasina Return | Bangladesh Crisis | Awami League",
+   "since": "2026-12-26T10:42:24Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "CGl3hEuzWMM",
-   "t": "Sandeep Chaudhary LIVE: aarakshan par aar-par...vipaksh ki 'mandal' lalkar? | UP Election ",
-   "since": "2026-12-26T13:28:12Z",
+   "id": "U80hfQLAr-U",
+   "t": "Chandigarh Nagar Nigam Election Results LIVE: kangres ka dhamaka,bhajpa ko jhatka! jiti li",
+   "since": "2026-12-26T15:17:44Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "_pbIfH07Gq0",
-   "t": "Chandigarh Election Counting Live: chandigarh men phans gaya pench!|Nagar Nigam Chunav | B",
-   "since": "2026-12-26T13:59:41Z",
+   "id": "iB3xKFuIy9c",
+   "t": "Bharat Ki Baat Batata Hoon With Syed Suhail LIVE : nae sal men sona girega ya uchhlega? | ",
+   "since": "2026-12-26T15:16:10Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -29,23 +29,30 @@
    "lang": "hi"
   },
   {
-   "id": "xkwTKDFanLw",
-   "t": "Big News On Sheikh Hasina Bangladesh Return LIVE: lo shekh hasina ke bangladeshvapsi par a",
-   "since": "2026-12-26T14:07:38Z",
+   "id": "xt47yaUkyTQ",
+   "t": "Cuba US Conflict Big News LIVE : ek aur desh par hamla karenge tranp.. nae ailan ne hila d",
+   "since": "2026-12-26T13:37:53Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "ZMsYbWzJiDM",
-   "t": "Aar Paar with Rubika Liyaquat Live: PM Modi | CM Yogi | Akhilesh Yadav | Rahul Gandhi | UP",
-   "since": "2026-12-26T13:17:56Z",
+   "id": "j6dWDINVD74",
+   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode 190 | PM Modi | Rah",
+   "since": "2026-12-26T15:20:47Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "XWFQn1hakNc",
-   "t": "NDTV LIVE: Coimbatore Murder | Meghalaya Blast | PM Modi | UP Election | Sheikh Hasina |Ra",
-   "since": "2026-12-26T01:26:59Z",
+   "id": "qMNr7WRJe2M",
+   "t": "LIVE News Night: chandigarh men AAP saf, kya sanket de raha panjab? | Chandigarh Election ",
+   "since": "2026-12-26T14:29:16Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "cyzvMYy0HOE",
+   "t": "Politics Zindabad LIVE | Rahul's 'Gaddar' Remark, Akhilesh Yadav's Warning: Is INDIA Bloc ",
+   "since": "2026-12-26T14:36:38Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -57,16 +64,16 @@
    "lang": "en"
   },
   {
-   "id": "e-OCfCYVc4I",
-   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
-   "since": "2026-12-25T12:06:15Z",
+   "id": "ylWHhiUXYGg",
+   "t": "Pakistan-Afghanistan War LIVE: Kabul Launches Retaliatory Strikes As Border Conflict Inten",
+   "since": "2026-12-26T14:16:46Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "sZ7jzv-qGSw",
-   "t": "BREAKING Live: White House Showdown Brewing? Trump, Rubio and Vance at the Centre of Atten",
-   "since": "2026-12-26T14:11:00Z",
+   "id": "2_mcy9MqK3c",
+   "t": "Breaking News LIVE: US Will Strike Iran ‘Tonight', US Military On Stand By | Trump | World",
+   "since": "2026-12-26T15:08:33Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -80,17 +87,10 @@
  ],
  "bihar": [
   {
-   "id": "998dLJa12HI",
-   "t": "Asansol Coal Mine Explosion LIVE : aasansol khadan hadsa ke reskyu opreshan ki dahlane val",
-   "since": "2026-12-26T14:01:29Z",
+   "id": "gvt_wA2McFA",
+   "t": "Iran America War LIVE: eeran amerika yuddh ka bara apdet ! | Trump | Netanyahu | Houthi | ",
+   "since": "2026-12-26T11:36:24Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "_EV33p3H3HA",
-   "t": "IPS vikas vaibhav EXCLUSIVE: bihar ko badalne ka liya sankalp, yuvaon se ki khas apil! LIV",
-   "since": "2026-12-26T14:27:41Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -110,9 +110,9 @@
    "lang": "en"
   },
   {
-   "id": "x_lSoonndUc",
-   "t": "LIVE: ‘India Won't Stop Her!’ Sheikh Hasina May Return To Bangladesh On December 28",
-   "since": "2026-12-26T12:31:24Z",
+   "id": "-NLQBULpXfE",
+   "t": "LIVE: US Warship Near Cuba! Trump Says Military Action Could Be Decided Soon | US CUBA LAT",
+   "since": "2026-12-26T14:46:54Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -124,9 +124,9 @@
    "lang": "en"
   },
   {
-   "id": "bXTBB8VNfrc",
-   "t": "Trump Eyes Cuba After Iran War; 'Taking Cuba' Remark Caught On Camera; US Warships Reach C",
-   "since": "2026-12-26T11:02:05Z",
+   "id": "erxAZstfRSg",
+   "t": "Marco Rubio Outlines Trump's Iran Strategy, Addresses Regime Change & Nuclear Threat | US ",
+   "since": "2026-12-26T14:28:46Z",
    "src": "Mint",
    "lang": "en"
   },
