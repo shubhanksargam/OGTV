@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "yortSe54WIY",
-   "t": "Top Hindi News Today LIVE: subah ki khabren | Headlines | 100 News | 26 December | Breakin",
-   "since": "2026-12-26T02:17:40Z",
+   "id": "BJgnIz7valQ",
+   "t": "CM Kamal Yojana Installment LIVE: khate men nahin aae 10000? | PM Modi | CM Yogi | Breakin",
+   "since": "2026-12-26T05:39:03Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -23,29 +23,36 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "wFszDUBAmUE",
-   "t": "Aaj Ka Rashifal, 26 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
-   "since": "2026-12-26T01:57:29Z",
+   "id": "EtjdzGQjIpo",
+   "t": "Abhi Abhi LIVE : chandigarh ka rujhan, dabav men BJP, kangres ya man ? Punjab Latest Polit",
+   "since": "2026-12-26T05:33:46Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "laT-5Bm-5tA",
+   "id": "GbWQBxcqAEo",
    "t": "BOI Cyber Attack LIVE: baink oph indiya ke grahkon ko bara jhatka! dijital tranjaikshan ba",
-   "since": "2026-12-26T01:37:20Z",
+   "since": "2026-12-26T05:49:37Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "aI95HVVvn-A",
-   "t": "Asansol Mine Blast Live Update : khadan men phanse majduron ke parijnon ki aapbiti, 36 sha",
-   "since": "2026-12-26T04:46:09Z",
+   "id": "xCBCcco-Dm8",
+   "t": "Chandigarh MC Results LIVE: chandigarh ke 14 vardon ke natie aae, 8 men BJP to 4 men jiti ",
+   "since": "2026-12-26T05:46:53Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
+   "id": "kBjmW0LTTPo",
+   "t": "11 Baje LIVE : Akhilesh Yadav ka 'ahir PM' vala danv | BJP ka palatvar | Ahir Community | ",
+   "since": "2026-12-26T05:30:22Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
    "id": "XWFQn1hakNc",
-   "t": "NDTV LIVE: Coimbatore Murder | PM Modi | UP Elections | Sheikh Hasina | Rahul Gandhi | Meg",
+   "t": "NDTV LIVE: Coimbatore Murder | Meghalaya Blast | PM Modi | UP Election | Sheikh Hasina |Ra",
    "since": "2026-12-26T01:26:59Z",
    "src": "NDTV 24x7",
    "lang": "en"
@@ -58,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "G6B8ki0BzMw",
-   "t": "Japan Earthquake LIVE: Megaquake Fears Intensify After Powerful 7.4 Tremor Off Hokkaido Co",
-   "since": "2026-12-25T01:23:24Z",
+   "id": "ypryGhfYhMA",
+   "t": "Pakistan-Afghanistan Attack LIVE: Kabul Launches Revenge STRIKE As Cross-Border Strikes Es",
+   "since": "2026-12-25T01:14:52Z",
    "src": "WION",
    "lang": "en"
   },
@@ -81,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "hvDMfSqWRXk",
-   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
-   "since": "2026-12-26T04:36:49Z",
+   "id": "KLsa9tr6IYs",
+   "t": "CM Kamal Yojana Second Installment LIVE : CM kamal yojna ki dusri kist ke lie pura proses!",
+   "since": "2026-12-26T05:17:34Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -111,16 +118,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "G6B8ki0BzMw",
-   "t": "Japan Earthquake LIVE: Megaquake Fears Intensify After Powerful 7.4 Tremor Off Hokkaido Co",
-   "since": "2026-12-25T01:23:24Z",
+   "id": "ypryGhfYhMA",
+   "t": "Pakistan-Afghanistan Attack LIVE: Kabul Launches Revenge STRIKE As Cross-Border Strikes Es",
+   "since": "2026-12-25T01:14:52Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "saditGr918M",
-   "t": "LIVE: AI Could Wipe Out Humanity? OpenAI, Meta, Anthropic Grilled In Explosive Hearing | R",
-   "since": "2026-12-26T02:58:37Z",
+   "id": "TRW5eBWoDbA",
+   "t": "LIVE: YOUR MONEY AT RISK? Global Bank Cyberattack Scare Sends Shockwaves Worldwide",
+   "since": "2026-12-26T05:46:03Z",
    "src": "Mint",
    "lang": "en"
   },
