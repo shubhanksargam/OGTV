@@ -2,23 +2,23 @@
 const LIVE = {
  "news": [
   {
-   "id": "I88BuG2UouM",
-   "t": "Superfast News LIVE: bari khabren phataphat andaj men | UP Elections | PM Modi | Rahul Gan",
-   "since": "2026-12-26T01:44:06Z",
+   "id": "roWSH-cRE0k",
+   "t": "Chandigarh Municipal Corporation Election Results LIVE: chandigarh nagar nigam chunav ke n",
+   "since": "2026-12-26T08:45:30Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "xmE2JskwoZ8",
-   "t": "Chandigarh Election Breaking LIVE: kangres ne racha itihas? | AAP | BJP Leads | Congress |",
-   "since": "2026-12-26T07:35:13Z",
+   "id": "8CZqNCD_Nr8",
+   "t": "Congress vs BJP Clash In Chandigarh Election Results LIVE: voton ki ginti ke bichjashn shu",
+   "since": "2026-12-26T07:53:31Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "bQQB6z1SDuo",
-   "t": "Kangres ki bari jit! racha itihas? | Chandigarh Result | Chandigarh Municipal Corporation ",
-   "since": "2026-12-26T09:33:59Z",
+   "id": "wy2u30rfixY",
+   "t": "Chandigarh Election Counting Live: chandigarh men phans gaya pench!|Nagar Nigam Chunav | B",
+   "since": "2026-12-26T10:29:42Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -37,16 +37,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "0FCJzya4rKc",
-   "t": "Chandigarh MC Election Result LIVE : nagar nigam chunav men BJP ki aandhi,AAP-Congress ka ",
-   "since": "2026-12-26T06:32:38Z",
+   "id": "AdRqM_8fqyI",
+   "t": "Chandigarh MC Election Result LIVE : BJP-Congress men takkar! | AAP | Arvind Kejriwal | To",
+   "since": "2026-12-26T07:47:09Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "J7QuZz8kzFE",
-   "t": "LIVE: Raksha Mantri Rajnath Singh Graces Veer Baal Diwas Programme at Bharat Mandapam, New",
-   "since": "2026-12-26T09:01:50Z",
+   "id": "mV-gufXmqY4",
+   "t": "LIVE Game On: ti20 siriz aaj se shuru | IND Vs South Africa Women T20 Series | Ronaldo",
+   "since": "2026-12-26T09:59:25Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -99,13 +99,6 @@ const LIVE = {
    "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 26 December | Break",
    "since": "2026-12-26T04:52:37Z",
    "src": "ABP Bihar",
-   "lang": "hi"
-  },
-  {
-   "id": "EkyYPjur-Xo",
-   "t": "Bihar ke shikshakon ko karna hoga ye kam,nahin to rukega pramoshan,abhi-abhi CK anil ne ja",
-   "since": "2026-12-26T08:46:15Z",
-   "src": "Kashish News",
    "lang": "hi"
   }
  ],
