@@ -2,37 +2,37 @@
 const LIVE = {
  "news": [
   {
-   "id": "1Q3E-CJ8CpU",
-   "t": "Bharat-bangladesh bordar se LIVE | Sheikh Hasina Return | Bangladesh Crisis | Awami League",
-   "since": "2026-12-26T10:42:24Z",
+   "id": "8paKX9jOPm0",
+   "t": "Halla Bol With Anjana Om Kashyap LIVE: BJP Mission 2027 ka plan taiyar! | Amit Shah | PM M",
+   "since": "2026-12-26T12:24:52Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "SgN3O6Xengs",
-   "t": "Chandigarh Election Result LIVE: jo bijepi ne nahin socha tha vo kangres ne kar dikhaya, j",
-   "since": "2026-12-26T11:14:06Z",
+   "id": "cLkZMROKi14",
+   "t": "Chandigarh Nagar Nigam Election Results LIVE: jiti BJP, kangres ne manaya jashn!chunav men",
+   "since": "2026-12-26T12:07:45Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "wy2u30rfixY",
-   "t": "Chandigarh Election Counting Live: chandigarh men phans gaya pench!|Nagar Nigam Chunav | B",
-   "since": "2026-12-26T10:29:42Z",
+   "id": "5-olRCQ4j8g",
+   "t": "AAP ko bara jhatka! BJP ne mari baji! | Chandigarh Result | Chandigarh Municipal Corporati",
+   "since": "2026-12-26T11:57:14Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "xd2F0veTFM0",
-   "t": "🔴 UP Ka Muqabla LIVE: yogi ko haitrik ka 'aashirvad' milega ? Uttar Pradesh Chunav | Indi",
-   "since": "2026-12-26T11:28:11Z",
+   "id": "c33fr2X6FRw",
+   "t": "Kahani Kursi Ki LIVE: 5 stet men chunavi tiktik, modi ke kya task end tips? PM Modi | BJP ",
+   "since": "2026-12-26T07:29:32Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "q55gtpwEFCk",
-   "t": "Sheikh Hasina Bangladesh Return LIVE: dophar hote hi aa gaee shekh hasina ko lekar buri kh",
-   "since": "2026-12-26T07:50:10Z",
+   "id": "it17z2O7efs",
+   "t": "Today Big Breaking News LIVE: abhi 100 bari khabren LIVE | PM Modi| UP Election | Yogi | R",
+   "since": "2026-12-26T12:17:09Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -41,13 +41,6 @@ const LIVE = {
    "t": "Goonj with Arpita Aarya Live: UP Election | CM Yogi vs Akhilesh Yadav | PDA | BJP | UP Chu",
    "since": "2026-12-26T11:12:27Z",
    "src": "News18 India",
-   "lang": "hi"
-  },
-  {
-   "id": "mZRwX664hLY",
-   "t": "LIVE Rashtra Manch: chandigarh men BJP...ab panjab ki bari! | Chandigarh Nagar Nikay Elect",
-   "since": "2026-12-26T11:28:40Z",
-   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -88,17 +81,10 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "k43nQZvCTkM",
-   "t": "Asansol Mine Blast Rescue Operation LIVE : khadan hadse men maut ke aankron ne chaunkaya !",
-   "since": "2026-12-26T09:23:34Z",
+   "id": "RAMTwaNUTeE",
+   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
+   "since": "2026-12-26T12:00:33Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "KOOHAHe6XLk",
-   "t": "Anand Mohan Surrender: sarendar ke pahle aanand mohan ka saval ! LIVE | Supreme Court | Pa",
-   "since": "2026-12-26T11:27:05Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
