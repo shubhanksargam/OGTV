@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "KrShYR_EYZI",
-   "t": "LIVE: Pakistan men harkanp, phauj par uthe saval! kya bikhar jaega pakistan? | Khyber Pakh",
-   "since": "2026-12-25T17:22:46Z",
+   "id": "JAohQNbiYCE",
+   "t": "Aaj Tak LIVE TV: PM Modi | Sheikh Hasina | NDA vs INDIA | Akhilesh Yadav | Rahul Gandhi | ",
+   "since": "2026-12-26T01:07:38Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -23,16 +23,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "VGQ4xzFZDAE",
-   "t": "Aaj Ki Badi Khabar LIVE: UP Election 2027 | PM Modi | BJP Jan Ashirwad Yatra | Punjab Elec",
-   "since": "2026-12-26T00:52:10Z",
+   "id": "wFszDUBAmUE",
+   "t": "Aaj Ka Rashifal, 26 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
+   "since": "2026-12-26T01:57:29Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "KlOk7msyu5k",
-   "t": "Aaj Ki Taaza Khabar LIVE : PM Modi| BJP Jan Ashirwad Yatra| UP Election 2027| Yogi| Rahul|",
-   "since": "2026-12-26T00:25:54Z",
+   "id": "laT-5Bm-5tA",
+   "t": "BOI Cyber Attack LIVE: baink oph indiya ke grahkon ko bara jhatka! dijital tranjaikshan ba",
+   "since": "2026-12-26T01:37:20Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,37 +44,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "DhVZTuOKTXA",
-   "t": "LIVE: Sringaar Aarti of Prabhu Shri Ram Lalla from Ram Janmabhoomi, Ayodhya | 26th Decembe",
-   "since": "2026-12-26T00:59:27Z",
-   "src": "DD News",
-   "lang": "hi"
-  },
-  {
-   "id": "EPJ-GKh3NIA",
-   "t": "NORAD SANTA TRACKER 2026 LIVE 🎅 | Where Is Santa Claus Right Now? Track Santa's Christmas",
-   "since": "2026-12-25T15:19:30Z",
+   "id": "XWFQn1hakNc",
+   "t": "NDTV LIVE: Coimbatore Murder | PM Modi | UP Elections | Congress-SP Alliance | Rahul Gandh",
+   "since": "2026-12-26T01:26:59Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "3DSZUyf5rJw",
-   "t": "Live: Awami League Announces Sheikh Hasina's Return Date | Bangladesh | Dhaka | Benapole L",
-   "since": "2026-12-25T17:58:35Z",
+   "id": "CUs6MJfeMxQ",
+   "t": "India Today LIVE: Meghalaya Mine Blast, Coimbatore Murder, Srinagar Snowfall, Sheikh Hasin",
+   "since": "2026-12-26T01:56:00Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "G6B8ki0BzMw",
-   "t": "Japan Earthquake LIVE: Megaquake Fears Intensify After Powerful 7.4 Tremor Off Hokkaido Co",
-   "since": "2026-12-25T01:23:24Z",
+   "id": "-UcIlsF1zVc",
+   "t": "LIVE | Hasina's Return Security Heightened at Border | Kataeb Hezbollah Claims Kuwait Atta",
+   "since": "2026-12-26T02:00:19Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "yrG5ANgAc8o",
-   "t": "Trump Executive Order LIVE: Christmas Eve Federal Office Closure Explained | US News | WOR",
-   "since": "2026-12-26T01:06:50Z",
+   "id": "aC1IxQnQKGU",
+   "t": "Donald Trump LIVE: 'Lockdown Now' | Immediate Order Sends Shockwaves Across Nation | US Ne",
+   "since": "2026-12-26T01:39:15Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,10 +81,17 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "jMUleKLPQb4",
-   "t": "Today Top News LIVE : aaj ki bari khabren| CM Kamal Yojana | Rahul Gandhi| UP Election 202",
-   "since": "2026-12-26T01:05:50Z",
+   "id": "myeu3ac_kV0",
+   "t": "CM Kamal Yojana Second Installment LIVE : CM kamal yojna ki dusri kist ke lie pura proses!",
+   "since": "2026-12-26T01:36:14Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "gyvxWlmg8pE",
+   "t": "Breaking News: Triple Murder Case ke aaropi Gautam Kumar ke ghar chala buldojar LIVE | Bih",
+   "since": "2026-12-25T11:31:17Z",
+   "src": "ABP Bihar",
    "lang": "hi"
   }
  ],
@@ -111,16 +111,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "G6B8ki0BzMw",
-   "t": "Japan Earthquake LIVE: Megaquake Fears Intensify After Powerful 7.4 Tremor Off Hokkaido Co",
-   "since": "2026-12-25T01:23:24Z",
+   "id": "-UcIlsF1zVc",
+   "t": "LIVE | Hasina's Return Security Heightened at Border | Kataeb Hezbollah Claims Kuwait Atta",
+   "since": "2026-12-26T02:00:19Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "3791pYnojCU",
-   "t": "LIVE: BANKS COULD GO OFFLINE? Countries Urge People To Keep Emergency Cash At Home",
-   "since": "2026-12-25T08:01:45Z",
+   "id": "zU6lRCjn3Ks",
+   "t": "Russia-Ukraine LIVE: CHRISTMAS PEACE SHATTERED? Putin's Pre-Truce Assault Kills 20 Across ",
+   "since": "2026-12-26T01:56:51Z",
    "src": "Mint",
    "lang": "en"
   },
