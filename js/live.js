@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "C0UpYFq6W7Q",
-   "t": "Chandigarh Election Result LIVE: phainal natija? palat gaee puri baji!LIVE | Chandigarh Ne",
-   "since": "2026-12-26T08:28:11Z",
+   "id": "bQQB6z1SDuo",
+   "t": "Kangres ki bari jit! racha itihas? | Chandigarh Result | Chandigarh Municipal Corporation ",
+   "since": "2026-12-26T09:33:59Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "A1xcfBEq_bU",
-   "t": "News Punch LIVE : DD News",
-   "since": "2026-12-26T08:28:19Z",
+   "id": "J7QuZz8kzFE",
+   "t": "LIVE: Raksha Mantri Rajnath Singh Graces Veer Baal Diwas Programme at Bharat Mandapam, New",
+   "since": "2026-12-26T09:01:50Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -79,18 +79,18 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "CSF1uX-PCsM",
-   "t": "Trump, Epstein & Russia: What Do the Newly Released Documents Reveal? | Explosive Claims |",
-   "since": "2026-12-26T02:53:47Z",
+   "id": "Pu4UCBkxnoA",
+   "t": "US-IRAN WAR LIVE: Trump’s Major Iran War Announcement | US Military Options, Hormuz & Pete",
+   "since": "2026-12-26T08:20:33Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "eV3f8EMXQ5E",
-   "t": "CM Kamal Yojana Second Installment LIVE : CM kamal yojna ki dusri kist ke lie pura proses!",
-   "since": "2026-12-26T07:29:23Z",
+   "id": "jQMp9hsbCEQ",
+   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
+   "since": "2026-12-26T08:42:06Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -99,6 +99,13 @@ const LIVE = {
    "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 26 December | Break",
    "since": "2026-12-26T04:52:37Z",
    "src": "ABP Bihar",
+   "lang": "hi"
+  },
+  {
+   "id": "EkyYPjur-Xo",
+   "t": "Bihar ke shikshakon ko karna hoga ye kam,nahin to rukega pramoshan,abhi-abhi CK anil ne ja",
+   "since": "2026-12-26T08:46:15Z",
+   "src": "Kashish News",
    "lang": "hi"
   }
  ],
