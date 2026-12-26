@@ -2,51 +2,51 @@
 const LIVE = {
  "news": [
   {
-   "id": "I88BuG2UouM",
-   "t": "Superfast News LIVE: bari khabren phataphat andaj men | UP Elections | PM Modi | Rahul Gan",
-   "since": "2026-12-26T01:44:06Z",
+   "id": "JAohQNbiYCE",
+   "t": "Aaj Tak LIVE TV: PM Modi | Sheikh Hasina | NDA vs INDIA | Akhilesh Yadav | Rahul Gandhi | ",
+   "since": "2026-12-26T01:07:38Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "BJgnIz7valQ",
-   "t": "CM Kamal Yojana Installment LIVE: khate men nahin aae 10000? | PM Modi | CM Yogi | Breakin",
-   "since": "2026-12-26T05:39:03Z",
+   "id": "xmE2JskwoZ8",
+   "t": "Chandigarh Election Breaking LIVE: kangres ne racha itihas? | AAP | BJP Leads | Congress |",
+   "since": "2026-12-26T07:35:13Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "Rdu8VCQQ_0c",
-   "t": "Chandigarh Election Result LIVE: chandigarh men bara ulatpher?BJP ne palta danv!|Chandigar",
-   "since": "2026-12-26T06:28:51Z",
+   "id": "ZsU-P2_6jPM",
+   "t": "Chandigarh Election Result LIVE: kangres ne ura die sabke hosh? BJP-AAP ka kya huaa?|Chand",
+   "since": "2026-12-26T05:13:02Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "B5MSuSx5Vhg",
-   "t": "Prahar LIVE: panjab men 27 ka semiphainal, kaun nanbar-1? | Punjab Election 2027 | BJP Vs ",
-   "since": "2026-12-26T06:36:40Z",
+   "id": "c33fr2X6FRw",
+   "t": "Kahani Kursi Ki LIVE: 5 stet men chunavi tiktik, modi ke kya task end tips? PM Modi | BJP ",
+   "since": "2026-12-26T07:29:32Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "OrevRCYmVu0",
-   "t": "BOI Cyber Attack LIVE: baink oph indiya ke grahkon ko bara jhatka! dijital tranjaikshan ba",
-   "since": "2026-12-26T06:22:07Z",
+   "id": "m04s-HK740U",
+   "t": "BOI Cyber Attack LIVE: bara Cyber Attack...baink oph indiya ke grahkon ko tagra jhatka |Br",
+   "since": "2026-12-26T06:57:32Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "0FCJzya4rKc",
-   "t": "Chandigarh MC Election Result LIVE : nagar nigam chunav men BJP ki aandhi,AAP-Congress ka ",
-   "since": "2026-12-26T06:32:38Z",
+   "id": "_Ohh9XqXpJ4",
+   "t": "Chandigarh MC Election Result LIVE : bhajpa ka dabadba, 9 siten jitin, kangres ki 5 par ji",
+   "since": "2026-12-26T06:09:31Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "PACrqr2WIL0",
-   "t": "LIVE: President Droupadi Murmu Confers Pradhan Mantri Rashtriya Bal Puraskar",
-   "since": "2026-12-26T06:08:56Z",
+   "id": "uaRtHoR0q8w",
+   "t": "Mid Day Prime LIVE : Mission Mode men BJP | jan aashirvad yatraon se jansanpark tej | DD N",
+   "since": "2026-12-26T07:29:16Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "0Cb2_yJg9y8",
-   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
-   "since": "2026-12-26T06:39:12Z",
+   "id": "eV3f8EMXQ5E",
+   "t": "CM Kamal Yojana Second Installment LIVE : CM kamal yojna ki dusri kist ke lie pura proses!",
+   "since": "2026-12-26T07:29:23Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
