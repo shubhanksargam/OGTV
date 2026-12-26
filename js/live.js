@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "JAohQNbiYCE",
-   "t": "Aaj Tak LIVE TV: PM Modi | Sheikh Hasina | NDA vs INDIA | Akhilesh Yadav | Rahul Gandhi | ",
-   "since": "2026-12-26T01:07:38Z",
+   "id": "I88BuG2UouM",
+   "t": "Superfast News LIVE: bari khabren phataphat andaj men | UP Elections | PM Modi | Rahul Gan",
+   "since": "2026-12-26T01:44:06Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,30 +16,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ZsU-P2_6jPM",
-   "t": "Chandigarh Election Result LIVE: kangres ne ura die sabke hosh? BJP-AAP ka kya huaa?|Chand",
-   "since": "2026-12-26T05:13:02Z",
+   "id": "Rdu8VCQQ_0c",
+   "t": "Chandigarh Election Result LIVE: chandigarh men bara ulatpher?BJP ne palta danv!|Chandigar",
+   "since": "2026-12-26T06:28:51Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "EtjdzGQjIpo",
-   "t": "Abhi Abhi LIVE : chandigarh ka rujhan, dabav men BJP, kangres ya man ? Punjab Latest Polit",
-   "since": "2026-12-26T05:33:46Z",
+   "id": "B5MSuSx5Vhg",
+   "t": "Prahar LIVE: panjab men 27 ka semiphainal, kaun nanbar-1? | Punjab Election 2027 | BJP Vs ",
+   "since": "2026-12-26T06:36:40Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "bEKVIpkB-uE",
-   "t": "Afghanistan Attack On Pakistan Live: ghusa taliban, pakistani bordar par bhishan hamla...m",
-   "since": "2026-12-26T05:06:03Z",
+   "id": "OrevRCYmVu0",
+   "t": "BOI Cyber Attack LIVE: baink oph indiya ke grahkon ko bara jhatka! dijital tranjaikshan ba",
+   "since": "2026-12-26T06:22:07Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "xCBCcco-Dm8",
-   "t": "Chandigarh MC Results LIVE: chandigarh ke 14 vardon ke natie aae, 8 men BJP to 4 men jiti ",
-   "since": "2026-12-26T05:46:53Z",
+   "id": "0FCJzya4rKc",
+   "t": "Chandigarh MC Election Result LIVE : nagar nigam chunav men BJP ki aandhi,AAP-Congress ka ",
+   "since": "2026-12-26T06:32:38Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "kxpTmP2-OVI",
-   "t": "Asansol Mine Blast Rescue Operation LIVE : khadan hadse men maut ke aankron ne chaunkaya !",
-   "since": "2026-12-26T06:13:43Z",
+   "id": "0Cb2_yJg9y8",
+   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
+   "since": "2026-12-26T06:39:12Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
