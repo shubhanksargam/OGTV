@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "JAohQNbiYCE",
-   "t": "Aaj Tak LIVE TV: PM Modi | Sheikh Hasina | NDA vs INDIA | Akhilesh Yadav | Rahul Gandhi | ",
-   "since": "2026-12-26T01:07:38Z",
+   "id": "I88BuG2UouM",
+   "t": "Superfast News LIVE: bari khabren phataphat andaj men | UP Elections | PM Modi | Rahul Gan",
+   "since": "2026-12-26T01:44:06Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -37,9 +37,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "_Ohh9XqXpJ4",
-   "t": "Chandigarh MC Election Result LIVE : bhajpa ka dabadba, 9 siten jitin, kangres ki 5 par ji",
-   "since": "2026-12-26T06:09:31Z",
+   "id": "0FCJzya4rKc",
+   "t": "Chandigarh MC Election Result LIVE : nagar nigam chunav men BJP ki aandhi,AAP-Congress ka ",
+   "since": "2026-12-26T06:32:38Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "jQMp9hsbCEQ",
-   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
-   "since": "2026-12-26T08:42:06Z",
+   "id": "k43nQZvCTkM",
+   "t": "Asansol Mine Blast Rescue Operation LIVE : khadan hadse men maut ke aankron ne chaunkaya !",
+   "since": "2026-12-26T09:23:34Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
