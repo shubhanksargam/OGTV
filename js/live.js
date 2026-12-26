@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "RXq6Qk-vIZk",
-   "t": "Today Breaking News | Sunny Leone | Lawrence Shooter Encounter | Rahul | Akhilesh | Yogi |",
-   "since": "2026-12-25T16:57:10Z",
+   "id": "x44IOfrap00",
+   "t": "Shekh hasina par aaeeabhi-abhi chaunkane vali khabar! | LIVE | Sheikh Hasina Return | Bang",
+   "since": "2026-12-25T16:44:11Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -51,16 +51,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "vdisXsYQIX4",
-   "t": "Coimbatore Techie Murder Case News Live: -CCTV Shows Swathi With Suspect Sanjay | WhatsApp",
-   "since": "2026-12-25T11:55:49Z",
+   "id": "3DSZUyf5rJw",
+   "t": "Live: Awami League Announces Sheikh Hasina's Return Date | Bangladesh | Dhaka | Benapole L",
+   "since": "2026-12-25T17:58:35Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "G6B8ki0BzMw",
-   "t": "Japan Earthquake LIVE: Megaquake Fears Intensify After Powerful 7.4 Tremor Off Hokkaido Co",
-   "since": "2026-12-25T01:23:24Z",
+   "id": "e-OCfCYVc4I",
+   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
+   "since": "2026-12-25T12:06:15Z",
    "src": "WION",
    "lang": "en"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "LEUkmEZ-_iw",
-   "t": "LIVE | Jensen Huang Loses Cool in Fiery Senate Hearing Over Nvidia-China Chip Scandal | Tr",
-   "since": "2026-12-25T19:02:32Z",
+   "id": "gtOT98SIaOk",
+   "t": "Royal Christmas 2026: King Charles, Prince William & Kate Attend Christmas Service at Sand",
+   "since": "2026-12-26T00:20:46Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -111,16 +111,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "G6B8ki0BzMw",
-   "t": "Japan Earthquake LIVE: Megaquake Fears Intensify After Powerful 7.4 Tremor Off Hokkaido Co",
-   "since": "2026-12-25T01:23:24Z",
+   "id": "e-OCfCYVc4I",
+   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
+   "since": "2026-12-25T12:06:15Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "egodJx0hk5U",
-   "t": "LIVE: India's Banking Liquidity Crunch Hits Record ₹3.8 Lakh Crore! RBI Steps In | Sanjay ",
-   "since": "2026-12-25T08:31:08Z",
+   "id": "i0QeWloNdVU",
+   "t": "Pope Leo LIVE: Christmas 2026 At The Vatican! Pope Leo XIV Delivers Special Message To The",
+   "since": "2026-12-25T10:10:22Z",
    "src": "Mint",
    "lang": "en"
   },
