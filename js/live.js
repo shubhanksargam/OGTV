@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "AvIF4QoWYI0",
-   "t": "Sheikh Hasina News LIVE: 28 disanbar ko kuchh bara hone vala hai!, bordar par sena ki tain",
-   "since": "2026-12-26T12:01:49Z",
+   "id": "CGl3hEuzWMM",
+   "t": "Sandeep Chaudhary LIVE: aarakshan par aar-par...vipaksh ki 'mandal' lalkar? | UP Election ",
+   "since": "2026-12-26T13:28:12Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -62,6 +62,13 @@ const LIVE = {
    "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
    "since": "2026-12-25T12:06:15Z",
    "src": "WION",
+   "lang": "en"
+  },
+  {
+   "id": "zSqzTpSY050",
+   "t": "World News LIVE: US Declares Nuclear Emergency? | America On High Alert | Trump LIVE | US ",
+   "since": "2026-12-26T02:23:45Z",
+   "src": "Times Now",
    "lang": "en"
   },
   {
