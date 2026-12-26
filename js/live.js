@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ZsU-P2_6jPM",
-   "t": "Chandigarh Election Result LIVE: kangres ne ura die sabke hosh? BJP-AAP ka kya huaa?|Chand",
-   "since": "2026-12-26T05:13:02Z",
+   "id": "C0UpYFq6W7Q",
+   "t": "Chandigarh Election Result LIVE: phainal natija? palat gaee puri baji!LIVE | Chandigarh Ne",
+   "since": "2026-12-26T08:28:11Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "m04s-HK740U",
-   "t": "BOI Cyber Attack LIVE: bara Cyber Attack...baink oph indiya ke grahkon ko tagra jhatka |Br",
-   "since": "2026-12-26T06:57:32Z",
+   "id": "q55gtpwEFCk",
+   "t": "Sheikh Hasina Bangladesh Return LIVE: dophar hote hi aa gaee shekh hasina ko lekar buri kh",
+   "since": "2026-12-26T07:50:10Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "uaRtHoR0q8w",
-   "t": "Mid Day Prime LIVE : Mission Mode men BJP | jan aashirvad yatraon se jansanpark tej | DD N",
-   "since": "2026-12-26T07:29:16Z",
+   "id": "A1xcfBEq_bU",
+   "t": "News Punch LIVE : DD News",
+   "since": "2026-12-26T08:28:19Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -58,16 +58,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "CUs6MJfeMxQ",
-   "t": "India Today LIVE: Meghalaya Mine Blast, Coimbatore Murder, Srinagar Snowfall, Sheikh Hasin",
-   "since": "2026-12-26T01:56:00Z",
+   "id": "0Wan8ZG-MjM",
+   "t": "LIVE: Akhilesh Yadav Press Conference | SP Chief Addresses Media | Rahul Gandhi | Modi | I",
+   "since": "2026-12-26T08:04:36Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "ypryGhfYhMA",
-   "t": "Pakistan-Afghanistan Attack LIVE: Kabul Launches Revenge STRIKE As Cross-Border Strikes Es",
-   "since": "2026-12-25T01:14:52Z",
+   "id": "e-OCfCYVc4I",
+   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
+   "since": "2026-12-25T12:06:15Z",
    "src": "WION",
    "lang": "en"
   },
@@ -118,16 +118,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ypryGhfYhMA",
-   "t": "Pakistan-Afghanistan Attack LIVE: Kabul Launches Revenge STRIKE As Cross-Border Strikes Es",
-   "since": "2026-12-25T01:14:52Z",
+   "id": "e-OCfCYVc4I",
+   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
+   "since": "2026-12-25T12:06:15Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "TRW5eBWoDbA",
-   "t": "LIVE: YOUR MONEY AT RISK? Global Bank Cyberattack Scare Sends Shockwaves Worldwide",
-   "since": "2026-12-26T05:46:03Z",
+   "id": "sBZSgrK5V-4",
+   "t": "LIVE: 48 HOURS OF PEACE OVER! Russian Missiles Pound Kyiv As Ukraine War Intensifies",
+   "since": "2026-12-26T08:13:16Z",
    "src": "Mint",
    "lang": "en"
   },
