@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "j3tgsLB3RNE",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 26 December",
-   "since": "2026-12-26T01:10:51Z",
+   "id": "yortSe54WIY",
+   "t": "Top Hindi News Today LIVE: subah ki khabren | Headlines | 100 News | 26 December | Breakin",
+   "since": "2026-12-26T02:17:40Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -30,16 +30,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "1iOQ-gz4Dgo",
-   "t": "Sheikh Hasina Bangladesh Return LIVE: subah-subah aa gaee shekh hasina ko lekar buri khaba",
-   "since": "2026-12-26T01:31:20Z",
+   "id": "laT-5Bm-5tA",
+   "t": "BOI Cyber Attack LIVE: baink oph indiya ke grahkon ko bara jhatka! dijital tranjaikshan ba",
+   "since": "2026-12-26T01:37:20Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "Sb-bCJtfYzw",
-   "t": "Top News : PM Modi | Rahul Gandhi | CM Yogi | Akhilesh Yadav | UP Election 2027 | Latest N",
-   "since": "2026-12-25T23:59:59Z",
+   "id": "aI95HVVvn-A",
+   "t": "Asansol Mine Blast Live Update : khadan men phanse majduron ke parijnon ki aapbiti, 36 sha",
+   "since": "2026-12-26T04:46:09Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -81,16 +81,16 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "sShddqj-FIo",
-   "t": "CM Kamal Yojana Second Installment LIVE : CM kamal yojna ki dusri kist ke lie pura proses!",
-   "since": "2026-12-26T03:51:49Z",
+   "id": "hvDMfSqWRXk",
+   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
+   "since": "2026-12-26T04:36:49Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "gyvxWlmg8pE",
-   "t": "Breaking News: Triple Murder Case ke aaropi Gautam Kumar ke ghar chala buldojar LIVE | Bih",
-   "since": "2026-12-25T11:31:17Z",
+   "id": "rMzeC2n_cbg",
+   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 26 December | Break",
+   "since": "2026-12-26T04:52:37Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -104,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "L0wJdLMUIT4",
-   "t": "LIVE: 'Ready For Ground War': Iran Deploys Troops Killer Drones, Dares Israel and Trump | ",
-   "since": "2026-12-25T15:27:13Z",
+   "id": "DQ7z4B90IcY",
+   "t": "LIVE: Israel Protests Intensify, Police Clash with Crowds Blocking Jerusalem's Major Route",
+   "since": "2026-12-25T23:29:00Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "tZvY3pJbP2c",
-   "t": "LIVE: King Charles' AI Warning! 'Don't Let Technology Eclipse Humanity' In Christmas Addre",
-   "since": "2026-12-26T03:36:19Z",
+   "id": "saditGr918M",
+   "t": "LIVE: AI Could Wipe Out Humanity? OpenAI, Meta, Anthropic Grilled In Explosive Hearing | R",
+   "since": "2026-12-26T02:58:37Z",
    "src": "Mint",
    "lang": "en"
   },
