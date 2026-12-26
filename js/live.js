@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "U80hfQLAr-U",
-   "t": "Chandigarh Nagar Nigam Election Results LIVE: kangres ka dhamaka,bhajpa ko jhatka! jiti li",
-   "since": "2026-12-26T15:17:44Z",
+   "id": "CGl3hEuzWMM",
+   "t": "Sandeep Chaudhary LIVE: aarakshan par aar-par...vipaksh ki 'mandal' lalkar? | UP Election ",
+   "since": "2026-12-26T13:28:12Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "T9yquvd2eTo",
-   "t": "Today Big Breaking News LIVE: abhi 100 bari khabren LIVE | PM Modi| UP Election | Yogi | R",
-   "since": "2026-12-26T13:53:13Z",
+   "id": "xkwTKDFanLw",
+   "t": "Big News On Sheikh Hasina Bangladesh Return LIVE: lo shekh hasina ke bangladeshvapsi par a",
+   "since": "2026-12-26T14:07:38Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "cyzvMYy0HOE",
-   "t": "Politics Zindabad LIVE | Rahul's 'Gaddar' Remark, Akhilesh Yadav's Warning: Is INDIA Bloc ",
-   "since": "2026-12-26T14:36:38Z",
+   "id": "UyaDrjv39mQ",
+   "t": "Delhi Jama Masjid Firing LIVE: First CCTV Visuals of Suspected Gunmen Emerge | Exclusive",
+   "since": "2026-12-26T15:19:02Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
