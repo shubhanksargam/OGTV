@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "W6EtopF3mvE",
-   "t": "Black & White With Anjana Om Kashyap LIVE: Rahul Gandhi | Akhilesh Yadav | Bangladesh | Ja",
-   "since": "2026-12-25T15:23:56Z",
+   "id": "KrShYR_EYZI",
+   "t": "LIVE: Pakistan men harkanp, phauj par uthe saval! kya bikhar jaega pakistan? | Khyber Pakh",
+   "since": "2026-12-25T17:22:46Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -51,16 +51,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "3DSZUyf5rJw",
-   "t": "Live: Awami League Announces Sheikh Hasina's Return Date | Bangladesh | Dhaka | Benapole L",
-   "since": "2026-12-25T17:58:35Z",
+   "id": "vdisXsYQIX4",
+   "t": "Coimbatore Techie Murder Case News Live: -CCTV Shows Swathi With Suspect Sanjay | WhatsApp",
+   "since": "2026-12-25T11:55:49Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "e-OCfCYVc4I",
-   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
-   "since": "2026-12-25T12:06:15Z",
+   "id": "G6B8ki0BzMw",
+   "t": "Japan Earthquake LIVE: Megaquake Fears Intensify After Powerful 7.4 Tremor Off Hokkaido Co",
+   "since": "2026-12-25T01:23:24Z",
    "src": "WION",
    "lang": "en"
   },
@@ -111,16 +111,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "e-OCfCYVc4I",
-   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
-   "since": "2026-12-25T12:06:15Z",
+   "id": "G6B8ki0BzMw",
+   "t": "Japan Earthquake LIVE: Megaquake Fears Intensify After Powerful 7.4 Tremor Off Hokkaido Co",
+   "since": "2026-12-25T01:23:24Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "vOzuLKZtqqE",
-   "t": "LIVE | Britain's Royal Family Attends Traditional Christmas Morning Service At Sandringham",
-   "since": "2026-12-25T12:02:58Z",
+   "id": "egodJx0hk5U",
+   "t": "LIVE: India's Banking Liquidity Crunch Hits Record ₹3.8 Lakh Crore! RBI Steps In | Sanjay ",
+   "since": "2026-12-25T08:31:08Z",
    "src": "Mint",
    "lang": "en"
   },
