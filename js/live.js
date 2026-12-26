@@ -23,9 +23,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "PJ6g_M1xnEs",
-   "t": "Anupam Kher in Aap Ki Adalat LIVE: 'aap ki adalat' men anupam kher ka dhamakedar intravyu ",
-   "since": "2026-12-26T18:00:57Z",
+   "id": "c33fr2X6FRw",
+   "t": "Kahani Kursi Ki LIVE: 5 stet men chunavi tiktik, modi ke kya task end tips? PM Modi | BJP ",
+   "since": "2026-12-26T07:29:32Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -51,23 +51,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Oz8tdbrotlU",
-   "t": "Shah Rukh Khan's King Row LIVE: Protesters Burn Effigy Over Durga Puja Pandal Scene | SRK ",
-   "since": "2026-12-26T17:16:21Z",
+   "id": "vOveSNm-lQ4",
+   "t": "Chandigarh Election Results LIVE: BJP-SAD Alliance Secures 18 Seats, AAP Reduced To Just 2",
+   "since": "2026-12-26T10:48:27Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "e-OCfCYVc4I",
-   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
-   "since": "2026-12-25T12:06:15Z",
+   "id": "ylWHhiUXYGg",
+   "t": "Pakistan-Afghanistan War LIVE: Kabul Launches Retaliatory Strikes As Border Conflict Inten",
+   "since": "2026-12-26T14:16:46Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "2_mcy9MqK3c",
-   "t": "Breaking News LIVE: US Will Strike Iran ‘Tonight', US Military On Stand By | Trump | World",
-   "since": "2026-12-26T15:08:33Z",
+   "id": "p0uzFMJMAOA",
+   "t": "US Breaking News LIVE: Trump Drops Big Iran War Update During Turning Point Speech | World",
+   "since": "2026-12-26T17:14:10Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "TRW5eBWoDbA",
-   "t": "LIVE: YOUR MONEY AT RISK? Global Bank Cyberattack Scare Sends Shockwaves Worldwide",
-   "since": "2026-12-26T05:46:03Z",
+   "id": "LZcIaG4nsw4",
+   "t": "LIVE: America's Military Move Near Cuba! Warship Spotted Just 12 Km From Coast",
+   "since": "2026-12-26T07:18:16Z",
    "src": "Mint",
    "lang": "en"
   },
