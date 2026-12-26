@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "xt47yaUkyTQ",
-   "t": "Cuba US Conflict Big News LIVE : ek aur desh par hamla karenge tranp.. nae ailan ne hila d",
-   "since": "2026-12-26T13:37:53Z",
+   "id": "T9yquvd2eTo",
+   "t": "Today Big Breaking News LIVE: abhi 100 bari khabren LIVE | PM Modi| UP Election | Yogi | R",
+   "since": "2026-12-26T13:53:13Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "qMNr7WRJe2M",
-   "t": "LIVE News Night: chandigarh men AAP saf, kya sanket de raha panjab? | Chandigarh Election ",
-   "since": "2026-12-26T14:29:16Z",
+   "id": "EGuoGy5pKBw",
+   "t": "DECODE Live: Sudhir Chaudhary | Sheikh Hasina Bangladesh Return | CM Kamal Yojana |AI Futu",
+   "since": "2026-12-26T15:28:19Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "opQwZCgGS04",
-   "t": "Chandigarh Civic Polls LIVE: Chandigarh Elections | BJP Leads, AAP Suffers Major Electoral",
-   "since": "2026-12-26T12:39:37Z",
+   "id": "Wnh-q_-Z9q4",
+   "t": "KING Row LIVE: SRK, Siddharth Anand Tweet On King Controversy As Durga Puja Scene Is Remov",
+   "since": "2026-12-26T15:39:33Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "2_mcy9MqK3c",
-   "t": "Breaking News LIVE: US Will Strike Iran ‘Tonight', US Military On Stand By | Trump | World",
-   "since": "2026-12-26T15:08:33Z",
+   "id": "NbLzJRvUGIY",
+   "t": "US NEWS LIVE: Oval Office Emergency Broadcast, Trump Drops Historic White House Bombshell",
+   "since": "2026-12-26T16:15:56Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -104,9 +104,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "57T3rW5Z3aA",
-   "t": "LIVE: Trump Says He Will Approve Crackdown on China’s Access to Advanced AI Chips",
-   "since": "2026-12-25T13:29:07Z",
+   "id": "GmqKiVrQVt0",
+   "t": "The Palki Sharma Show LIVE: Sheikh Hasina Sets New Return Date | Hackers Target More India",
+   "since": "2026-12-26T05:30:12Z",
    "src": "IGR",
    "lang": "en"
   },
@@ -118,16 +118,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "e-OCfCYVc4I",
-   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
-   "since": "2026-12-25T12:06:15Z",
+   "id": "ylWHhiUXYGg",
+   "t": "Pakistan-Afghanistan War LIVE: Kabul Launches Retaliatory Strikes As Border Conflict Inten",
+   "since": "2026-12-26T14:16:46Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "erxAZstfRSg",
-   "t": "Marco Rubio Outlines Trump's Iran Strategy, Addresses Regime Change & Nuclear Threat | US ",
-   "since": "2026-12-26T14:28:46Z",
+   "id": "bXTBB8VNfrc",
+   "t": "Trump Eyes Cuba After Iran War; 'Taking Cuba' Remark Caught On Camera; US Warships Reach C",
+   "since": "2026-12-26T11:02:05Z",
    "src": "Mint",
    "lang": "en"
   },
