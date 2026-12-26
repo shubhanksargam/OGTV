@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "XKoN4BjoadU",
-   "t": "Bordar sil..bhayankar kilebandi! bangladesh se hosh urane vali khabar LIVE Sheikh Hasina R",
-   "since": "2026-12-26T17:38:23Z",
+   "id": "RqNDdqZ8BS0",
+   "t": "AAP ko bara jhatka! BJP ne mari baji! | Chandigarh Result | Chandigarh Municipal Corporati",
+   "since": "2026-12-26T18:15:32Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "4KiqwmFfGxA",
-   "t": "DNA LIVE : shahrukh ki 'king' par dharmik vivad ka vishleshan, jakarbarg ke 'chashme vale ",
-   "since": "2026-12-26T15:20:26Z",
+   "id": "zLnzU36IPZM",
+   "t": "Sheikh Hasina Return to Bangladesh LIVE : lo shekh hasina ke ailan ne sare pakistan ko hil",
+   "since": "2026-12-26T18:04:20Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "UyaDrjv39mQ",
-   "t": "Delhi Jama Masjid Firing LIVE: First CCTV Visuals of Suspected Gunmen Emerge | Exclusive",
-   "since": "2026-12-26T15:19:02Z",
+   "id": "cyzvMYy0HOE",
+   "t": "Politics Zindabad LIVE | Rahul's 'Gaddar' Remark, Akhilesh Yadav's Warning: Is INDIA Bloc ",
+   "since": "2026-12-26T14:36:38Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -72,18 +72,18 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "P_bBkCjv3BA",
-   "t": "Senate Hearing Live | Warren vs Jensen Huang | Nvidia CEO Grilled Over China Chip Smugglin",
-   "since": "2026-12-26T15:34:19Z",
+   "id": "lJvUhyG_y88",
+   "t": "Live: TRUMP-EPSTEIN BOMBSHELL | Ted Lieu's Video Showdown Resurfaces as DOJ Blocks Files",
+   "since": "2026-12-26T18:25:56Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "gvt_wA2McFA",
-   "t": "Iran America War LIVE: eeran amerika yuddh ka bara apdet ! | Trump | Netanyahu | Houthi | ",
-   "since": "2026-12-26T11:36:24Z",
+   "id": "80IUJXQ_YWI",
+   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
+   "since": "2026-12-26T18:09:33Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
