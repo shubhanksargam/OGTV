@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "NbLzJRvUGIY",
-   "t": "US NEWS LIVE: Oval Office Emergency Broadcast, Trump Drops Historic White House Bombshell",
-   "since": "2026-12-26T16:15:56Z",
+   "id": "2_mcy9MqK3c",
+   "t": "Breaking News LIVE: US Will Strike Iran ‘Tonight', US Military On Stand By | Trump | World",
+   "since": "2026-12-26T15:08:33Z",
    "src": "Times Now",
    "lang": "en"
   },
