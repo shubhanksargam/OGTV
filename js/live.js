@@ -2,23 +2,23 @@
 const LIVE = {
  "news": [
   {
-   "id": "M3f_G4IQyjI",
-   "t": "Sheikh Hasina Bangladesh Return News LIVE Updates: bangladesh ki sarkon par ghum rahe tain",
-   "since": "2026-12-27T09:06:26Z",
+   "id": "tSxy3JZJUKE",
+   "t": "Superfast News LIVE: bari khabren phataphat andaj men | Punjab Election | UP Elections | W",
+   "since": "2026-12-27T01:33:03Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "YSU5bhhQIKQ",
-   "t": "Sheikh Hasina Bangladesh Return LIVE: jal utha bangladesh, charon or aag! | Border Securit",
-   "since": "2026-12-27T09:02:02Z",
+   "id": "zCD1XME578I",
+   "t": "Chandigarh Nagar Nigam Election Results LIVE:12 sit par bijepi ki har ne badli hava! | Bre",
+   "since": "2026-12-27T10:17:15Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "uL-aWK5QJI8",
+   "id": "Xjs88PYdf9Q",
    "t": "Shekh hasina ki bangladesh vapsi? bordar se sidha LIVE | Sheikh Hasina Return | Bangladesh",
-   "since": "2026-12-27T08:59:14Z",
+   "since": "2026-12-27T09:37:38Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "K7NExxkqR_I",
-   "t": "Sheikh Hasina Bangladesh Return LIVE: 1 bajte hi shekh hasina par aaee chaunkane vali khab",
-   "since": "2026-12-27T08:03:49Z",
+   "id": "mcelEaTCz-M",
+   "t": "Sheikh Hasina Return Bangladesh LIVE : bharat-bangladesh bordar par pahunche shekh hasina ",
+   "since": "2026-12-27T10:07:59Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,16 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "XyR0m0VVD5k",
-   "t": "Nation 2 Nation LIVE: DD News",
-   "since": "2026-12-27T09:29:28Z",
-   "src": "DD News",
-   "lang": "hi"
-  },
-  {
-   "id": "kDl0xIEJsvM",
-   "t": "Sheikh Hasina Return LIVE: Sheikh Hasina's Return Live Updates, Bangladesh On High Alert |",
-   "since": "2026-12-27T03:04:19Z",
+   "id": "5xyTcTQBqoQ",
+   "t": "Sheikh Hasina In Kolkata LIVE: Bangladesh On High Alert | Sheikh Hasina News | Bangladesh ",
+   "since": "2026-12-27T10:07:55Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -65,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "pzhV8L7b2ko",
-   "t": "Bangladesh LIVE: Sheikh Hasina Vows Return to Dhaka, Says Death Warrant Won't Scare Her | ",
-   "since": "2026-12-26T14:25:41Z",
+   "id": "e-OCfCYVc4I",
+   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
+   "since": "2026-12-25T12:06:15Z",
    "src": "WION",
    "lang": "en"
   },
@@ -88,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "UyQ-lnTISxU",
-   "t": "Iran America War LIVE: eeran amerika yuddh ka bara apdet ! | Trump | Netanyahu | Houthi | ",
-   "since": "2026-12-27T07:57:58Z",
+   "id": "Eu7jwJucQjA",
+   "t": "Bihar Sharabbandi Update LIVE : bihar men nae sal se sharabbandi hogi khatm ? | Bihar liqu",
+   "since": "2026-12-27T09:33:14Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -118,16 +111,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "pzhV8L7b2ko",
-   "t": "Bangladesh LIVE: Sheikh Hasina Vows Return to Dhaka, Says Death Warrant Won't Scare Her | ",
-   "since": "2026-12-26T14:25:41Z",
+   "id": "e-OCfCYVc4I",
+   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
+   "since": "2026-12-25T12:06:15Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "pLKDbprlldk",
-   "t": "LIVE: Is Russia Preparing For Kaliningrad Showdown? GPS Jamming Rocks NATO's Eastern Flank",
-   "since": "2026-12-27T08:02:05Z",
+   "id": "CkurNo7tE0E",
+   "t": "Hakeem Jeffries Blasts Trump's Iran War, Links Conflict To America's Affordability Crisis ",
+   "since": "2026-12-27T10:15:46Z",
    "src": "Mint",
    "lang": "en"
   },
