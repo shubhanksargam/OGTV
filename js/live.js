@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "8xqPK77B8n8",
-   "t": "Chandigarh Nagar Nigam Election Results LIVE: kangres ko mile bije pise jyada vot, 12 sit ",
-   "since": "2026-12-27T11:17:25Z",
+   "id": "HXMu_Dhqwk8",
+   "t": "Sheikh Hasina Bangladesh Return LIVE: dilli se niklin shekh hasina, kolkata se sidhe LIVE ",
+   "since": "2026-12-27T11:08:08Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "g_aeQdX5-oM",
-   "t": "Big News On Sheikh Hasina Bangladesh Return LIVE : thori der men bangladesh pahunchegi she",
-   "since": "2026-12-27T10:41:40Z",
+   "id": "i0A1b36ZETQ",
+   "t": "Sheikh Hasina Return Bangladesh LIVE : lo shekh hasina ki vapsi par chaunkane vali khabar!",
+   "since": "2026-12-27T12:08:16Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,6 +44,13 @@ const LIVE = {
    "lang": "hi"
   },
   {
+   "id": "rBnuy29Klgw",
+   "t": "Rashtra Manch LIVE: \"gaddar\" pe \"gadar\" | Gaddar | Congress | Akhilesh Yadav | Samajwadi P",
+   "since": "2026-12-27T11:30:57Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
    "id": "5xyTcTQBqoQ",
    "t": "Sheikh Hasina In Kolkata LIVE: Bangladesh On High Alert | Sheikh Hasina News | Bangladesh ",
    "since": "2026-12-27T10:07:55Z",
@@ -51,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "lz-gIKoFmN8",
-   "t": "India Today LIVE: Sheikh Hasina's Return | J&K Avalanche | Meghalaya Mine Blast | PM Modi ",
-   "since": "2026-12-27T01:42:09Z",
+   "id": "c4cH2u07zyk",
+   "t": "Sheikh Hasina Return News LIVE: Awami League Plans Petrapole Entry, BSF And BGB On High Al",
+   "since": "2026-12-27T12:16:46Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -65,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "SjW9MrWKyzM",
-   "t": "LIVE | Trump Signs Secret Deal With Zeelensky Putin Goes In Shock | World News Live | Trum",
-   "since": "2026-12-27T03:07:48Z",
+   "id": "8zFYGcHh-IY",
+   "t": "US NEWS LIVE: Oval Office Emergency Broadcast, Trump Drops Historic White House Bombshell",
+   "since": "2026-12-27T10:53:51Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -81,17 +88,10 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "xTuZhf7YtGg",
-   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
-   "since": "2026-12-27T10:53:42Z",
+   "id": "2-8ynzSv0Lw",
+   "t": "Aaj Ki Taaja Khabar LIVE : aaj ki bari khabren | Chandigarh Election Result | Rahul Gandhi",
+   "since": "2026-12-27T11:13:50Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "RNP_w1HW6r4",
-   "t": "Liquor Ban Ends in Bihar : kya bihar men khatm hogi sharabbandi ? LIVE | Samrat Choudhary ",
-   "since": "2026-12-27T11:27:32Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -111,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "DDsQJHqArhA",
-   "t": "LIVE: Sheikh Hasina to Arrive in Kolkata! Bangladesh Return Plan Set for December 28",
-   "since": "2026-12-27T08:59:55Z",
+   "id": "KuqYKyoXY60",
+   "t": "LIVE: ‘HASINA'S RETURN PLAN!’ India, Bangladesh Hold Back-Channel Discussions",
+   "since": "2026-12-26T19:03:59Z",
    "src": "Firstpost",
    "lang": "en"
   },
