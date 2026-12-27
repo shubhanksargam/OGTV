@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "NR9dU-ECpYk",
-   "t": "Trump's US Military Order LIVE: “Be Prepared” Warning Sparks Questions | US News | WORLD N",
-   "since": "2026-12-27T12:05:00Z",
+   "id": "8zFYGcHh-IY",
+   "t": "US NEWS LIVE: Oval Office Emergency Broadcast, Trump Drops Historic White House Bombshell",
+   "since": "2026-12-27T10:53:51Z",
    "src": "Times Now",
    "lang": "en"
   },
