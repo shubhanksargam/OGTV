@@ -58,16 +58,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ylWHhiUXYGg",
-   "t": "Pakistan-Afghanistan War LIVE: Kabul Launches Retaliatory Strikes As Border Conflict Inten",
-   "since": "2026-12-26T14:16:46Z",
+   "id": "e-OCfCYVc4I",
+   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
+   "since": "2026-12-25T12:06:15Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "7gm_-SfHB7Q",
-   "t": "US NEWS LIVE: Massive Bombshell in Fiery Speech | Breaking News | TRUMP LIVE | IRAN",
-   "since": "2026-12-27T17:54:18Z",
+   "id": "NR9dU-ECpYk",
+   "t": "Trump's US Military Order LIVE: “Be Prepared” Warning Sparks Questions | US News | WORLD N",
+   "since": "2026-12-27T12:05:00Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -104,16 +104,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ylWHhiUXYGg",
-   "t": "Pakistan-Afghanistan War LIVE: Kabul Launches Retaliatory Strikes As Border Conflict Inten",
-   "since": "2026-12-26T14:16:46Z",
+   "id": "e-OCfCYVc4I",
+   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
+   "since": "2026-12-25T12:06:15Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "pLKDbprlldk",
-   "t": "LIVE: Is Russia Preparing For Kaliningrad Showdown? GPS Jamming Rocks NATO's Eastern Flank",
-   "since": "2026-12-27T08:02:05Z",
+   "id": "CkurNo7tE0E",
+   "t": "Hakeem Jeffries Blasts Trump's Iran War, Links Conflict To America's Affordability Crisis ",
+   "since": "2026-12-27T10:15:46Z",
    "src": "Mint",
    "lang": "en"
   },
