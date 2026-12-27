@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "3w0dsX7Pz5Y",
-   "t": "US NEWS LIVE | Trump’s Lockdown Bombshell, Is America Facing Another Major Shutdown Soon?",
-   "since": "2026-12-27T16:54:34Z",
+   "id": "7gm_-SfHB7Q",
+   "t": "US NEWS LIVE: Massive Bombshell in Fiery Speech | Breaking News | TRUMP LIVE | IRAN",
+   "since": "2026-12-27T17:54:18Z",
    "src": "Times Now",
    "lang": "en"
   },
