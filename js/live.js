@@ -16,16 +16,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "AvEDgOeICuE",
-   "t": "Bharat Ki Baat Batata Hoon With Syed Suhail LIVE : 10 hajar vali yojna, yogi ritarn ki gar",
-   "since": "2026-12-27T15:14:54Z",
+   "id": "xDQ-DsXG65g",
+   "t": "Shekh hasina, kolkata se sidha LIVE | bangladesh men 'takhtaplat'? | Sheikh Hasina | Bangl",
+   "since": "2026-12-27T16:27:47Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "RIlEef1Os-Q",
-   "t": "Sheikh Hasina Return To Bangladesh LIVE: bangladesh men takhtaplat 2.0 ka kauntdaun shuru!",
-   "since": "2026-12-27T15:44:21Z",
+   "id": "VO9jkHpXfGU",
+   "t": "Sheikh Hasina Return To Bangladesh LIVE: bangladesh bordar se sidha laiv, petrapol bordar ",
+   "since": "2026-12-27T13:45:20Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -111,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "CkurNo7tE0E",
-   "t": "Hakeem Jeffries Blasts Trump's Iran War, Links Conflict To America's Affordability Crisis ",
-   "since": "2026-12-27T10:15:46Z",
+   "id": "pLKDbprlldk",
+   "t": "LIVE: Is Russia Preparing For Kaliningrad Showdown? GPS Jamming Rocks NATO's Eastern Flank",
+   "since": "2026-12-27T08:02:05Z",
    "src": "Mint",
    "lang": "en"
   },
