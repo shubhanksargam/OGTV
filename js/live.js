@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "-GWASEZiR-M",
-   "t": "Sheikh Hasina Return News LIVE:shekh hasina vapsi kes men bharat ki entri! ure helikoptar!",
-   "since": "2026-12-27T14:35:36Z",
+   "id": "9wjCcOT5FVQ",
+   "t": "Sheikh Hasina News LIVE: kisi ko pata bhinhin chala aur shekh hasina bangladesh pahunchi? ",
+   "since": "2026-12-27T15:27:32Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -23,16 +23,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "VO9jkHpXfGU",
-   "t": "Sheikh Hasina Return To Bangladesh LIVE: bangladesh bordar se sidha laiv, petrapol bordar ",
-   "since": "2026-12-27T13:45:20Z",
+   "id": "RIlEef1Os-Q",
+   "t": "Sheikh Hasina Return To Bangladesh LIVE: bangladesh men takhtaplat 2.0 ka kauntdaun shuru!",
+   "since": "2026-12-27T15:44:21Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "vx04FWTo0ek",
-   "t": "Sheikh Hasina Bangladesh Return LIVE: shekh hasina ki vapsi? bordar par utri phors! LIVE T",
-   "since": "2026-12-27T15:47:45Z",
+   "id": "gzydL_VZntA",
+   "t": "Sheikh Hasina Bangladesh Return LIVE: bangladeshi bordar par shekh hasina ke lie bhayankar",
+   "since": "2026-12-27T16:40:19Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -65,16 +65,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "NR9dU-ECpYk",
-   "t": "Trump's US Military Order LIVE: “Be Prepared” Warning Sparks Questions | US News | WORLD N",
-   "since": "2026-12-27T12:05:00Z",
+   "id": "3w0dsX7Pz5Y",
+   "t": "US NEWS LIVE | Trump’s Lockdown Bombshell, Is America Facing Another Major Shutdown Soon?",
+   "since": "2026-12-27T16:54:34Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "UAfxjmXAvtg",
-   "t": "ISRAEL IN TURMOIL LIVE: Protesters Clash With Police, Highway Breached Fireworks, Water Ca",
-   "since": "2026-12-27T13:19:46Z",
+   "id": "oePvIKs88wg",
+   "t": "US News LIVE | New Developments In Howard Lutnick's Testimony | Trump | Epstein Files Row ",
+   "since": "2026-12-27T16:26:40Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -111,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "pLKDbprlldk",
-   "t": "LIVE: Is Russia Preparing For Kaliningrad Showdown? GPS Jamming Rocks NATO's Eastern Flank",
-   "since": "2026-12-27T08:02:05Z",
+   "id": "CkurNo7tE0E",
+   "t": "Hakeem Jeffries Blasts Trump's Iran War, Links Conflict To America's Affordability Crisis ",
+   "since": "2026-12-27T10:15:46Z",
    "src": "Mint",
    "lang": "en"
   },
