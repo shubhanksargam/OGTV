@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "9wjCcOT5FVQ",
-   "t": "Sheikh Hasina News LIVE: kisi ko pata bhinhin chala aur shekh hasina bangladesh pahunchi? ",
-   "since": "2026-12-27T15:27:32Z",
+   "id": "7bnled5Y5BA",
+   "t": "Sheikh Hasina News LIVE: bharat-bangladesh bordar sidhe LIVE, kuchh bara hone vala hai! | ",
+   "since": "2026-12-27T16:31:36Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -65,25 +65,25 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "3w0dsX7Pz5Y",
-   "t": "US NEWS LIVE | Trump’s Lockdown Bombshell, Is America Facing Another Major Shutdown Soon?",
-   "since": "2026-12-27T16:54:34Z",
+   "id": "8zFYGcHh-IY",
+   "t": "US NEWS LIVE: Oval Office Emergency Broadcast, Trump Drops Historic White House Bombshell",
+   "since": "2026-12-27T10:53:51Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "oePvIKs88wg",
-   "t": "US News LIVE | New Developments In Howard Lutnick's Testimony | Trump | Epstein Files Row ",
-   "since": "2026-12-27T16:26:40Z",
+   "id": "jmnezi50k_0",
+   "t": "Live: TRUMP-EPSTEIN BOMBSHELL | Ted Lieu's Video Showdown Resurfaces as DOJ Blocks Files",
+   "since": "2026-12-27T18:25:06Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "WOsq4jIF-to",
-   "t": "Bihar Sharabbandi Update LIVE : bihar men nae sal se sharabbandi hogi khatm ? | Bihar liqu",
-   "since": "2026-12-27T15:19:57Z",
+   "id": "HhA04J6XqZI",
+   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
+   "since": "2026-12-27T17:58:53Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
@@ -111,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "pLKDbprlldk",
-   "t": "LIVE: Is Russia Preparing For Kaliningrad Showdown? GPS Jamming Rocks NATO's Eastern Flank",
-   "since": "2026-12-27T08:02:05Z",
+   "id": "fUvqDApO3NU",
+   "t": "Russia-Ukraine War LIVE: Putin Resumes Kyiv Bombardment! 11 Injured As Christmas Truce Col",
+   "since": "2026-12-27T05:36:01Z",
    "src": "Mint",
    "lang": "en"
   },
