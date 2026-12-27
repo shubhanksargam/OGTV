@@ -2,16 +2,16 @@
 const LIVE = {
  "news": [
   {
-   "id": "tSxy3JZJUKE",
-   "t": "Superfast News LIVE: bari khabren phataphat andaj men | Punjab Election | UP Elections | W",
-   "since": "2026-12-27T01:33:03Z",
+   "id": "uomlllIRgu8",
+   "t": "LIVE: Sheikh Hasina ki vatan vapsi, India-Bangladesh bordar par alart! | Awami League | BS",
+   "since": "2026-12-27T10:28:09Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "zCD1XME578I",
-   "t": "Chandigarh Nagar Nigam Election Results LIVE:12 sit par bijepi ki har ne badli hava! | Bre",
-   "since": "2026-12-27T10:17:15Z",
+   "id": "8xqPK77B8n8",
+   "t": "Chandigarh Nagar Nigam Election Results LIVE: kangres ko mile bije pise jyada vot, 12 sit ",
+   "since": "2026-12-27T11:17:25Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -30,16 +30,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "mcelEaTCz-M",
-   "t": "Sheikh Hasina Return Bangladesh LIVE : bharat-bangladesh bordar par pahunche shekh hasina ",
-   "since": "2026-12-27T10:07:59Z",
+   "id": "g_aeQdX5-oM",
+   "t": "Big News On Sheikh Hasina Bangladesh Return LIVE : thori der men bangladesh pahunchegi she",
+   "since": "2026-12-27T10:41:40Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "9uXS5Vf_jG4",
-   "t": "Sheikh Hasina LIVE: bangladesh pahunchne vali hain shekh hasina? bordar se taja halat LIVE",
-   "since": "2026-12-27T04:30:57Z",
+   "id": "ATEPJol4qzE",
+   "t": "Goonj With Arpita Arya Live: UP Election | CM Yogi | Akhilesh Yadav | Rahul Gandhi | Owais",
+   "since": "2026-12-27T11:20:46Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "e-OCfCYVc4I",
-   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
-   "since": "2026-12-25T12:06:15Z",
+   "id": "butyFypQufQ",
+   "t": "LIVE: Hasina To Be Arrested? Bangladesh Issues Stern Warning Ahead of Her Return | WION",
+   "since": "2026-12-27T10:56:33Z",
    "src": "WION",
    "lang": "en"
   },
@@ -81,10 +81,17 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "Eu7jwJucQjA",
-   "t": "Bihar Sharabbandi Update LIVE : bihar men nae sal se sharabbandi hogi khatm ? | Bihar liqu",
-   "since": "2026-12-27T09:33:14Z",
+   "id": "xTuZhf7YtGg",
+   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
+   "since": "2026-12-27T10:53:42Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "RNP_w1HW6r4",
+   "t": "Liquor Ban Ends in Bihar : kya bihar men khatm hogi sharabbandi ? LIVE | Samrat Choudhary ",
+   "since": "2026-12-27T11:27:32Z",
+   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -111,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "e-OCfCYVc4I",
-   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
-   "since": "2026-12-25T12:06:15Z",
+   "id": "butyFypQufQ",
+   "t": "LIVE: Hasina To Be Arrested? Bangladesh Issues Stern Warning Ahead of Her Return | WION",
+   "since": "2026-12-27T10:56:33Z",
    "src": "WION",
    "lang": "en"
   },
