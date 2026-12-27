@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "iLVB5YJEjf0",
-   "t": "LIVE: Sheikh Hasina ki Bangladesh vapsi ki naee tarikh ke elan ke bad se barhi halchal | A",
-   "since": "2026-12-26T17:50:13Z",
+   "id": "S0nXapXvCGA",
+   "t": "Aaj Tak LIVE TV: PM Modi | Rahul Gandhi | BJP | Hindi News | Sheikh Hasina | India Banglad",
+   "since": "2026-12-27T01:04:08Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -23,9 +23,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "SnoVRHT_ggI",
-   "t": "Sheikh Hasina Bangladesh Return LIVE: subah hote hi aa gaee shekh hasina ko lekar buri kha",
-   "since": "2026-12-27T00:35:49Z",
+   "id": "6ff_uGv1478",
+   "t": "Aaj Ka Rashifal, 27 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
+   "since": "2026-12-27T01:53:27Z",
+   "src": "India TV",
+   "lang": "hi"
+  },
+  {
+   "id": "mXVvNB1dRb0",
+   "t": "Today Big Breaking News LIVE: abhi 100 bari khabren LIVE | PM Modi| UP Election | Rahul |S",
+   "since": "2026-12-27T01:26:57Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -37,30 +44,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "cyzvMYy0HOE",
-   "t": "Politics Zindabad LIVE | Rahul's 'Gaddar' Remark, Akhilesh Yadav's Warning: Is INDIA Bloc ",
-   "since": "2026-12-26T14:36:38Z",
+   "id": "LXEzfA4wZXs",
+   "t": "NDTV LIVE: Jama Masjid Firing | Sheikh Hasina Return | J&K Snowfall | SpiceJet | PM Modi |",
+   "since": "2026-12-27T01:28:39Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "vOveSNm-lQ4",
-   "t": "Chandigarh Election Results LIVE: BJP-SAD Alliance Secures 18 Seats, AAP Reduced To Just 2",
-   "since": "2026-12-26T10:48:27Z",
+   "id": "lz-gIKoFmN8",
+   "t": "India Today LIVE: Sheikh Hasina's Return | J&K Avalanche | Meghalaya Mine Blast | PM Modi ",
+   "since": "2026-12-27T01:42:09Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "e-OCfCYVc4I",
-   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
-   "since": "2026-12-25T12:06:15Z",
+   "id": "pzhV8L7b2ko",
+   "t": "Bangladesh LIVE: Sheikh Hasina Vows Return to Dhaka, Says Death Warrant Won't Scare Her | ",
+   "since": "2026-12-26T14:25:41Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "2_mcy9MqK3c",
-   "t": "Breaking News LIVE: US Will Strike Iran ‘Tonight', US Military On Stand By | Trump | World",
-   "since": "2026-12-26T15:08:33Z",
+   "id": "D42Pv8xmJvM",
+   "t": "Trump's US Military Order LIVE: “Be Prepared” Warning Sparks Questions | US News | WORLD N",
+   "since": "2026-12-27T01:45:25Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -74,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "gvt_wA2McFA",
-   "t": "Iran America War LIVE: eeran amerika yuddh ka bara apdet ! | Trump | Netanyahu | Houthi | ",
-   "since": "2026-12-26T11:36:24Z",
+   "id": "nR5Qb-b1rzY",
+   "t": "Bihar liquor Ban Update LIVE : sharabbandi ki samiksha par CM Samrat ki 'No-No'| Bihar Sha",
+   "since": "2026-12-27T01:20:45Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -111,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "LZcIaG4nsw4",
-   "t": "LIVE: America's Military Move Near Cuba! Warship Spotted Just 12 Km From Coast",
-   "since": "2026-12-26T07:18:16Z",
+   "id": "bXTBB8VNfrc",
+   "t": "Trump Eyes Cuba After Iran War; 'Taking Cuba' Remark Caught On Camera; US Warships Reach C",
+   "since": "2026-12-26T11:02:05Z",
    "src": "Mint",
    "lang": "en"
   },
