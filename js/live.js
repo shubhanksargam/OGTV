@@ -30,16 +30,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "G3bDx72V8d8",
-   "t": "Cuba US Conflict Big News LIVE : tranp ne kiya naee jang ka ailan..! puri duniya rah gaee ",
-   "since": "2026-12-27T13:08:40Z",
+   "id": "gx7Txs1SjSw",
+   "t": "Jammu Kashmir Snowfall LIVE: kashmir men lagi imarjensi? 24 ghanton men 'mahatbahi'? | Hea",
+   "since": "2026-12-27T14:50:16Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "rRb9tYXTJ1c",
-   "t": "Aar Paar with Rubika Liyaquat Live: Rahul Gandhi | Akhilesh Yadav | 'Gaddar Row' | India B",
-   "since": "2026-12-27T13:07:07Z",
+   "id": "ATEPJol4qzE",
+   "t": "Goonj With Arpita Arya Live: UP Election | CM Yogi | Akhilesh Yadav | Rahul Gandhi | Owais",
+   "since": "2026-12-27T11:20:46Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -51,30 +51,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "bUR3l0bF0EI",
-   "t": "Sheikh Hasina Returns LIVE: Sheikh Hasina In Kolkata | Bangladesh Demands Extradition |Ban",
-   "since": "2026-12-27T13:43:13Z",
+   "id": "xrHQvaRfim8",
+   "t": "LIVE: SHEIKH HASINA'S RETURN COUNTDOWN! Supporters Mobilise, Security Tightened At Petrapo",
+   "since": "2026-12-27T14:55:54Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "k6JSn3hsRJ8",
-   "t": "Sheikh Hasina Return To Bangladesh LIVE: Awami League Leaders Plan Petrapole Border Crossi",
-   "since": "2026-12-27T12:29:36Z",
+   "id": "c4cH2u07zyk",
+   "t": "Sheikh Hasina Return News LIVE: Awami League Plans Petrapole Entry, BSF And BGB On High Al",
+   "since": "2026-12-27T12:16:46Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "e-OCfCYVc4I",
-   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
-   "since": "2026-12-25T12:06:15Z",
+   "id": "8Gjst30wrDQ",
+   "t": "Sheikh Hasina's Homecoming LIVE: WION Ground Reports From Bangladesh Border",
+   "since": "2026-12-27T14:36:08Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "NR9dU-ECpYk",
-   "t": "Trump's US Military Order LIVE: “Be Prepared” Warning Sparks Questions | US News | WORLD N",
-   "since": "2026-12-27T12:05:00Z",
+   "id": "8zFYGcHh-IY",
+   "t": "US NEWS LIVE: Oval Office Emergency Broadcast, Trump Drops Historic White House Bombshell",
+   "since": "2026-12-27T10:53:51Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -111,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "e-OCfCYVc4I",
-   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
-   "since": "2026-12-25T12:06:15Z",
+   "id": "8Gjst30wrDQ",
+   "t": "Sheikh Hasina's Homecoming LIVE: WION Ground Reports From Bangladesh Border",
+   "since": "2026-12-27T14:36:08Z",
    "src": "WION",
    "lang": "en"
   },
