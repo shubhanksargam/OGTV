@@ -8962,6 +8962,7 @@ const FEED = [
 {"id":"JsxuicYeoYs","t":"Stunners Scored in Group L","cat":"football","lang":"en","tag":"latest","min":3,"src":"FIFA: latest","pub":"2026-12-26"},
 {"id":"MIDndMct62I","t":"60 Seconds Of Chaos","cat":"football","lang":"en","tag":"latest","min":2,"src":"FIFA: latest","pub":"2026-12-25"},
 {"id":"TEDK5snXqt8","t":"Argentina Complete The Ultimate Comeback v Egypt","cat":"football","lang":"en","tag":"latest","min":2,"src":"FIFA: latest","pub":"2026-12-25"},
+{"id":"MQaIxG5zWWo","t":"Lo MEJOR de LEE KANG-IN en 2026 en LALIGA","cat":"football","lang":"en","tag":"latest","min":9,"src":"LaLiga: latest","pub":"2026-12-27"},
 {"id":"7AA8MATzJ9w","t":"¡LAS 20 MEJORES ASISTENCIAS de 2026 en LALIGA!","cat":"football","lang":"en","tag":"latest","min":11,"src":"LaLiga: latest","pub":"2026-12-26"},
 {"id":"epAEF-JOAqY","t":"Lo MEJOR de JUDE BELLINGHAM en 2026 en LALIGA","cat":"football","lang":"en","tag":"latest","min":9,"src":"LaLiga: latest","pub":"2026-12-26"},
 {"id":"gnyNxRr5GfM","t":"¡LAS 20 MEJORES PARADAS de 2026 en LALIGA!","cat":"football","lang":"en","tag":"latest","min":10,"src":"LaLiga: latest","pub":"2026-12-25"},
