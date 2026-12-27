@@ -9,23 +9,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "jBMAjno_t2Y",
-   "t": "UP Seat Sharing Breaking LIVE: sanjay nishad ki bari mulakat | Sanjay Nishad | Anupriya Pa",
-   "since": "2026-12-27T06:25:05Z",
+   "id": "KxUW1Au-v2k",
+   "t": "Chandigarh Re-Polling News LIVE: chandigarh rujhanon ke bad phir hogi voting? | Congress |",
+   "since": "2026-12-27T07:27:00Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "9xn1oMQyOBw",
-   "t": "Today Breaking News | Rahul | Akhilesh | Yogi | Bengal Encounter | Sheikh Hasina | Modi | ",
-   "since": "2026-12-27T00:43:05Z",
+   "id": "MKUJ5VGR_9E",
+   "t": "Chandigarh Election Result LIVE: BJP, Congress aur AAP ka kya huaa?|Chandigarh News",
+   "since": "2026-12-27T04:27:20Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "Qk7r5CAY2Og",
-   "t": "Aaj Ki Badi Khabar LIVE: BJP Jan Ashirwad Yatra | PM Modi | Lalu Family Crisis | Sheikh Ha",
-   "since": "2026-12-27T00:57:50Z",
+   "id": "fSF5CGUMGJo",
+   "t": "Kahani Kursi Ki LIVE: shekh hasina ka ailan, kar paengi bangladesh prasthan? | Sheikh Hasi",
+   "since": "2026-12-27T07:29:20Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -37,10 +37,17 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "jj7siLwmnK8",
-   "t": "Chhattisgarh Nikay Chunav Result Live: chhattisgarh nikay chunavon men Congress ko bara jh",
-   "since": "2026-12-27T06:51:31Z",
+   "id": "9uXS5Vf_jG4",
+   "t": "Sheikh Hasina LIVE: bangladesh pahunchne vali hain shekh hasina? bordar se taja halat LIVE",
+   "since": "2026-12-27T04:30:57Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "mxOJhJHF_eU",
+   "t": "Mid Day Prime LIVE : DD News",
+   "since": "2026-12-27T07:28:48Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -65,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Ce0255DOZMM",
-   "t": "World News LIVE: US Declares Nuclear Emergency? | America On High Alert | Trump LIVE | US ",
-   "since": "2026-12-27T02:00:23Z",
+   "id": "SjW9MrWKyzM",
+   "t": "LIVE | Trump Signs Secret Deal With Zeelensky Putin Goes In Shock | World News Live | Trum",
+   "since": "2026-12-27T03:07:48Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -81,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "f7XhsH8vQF0",
-   "t": "CM Kamal Yojana Second Installment LIVE : CM kamal yojna ki dusri kist ke lie pura proses!",
-   "since": "2026-12-27T06:16:02Z",
+   "id": "Tt2JOROkUb4",
+   "t": "Today Top News LIVE : aaj ki bari khabren| PM Modi Mann Ki Baat | Rahul Gandhi | Crime New",
+   "since": "2026-12-27T06:28:09Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -118,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "fUvqDApO3NU",
-   "t": "Russia-Ukraine War LIVE: Putin Resumes Kyiv Bombardment! 11 Injured As Christmas Truce Col",
-   "since": "2026-12-27T05:36:01Z",
+   "id": "TQMHgXuVdc8",
+   "t": "LIVE: Bangladesh On Alert Ahead Of Possible Sheikh Hasina Return | Benapole | Bangladesh L",
+   "since": "2026-12-27T02:34:18Z",
    "src": "Mint",
    "lang": "en"
   },
