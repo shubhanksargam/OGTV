@@ -2,16 +2,16 @@
 const LIVE = {
  "news": [
   {
-   "id": "tSxy3JZJUKE",
-   "t": "Superfast News LIVE: bari khabren phataphat andaj men | Punjab Election | UP Elections | W",
-   "since": "2026-12-27T01:33:03Z",
+   "id": "M3f_G4IQyjI",
+   "t": "Sheikh Hasina Bangladesh Return News LIVE Updates: bangladesh ki sarkon par ghum rahe tain",
+   "since": "2026-12-27T09:06:26Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "aHgv5cX7ccQ",
-   "t": "CM Kamal Yojana News 2026 LIVE: khate men nahin pahunche 10,000? aaee bari khabar | Instal",
-   "since": "2026-12-27T08:22:48Z",
+   "id": "YSU5bhhQIKQ",
+   "t": "Sheikh Hasina Bangladesh Return LIVE: jal utha bangladesh, charon or aag! | Border Securit",
+   "since": "2026-12-27T09:02:02Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "pfSUhNrqWW4",
-   "t": "Sheikh Hasina Bangladesh Return LIVE: dophar hote hi aa gaee shekh hasina ko lekar buri kh",
-   "since": "2026-12-27T06:35:08Z",
+   "id": "K7NExxkqR_I",
+   "t": "Sheikh Hasina Bangladesh Return LIVE: 1 bajte hi shekh hasina par aaee chaunkane vali khab",
+   "since": "2026-12-27T08:03:49Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -41,6 +41,13 @@ const LIVE = {
    "t": "Sheikh Hasina LIVE: bangladesh pahunchne vali hain shekh hasina? bordar se taja halat LIVE",
    "since": "2026-12-27T04:30:57Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "XyR0m0VVD5k",
+   "t": "Nation 2 Nation LIVE: DD News",
+   "since": "2026-12-27T09:29:28Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
