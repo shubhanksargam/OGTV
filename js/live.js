@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "dtRoO5yuw88",
-   "t": "Sheikh Hasina Bangladesh Return LIVE: jal utha bangladesh, charon or aag! | Border Securit",
-   "since": "2026-12-27T06:05:39Z",
+   "id": "jBMAjno_t2Y",
+   "t": "UP Seat Sharing Breaking LIVE: sanjay nishad ki bari mulakat | Sanjay Nishad | Anupriya Pa",
+   "since": "2026-12-27T06:25:05Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -30,24 +30,17 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "2dgAfG0c3HU",
-   "t": "Sheikh Hasina Bangladesh Return LIVE: subah-subah aa gaee shekh hasina ko lekar buri khaba",
-   "since": "2026-12-27T04:28:47Z",
+   "id": "pfSUhNrqWW4",
+   "t": "Sheikh Hasina Bangladesh Return LIVE: dophar hote hi aa gaee shekh hasina ko lekar buri kh",
+   "since": "2026-12-27T06:35:08Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "rfvuvfjpelQ",
-   "t": "PM Modi LIVE: 'man ki bat' ka 141van episod aaj | Mann Ki Baat 141st Episode | Narendra Mo",
-   "since": "2026-12-27T05:30:36Z",
+   "id": "jj7siLwmnK8",
+   "t": "Chhattisgarh Nikay Chunav Result Live: chhattisgarh nikay chunavon men Congress ko bara jh",
+   "since": "2026-12-27T06:51:31Z",
    "src": "News18 India",
-   "lang": "hi"
-  },
-  {
-   "id": "ox9eRyg9J8U",
-   "t": "Vande Bharat LIVE : DD News",
-   "since": "2026-12-27T06:29:59Z",
-   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -58,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "lz-gIKoFmN8",
-   "t": "India Today LIVE: Sheikh Hasina's Return | J&K Avalanche | Meghalaya Mine Blast | PM Modi ",
-   "since": "2026-12-27T01:42:09Z",
+   "id": "QWB_bOCUv_E",
+   "t": "Live: Coimbatore's Swathi Murder Case Exclusive Details, Accused Sanjay Allegedly Used Two",
+   "since": "2026-12-27T04:00:00Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "SjW9MrWKyzM",
-   "t": "LIVE | Trump Signs Secret Deal With Zeelensky Putin Goes In Shock | World News Live | Trum",
-   "since": "2026-12-27T03:07:48Z",
+   "id": "Ce0255DOZMM",
+   "t": "World News LIVE: US Declares Nuclear Emergency? | America On High Alert | Trump LIVE | US ",
+   "since": "2026-12-27T02:00:23Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -95,9 +88,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "WC1UhflSzYY",
-   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 27 December | Break",
-   "since": "2026-12-27T04:59:36Z",
+   "id": "MgA-oxWUbpc",
+   "t": "Breaking News Live: Vaishali Triple Murder Case men naya mor, RJD netaon par kes darj karv",
+   "since": "2026-12-27T06:58:29Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
