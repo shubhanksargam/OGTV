@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "MKUJ5VGR_9E",
-   "t": "Chandigarh Election Result LIVE: BJP, Congress aur AAP ka kya huaa?|Chandigarh News",
-   "since": "2026-12-27T04:27:20Z",
+   "id": "uL-aWK5QJI8",
+   "t": "Shekh hasina ki bangladesh vapsi? bordar se sidha LIVE | Sheikh Hasina Return | Bangladesh",
+   "since": "2026-12-27T08:59:14Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -44,13 +44,6 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "hz1YqQbBWxQ",
-   "t": "News Punch LIVE : DD News",
-   "since": "2026-12-27T08:28:36Z",
-   "src": "DD News",
-   "lang": "hi"
-  },
-  {
    "id": "kDl0xIEJsvM",
    "t": "Sheikh Hasina Return LIVE: Sheikh Hasina's Return Live Updates, Bangladesh On High Alert |",
    "since": "2026-12-27T03:04:19Z",
@@ -72,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Ce0255DOZMM",
-   "t": "World News LIVE: US Declares Nuclear Emergency? | America On High Alert | Trump LIVE | US ",
-   "since": "2026-12-27T02:00:23Z",
+   "id": "SjW9MrWKyzM",
+   "t": "LIVE | Trump Signs Secret Deal With Zeelensky Putin Goes In Shock | World News Live | Trum",
+   "since": "2026-12-27T03:07:48Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -111,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "KuqYKyoXY60",
-   "t": "LIVE: ‘HASINA'S RETURN PLAN!’ India, Bangladesh Hold Back-Channel Discussions",
-   "since": "2026-12-26T19:03:59Z",
+   "id": "DDsQJHqArhA",
+   "t": "LIVE: Sheikh Hasina to Arrive in Kolkata! Bangladesh Return Plan Set for December 28",
+   "since": "2026-12-27T08:59:55Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -125,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "TQMHgXuVdc8",
-   "t": "LIVE: Bangladesh On Alert Ahead Of Possible Sheikh Hasina Return | Benapole | Bangladesh L",
-   "since": "2026-12-27T02:34:18Z",
+   "id": "pLKDbprlldk",
+   "t": "LIVE: Is Russia Preparing For Kaliningrad Showdown? GPS Jamming Rocks NATO's Eastern Flank",
+   "since": "2026-12-27T08:02:05Z",
    "src": "Mint",
    "lang": "en"
   },
