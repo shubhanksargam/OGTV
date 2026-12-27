@@ -44,8 +44,15 @@ const LIVE = {
    "lang": "hi"
   },
   {
+   "id": "w429ZLEaH7Y",
+   "t": "Naya Savera LIVE: man ki bat ki 141vin kari aaj | Mann Ki Baat | PM Modi | DD News",
+   "since": "2026-12-27T02:29:33Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
    "id": "LXEzfA4wZXs",
-   "t": "NDTV LIVE: Jama Masjid Firing | Sheikh Hasina Return | J&K Snowfall | SpiceJet | PM Modi |",
+   "t": "NDTV LIVE: Sheikh Hasina's Return | J&K Avalanche | PM Modi | SRK's King Row | UP Election",
    "since": "2026-12-27T01:28:39Z",
    "src": "NDTV 24x7",
    "lang": "en"
@@ -58,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "BWuXIzn6Nn4",
-   "t": "LIVE: Hasina Plans Bangladesh Return via Land Border | Israel Claims Killing of Hezbollah ",
-   "since": "2026-12-27T01:59:19Z",
+   "id": "pzhV8L7b2ko",
+   "t": "Bangladesh LIVE: Sheikh Hasina Vows Return to Dhaka, Says Death Warrant Won't Scare Her | ",
+   "since": "2026-12-26T14:25:41Z",
    "src": "WION",
    "lang": "en"
   },
@@ -111,16 +118,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "BWuXIzn6Nn4",
-   "t": "LIVE: Hasina Plans Bangladesh Return via Land Border | Israel Claims Killing of Hezbollah ",
-   "since": "2026-12-27T01:59:19Z",
+   "id": "pzhV8L7b2ko",
+   "t": "Bangladesh LIVE: Sheikh Hasina Vows Return to Dhaka, Says Death Warrant Won't Scare Her | ",
+   "since": "2026-12-26T14:25:41Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "LZcIaG4nsw4",
-   "t": "LIVE: America's Military Move Near Cuba! Warship Spotted Just 12 Km From Coast",
-   "since": "2026-12-26T07:18:16Z",
+   "id": "TQMHgXuVdc8",
+   "t": "LIVE: Bangladesh On Alert Ahead Of Possible Sheikh Hasina Return | Benapole | Bangladesh L",
+   "since": "2026-12-27T02:34:18Z",
    "src": "Mint",
    "lang": "en"
   },
