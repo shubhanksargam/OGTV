@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "7bnled5Y5BA",
-   "t": "Sheikh Hasina News LIVE: bharat-bangladesh bordar sidhe LIVE, kuchh bara hone vala hai! | ",
-   "since": "2026-12-27T16:31:36Z",
+   "id": "ZamkNvbT1ZM",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 28 December",
+   "since": "2026-12-27T23:37:23Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -65,16 +65,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "8zFYGcHh-IY",
-   "t": "US NEWS LIVE: Oval Office Emergency Broadcast, Trump Drops Historic White House Bombshell",
-   "since": "2026-12-27T10:53:51Z",
+   "id": "7gm_-SfHB7Q",
+   "t": "US NEWS LIVE: Massive Bombshell in Fiery Speech | Breaking News | TRUMP LIVE | IRAN",
+   "since": "2026-12-27T17:54:18Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "li8cH41753U",
-   "t": "'WE'VE GOT THE EMAILS': Heated Clash Erupts Over Tech Billionaire's Trump Ties | N18G",
-   "since": "2026-12-27T19:22:35Z",
+   "id": "jmnezi50k_0",
+   "t": "Live: TRUMP-EPSTEIN BOMBSHELL | Ted Lieu's Video Showdown Resurfaces as DOJ Blocks Files",
+   "since": "2026-12-27T18:25:06Z",
    "src": "CNN-News18",
    "lang": "en"
   }
