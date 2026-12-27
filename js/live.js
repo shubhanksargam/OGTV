@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "tAKcZqyP0hU",
-   "t": "LIVE: Sheikh Hasina ki vatan vapsi se Bangladesh men phir takhtaplat ke aasar? | Awami Lea",
-   "since": "2026-12-26T17:21:25Z",
+   "id": "iLVB5YJEjf0",
+   "t": "LIVE: Sheikh Hasina ki Bangladesh vapsi ki naee tarikh ke elan ke bad se barhi halchal | A",
+   "since": "2026-12-26T17:50:13Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,30 +16,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "XKoN4BjoadU",
-   "t": "Bordar sil..bhayankar kilebandi! bangladesh se hosh urane vali khabar LIVE Sheikh Hasina R",
-   "since": "2026-12-26T17:38:23Z",
+   "id": "dokRCXEXaHE",
+   "t": "Aaj Ki Taaza Khabar LIVE : 27 December | PM Modi | UP Election 2027 | Sheikh Hasina | Bang",
+   "since": "2026-12-27T00:16:05Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "PJ6g_M1xnEs",
-   "t": "Anupam Kher in Aap Ki Adalat LIVE: 'aap ki adalat' men anupam kher ka dhamakedar intravyu ",
-   "since": "2026-12-26T18:00:57Z",
-   "src": "India TV",
-   "lang": "hi"
-  },
-  {
-   "id": "zLnzU36IPZM",
-   "t": "Sheikh Hasina Return to Bangladesh LIVE : lo shekh hasina ke ailan ne sare pakistan ko hil",
-   "since": "2026-12-26T18:04:20Z",
+   "id": "SnoVRHT_ggI",
+   "t": "Sheikh Hasina Bangladesh Return LIVE: subah hote hi aa gaee shekh hasina ko lekar buri kha",
+   "since": "2026-12-27T00:35:49Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "j6dWDINVD74",
-   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode 190 | PM Modi | Rah",
-   "since": "2026-12-26T15:20:47Z",
+   "id": "VzBnK2iR0qM",
+   "t": "Aaj Ki Taja Khabar LIVE : Sheikh Hasina Return | Bangladesh | Meghalaya Mine Blast | Heavy",
+   "since": "2026-12-27T00:01:04Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -51,9 +44,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ZC4uhsKiMeY",
-   "t": "Chandigarh Civic Polls LIVE: BJP Emerges As Largest Party In Chandigarh Polls | AAP Gets 2",
-   "since": "2026-12-26T17:10:04Z",
+   "id": "vOveSNm-lQ4",
+   "t": "Chandigarh Election Results LIVE: BJP-SAD Alliance Secures 18 Seats, AAP Reduced To Just 2",
+   "since": "2026-12-26T10:48:27Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -65,25 +58,25 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "NbLzJRvUGIY",
-   "t": "US NEWS LIVE: Oval Office Emergency Broadcast, Trump Drops Historic White House Bombshell",
-   "since": "2026-12-26T16:15:56Z",
+   "id": "2_mcy9MqK3c",
+   "t": "Breaking News LIVE: US Will Strike Iran ‘Tonight', US Military On Stand By | Trump | World",
+   "since": "2026-12-26T15:08:33Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "fBJx1MZL4K0",
-   "t": "Live: Trump-Epstein Video | Pam Bondi | Missing Witness | DOJ Faces New Epstein Files Stor",
-   "since": "2026-12-26T18:43:24Z",
+   "id": "LmsyaTDE1W4",
+   "t": "ISRAEL IN TURMOIL LIVE: Protesters Clash With Police, Highway Breached Fireworks, Water Ca",
+   "since": "2026-12-27T00:21:32Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "80IUJXQ_YWI",
-   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
-   "since": "2026-12-26T18:09:33Z",
+   "id": "gvt_wA2McFA",
+   "t": "Iran America War LIVE: eeran amerika yuddh ka bara apdet ! | Trump | Netanyahu | Houthi | ",
+   "since": "2026-12-26T11:36:24Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -111,16 +104,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "e-OCfCYVc4I",
-   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
-   "since": "2026-12-25T12:06:15Z",
+   "id": "pzhV8L7b2ko",
+   "t": "Bangladesh LIVE: Sheikh Hasina Vows Return to Dhaka, Says Death Warrant Won't Scare Her | ",
+   "since": "2026-12-26T14:25:41Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "-RZvm4euCjg",
-   "t": "LIVE | Hezbollah Resumes Anti-Government Protests, Challenges Lebanon's Push To Disarm Gro",
-   "since": "2026-12-26T16:14:27Z",
+   "id": "LZcIaG4nsw4",
+   "t": "LIVE: America's Military Move Near Cuba! Warship Spotted Just 12 Km From Coast",
+   "since": "2026-12-26T07:18:16Z",
    "src": "Mint",
    "lang": "en"
   },
