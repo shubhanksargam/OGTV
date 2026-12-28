@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "m5xD0ddb9uU",
-   "t": "Bharat Ki Baat Batata Hoon With Syed Suhail LIVE:hasina ko bordar se lautaya!|Bangladesh|S",
-   "since": "2026-12-28T15:15:00Z",
+   "id": "W0PCQZuvMeY",
+   "t": "Bharat Ki Baat Batata Hoon |Sheikh Hasina |Bangladesh News | US Cuba Conflict |Cuba War |S",
+   "since": "2026-12-28T15:15:36Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "JC8LZ6IB338",
-   "t": "DNA LIVE:kyuba par tranp ke 'havaee hamle' ka vishleshan, shekh hasina..bordar se vapas ky",
-   "since": "2026-12-28T15:21:06Z",
+   "id": "2BEonaVPqRE",
+   "t": "Sheikh Hasina Petrapole Border LIVE : lo shekh hasina par aa gaee bari khabar! | India Ban",
+   "since": "2026-12-28T16:13:21Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,30 +44,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "AUZ9OK_9iLo",
-   "t": "DECODE Live: Sudhir Chaudhary | Sheikh Hasina Bangladesh Return |Trump Attacks Cuba| China",
-   "since": "2026-12-28T15:28:19Z",
+   "id": "Zcw3jY2x_Jw",
+   "t": "LIVE Do Took: vande matram par FIR? bharat bhakti par prahar| Shivaraj Tangadagi | Rahul G",
+   "since": "2026-12-28T16:33:52Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "EkSyRoeaikw",
-   "t": "India Matters LIVE | Sheikh Hasina Return Row: Why Is Jamaat Blocking Her Comeback?",
-   "since": "2026-12-28T15:30:24Z",
+   "id": "dgzsv67kIjI",
+   "t": "Cuba Under US Attack LIVE: Trump Confirms Strike On Havana | US-Cuba Tensions | Donald Tru",
+   "since": "2026-12-28T12:06:30Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "5ddUcLXiPag",
-   "t": "Sheikh Hasina LIVE | Bangladesh Political Crisis | Awami League | Petrapole Border | India",
-   "since": "2026-12-28T02:10:21Z",
+   "id": "YpB1UIHRdqk",
+   "t": "News Today LIVE: Hasina's Return Foiled | What Next For Bangladesh's Former PM? | Awami Le",
+   "since": "2026-12-28T16:03:44Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "-kV3Lx-0fwA",
-   "t": "LIVE: Trump's Selective Show of Force: US Strikes Cuba, Goes Soft on China | GRAVITAS",
-   "since": "2026-12-28T15:30:11Z",
+   "id": "ES0exzgIC1A",
+   "t": "US Strikes Cuba LIVE: US Launches Massive Military Strike on Havana | WION",
+   "since": "2026-12-28T11:12:20Z",
    "src": "WION",
    "lang": "en"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "5Dxp2UY6gjQ",
-   "t": "Sheikh Hasina Bangladesh Return LIVE: hasina ki bangladesh men no-entri, phut-phutkar roee",
-   "since": "2026-12-28T15:35:03Z",
+   "id": "_9QVdeqxg-M",
+   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
+   "since": "2026-12-28T16:48:36Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -104,30 +104,30 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "qYmM3YnYocM",
-   "t": "The Palki Sharma Show | December 28, 2026 | IGR | India Global Review",
-   "since": "2026-12-28T15:28:56Z",
+   "id": "BCu_uUZFk4E",
+   "t": "LIVE: 32 Bombs, F-35 Jets: Trump's Military Assault on Cuba | The Palki Sharma Show | IGR",
+   "since": "2026-12-28T15:29:38Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "gVzkc2u49rY",
-   "t": "LIVE: From Venezuela to Iran to Cuba: Trump's Warpath; What's Next? | Vantage on Firstpost",
-   "since": "2026-12-28T15:28:18Z",
+   "id": "_-0f8cxLbu8",
+   "t": "LIVE: 'Even Her Body Won't Enter': Bangladesh Sees Violence After Hasina Denied Entry | Va",
+   "since": "2026-12-28T15:28:28Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "-kV3Lx-0fwA",
-   "t": "LIVE: Trump's Selective Show of Force: US Strikes Cuba, Goes Soft on China | GRAVITAS",
-   "since": "2026-12-28T15:30:11Z",
+   "id": "ES0exzgIC1A",
+   "t": "US Strikes Cuba LIVE: US Launches Massive Military Strike on Havana | WION",
+   "since": "2026-12-28T11:12:20Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "SHMuioKHtHY",
-   "t": "LIVE: 'LOCKED & LOADED' — Trump Strikes Havana Harbor, Warns Cuba Against Retaliation | US",
-   "since": "2026-12-28T14:49:58Z",
+   "id": "nB84JwncUlo",
+   "t": "US Cuba Crisis LIVE: Trump Full Briefing After Havana Strikes | Signs New Bills | Trump Ne",
+   "since": "2026-12-28T16:16:22Z",
    "src": "Mint",
    "lang": "en"
   },
