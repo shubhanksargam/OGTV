@@ -2,16 +2,16 @@
 const LIVE = {
  "news": [
   {
-   "id": "d9uyjWpgnwY",
-   "t": "Sheikh Hasina Reached Petrapole Border LIVE: petrapol bordar pahunchin hasina, samne aaee ",
-   "since": "2026-12-28T05:39:34Z",
+   "id": "RkLcoa5Le2M",
+   "t": "Sheikh Hasina Returns Indian News LIVE Updates: shekh hasina par chalen patthar, jiro lain",
+   "since": "2026-12-28T07:12:22Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "KdNv23-QLfI",
-   "t": "Sheikh Hasina Bangladesh Return Breaking News LIVE: bharat chhorte hi rone lagin shekh has",
-   "since": "2026-12-28T06:49:30Z",
+   "id": "g9hq_9vmgI4",
+   "t": "Sheikh Hasina Bangladesh Return News LIVE Updates: Border par shekh hasina par chale patth",
+   "since": "2026-12-28T07:17:04Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -80,7 +80,7 @@ const LIVE = {
   },
   {
    "id": "m1SXPkQ_JI4",
-   "t": "PETRAPOLE LIVE: BNP Clashes With Awami League? Petrapole Border Shut As Sheikh Hasina Retu",
+   "t": "PETRAPOLE LIVE: BNP Clashes With Awami League? BENAPOLE Border Shut As Sheikh Hasina Retur",
    "since": "2026-12-28T07:04:49Z",
    "src": "CNN-News18",
    "lang": "en"
@@ -88,32 +88,25 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "y51t7e0XE6Y",
-   "t": "CM Kamal Yojana Second Installment LIVE : CM kamal yojna ki dusri kist ke lie pura proses!",
-   "since": "2026-12-28T06:11:02Z",
+   "id": "ldcpQkltw7w",
+   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
+   "since": "2026-12-28T07:07:57Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "XuhB7uaytx4",
-   "t": "Sheikh Hasina Bangladesh Return LIVE: shekh hasina ki bangladesh vapsi? bordar se sidha LI",
-   "since": "2026-12-28T07:04:46Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "cbKmwSQIS9E",
-   "t": "LIVE | Sheikh Hasina at India-Bangladesh Border | Bangladesh on Edge",
-   "since": "2026-12-28T06:54:00Z",
+   "id": "BRS5pofJ08M",
+   "t": "LIVE | Trump Attacks Cuba, Claims US Destroys Military Facility in Havana | IGR",
+   "since": "2026-12-28T07:27:04Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "8olFt-ThOpo",
-   "t": "'No Mercy For M**s': Bukele's New Military Playbook Shakes Up Haiti Gangs' Operations | LI",
-   "since": "2026-12-28T04:46:05Z",
+   "id": "X1xghIB69iQ",
+   "t": "BREAKING LIVE | 'Locked And Loaded!': Trump Claims US Destroyed Cuba's Military Facility",
+   "since": "2026-12-28T07:25:23Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -125,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "lpyGJMR22-g",
-   "t": "LIVE: Chinese Foreign Ministry Holds Daily Press Briefing in Beijing | Global Affairs",
-   "since": "2026-12-28T06:56:23Z",
+   "id": "ccLMUuky-2E",
+   "t": "LIVE Updates: Sheikh Hasina, entered the Petrapole Immigration centre, for her return to B",
+   "since": "2026-12-28T07:17:36Z",
    "src": "Mint",
    "lang": "en"
   },
