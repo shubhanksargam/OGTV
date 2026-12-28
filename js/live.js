@@ -2,30 +2,30 @@
 const LIVE = {
  "news": [
   {
-   "id": "0Ap3pb82xmc",
-   "t": "Aaj Tak LIVE TV: Bangladesh | Sheikh Hasina | PM Modi | Akhilesh Yadav | Rahul Gandhi | ML",
-   "since": "2026-12-28T01:03:23Z",
+   "id": "d9uyjWpgnwY",
+   "t": "Sheikh Hasina Reached Petrapole Border LIVE: petrapol bordar pahunchin hasina, samne aaee ",
+   "since": "2026-12-28T05:39:34Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "sm33B4dut_Q",
-   "t": "Sheikh Hasina Bangladesh Return News LIVE Updates: bordar par rone lagin shekh hasina | Pe",
-   "since": "2026-12-28T06:13:45Z",
+   "id": "KdNv23-QLfI",
+   "t": "Sheikh Hasina Bangladesh Return Breaking News LIVE: bharat chhorte hi rone lagin shekh has",
+   "since": "2026-12-28T06:49:30Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "D-24StoacTg",
-   "t": "Shekh hasina ko sena ne ghera! LIVE | Petrapole Border | Sheikh Hasina Bangladesh Return L",
-   "since": "2026-12-28T06:31:39Z",
+   "id": "e5rVVSgtQKA",
+   "t": "Shekh hasina ke sath vahi huaa jiska dar tha! | Sheikh Hasina Return | Bangladesh Border |",
+   "since": "2026-12-28T06:51:30Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "fLAbTM5ecIE",
-   "t": "Sheikh Hasina Return To Bangladesh LIVE: bangladesh men hasina ki entri se pahle bhagdar!",
-   "since": "2026-12-28T05:03:19Z",
+   "id": "KZNGqsL9dns",
+   "t": "Sheikh Hasina Return To Bangladesh LIVE: bangladesh men bhagdar sidha | Breaking News",
+   "since": "2026-12-28T06:44:56Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -79,9 +79,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "uezp7ulmw8g",
-   "t": "LIVE: Sheikh Hasina's Return Countdown | Petrapole Border Security Tightened | Arrest or H",
-   "since": "2026-12-28T01:47:09Z",
+   "id": "m1SXPkQ_JI4",
+   "t": "PETRAPOLE LIVE: BNP Clashes With Awami League? Petrapole Border Shut As Sheikh Hasina Retu",
+   "since": "2026-12-28T07:04:49Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -93,20 +93,27 @@ const LIVE = {
    "since": "2026-12-28T06:11:02Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
+  },
+  {
+   "id": "XuhB7uaytx4",
+   "t": "Sheikh Hasina Bangladesh Return LIVE: shekh hasina ki bangladesh vapsi? bordar se sidha LI",
+   "since": "2026-12-28T07:04:46Z",
+   "src": "Zee Bihar Jharkhand",
+   "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "FDjINGSIRDg",
-   "t": "Sheikh Hasina Set to Return to Bangladesh | IGR",
-   "since": "2026-12-28T04:56:13Z",
+   "id": "cbKmwSQIS9E",
+   "t": "LIVE | Sheikh Hasina at India-Bangladesh Border | Bangladesh on Edge",
+   "since": "2026-12-28T06:54:00Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "0ssSRHIIAFk",
-   "t": "LIVE | Houthis Strike Jeddah, Saudi Arabia! Power Station Hit as Red Sea War Enters New Ph",
-   "since": "2026-12-28T03:37:18Z",
+   "id": "8olFt-ThOpo",
+   "t": "'No Mercy For M**s': Bukele's New Military Playbook Shakes Up Haiti Gangs' Operations | LI",
+   "since": "2026-12-28T04:46:05Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -118,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "JSLUyR8QC94",
-   "t": "LIVE: Ousted Bangladesh PM Sheikh Hasina Makes First Public Media Appearance in Two Years ",
-   "since": "2026-12-28T06:08:42Z",
+   "id": "lpyGJMR22-g",
+   "t": "LIVE: Chinese Foreign Ministry Holds Daily Press Briefing in Beijing | Global Affairs",
+   "since": "2026-12-28T06:56:23Z",
    "src": "Mint",
    "lang": "en"
   },
