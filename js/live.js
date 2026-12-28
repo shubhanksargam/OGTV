@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "pwgEW_xx3n0",
-   "t": "Sheikh Hasina Bangladesh Return News LIVE: Border par jhanda chhukar vapas lautin shekh ha",
-   "since": "2026-12-28T09:13:49Z",
+   "id": "LBZqOmHVqro",
+   "t": "Rahul Gandhi LIVE : lokasbha men bol rahe hain rahul gandhi | Paliament Winter Session | P",
+   "since": "2026-12-28T11:07:44Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ygsIl1L6cpg",
-   "t": "Sheikh Hasina Returned to India News LIVE : bangladesh men entri par rok ke bad shekh hasi",
-   "since": "2026-12-28T09:11:35Z",
+   "id": "bw-IEvXHxvQ",
+   "t": "Sheikh Hasina Petrapole Border LIVE: bangladesh se shekh hasina ke lie aa gaee buri khabar",
+   "since": "2026-12-28T11:04:11Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "KSJ5cPPIeTM",
-   "t": "Sheikh Hasina Returns Bangladesh LIVE: Petrapole on Alert, Dhaka Threatens Arrest | WION",
-   "since": "2026-12-28T05:02:40Z",
+   "id": "ES0exzgIC1A",
+   "t": "US Strikes Cuba LIVE: US Launches Massive Military Strike on Havana | WION",
+   "since": "2026-12-28T11:12:20Z",
    "src": "WION",
    "lang": "en"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "ZjykTLATIzU",
-   "t": "Sheikh Hasina Bangladesh Return LIVE : petrapol bordar jakar bhi bangladesh kyon nahin gae",
-   "since": "2026-12-28T09:28:05Z",
+   "id": "hqFy6XEm7q4",
+   "t": "Parliament Winter Session LIVE: Lok Sabha ki karyavahi LIVE | PM Modi | Rahul Gandhi | Akh",
+   "since": "2026-12-28T09:18:18Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
@@ -111,16 +111,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "KSJ5cPPIeTM",
-   "t": "Sheikh Hasina Returns Bangladesh LIVE: Petrapole on Alert, Dhaka Threatens Arrest | WION",
-   "since": "2026-12-28T05:02:40Z",
+   "id": "ES0exzgIC1A",
+   "t": "US Strikes Cuba LIVE: US Launches Massive Military Strike on Havana | WION",
+   "since": "2026-12-28T11:12:20Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "xGaIa0d6Pjk",
-   "t": "LIVE Updates: Bangladesh Positions Trucks at Benapole Border as Large Gathering Builds",
-   "since": "2026-12-28T08:28:23Z",
+   "id": "RblAcApSv6E",
+   "t": "LIVE Street Scenes From Miami's Little Havana Amid Trump's Cuba Announcement",
+   "since": "2026-12-28T10:33:13Z",
    "src": "Mint",
    "lang": "en"
   },
