@@ -23,16 +23,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "VO9jkHpXfGU",
-   "t": "Sheikh Hasina Return To Bangladesh LIVE: bangladesh bordar se sidha laiv, petrapol bordar ",
-   "since": "2026-12-27T13:45:20Z",
-   "src": "India TV",
-   "lang": "hi"
-  },
-  {
-   "id": "gzydL_VZntA",
-   "t": "Sheikh Hasina Bangladesh Return LIVE: bangladeshi bordar par shekh hasina ke lie bhayankar",
-   "since": "2026-12-27T16:40:19Z",
+   "id": "w83vUtJJUZg",
+   "t": "Sheikh Hasina Bangladesh Return LIVE: subah hote hi shekh hasina ko lekar aaee buri khabar",
+   "since": "2026-12-28T00:39:12Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -58,23 +51,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "8Gjst30wrDQ",
-   "t": "Sheikh Hasina's Homecoming LIVE: WION Ground Reports From Bangladesh Border",
-   "since": "2026-12-27T14:36:08Z",
+   "id": "e-OCfCYVc4I",
+   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
+   "since": "2026-12-25T12:06:15Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "NR9dU-ECpYk",
-   "t": "Trump's US Military Order LIVE: “Be Prepared” Warning Sparks Questions | US News | WORLD N",
-   "since": "2026-12-27T12:05:00Z",
+   "id": "8zFYGcHh-IY",
+   "t": "US NEWS LIVE: Oval Office Emergency Broadcast, Trump Drops Historic White House Bombshell",
+   "since": "2026-12-27T10:53:51Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "jmnezi50k_0",
-   "t": "Live: TRUMP-EPSTEIN BOMBSHELL | Ted Lieu's Video Showdown Resurfaces as DOJ Blocks Files",
-   "since": "2026-12-27T18:25:06Z",
+   "id": "FUXLwD1lYs8",
+   "t": "Why Fear The Epstein Files? | Ted Lieu Plays Trump Video, Grills DOJ Over Key Witness | N1",
+   "since": "2026-12-28T00:32:13Z",
    "src": "CNN-News18",
    "lang": "en"
   }
