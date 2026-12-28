@@ -9,37 +9,37 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "HgRAmV3GIq0",
-   "t": "Sheikh Hasina LIVE: bordar se shekh hasina ka bara ailan | Sheikh Hasina Bangladesh Return",
-   "since": "2026-12-28T07:59:42Z",
+   "id": "pwgEW_xx3n0",
+   "t": "Sheikh Hasina Bangladesh Return News LIVE: Border par jhanda chhukar vapas lautin shekh ha",
+   "since": "2026-12-28T09:13:49Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "RuCDx6dJwyE",
-   "t": "America Attack Cuba Live: amerika ka kyuba par bara hamla | Breaking News | Trump | US Arm",
-   "since": "2026-12-28T08:09:26Z",
+   "id": "ceKA8xPRHok",
+   "t": "Bangladesh men shekh hasina ko nahin mili entri! Sheikh Hasina | Bangladesh Protest | Awam",
+   "since": "2026-12-28T09:07:53Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "jYeIZPtElpw",
-   "t": "Kahani Kursi Ki LIVE: Saurav Sharma: kyuba par amerika ka ataik bangladesh men kuchh bara ",
-   "since": "2026-12-28T07:28:11Z",
+   "id": "KZNGqsL9dns",
+   "t": "Sheikh Hasina Return To Bangladesh LIVE: bangladesh men bhagdar sidha | Breaking News",
+   "since": "2026-12-28T06:44:56Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "NrObkeMPIJQ",
-   "t": "Sheikh Hasina Returns Indian News LIVE Updates: jiro lain se vapas lautin hasina | Banglad",
-   "since": "2026-12-28T08:14:25Z",
+   "id": "ygsIl1L6cpg",
+   "t": "Sheikh Hasina Returned to India News LIVE : bangladesh men entri par rok ke bad shekh hasi",
+   "since": "2026-12-28T09:11:35Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "6Z6VwZ6qdec",
-   "t": "Sheikh Hasina Return To Bangladesh Breaking News LIVE: bharat ki taraph vapis lautin shekh",
-   "since": "2026-12-28T08:18:42Z",
+   "id": "3q7MEYKmrng",
+   "t": "Sheikh Hasina Returns Indian News LIVE Updates : shekh hasina par chalen patthar, Zero Lin",
+   "since": "2026-12-28T09:14:05Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "mSJc_jD284g",
-   "t": "Cuba Operation LIVE | Hegseth Details Havana Strike After Trump Announcement | US Attacks ",
-   "since": "2026-12-28T07:58:00Z",
+   "id": "gQUAfHKjrOI",
+   "t": "Marco Rubio Speech LIVE: Marco Rubio Speaks Out After Trump's Cuba Attack | US-Cuba War Ne",
+   "since": "2026-12-28T08:42:36Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,18 +88,18 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "3uiZcN4dGpg",
-   "t": "Sheikh Hasina Bangladesh Return LIVE : bangladesh jate samay petrapol bordar par kya bolin",
-   "since": "2026-12-28T08:18:46Z",
+   "id": "E-YplmIqrJE",
+   "t": "CM Kamal Yojana Second Installment LIVE : CM kamal yojna ki dusri kist ke lie pura proses!",
+   "since": "2026-12-28T08:50:37Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "BRS5pofJ08M",
-   "t": "LIVE | Trump Attacks Cuba, Claims US Destroys Military Facility in Havana | IGR",
-   "since": "2026-12-28T07:27:04Z",
+   "id": "-38QDxXHaHE",
+   "t": "LIVE | Sheikh Hasina Denied Entry, Vows to Return to Bangladesh | IGR",
+   "since": "2026-12-28T08:22:57Z",
    "src": "IGR",
    "lang": "en"
   },
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "gGburvsbVas",
-   "t": "BREAKING NEWS | Trump Wages New War With Cuba; US Strikes Port Of Havana; 'We Have Destroy",
-   "since": "2026-12-28T08:03:31Z",
+   "id": "xGaIa0d6Pjk",
+   "t": "LIVE Updates: Bangladesh Positions Trucks at Benapole Border as Large Gathering Builds",
+   "since": "2026-12-28T08:28:23Z",
    "src": "Mint",
    "lang": "en"
   },
