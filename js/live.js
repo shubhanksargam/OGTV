@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "0Okg-EiLOjU",
-   "t": "'Hasina heading towards Petrapole LIVE: bangladesh men shekh hasina! | Awami League | Bang",
-   "since": "2026-12-28T02:12:16Z",
+   "id": "sm33B4dut_Q",
+   "t": "Sheikh Hasina Bangladesh Return News LIVE Updates: bordar par rone lagin shekh hasina | Pe",
+   "since": "2026-12-28T06:13:45Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "9tx4umt7QzI",
-   "t": "Bangladesh men shekh hasina ki entri! LIVE | Sheikh Hasina | Bangladesh Protest | Awami Le",
-   "since": "2026-12-28T05:14:58Z",
+   "id": "INn2m6k0Xo0",
+   "t": "Shekh hasina ki bangladesh vapsi? bordar se sidha LIVE | Sheikh Hasina Return | Bangladesh",
+   "since": "2026-12-28T05:48:16Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,16 +30,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "66eO_Z28LKY",
-   "t": "Sheikh Hasina Bangladesh Return News LIVE: hasina ko rokne ke lie pahunche bakhtarband tai",
-   "since": "2026-12-28T05:06:40Z",
+   "id": "6RRuurjZoeU",
+   "t": "Sheikha Hasina Reaches Bangladesh Border LIV: shekh hasina ke bangladesh bordar pahunchte ",
+   "since": "2026-12-28T05:43:03Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "O-bu90K5BHc",
-   "t": "LIVE : Petrapole Border par pahunchin Sheikh Hasina, dhamakon se gunja Bangladesh! | Awami",
-   "since": "2026-12-28T02:15:04Z",
+   "id": "eha5FD0GUlk",
+   "t": "Sheikh Hasina Bangladesh Return Live Update: shekh hasina bangladesh pahunchin, giraphtari",
+   "since": "2026-12-28T04:04:06Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -66,7 +66,7 @@ const LIVE = {
   },
   {
    "id": "KSJ5cPPIeTM",
-   "t": "Sheikh Hasina Heads to Bangladesh LIVE: Petrapole on Alert, Dhaka Threatens Arrest | WION",
+   "t": "Sheikh Hasina Returns Bangladesh LIVE: Petrapole on Alert, Dhaka Threatens Arrest | WION",
    "since": "2026-12-28T05:02:40Z",
    "src": "WION",
    "lang": "en"
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "kl4qGoV6rLE",
+   "id": "y51t7e0XE6Y",
    "t": "CM Kamal Yojana Second Installment LIVE : CM kamal yojna ki dusri kist ke lie pura proses!",
-   "since": "2026-12-28T05:06:42Z",
+   "since": "2026-12-28T06:11:02Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
@@ -104,23 +104,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "8olFt-ThOpo",
-   "t": "'No Mercy For M**s': Bukele's New Military Playbook Shakes Up Haiti Gangs' Operations | LI",
-   "since": "2026-12-28T04:46:05Z",
+   "id": "0ssSRHIIAFk",
+   "t": "LIVE | Houthis Strike Jeddah, Saudi Arabia! Power Station Hit as Red Sea War Enters New Ph",
+   "since": "2026-12-28T03:37:18Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
    "id": "KSJ5cPPIeTM",
-   "t": "Sheikh Hasina Heads to Bangladesh LIVE: Petrapole on Alert, Dhaka Threatens Arrest | WION",
+   "t": "Sheikh Hasina Returns Bangladesh LIVE: Petrapole on Alert, Dhaka Threatens Arrest | WION",
    "since": "2026-12-28T05:02:40Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "ky3FtZZc-xY",
-   "t": "LIVE: India-Bangladesh Border Under Watch as Sheikh Hasina Plans Return | BSF-BGB Updates",
-   "since": "2026-12-28T03:59:13Z",
+   "id": "JSLUyR8QC94",
+   "t": "LIVE: Ousted Bangladesh PM Sheikh Hasina Makes First Public Media Appearance in Two Years ",
+   "since": "2026-12-28T06:08:42Z",
    "src": "Mint",
    "lang": "en"
   },
