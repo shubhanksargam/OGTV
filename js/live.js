@@ -51,16 +51,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "dgzsv67kIjI",
-   "t": "Cuba Under US Attack LIVE: Trump Confirms Strike On Havana | US-Cuba Tensions | Donald Tru",
-   "since": "2026-12-28T12:06:30Z",
+   "id": "FArbbKqkC0w",
+   "t": "Trump Strikes Cuba LIVE: US Military Havana, Trump Big Warning To CUBA | US-Cuba Tensions",
+   "since": "2026-12-28T08:38:00Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "TZ3uwx1gqxo",
-   "t": "NewsTrack LIVE: Hasina's Son Sajeeb Wazed On Bangladesh Crisis | Will His Mother Return?",
-   "since": "2026-12-28T16:29:40Z",
+   "id": "YpB1UIHRdqk",
+   "t": "News Today LIVE: Hasina's Return Foiled | What Next For Bangladesh's Former PM? | Awami Le",
+   "since": "2026-12-28T16:03:44Z",
    "src": "India Today",
    "lang": "en"
   },
