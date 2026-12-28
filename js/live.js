@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "W0PCQZuvMeY",
-   "t": "Bharat Ki Baat Batata Hoon |Sheikh Hasina |Bangladesh News | US Cuba Conflict |Cuba War |S",
-   "since": "2026-12-28T15:15:36Z",
+   "id": "KyEva2YJ8uA",
+   "t": "Aaj Ki Taaza Khabar LIVE : Sheikh Hasina | Bangladesh | Trump | Cuba Attack | Virat Kohli ",
+   "since": "2026-12-28T23:28:50Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "FArbbKqkC0w",
-   "t": "Trump Strikes Cuba LIVE: US Military Havana, Trump Big Warning To CUBA | US-Cuba Tensions",
-   "since": "2026-12-28T08:38:00Z",
+   "id": "vCZ9Exrut4w",
+   "t": "Cuba Reacts to US Attack LIVE: Foreign Ministry Condemns Trump’s Strike on Havana| US-CUBA",
+   "since": "2026-12-28T14:32:10Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "EQ-2aP3Iv-o",
-   "t": "LIVE: LUTNICK VS SENATOR EXPLODES! “That’s Not Nice!” Fiery Senate Showdown Goes Nuclear |",
-   "since": "2026-12-28T19:44:20Z",
+   "id": "gjVDFOitdEA",
+   "t": "TRUMP STRIKES CUBA LIVE: Dems EXPLODE: “Illegal War” | Chuck Schumer Vows to STOP Him | N1",
+   "since": "2026-12-28T18:48:49Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -97,9 +97,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "l7B1Mg6gmXA",
-   "t": "LIVE | U.S. Attacks Cuba: Could This Escalate Into a Wider War? | IGR",
-   "since": "2026-12-28T18:26:20Z",
+   "id": "1xnOPsiDwKU",
+   "t": "LIVE | Hasina Turned Back at Border, Vows To Try Again | Bangladesh | IGR",
+   "since": "2026-12-28T18:36:52Z",
    "src": "IGR",
    "lang": "en"
   },
