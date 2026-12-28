@@ -2,16 +2,16 @@
 const LIVE = {
  "news": [
   {
-   "id": "C4SWbvUWGkU",
-   "t": "LIVE: amerika-yurop se West Bengal pahunche Sheikh Hasina ke samarthak | Bangladesh | Awam",
-   "since": "2026-12-27T18:14:23Z",
+   "id": "0Ap3pb82xmc",
+   "t": "Aaj Tak LIVE TV: Bangladesh | Sheikh Hasina | PM Modi | Akhilesh Yadav | Rahul Gandhi | ML",
+   "since": "2026-12-28T01:03:23Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "ZamkNvbT1ZM",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 28 December",
-   "since": "2026-12-27T23:37:23Z",
+   "id": "AkbpzF4tdf4",
+   "t": "Sheikh Hasina Bangladesh Return News LIVE Updates: shekh hasina ko nahin ghusne dengi phor",
+   "since": "2026-12-28T01:23:13Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -23,60 +23,74 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "w83vUtJJUZg",
-   "t": "Sheikh Hasina Bangladesh Return LIVE: subah hote hi shekh hasina ko lekar aaee buri khabar",
-   "since": "2026-12-28T00:39:12Z",
+   "id": "h211bcKY0Go",
+   "t": "Sheikh Hasina Bangladesh Return LIVE: shekh hasina ki bangladesh vapsi | Bangladesh Border",
+   "since": "2026-12-28T00:46:56Z",
+   "src": "India TV",
+   "lang": "hi"
+  },
+  {
+   "id": "aSXkiTDvcNI",
+   "t": "Sheikh Hasina Bangladesh Return LIVE: kuchh hi der men shekh hasina ki hogi bangladesh men",
+   "since": "2026-12-28T01:29:19Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "tEW1pDFdz8A",
-   "t": "Aaj Ki Taja Khabar LIVE : Sheikh Hasina Return | Bangladesh | Heavy Snowfall | Vaishno Dev",
-   "since": "2026-12-27T23:58:31Z",
+   "id": "fROT6Ob8bcI",
+   "t": "LIVE : Bangladesh pahunchin Sheikh Hasina! | Kolkata | PM Tarique Rahman | Dhaka | Awami L",
+   "since": "2026-12-28T01:03:55Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "bUR3l0bF0EI",
-   "t": "Sheikh Hasina Returns LIVE: Sheikh Hasina In Kolkata | Bangladesh Demands Extradition |Ban",
-   "since": "2026-12-27T13:43:13Z",
+   "id": "Yfy7a36LKco",
+   "t": "Suprabhatam LIVE : sarnath ki bauddh virasat | buddh ki pratimaon men shanti aur karuna | ",
+   "since": "2026-12-28T01:28:28Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "588e14CIBk4",
+   "t": "Sheikh Hasina In Kolkata LIVE: Sheikh Hasina Lands In Kolkata | Sheikh Hasina News | Bangl",
+   "since": "2026-12-28T00:50:02Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "ke9fi4Sf9ds",
-   "t": "India Today EXCLUSIVE LIVE: Exiled Awami League Leaders Speak On Sheikh Hasina's Banglades",
-   "since": "2026-12-27T15:39:01Z",
+   "id": "-eDWJwBEn1w",
+   "t": "India Today LIVE: Sheikh Hasina Bangladesh Return, Awami League, Kolkata, PM Modi, Rahul, ",
+   "since": "2026-12-28T01:09:27Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "e-OCfCYVc4I",
-   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
-   "since": "2026-12-25T12:06:15Z",
+   "id": "COjN0zjk_xI",
+   "t": "Hasina's Homecoming LIVE: Arrest Awaits as Bangladesh Issues Stern Warning? | WION",
+   "since": "2026-12-28T00:59:55Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "8zFYGcHh-IY",
-   "t": "US NEWS LIVE: Oval Office Emergency Broadcast, Trump Drops Historic White House Bombshell",
-   "since": "2026-12-27T10:53:51Z",
+   "id": "mrx-ufpQEbA",
+   "t": "LIVE | Trump Signs Secret Deal With Zeelensky Putin Goes In Shock | World News Live | Trum",
+   "since": "2026-12-28T01:22:39Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "FUXLwD1lYs8",
-   "t": "Why Fear The Epstein Files? | Ted Lieu Plays Trump Video, Grills DOJ Over Key Witness | N1",
-   "since": "2026-12-28T00:32:13Z",
+   "id": "uezp7ulmw8g",
+   "t": "LIVE: Sheikh Hasina's Return Countdown | Petrapole Border Security Tightened | Arrest or H",
+   "since": "2026-12-28T01:47:09Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "HhA04J6XqZI",
+   "id": "sIXlDHfgvuY",
    "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
-   "since": "2026-12-27T17:58:53Z",
+   "since": "2026-12-28T01:11:29Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
@@ -97,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "e-OCfCYVc4I",
-   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
-   "since": "2026-12-25T12:06:15Z",
+   "id": "COjN0zjk_xI",
+   "t": "Hasina's Homecoming LIVE: Arrest Awaits as Bangladesh Issues Stern Warning? | WION",
+   "since": "2026-12-28T00:59:55Z",
    "src": "WION",
    "lang": "en"
   },
