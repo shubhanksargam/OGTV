@@ -9,30 +9,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ZamkNvbT1ZM",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 28 December",
-   "since": "2026-12-27T23:37:23Z",
+   "id": "0Okg-EiLOjU",
+   "t": "'Hasina heading towards Petrapole LIVE: bangladesh men shekh hasina! | Awami League | Bang",
+   "since": "2026-12-28T02:12:16Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "uv089wd_fN4",
-   "t": "Bangladesh bordar se sidha LIVE | bangladesh men 'takhtaplat'? | Sheikh Hasina | Banglades",
-   "since": "2026-12-28T03:01:26Z",
+   "id": "uBgQJAujW04",
+   "t": "Shekh hasina ki bangladesh vapsi? bordar se sidha LIVE | Sheikh Hasina Return | Bangladesh",
+   "since": "2026-12-28T04:06:04Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "VGQTB5vuGBY",
-   "t": "Sheikh Hasina Return To Bangladesh LIVE: bangladesh bordar se sidha laiv, petrapol bordar ",
-   "since": "2026-12-28T02:31:16Z",
+   "id": "xNgPxROHh9s",
+   "t": "Sheikh Hasina Return To Bangladesh LIVE: bangladesh bordar men shekh hasina ki entri!",
+   "since": "2026-12-28T03:28:36Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "En8tmQKwKAU",
-   "t": "Heavy Snowfall in Kashmir LIVE: kashmir men kudrat ka kahar! maut ka aankra barha kaee jan",
-   "since": "2026-12-28T03:29:32Z",
+   "id": "j_YN4uTYXus",
+   "t": "Sheikh Hasina Bangladesh LIVE: shekh hasina ke bordar pahunchne se pahle hi bangladesh men",
+   "since": "2026-12-28T04:15:49Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,9 +44,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "588e14CIBk4",
-   "t": "Sheikh Hasina In Kolkata LIVE: Sheikh Hasina Lands In Kolkata | Sheikh Hasina News | Bangl",
-   "since": "2026-12-28T00:50:02Z",
+   "id": "rBYfNiywtiM",
+   "t": "News@10 LIVE : avami lig ka kambaik plan! | DD News",
+   "since": "2026-12-28T04:28:21Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "_QtC4MYQ-Ic",
+   "t": "NDTV LIVE: Sheikh Hasina's Return To Bangladesh | J&K Snowfall | UP Elections 2027 | PM Mo",
+   "since": "2026-12-28T01:38:41Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -81,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "0EYH7QA3wcQ",
-   "t": "CM Kamal Yojana Second Installment LIVE : CM kamal yojna ki dusri kist ke lie pura proses!",
-   "since": "2026-12-28T02:46:05Z",
+   "id": "P2EKq5BLIy0",
+   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
+   "since": "2026-12-28T03:55:29Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
@@ -97,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ci4KE1ML6I4",
-   "t": "Sheikh Hasina's Bangladesh Return: Border on High Alert, Awami League Mobilises | Firstpos",
-   "since": "2026-12-28T02:29:57Z",
+   "id": "xopR4PAl6uE",
+   "t": "Hasina Flies to Bangladesh Border in Mi-17 Chopper | Awami League Mobilises | Firstpost LI",
+   "since": "2026-12-28T04:29:42Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -111,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "pLKDbprlldk",
-   "t": "LIVE: Is Russia Preparing For Kaliningrad Showdown? GPS Jamming Rocks NATO's Eastern Flank",
-   "since": "2026-12-27T08:02:05Z",
+   "id": "ky3FtZZc-xY",
+   "t": "LIVE: India-Bangladesh Border Under Watch as Sheikh Hasina Plans Return | BSF-BGB Updates",
+   "since": "2026-12-28T03:59:13Z",
    "src": "Mint",
    "lang": "en"
   },
