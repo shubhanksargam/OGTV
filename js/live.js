@@ -37,9 +37,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ArRcoufROQw",
-   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode 191 | PM Modi | Rah",
-   "since": "2026-12-27T15:20:02Z",
+   "id": "tEW1pDFdz8A",
+   "t": "Aaj Ki Taja Khabar LIVE : Sheikh Hasina Return | Bangladesh | Heavy Snowfall | Vaishno Dev",
+   "since": "2026-12-27T23:58:31Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -58,16 +58,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "e-OCfCYVc4I",
-   "t": "LIVE: Bangladesh on Edge | Hasina's Return Deadline Nears, Govt Issues Stern Warning | WIO",
-   "since": "2026-12-25T12:06:15Z",
+   "id": "8Gjst30wrDQ",
+   "t": "Sheikh Hasina's Homecoming LIVE: WION Ground Reports From Bangladesh Border",
+   "since": "2026-12-27T14:36:08Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "7gm_-SfHB7Q",
-   "t": "US NEWS LIVE: Massive Bombshell in Fiery Speech | Breaking News | TRUMP LIVE | IRAN",
-   "since": "2026-12-27T17:54:18Z",
+   "id": "NR9dU-ECpYk",
+   "t": "Trump's US Military Order LIVE: “Be Prepared” Warning Sparks Questions | US News | WORLD N",
+   "since": "2026-12-27T12:05:00Z",
    "src": "Times Now",
    "lang": "en"
   },
