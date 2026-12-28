@@ -9,30 +9,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "AkbpzF4tdf4",
-   "t": "Sheikh Hasina Bangladesh Return News LIVE Updates: shekh hasina ko nahin ghusne dengi phor",
-   "since": "2026-12-28T01:23:13Z",
+   "id": "ZamkNvbT1ZM",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 28 December",
+   "since": "2026-12-27T23:37:23Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "6D4cOhEME_4",
-   "t": "Aaj Ki Taaza Khabar LIVE : 28 December | Sheikh Hasina | Mohammed Shami | PM Modi | UP Ele",
-   "since": "2026-12-27T23:27:23Z",
+   "id": "t6yPBk8ifjo",
+   "t": "Bangladesh bordar par bara dhamaka! sidha LIVE | Bangladesh Protest | Sheikh Hasina Bangla",
+   "since": "2026-12-28T02:13:38Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "h211bcKY0Go",
-   "t": "Sheikh Hasina Bangladesh Return LIVE: shekh hasina ki bangladesh vapsi | Bangladesh Border",
-   "since": "2026-12-28T00:46:56Z",
+   "id": "oKtw3pp_PSM",
+   "t": "Aaj Ka Rashifal, 28 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
+   "since": "2026-12-28T01:54:28Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "aSXkiTDvcNI",
-   "t": "Sheikh Hasina Bangladesh Return LIVE: kuchh hi der men shekh hasina ki hogi bangladesh men",
-   "since": "2026-12-28T01:29:19Z",
+   "id": "ZZ5pCiwjEgk",
+   "t": "Today Big Breaking News LIVE : abhi 100 bari khabren LIVE | Sheikh Hasina | Bangladesh | U",
+   "since": "2026-12-28T01:04:57Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "Yfy7a36LKco",
-   "t": "Suprabhatam LIVE : sarnath ki bauddh virasat | buddh ki pratimaon men shanti aur karuna | ",
-   "since": "2026-12-28T01:28:28Z",
+   "id": "2sr6fJK2Jz4",
+   "t": "Naya Savera LIVE : Sheikh Hasina ki vatan vapsi! | Kolkata pahunchne ka dava |Bangladesh A",
+   "since": "2026-12-28T02:28:12Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -58,23 +58,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "-eDWJwBEn1w",
-   "t": "India Today LIVE: Sheikh Hasina Bangladesh Return, Awami League, Kolkata, PM Modi, Rahul, ",
-   "since": "2026-12-28T01:09:27Z",
+   "id": "5ddUcLXiPag",
+   "t": "Sheikh Hasina LIVE | Bangladesh Political Crisis | Awami League | Petrapole Border | India",
+   "since": "2026-12-28T02:10:21Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "COjN0zjk_xI",
-   "t": "Hasina's Homecoming LIVE: Arrest Awaits as Bangladesh Issues Stern Warning? | WION",
-   "since": "2026-12-28T00:59:55Z",
+   "id": "FRVrhKO5pLc",
+   "t": "Sheikh Hasina's Homecoming LIVE: Heavy Security at Petrapole Border Ahead of Her Return | ",
+   "since": "2026-12-28T02:06:54Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "mrx-ufpQEbA",
-   "t": "LIVE | Trump Signs Secret Deal With Zeelensky Putin Goes In Shock | World News Live | Trum",
-   "since": "2026-12-28T01:22:39Z",
+   "id": "2rMNY3z9tTA",
+   "t": "TRUMP LIVE: Trump’s Last-Minute Move Shocks The Entire Nation | US News LIVE | IRAN NEWS",
+   "since": "2026-12-28T02:07:21Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "sIXlDHfgvuY",
-   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
-   "since": "2026-12-28T01:11:29Z",
+   "id": "HJOoYKpDRWA",
+   "t": "Bihar Sharabbandi Update LIVE : bihar men nae sal se sharabbandi hogi khatm ? | Bihar liqu",
+   "since": "2026-12-28T01:24:01Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
@@ -104,23 +104,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "gPUujfSt-lQ",
-   "t": "US CUBA LIVE:‘We Will Not Surrender!’ Cuba Warns Trump As Us Military Presence Grows",
-   "since": "2026-12-27T15:49:39Z",
+   "id": "ci4KE1ML6I4",
+   "t": "Sheikh Hasina's Bangladesh Return: Border on High Alert, Awami League Mobilises | Firstpos",
+   "since": "2026-12-28T02:29:57Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "COjN0zjk_xI",
-   "t": "Hasina's Homecoming LIVE: Arrest Awaits as Bangladesh Issues Stern Warning? | WION",
-   "since": "2026-12-28T00:59:55Z",
+   "id": "FRVrhKO5pLc",
+   "t": "Sheikh Hasina's Homecoming LIVE: Heavy Security at Petrapole Border Ahead of Her Return | ",
+   "since": "2026-12-28T02:06:54Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "CkurNo7tE0E",
-   "t": "Hakeem Jeffries Blasts Trump's Iran War, Links Conflict To America's Affordability Crisis ",
-   "since": "2026-12-27T10:15:46Z",
+   "id": "pLKDbprlldk",
+   "t": "LIVE: Is Russia Preparing For Kaliningrad Showdown? GPS Jamming Rocks NATO's Eastern Flank",
+   "since": "2026-12-27T08:02:05Z",
    "src": "Mint",
    "lang": "en"
   },
