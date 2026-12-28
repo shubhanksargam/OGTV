@@ -16,23 +16,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "uBgQJAujW04",
-   "t": "Shekh hasina ki bangladesh vapsi? bordar se sidha LIVE | Sheikh Hasina Return | Bangladesh",
-   "since": "2026-12-28T04:06:04Z",
+   "id": "9tx4umt7QzI",
+   "t": "Bangladesh men shekh hasina ki entri! LIVE | Sheikh Hasina | Bangladesh Protest | Awami Le",
+   "since": "2026-12-28T05:14:58Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "xNgPxROHh9s",
-   "t": "Sheikh Hasina Return To Bangladesh LIVE: bangladesh bordar men shekh hasina ki entri!",
-   "since": "2026-12-28T03:28:36Z",
+   "id": "fLAbTM5ecIE",
+   "t": "Sheikh Hasina Return To Bangladesh LIVE: bangladesh men hasina ki entri se pahle bhagdar!",
+   "since": "2026-12-28T05:03:19Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "j_YN4uTYXus",
-   "t": "Sheikh Hasina Bangladesh LIVE: shekh hasina ke bordar pahunchne se pahle hi bangladesh men",
-   "since": "2026-12-28T04:15:49Z",
+   "id": "66eO_Z28LKY",
+   "t": "Sheikh Hasina Bangladesh Return News LIVE: hasina ko rokne ke lie pahunche bakhtarband tai",
+   "since": "2026-12-28T05:06:40Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,16 +44,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "rBYfNiywtiM",
-   "t": "News@10 LIVE : avami lig ka kambaik plan! | DD News",
-   "since": "2026-12-28T04:28:21Z",
+   "id": "nB_hIjhEIuc",
+   "t": "Lok Sabha LIVE: Parliament Winter Session 2026 | PM Modi | Amit Shah | Rahul Gandhi",
+   "since": "2026-12-28T05:34:43Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "_QtC4MYQ-Ic",
-   "t": "NDTV LIVE: Sheikh Hasina's Return To Bangladesh | J&K Snowfall | UP Elections 2027 | PM Mo",
-   "since": "2026-12-28T01:38:41Z",
+   "id": "7jAI981zOBA",
+   "t": "Sheikh Hasina In Kolkata LIVE: India-Bangladesh Border | Sheikh Hasina LIVE| Bangladesh Ne",
+   "since": "2026-12-28T02:22:11Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "FRVrhKO5pLc",
-   "t": "Sheikh Hasina's Homecoming LIVE: Heavy Security at Petrapole Border Ahead of Her Return | ",
-   "since": "2026-12-28T02:06:54Z",
+   "id": "KSJ5cPPIeTM",
+   "t": "Sheikh Hasina Heads to Bangladesh LIVE: Petrapole on Alert, Dhaka Threatens Arrest | WION",
+   "since": "2026-12-28T05:02:40Z",
    "src": "WION",
    "lang": "en"
   },
@@ -88,32 +88,32 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "P2EKq5BLIy0",
-   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
-   "since": "2026-12-28T03:55:29Z",
+   "id": "kl4qGoV6rLE",
+   "t": "CM Kamal Yojana Second Installment LIVE : CM kamal yojna ki dusri kist ke lie pura proses!",
+   "since": "2026-12-28T05:06:42Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "sDks0bo4k0Q",
-   "t": "LIVE: Hasina’s New Return Plan | Trump to Invade Cuba? | AI Agents Go Rogue | The Palki Sh",
-   "since": "2026-12-26T16:29:20Z",
+   "id": "FDjINGSIRDg",
+   "t": "Sheikh Hasina Set to Return to Bangladesh | IGR",
+   "since": "2026-12-28T04:56:13Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "xopR4PAl6uE",
-   "t": "Hasina Flies to Bangladesh Border in Mi-17 Chopper | Awami League Mobilises | Firstpost LI",
-   "since": "2026-12-28T04:29:42Z",
+   "id": "8olFt-ThOpo",
+   "t": "'No Mercy For M**s': Bukele's New Military Playbook Shakes Up Haiti Gangs' Operations | LI",
+   "since": "2026-12-28T04:46:05Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "FRVrhKO5pLc",
-   "t": "Sheikh Hasina's Homecoming LIVE: Heavy Security at Petrapole Border Ahead of Her Return | ",
-   "since": "2026-12-28T02:06:54Z",
+   "id": "KSJ5cPPIeTM",
+   "t": "Sheikh Hasina Heads to Bangladesh LIVE: Petrapole on Alert, Dhaka Threatens Arrest | WION",
+   "since": "2026-12-28T05:02:40Z",
    "src": "WION",
    "lang": "en"
   },
