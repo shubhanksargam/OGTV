@@ -2,30 +2,30 @@
 const LIVE = {
  "news": [
   {
-   "id": "Wz33Up1vuFI",
-   "t": "Sheikh Hasina Bangladesh Return: phir nahin ho paee shekh hasina ki vatan vapsi, banglades",
-   "since": "2026-12-29T06:42:52Z",
+   "id": "8gtYES1uMmk",
+   "t": "Sheikh Hasina Bangladesh Return: shekh hasina mamle men Bangladesh ne bharat ke haee kamis",
+   "since": "2026-12-29T07:41:33Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "dKKvqE2-2Pc",
-   "t": "Congress-SP UP Elections Seat Sharing News LIVE: yupi men naya morcha? | Rahul | Akhilesh ",
-   "since": "2026-12-29T06:51:43Z",
+   "id": "3Yi6rmuvDNw",
+   "t": "Big Breaking on Congress-SP Seat Sharing LIVE: akele chunav laregi kangres? | Rahul | UP |",
+   "since": "2026-12-29T07:50:16Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "U7-LUfzfyBc",
-   "t": "Shekh hasina par tha bara khatra? LIVE | Sheikh Hasina Bangladesh News | Tarique Rahman | ",
-   "since": "2026-12-29T06:11:27Z",
+   "id": "4mfFwueZRP0",
+   "t": "Sheikh Hasina Bangladesh News LIVE : shekh hasina ke vapas lautte hi bangladesh ka badla m",
+   "since": "2026-12-29T07:19:09Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "9-e1gRX4-Ps",
-   "t": "Parliament | Loksabha LIVE: sansad se sidha vipaksh ka hangama LIVE | PM Modi | Rahul Gand",
-   "since": "2026-12-29T05:30:55Z",
+   "id": "QWE03G0u5Z0",
+   "t": "Kahani Kursi Ki Live: OBC, dalit virodhiyon ko yogi ki phainal vorning! CM Yogi | Akhilesh",
+   "since": "2026-12-29T07:29:17Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -65,32 +65,32 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "9IBMxRyQQdM",
-   "t": "US Strikes Cuba LIVE: Trump Issues Fresh Warning To Havana After Massive Military Offensiv",
-   "since": "2026-12-29T01:23:15Z",
+   "id": "Nu41BgKVW2o",
+   "t": "Bangladesh Protest LIVE: Sheikh Hasina's Failed Return Sparks Fresh Chaos | WION",
+   "since": "2026-12-29T07:54:17Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "Co_YPXuLayg",
-   "t": "Rubio's Shocking Warning Live | Rubio's Cuba Warning Stuns America | Trump Cuba Showdown |",
-   "since": "2026-12-29T05:25:34Z",
+   "id": "nIG7fsDG9ag",
+   "t": "US NEWS LIVE: Rubio Drops a Bombshell on Trump’s Next Move! Major White House Revelation |",
+   "since": "2026-12-29T07:51:32Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "HXmAjZIXaxI",
-   "t": "US STRIKES CUBA | US Warship Spotted In Cuban Waters Amid Escalating US-Cuba Tensions | N1",
-   "since": "2026-12-29T06:46:03Z",
+   "id": "IFZAMuAMGAs",
+   "t": "Live | Havana Won't Surrender! Cuba Defies Trump Amid Escalating US Threats | US-Cuba War ",
+   "since": "2026-12-29T07:55:52Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "MupyKz5eycw",
-   "t": "Sheikh Hasina Bangladesh Return LIVE : shekh hasina ki bangladesh vapsi par bara apdet !| ",
-   "since": "2026-12-29T07:09:02Z",
+   "id": "0YrMvWahjlA",
+   "t": "Aaj Ki Taaja Khabar LIVE: aaj ki bari khabren| Sheikh Hasina Bangladesh return | PM Modi |",
+   "since": "2026-12-29T07:39:11Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
@@ -111,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "9IBMxRyQQdM",
-   "t": "US Strikes Cuba LIVE: Trump Issues Fresh Warning To Havana After Massive Military Offensiv",
-   "since": "2026-12-29T01:23:15Z",
+   "id": "Nu41BgKVW2o",
+   "t": "Bangladesh Protest LIVE: Sheikh Hasina's Failed Return Sparks Fresh Chaos | WION",
+   "since": "2026-12-29T07:54:17Z",
    "src": "WION",
    "lang": "en"
   },
