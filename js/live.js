@@ -97,9 +97,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Bp-ux1NVtuo",
-   "t": "LIVE: Can Cuba Win Trump's War? Tanks, Troops & Missiles: Inside Havana’s Military Arsenal",
-   "since": "2026-12-29T15:27:56Z",
+   "id": "NLYIyo759_s",
+   "t": "Anti-Trump Protests LIVE: Thousands March in Havana, Condemn US Military Strikes",
+   "since": "2026-12-29T21:30:36Z",
    "src": "Firstpost",
    "lang": "en"
   },
