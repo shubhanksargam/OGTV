@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "GIHhlj574Sk",
-   "t": "Roeen hasina...3 logon ne ugla bara raj! LIVE | Sheikh Hasina Return | Bangladesh Border |",
-   "since": "2026-12-29T01:51:55Z",
+   "id": "KCwTUY0-_T4",
+   "t": "Bharat ke ekshan se dhaka men khalabli! LIVE | Sheikh Hasina Return | Bangladesh Border | ",
+   "since": "2026-12-29T04:08:59Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "aWbMKuWJtaw",
-   "t": "Aaj Ki Taaza Khabar LIVE:Rahul Gandhi| Parliament| Sheikh Hasina|US Attacks Cuba| PM Modi|",
-   "since": "2026-12-29T00:25:51Z",
+   "id": "Eh8EkRNgFGg",
+   "t": "Jammu Kashmir Weather News LIVE: 4 din men 18 mauten! barphabari ke pichhe tabahi ka manja",
+   "since": "2026-12-29T02:33:48Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,6 +44,13 @@ const LIVE = {
    "lang": "hi"
   },
   {
+   "id": "jS04j9vSTFo",
+   "t": "News@10 LIVE : | DD News",
+   "since": "2026-12-29T04:26:47Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
    "id": "mw471QZr3F0",
    "t": "NDTV LIVE: US Strikes Cuba | Sheikh Hasina's Return Row | Trump | PM Modi | UP Polls | Rah",
    "since": "2026-12-29T01:48:37Z",
@@ -51,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "7wkFaOMFLpY",
-   "t": "India Today LIVE: Sheikh Hasina Bangladesh Return Row | US Military Action In Cuba | Donal",
-   "since": "2026-12-29T01:24:56Z",
+   "id": "34JG5BwlxDY",
+   "t": "LIVE: Sheikh Hasina's Return Bid Hits Roadblock | Clashes At India-Bangladesh Border | Awa",
+   "since": "2026-12-29T03:52:32Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -65,34 +72,41 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "XsUZw5051WQ",
-   "t": "Trump LIVE: “Total Control” — Massive New Iran Decision | Trump Iran News | US News LIVE",
-   "since": "2026-12-29T01:32:09Z",
+   "id": "QCHKLisdu2c",
+   "t": "Breaking News LIVE: US Will Strike Iran ‘Tonight', US Military On Stand By | Trump | World",
+   "since": "2026-12-29T03:33:56Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "zHHHmi1DvoA",
-   "t": "LIVE: Little Havana Celebrates US Airstrikes On Cuba As Miami’s Cuban Community Reacts | N",
-   "since": "2026-12-29T02:44:44Z",
+   "id": "P40n9X7k7ss",
+   "t": "Live | US STRIKES CUBA | Trump's Cuba Warning Trump Signals Escalation, Gives Havana Time ",
+   "since": "2026-12-29T04:28:46Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "Fjjw6fgWkww",
-   "t": "CM Kamal Yojana Second Installment LIVE : CM kamal yojna ki dusri kist ke lie pura proses!",
-   "since": "2026-12-29T03:31:46Z",
+   "id": "YuPHQK6Wn74",
+   "t": "Sheikh Hasina Bangladesh Return LIVE : shekh hasina ki bangladesh vapsi par bara apdet !| ",
+   "since": "2026-12-29T03:55:53Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "DDEMV-ivzEs",
+   "t": "Samrat Choudhary Punjab Visit: prakash parv... amritsar men CM samrat LIVE | Khabar Bihar",
+   "since": "2026-12-29T04:30:46Z",
+   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "tCiCho8eUiM",
-   "t": "LIVE | Havana Under Attack: Trump Says U.S. Dropped 32 Precision Bombs | IGR",
-   "since": "2026-12-28T18:07:48Z",
+   "id": "2uki4ZqWJ2k",
+   "t": "LIVE: 32 Bombs, F-35 Jets: Trump's Military Assault on Cuba | The Palki Sharma Show | IGR",
+   "since": "2026-12-29T03:58:46Z",
    "src": "IGR",
    "lang": "en"
   },
@@ -111,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "KpQpeE5dzII",
-   "t": "LIVE | Al Green Questions Trump's Cuba Strikes, Warns Against Misuse Of Presidential Power",
-   "since": "2026-12-29T02:32:48Z",
+   "id": "rj2jaonQbAU",
+   "t": "WATCH: Sheikh Hasina Plans Another Bangladesh Return Attempt Next Month After Failed Bid |",
+   "since": "2026-12-29T03:51:20Z",
    "src": "Mint",
    "lang": "en"
   },
