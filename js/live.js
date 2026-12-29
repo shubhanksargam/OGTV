@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "XO7t_cjQC_Q",
-   "t": "UP Election 2027 LIVE : Shami ke aate hi yupi men badle samikran? | Muslim Voters | Azam K",
-   "since": "2026-12-29T17:04:24Z",
+   "id": "mxqRv8KNoQ0",
+   "t": "Akhilesh Yadav-Sanjay Nishad Meeting Live:1 ghante men sanjay nishad ne palta chunav? | SP",
+   "since": "2026-12-29T17:30:06Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "fTU3dj4NJwU",
-   "t": "Bharat Ki Baat Batata Hoon With Syed Suhail LIVE : Sheikh Hasina par jal raha Bangladesh |",
-   "since": "2026-12-29T15:16:10Z",
+   "id": "hW9wUui-2oc",
+   "t": "Ab shekh hasina ke bete ne kar diya hosh ura dene vala ailan! LIVE | Sheikh Hasina Banglad",
+   "since": "2026-12-29T16:25:14Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -41,13 +41,6 @@ const LIVE = {
    "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode 193 | PM Modi | Rah",
    "since": "2026-12-29T15:16:00Z",
    "src": "News18 India",
-   "lang": "hi"
-  },
-  {
-   "id": "bfY18H-r7rA",
-   "t": "Lok Sabha LIVE: Parliament Winter Session 2026 | PM Modi | Amit Shah | Rahul Gandhi",
-   "since": "2026-12-29T05:29:26Z",
-   "src": "DD News",
    "lang": "hi"
   },
   {
