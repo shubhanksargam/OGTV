@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "VW-7C-UVVJE",
-   "t": "LIVE: Sheikh Hasina par bharat se bhira Bangladesh!, haee kamishnar ko kiya talab | Awami ",
-   "since": "2026-12-29T10:47:53Z",
+   "id": "I3y21MICyJs",
+   "t": "Dangal With Sahil Joshi LIVE: sapa-Congress gathbandhan par mahasangram! | Priyanka Gandhi",
+   "since": "2026-12-29T11:25:01Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -23,23 +23,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "4BCvg96g3xc",
-   "t": "Aaj Ki Badi Khabar Live: bangladesh..takhtaplat 'jamat' ko 'takht' ka dar? Sheikh Hasina |",
-   "since": "2026-12-29T10:27:56Z",
+   "id": "1cKSYZlgAmg",
+   "t": "UP Ka Muqabla Live: yupi chunav men kabristan-pakistan laut aaya? UP Election | CM Yogi Vs",
+   "since": "2026-12-29T11:30:32Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "C6jmoLE0-xg",
-   "t": "Sheikh Hasina Bangladesh LIVE: bharat ke ekshan se tarik sarkar ko tagra jhatka! |Tarique ",
-   "since": "2026-12-29T07:13:25Z",
+   "id": "bi5-LZmfz5k",
+   "t": "ShahRukh Khan King Movie Big News LIVE: shahrukh ki 'king' par naya vivad..bhayankar bhark",
+   "since": "2026-12-29T10:45:24Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "p6KIxcRolsk",
-   "t": "Command Centre With Major Gaurav Arya LIVE : Sheikh Hasina Return | Bangladesh | Tarique R",
-   "since": "2026-12-29T10:10:31Z",
+   "id": "YW3-rlHWZfQ",
+   "t": "Goonj With Arpita Arya Live: Mohammed Shami | Azam Khan | Asaduddin Owaisi | UP Election 2",
+   "since": "2026-12-29T11:12:04Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "kNolArqx4PA",
-   "t": "LIVE: Massive Uproar In Lok Sabha | Debate On Adivasi Rights & Development | Parliament LI",
-   "since": "2026-12-29T06:42:16Z",
+   "id": "WbLGcgTm5hY",
+   "t": "Live: Congress-BJP Face Off In Parliament Over Tribal Rights | Rahul Gandhi Kharge, Rijiju",
+   "since": "2026-12-29T10:48:51Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,41 +72,41 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "nIG7fsDG9ag",
-   "t": "US NEWS LIVE: Rubio Drops a Bombshell on Trump’s Next Move! Major White House Revelation |",
-   "since": "2026-12-29T07:51:32Z",
+   "id": "_OEdaANY6Vs",
+   "t": "BREAKING LIVE: Rubio Issues Massive Warning! America on High Alert Amid Rising Tensions | ",
+   "since": "2026-12-29T09:32:12Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "IFZAMuAMGAs",
-   "t": "Live | Havana Won't Surrender! Cuba Defies Trump Amid Escalating US Threats | US-Cuba War ",
-   "since": "2026-12-29T07:55:52Z",
+   "id": "VxwiFsT6A9g",
+   "t": "LIVE: Cuba Strikes Trigger Political Storm In US: Lawmakers Demand Answers From Trump | Ne",
+   "since": "2026-12-29T10:35:39Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "EANUXnl1z_g",
-   "t": "LIVE : Sheikh Hasina ke is phaisle se kanpi tarik sarkar? | arique Rahman | Bangladesh Pol",
-   "since": "2026-12-29T10:29:01Z",
+   "id": "wjjUufVzZk8",
+   "t": "Aaj Ki Taaja Khabar LIVE: aaj ki bari khabren| Sheikh Hasina Bangladesh return | PM Modi |",
+   "since": "2026-12-29T11:17:41Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "tCiCho8eUiM",
-   "t": "LIVE | Havana Under Attack: Trump Says U.S. Dropped 32 Precision Bombs | IGR",
-   "since": "2026-12-28T18:07:48Z",
+   "id": "N17HozgjEIw",
+   "t": "Cuba Refuses To Back Down: Is Trump Preparing Another Attack? | IGR",
+   "since": "2026-12-29T11:27:29Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "vKd8qmevXKc",
-   "t": "LIVE | Trump’s Cuba War Takes a New Turn! Havana Hits Back, China & Russia Challenge US St",
-   "since": "2026-12-29T07:57:31Z",
+   "id": "1ZrM9YelB6Q",
+   "t": "LIVE | 'Dangerous Escalation': Global Leaders Criticise Trump's Cuba Strikes | Firstpost L",
+   "since": "2026-12-29T11:37:29Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "_YVN1TiC8_k",
-   "t": "US Strikes Cuba | Chris Van Hollen Warns Against Another Trump War, Cites Iran Conflict Mo",
-   "since": "2026-12-29T07:07:32Z",
+   "id": "3DuBcuNZcnk",
+   "t": "NASA Astronauts Carry Out ISS Spacewalk | LIVE From Space",
+   "since": "2026-12-29T11:45:54Z",
    "src": "Mint",
    "lang": "en"
   },
