@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "NpF9c4fHrAA",
-   "t": "Akhilesh Yadav Announcement on Seat Sharing LIVE: achanak dilli pahunche akhilesh | Rahul ",
-   "since": "2026-12-29T08:05:57Z",
+   "id": "FaFj3ahk35k",
+   "t": "Sanjay Nishad Meets Akhilesh Yadav Breaking News LIVE: akhilesh-sanjay mile! NDA men tut? ",
+   "since": "2026-12-29T09:11:15Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "ZnX7N0d0k5A",
-   "t": "Bharat ke ekshan se dhaka men khalabli! LIVE | Sheikh Hasina Return | Bangladesh Border | ",
-   "since": "2026-12-29T08:45:46Z",
+   "id": "Zne1mbsJTBk",
+   "t": "Shekh hasina par tha bara khatra? LIVE | Sheikh Hasina Bangladesh News | Tarique Rahman | ",
+   "since": "2026-12-29T09:02:56Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,16 +30,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "eChqcySv2M0",
-   "t": "Sheikh Hasina Petrapole Border LIVE: bharat ke ekshan se bangladesh men macha harkanp! |Ta",
-   "since": "2026-12-29T04:59:09Z",
+   "id": "C6jmoLE0-xg",
+   "t": "Sheikh Hasina Bangladesh LIVE: bharat ke ekshan se tarik sarkar ko tagra jhatka! |Tarique ",
+   "since": "2026-12-29T07:13:25Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "fcN7Oe54nGY",
-   "t": "Superfast News LIVE: bari khabren phataphat andaj men | Sheikh Hasina | UP Elections | Rah",
-   "since": "2026-12-29T08:41:36Z",
+   "id": "BbfsVmXdcMY",
+   "t": "Sheikh Hasina Return To Bangladesh LIVE : shekh hasina ko marne bam se huaa hamla! India B",
+   "since": "2026-12-29T09:26:38Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -65,16 +65,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Nu41BgKVW2o",
-   "t": "Bangladesh Protest LIVE: Sheikh Hasina's Failed Return Sparks Fresh Chaos | WION",
-   "since": "2026-12-29T07:54:17Z",
+   "id": "9IBMxRyQQdM",
+   "t": "US Strikes Cuba LIVE: Trump Issues Fresh Warning To Havana After Massive Military Offensiv",
+   "since": "2026-12-29T01:23:15Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "nIG7fsDG9ag",
-   "t": "US NEWS LIVE: Rubio Drops a Bombshell on Trump’s Next Move! Major White House Revelation |",
-   "since": "2026-12-29T07:51:32Z",
+   "id": "_OEdaANY6Vs",
+   "t": "BREAKING LIVE: Rubio Issues Massive Warning! America on High Alert Amid Rising Tensions | ",
+   "since": "2026-12-29T09:32:12Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "xCWfisBZVmw",
-   "t": "Sheikh Hasina Bangladesh Return LIVE : shekh hasina ki bangladesh vapsi par bara apdet !| ",
-   "since": "2026-12-29T08:37:30Z",
+   "id": "mgSpgIiHmf8",
+   "t": "America Attack Cuba LIVE : eeran amerika yuddh ka bara apdet ! | US Iran War | Trump | Moj",
+   "since": "2026-12-29T07:32:19Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
@@ -111,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Nu41BgKVW2o",
-   "t": "Bangladesh Protest LIVE: Sheikh Hasina's Failed Return Sparks Fresh Chaos | WION",
-   "since": "2026-12-29T07:54:17Z",
+   "id": "9IBMxRyQQdM",
+   "t": "US Strikes Cuba LIVE: Trump Issues Fresh Warning To Havana After Massive Military Offensiv",
+   "since": "2026-12-29T01:23:15Z",
    "src": "WION",
    "lang": "en"
   },
