@@ -2,23 +2,23 @@
 const LIVE = {
  "news": [
   {
-   "id": "WlY3R8aIqT8",
-   "t": "Halla Bol With Anjana Om Kashyap LIVE: aadivasi vs vanvasi par mahasangram! | Rahul Gandh ",
-   "since": "2026-12-29T12:22:40Z",
+   "id": "dNhi6EHunJM",
+   "t": "India Reaction On Bangladesh Violence : bagladesh ke taja halaton par MEA ka bayan | Sheik",
+   "since": "2026-12-29T13:33:40Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "IICD3CESCmY",
-   "t": "Sanjay Nishad-Akhilesh Yadav Tie-UP News LIVE: sanjay nishad ne yogi ko de diya dhokha? | ",
-   "since": "2026-12-29T09:39:51Z",
+   "id": "Cw5wKUaaGJA",
+   "t": "Sandeep Chaudhary LIVE: 'bahri matdata' ki khoj..SSR par vivad har roj? | UP Election 2027",
+   "since": "2026-12-29T13:28:41Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "P9X3K3-5wyY",
-   "t": "Sheikh Hasina Bangladesh News LIVE : shekh hasina ke vapas lautte hi bangladesh ka badla m",
-   "since": "2026-12-29T12:21:35Z",
+   "id": "UDasK0EZnkc",
+   "t": "Ab shekh hasina ke bete ne kar diya hosh ura dene vala ailan! LIVE | Sheikh Hasina Banglad",
+   "since": "2026-12-29T12:54:42Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,16 +30,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "l_59216E_gE",
-   "t": "SP Congress Seat Sharing Big News LIVE : yupi men kangres-sapa gathbandhan par ho gaya tag",
-   "since": "2026-12-29T12:49:51Z",
+   "id": "icN61CcD1MM",
+   "t": "Pakistan Hasina Murder Conspiracy LIVE: shekh hasina ko marne aae aatanki nikle pakistani!",
+   "since": "2026-12-29T13:15:15Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "OghmlMURF_Q",
-   "t": "Bhaiyaji Kahin with Prateek Trivedi Live : UP Election | CM Kamal Yojna | Rahul Gandhi | A",
-   "since": "2026-12-29T12:13:05Z",
+   "id": "jRPLygoo8SQ",
+   "t": "Aar Paar with Monica Thakur Live: Rahul Gandhi | Akhilesh Yadav | UP Election 2027 | Priya",
+   "since": "2026-12-29T13:22:34Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "GcubBHwVIG4",
-   "t": "SHEIKH HASINA'S SON LIVE: Sajeeb Wazed Interview: His Views On Extradition, the border Sta",
-   "since": "2026-12-29T12:17:37Z",
+   "id": "rTDWQFWhnD0",
+   "t": "Sheikh Hasina's Return Live: MEA Briefing LIVE Randhir Jaiswal on Sheikh Hasina's Return |",
+   "since": "2026-12-29T13:31:17Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -65,41 +65,48 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "9IBMxRyQQdM",
-   "t": "US Strikes Cuba LIVE: Trump Issues Fresh Warning To Havana After Massive Military Offensiv",
-   "since": "2026-12-29T01:23:15Z",
+   "id": "Nu41BgKVW2o",
+   "t": "Bangladesh Protest LIVE: Sheikh Hasina's Failed Return Sparks Fresh Chaos | WION",
+   "since": "2026-12-29T07:54:17Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "PnW6xbwLEg0",
-   "t": "US News LIVE: Rubio Suddenly Takes Over Trump’s Briefing! Where Did the President Go? | Tr",
-   "since": "2026-12-29T10:24:24Z",
+   "id": "Cc-xFDON4_o",
+   "t": "US News LIVE: Trump Signs Executive Order! HUGE Changes Coming to America? What Happens Ne",
+   "since": "2026-12-29T13:28:36Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "VxwiFsT6A9g",
-   "t": "LIVE: Cuba Strikes Trigger Political Storm In US: Lawmakers Demand Answers From Trump | Ne",
-   "since": "2026-12-29T10:35:39Z",
+   "id": "p78EBSG4LRY",
+   "t": "WATCH LIVE: Trump Accused Of R*P* in Epstein File | Democrats Uncover New SHOCKING Details",
+   "since": "2026-12-29T13:05:16Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "p3Xt7q2DG48",
-   "t": "LIVE : Sheikh Hasina ke is phaisle se kanpi tarik sarkar? | arique Rahman | Bangladesh Pol",
-   "since": "2026-12-29T12:40:08Z",
+   "id": "gaqUpiGR6eo",
+   "t": "CM Kamal Yojana Update LIVE : CM kamal yojna par yogi ne phir kiya bara ailan ! | CM Yogi ",
+   "since": "2026-12-29T13:14:49Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "2e8gGR9t2D4",
+   "t": "Aa gaee BPSC TRE 4 aur AEDO pariksha ko lekar bara apdet... tarikhon ka ailan !",
+   "since": "2026-12-29T13:16:42Z",
+   "src": "Kashish News",
    "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "2uki4ZqWJ2k",
-   "t": "LIVE: 32 Bombs, F-35 Jets: Trump's Military Assault on Cuba | The Palki Sharma Show | IGR",
-   "since": "2026-12-29T03:58:46Z",
+   "id": "N17HozgjEIw",
+   "t": "Cuba Refuses To Back Down: Is Trump Preparing Another Attack? | IGR",
+   "since": "2026-12-29T11:27:29Z",
    "src": "IGR",
    "lang": "en"
   },
@@ -111,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "9IBMxRyQQdM",
-   "t": "US Strikes Cuba LIVE: Trump Issues Fresh Warning To Havana After Massive Military Offensiv",
-   "since": "2026-12-29T01:23:15Z",
+   "id": "Nu41BgKVW2o",
+   "t": "Bangladesh Protest LIVE: Sheikh Hasina's Failed Return Sparks Fresh Chaos | WION",
+   "since": "2026-12-29T07:54:17Z",
    "src": "WION",
    "lang": "en"
   },
