@@ -2,72 +2,72 @@
 const LIVE = {
  "news": [
   {
-   "id": "dzArW8XL2y8",
-   "t": "Khabardar With Sweta Singh LIVE: UP men SP-Congress Alliance par ghamasan | Akhilesh Yadav",
-   "since": "2026-12-29T14:23:36Z",
+   "id": "CIgTjfNvNkA",
+   "t": "Black & White with Anajan Om Kashyap LIVE : Sheikh Hasina | Bangladesh | Donald Trump Cuba",
+   "since": "2026-12-29T15:23:24Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "Cw5wKUaaGJA",
-   "t": "Sandeep Chaudhary LIVE: 'bahri matdata' ki khoj..SSR par vivad har roj? | UP Election 2027",
-   "since": "2026-12-29T13:28:41Z",
+   "id": "IGK_NxJKDd4",
+   "t": "Dimple Yadav on Seat Sharing LIVE: sapa-kangres gathbandhan par Priyanka ko dinpal ka java",
+   "since": "2026-12-29T15:27:14Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "UDasK0EZnkc",
-   "t": "Ab shekh hasina ke bete ne kar diya hosh ura dene vala ailan! LIVE | Sheikh Hasina Banglad",
-   "since": "2026-12-29T12:54:42Z",
+   "id": "fTU3dj4NJwU",
+   "t": "Bharat Ki Baat Batata Hoon With Syed Suhail LIVE : Sheikh Hasina par jal raha Bangladesh |",
+   "since": "2026-12-29T15:16:10Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "nUqny4PZ5MM",
-   "t": "Coffee Par Kurukshetra Live : kaun sapa-kangres men alayans nahin chahta hai ? SP-Congress",
-   "since": "2026-12-29T12:51:21Z",
+   "id": "9oLEa8_WszQ",
+   "t": "Aaj Ki Baat LIVE | Rajat Sharma :aarakshan par kya bole yogi ? | CM Yogi On Reservation | ",
+   "since": "2026-12-29T15:00:11Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "ThggzgCXFyE",
-   "t": "SP Congress Seat Sharing Big News LIVE: lo ab priyanka gandhi ne gathbandhan par sari sapa",
-   "since": "2026-12-29T14:14:54Z",
+   "id": "cEEYRoC-eSw",
+   "t": "DNA LIVE:bainkon par 'saibar ataik'..hath par rakhen kaish? bangladesh ki 'bharat virodhi ",
+   "since": "2026-12-29T15:20:55Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "hPDcas6A-O8",
-   "t": "Sau Baat Ki Ek Baat Live: UP Election | Sheikh Hasina | US Strikes Cuba | PM Modi | Priyan",
-   "since": "2026-12-29T14:11:55Z",
+   "id": "xfjOXIcnESg",
+   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode 193 | PM Modi | Rah",
+   "since": "2026-12-29T15:16:00Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "K5VIxAUN9aY",
-   "t": "LIVE News Night: aadivasi adhikar, sansad men 'sangram' | Rahul Gandhi | Kiren Rijiju | Cu",
-   "since": "2026-12-29T14:30:17Z",
+   "id": "meD4HKd5nZo",
+   "t": "DECODE Live: Sudhir Chaudhary | Sheikh Hasina Bangladesh | Tarique Rahman | Kashmir Snowfa",
+   "since": "2026-12-29T15:27:34Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "6QDm6Mmk0EA",
-   "t": "Sheikh Hasina's Return LIVE: Randhir Jaiswal's MEA Briefing on Hasina's Return | Banglades",
-   "since": "2026-12-29T14:23:03Z",
+   "id": "FtHgtiwluBI",
+   "t": "India Matters LIVE | UP Elections | Congess-SP Seat Sharing Deadlock | The Cost Of SP-Cong",
+   "since": "2026-12-29T15:25:37Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "22yFmtOdpMQ",
-   "t": "Live: SP-Congress Seat-Sharing Deadlock For UP Elections Deepens, Six Days Of Talks Yield ",
-   "since": "2026-12-29T14:34:00Z",
+   "id": "ihmaJmmirQg",
+   "t": "Live: Congress VS Samajwadi Party Unending Tussle Over Seat-Sharing For Uttar Pradesh Elec",
+   "since": "2026-12-29T14:55:30Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "FcQ8M5tJb88",
-   "t": "LIVE | Bangladesh Turmoil: Radical Rise & Tarique Rahman's Silence | 'Kabristan vs Tilak' ",
-   "since": "2026-12-29T14:30:09Z",
+   "id": "n2h5-YXGoyU",
+   "t": "LIVE: Trump Starts War Over Amazon Toys! Cuba 'Direct Threat' Drones Sold for $67, World S",
+   "since": "2026-12-29T15:39:00Z",
    "src": "WION",
    "lang": "en"
   },
@@ -88,17 +88,10 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "fi42zd0tJjo",
-   "t": "Bahas Bihar Ki LIVE: kangres-RJD is tarah lar kyon rahe hain? | Congress vs RJD| Political",
-   "since": "2026-12-29T14:23:37Z",
+   "id": "pm44RMcsr1c",
+   "t": "Today Top News LIVE : aaj ki bari khabren | Sheikh Hasina Return Bangladesh | Rahul Gandhi",
+   "since": "2026-12-29T14:52:47Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "0yK9QGKNXG4",
-   "t": "Lalu Yadav House Arrest: haus aresting ke mudde par baval |RJD-Congress Clash | Tejashwi Y",
-   "since": "2026-12-29T14:29:23Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -111,23 +104,23 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "N17HozgjEIw",
-   "t": "Cuba Refuses To Back Down: Is Trump Preparing Another Attack? | IGR",
-   "since": "2026-12-29T11:27:29Z",
+   "id": "tI7XIFqey0Y",
+   "t": "The Palki Sharma Show | December 29, 2026 | IGR | India Global Review",
+   "since": "2026-12-29T15:29:16Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "1zCBjmCSNg8",
-   "t": "Trump Threatens More Strikes, Defends Military Action | Cuba Mobilises Army | FIRSTPOST LI",
-   "since": "2026-12-29T14:24:34Z",
+   "id": "Bp-ux1NVtuo",
+   "t": "LIVE: Can Cuba Win Trump's War? Tanks, Troops & Missiles: Inside Havana’s Military Arsenal",
+   "since": "2026-12-29T15:27:56Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "FcQ8M5tJb88",
-   "t": "LIVE | Bangladesh Turmoil: Radical Rise & Tarique Rahman's Silence | 'Kabristan vs Tilak' ",
-   "since": "2026-12-29T14:30:09Z",
+   "id": "n2h5-YXGoyU",
+   "t": "LIVE: Trump Starts War Over Amazon Toys! Cuba 'Direct Threat' Drones Sold for $67, World S",
+   "since": "2026-12-29T15:39:00Z",
    "src": "WION",
    "lang": "en"
   },
