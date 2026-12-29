@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "3Yi6rmuvDNw",
-   "t": "Big Breaking on Congress-SP Seat Sharing LIVE: akele chunav laregi kangres? | Rahul | UP |",
-   "since": "2026-12-29T07:50:16Z",
+   "id": "3KWTvx0Zg-M",
+   "t": "Azam Khan Vs Mohammed Shami Clash LIVE: shami ne machaya tahalka! | UP Election | RLD | SP",
+   "since": "2026-12-29T08:43:39Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "4mfFwueZRP0",
-   "t": "Sheikh Hasina Bangladesh News LIVE : shekh hasina ke vapas lautte hi bangladesh ka badla m",
-   "since": "2026-12-29T07:19:09Z",
+   "id": "ZnX7N0d0k5A",
+   "t": "Bharat ke ekshan se dhaka men khalabli! LIVE | Sheikh Hasina Return | Bangladesh Border | ",
+   "since": "2026-12-29T08:45:46Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "0YrMvWahjlA",
-   "t": "Aaj Ki Taaja Khabar LIVE: aaj ki bari khabren| Sheikh Hasina Bangladesh return | PM Modi |",
-   "since": "2026-12-29T07:39:11Z",
+   "id": "xCWfisBZVmw",
+   "t": "Sheikh Hasina Bangladesh Return LIVE : shekh hasina ki bangladesh vapsi par bara apdet !| ",
+   "since": "2026-12-29T08:37:30Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
