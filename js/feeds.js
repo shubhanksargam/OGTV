@@ -9755,7 +9755,6 @@ const FEED = [
 {"id":"pHrEIG6Jt0w","t":"'You're Next After Jackie...': Asian Man Targeted In Racist Attack On US Train","cat":"news","lang":"en","min":6,"src":"Firstpost","pub":"2026-12-29"},
 {"id":"VJmtxDn6_6E","t":"Putin Apologises to Finland After Russian Missile Explodes In NATO Territory","cat":"news","lang":"en","min":6,"src":"Firstpost","pub":"2026-12-29"},
 {"id":"LGZKHOjNRX0","t":"'Enough Indians': Indian-American Leader Seeks H-1B Freeze Despite Using Same Visa|Firs…","cat":"news","lang":"en","min":6,"src":"Firstpost","pub":"2026-12-29"},
-{"id":"GwXZd7fccN4","t":"US Attacks Cuba: First Footage Shows Collapsed Buildings, Wreckage In Havana","cat":"news","lang":"en","min":6,"src":"Firstpost","pub":"2026-12-29"},
 {"id":"Ot9s1hOkXIM","t":"Alleged Plot to Assassinate Sheikh Hasina Busted","cat":"news","lang":"en","min":5,"src":"WION","pub":"2026-12-29"},
 {"id":"AYjQbTlGS3E","t":"Waltz: Won't Let Cuba Become Houthis","cat":"news","lang":"en","min":3,"src":"WION","pub":"2026-12-29"},
 {"id":"pUeiigx3mV8","t":"'Girl Dinner' Trend Goes From TikTok to Cafes","cat":"news","lang":"en","min":3,"src":"WION","pub":"2026-12-29"},
