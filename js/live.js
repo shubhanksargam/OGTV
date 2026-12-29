@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "hW9wUui-2oc",
-   "t": "Ab shekh hasina ke bete ne kar diya hosh ura dene vala ailan! LIVE | Sheikh Hasina Banglad",
-   "since": "2026-12-29T16:25:14Z",
+   "id": "om6rAzTCjRA",
+   "t": "Aaj Ki Taaza Khabar LIVE : 30 December | Sheikh Hasina | Mohammed Shami | Yogi | Akhilesh ",
+   "since": "2026-12-29T23:26:30Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -97,9 +97,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "2C9-kcWN5gw",
-   "t": "LIVE: Cuban President Díaz-Canel Warns Trump, Vows Forceful Response to Any Further Aggres",
-   "since": "2026-12-29T22:16:38Z",
+   "id": "Bp-ux1NVtuo",
+   "t": "LIVE: Can Cuba Win Trump's War? Tanks, Troops & Missiles: Inside Havana’s Military Arsenal",
+   "since": "2026-12-29T15:27:56Z",
    "src": "Firstpost",
    "lang": "en"
   },
