@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "wDKDpHR93LY",
-   "t": "Pakistan Hasina Murder Conspiracy LIVE: shekh hasina ko marne aae aatanki nikle pakistani!",
-   "since": "2026-12-29T18:33:30Z",
+   "id": "ArV5Z8F7WZY",
+   "t": "Hasina Murder Conspiracy Big News LIVE: shekh hasina ki 'hatya' ki sajish..? khulasa men p",
+   "since": "2026-12-29T17:16:56Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -97,9 +97,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "NLYIyo759_s",
-   "t": "Anti-Trump Protests LIVE: Thousands March in Havana, Condemn US Military Strikes",
-   "since": "2026-12-29T21:30:36Z",
+   "id": "Bp-ux1NVtuo",
+   "t": "LIVE: Can Cuba Win Trump's War? Tanks, Troops & Missiles: Inside Havana’s Military Arsenal",
+   "since": "2026-12-29T15:27:56Z",
    "src": "Firstpost",
    "lang": "en"
   },
