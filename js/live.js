@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "FaFj3ahk35k",
-   "t": "Sanjay Nishad Meets Akhilesh Yadav Breaking News LIVE: akhilesh-sanjay mile! NDA men tut? ",
-   "since": "2026-12-29T09:11:15Z",
+   "id": "IICD3CESCmY",
+   "t": "Sanjay Nishad-Akhilesh Yadav Tie-UP News LIVE: sanjay nishad ne yogi ko de diya dhokha? | ",
+   "since": "2026-12-29T09:39:51Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "Zne1mbsJTBk",
-   "t": "Shekh hasina par tha bara khatra? LIVE | Sheikh Hasina Bangladesh News | Tarique Rahman | ",
-   "since": "2026-12-29T09:02:56Z",
+   "id": "ZN3QNVN2T7s",
+   "t": "Sheikh Hasina Bangladesh News LIVE : shekh hasina ke vapas lautte hi bangladesh ka badla m",
+   "since": "2026-12-29T09:39:44Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -37,9 +37,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "BbfsVmXdcMY",
-   "t": "Sheikh Hasina Return To Bangladesh LIVE : shekh hasina ko marne bam se huaa hamla! India B",
-   "since": "2026-12-29T09:26:38Z",
+   "id": "jDROwwH6NlU",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 29 December",
+   "since": "2026-12-29T09:25:17Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "_OEdaANY6Vs",
-   "t": "BREAKING LIVE: Rubio Issues Massive Warning! America on High Alert Amid Rising Tensions | ",
-   "since": "2026-12-29T09:32:12Z",
+   "id": "R3VowdwfSM4",
+   "t": "LIVE US Strikes Cuba: TRUMP CLAIMS 'Precision Strike' On Havana Military Sites, Rubio Conf",
+   "since": "2026-12-29T09:46:04Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "mgSpgIiHmf8",
-   "t": "America Attack Cuba LIVE : eeran amerika yuddh ka bara apdet ! | US Iran War | Trump | Moj",
-   "since": "2026-12-29T07:32:19Z",
+   "id": "sFjJLfmRxgY",
+   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
+   "since": "2026-12-29T09:28:04Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
