@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "8gtYES1uMmk",
-   "t": "Sheikh Hasina Bangladesh Return: shekh hasina mamle men Bangladesh ne bharat ke haee kamis",
-   "since": "2026-12-29T07:41:33Z",
+   "id": "VW-7C-UVVJE",
+   "t": "LIVE: Sheikh Hasina par bharat se bhira Bangladesh!, haee kamishnar ko kiya talab | Awami ",
+   "since": "2026-12-29T10:47:53Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,16 +16,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ZN3QNVN2T7s",
-   "t": "Sheikh Hasina Bangladesh News LIVE : shekh hasina ke vapas lautte hi bangladesh ka badla m",
-   "since": "2026-12-29T09:39:44Z",
+   "id": "ZnX7N0d0k5A",
+   "t": "Bharat ke ekshan se dhaka men khalabli! LIVE | Sheikh Hasina Return | Bangladesh Border | ",
+   "since": "2026-12-29T08:45:46Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "QWE03G0u5Z0",
-   "t": "Kahani Kursi Ki Live: OBC, dalit virodhiyon ko yogi ki phainal vorning! CM Yogi | Akhilesh",
-   "since": "2026-12-29T07:29:17Z",
+   "id": "4BCvg96g3xc",
+   "t": "Aaj Ki Badi Khabar Live: bangladesh..takhtaplat 'jamat' ko 'takht' ka dar? Sheikh Hasina |",
+   "since": "2026-12-29T10:27:56Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -37,9 +37,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "jDROwwH6NlU",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 29 December",
-   "since": "2026-12-29T09:25:17Z",
+   "id": "p6KIxcRolsk",
+   "t": "Command Centre With Major Gaurav Arya LIVE : Sheikh Hasina Return | Bangladesh | Tarique R",
+   "since": "2026-12-29T10:10:31Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "R3VowdwfSM4",
-   "t": "LIVE US Strikes Cuba: TRUMP CLAIMS 'Precision Strike' On Havana Military Sites, Rubio Conf",
-   "since": "2026-12-29T09:46:04Z",
+   "id": "nIG7fsDG9ag",
+   "t": "US NEWS LIVE: Rubio Drops a Bombshell on Trump’s Next Move! Major White House Revelation |",
+   "since": "2026-12-29T07:51:32Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "sFjJLfmRxgY",
-   "t": "CM Kamal Yojana Update Live : nipta len ye kam varna atak jaegi CM kamal yojna ki agli kis",
-   "since": "2026-12-29T09:28:04Z",
+   "id": "EANUXnl1z_g",
+   "t": "LIVE : Sheikh Hasina ke is phaisle se kanpi tarik sarkar? | arique Rahman | Bangladesh Pol",
+   "since": "2026-12-29T10:29:01Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
@@ -104,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "tNHs09ThuDw",
-   "t": "Cuba Erupts! Havana Defies Trump Post US Bombing as Thousands Take to Streets | Firstpost ",
-   "since": "2026-12-29T04:29:40Z",
+   "id": "vKd8qmevXKc",
+   "t": "LIVE | Trump’s Cuba War Takes a New Turn! Havana Hits Back, China & Russia Challenge US St",
+   "since": "2026-12-29T07:57:31Z",
    "src": "Firstpost",
    "lang": "en"
   },
