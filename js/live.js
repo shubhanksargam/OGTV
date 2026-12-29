@@ -2,16 +2,16 @@
 const LIVE = {
  "news": [
   {
-   "id": "hiGzVZi-JXM",
-   "t": "Black & White with Anajan Om Kashyap LIVE : Sheikh Hasina | Bangladesh | America |Cube | U",
-   "since": "2026-12-28T15:19:56Z",
+   "id": "RkLcoa5Le2M",
+   "t": "Sheikh Hasina Returns Indian News LIVE Updates: shekh hasina par chalen patthar, jiro lain",
+   "since": "2026-12-28T07:12:22Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "9QEW8NjH9s8",
-   "t": "US Strikes Cuba LIVE: kyuba men ameriki tabahi ka vidiyo | Trump | Havana | Cuba Vs Americ",
-   "since": "2026-12-28T17:56:54Z",
+   "id": "nouCXgx9bF4",
+   "t": "Sheikh Hasina Crying During Speech LIVE: haeevoltej drama,Bangladesh men baval| Tarique Ra",
+   "since": "2026-12-28T17:26:06Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -23,13 +23,6 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "Bj2NI__Xc9Y",
-   "t": "Aaj Ki Baat LIVE | Rajat Sharma : hasina ko bordar par kyon roka ? | Sheikh Hasina Banglad",
-   "since": "2026-12-28T14:59:27Z",
-   "src": "India TV",
-   "lang": "hi"
-  },
-  {
    "id": "PqHhz0cVSUA",
    "t": "Sheikh Hasina Petrapole Border LIVE : shekh hasina ko marne pahunche kilar ko bangal pulis",
    "since": "2026-12-28T18:34:20Z",
@@ -37,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "q-rBaxKcRUI",
-   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode 192 | PM Modi | She",
-   "since": "2026-12-28T15:10:25Z",
+   "id": "hx3w1woTBKs",
+   "t": "Aaj Ki Taja Khabar LIVE: Parliament Winter Session | Sheikh Hasina | Bangladesh | Snowfall",
+   "since": "2026-12-28T23:29:38Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -65,16 +58,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Vfh7gxjQEZw",
-   "t": "LIVE: Trump To America, 'Lockdown Now' – Immediate Order Sends Shockwaves Across Nation | ",
-   "since": "2026-12-28T15:47:08Z",
+   "id": "GXVlH2cbsDc",
+   "t": "BREAKING LIVE: US Military Launches a Precision Strike Against Cuba: President Trump Annou",
+   "since": "2026-12-29T00:06:31Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "gjVDFOitdEA",
-   "t": "TRUMP STRIKES CUBA LIVE: Dems EXPLODE: “Illegal War” | Chuck Schumer Vows to STOP Him | N1",
-   "since": "2026-12-28T18:48:49Z",
+   "id": "qaXmgFCEvlk",
+   "t": "'WE'RE NOT FINISHED!' | Trump Warns Cuba After Strike | 'PHASE ONE' COMPLETE | War Warning",
+   "since": "2026-12-29T00:32:34Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -97,16 +90,16 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "1xnOPsiDwKU",
-   "t": "LIVE | Hasina Turned Back at Border, Vows To Try Again | Bangladesh | IGR",
-   "since": "2026-12-28T18:36:52Z",
+   "id": "l7B1Mg6gmXA",
+   "t": "LIVE | U.S. Attacks Cuba: Could This Escalate Into a Wider War? | IGR",
+   "since": "2026-12-28T18:26:20Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "oniOguDtDlU",
-   "t": "Anti-Trump Protests LIVE: Thousands March in Havana, Condemn US Military Strikes",
-   "since": "2026-12-28T20:12:56Z",
+   "id": "gIhb8TRqnD8",
+   "t": "LIVE: Protesters Take to New York Streets Against Trump’s ‘War on Havana’, Chant ‘Hands Of",
+   "since": "2026-12-29T00:14:49Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -118,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "nB84JwncUlo",
-   "t": "US Cuba Crisis LIVE: Trump Full Briefing After Havana Strikes | Signs New Bills | Trump Ne",
-   "since": "2026-12-28T16:16:22Z",
+   "id": "A-tq9NdZIMY",
+   "t": "WATCH LIVE | NASA Advances Artemis III Preparations With Rocket Rollout For Ground Testing",
+   "since": "2026-12-29T00:19:03Z",
    "src": "Mint",
    "lang": "en"
   },
