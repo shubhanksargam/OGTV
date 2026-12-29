@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "MbA9Zr_KxSQ",
-   "t": "Aaj Tak LIVE TV: UP Election 2027 | Bangladesh | Sheikh Hasina | Parliament Session | BJP ",
-   "since": "2026-12-29T01:08:27Z",
+   "id": "wsb7RLaCRJA",
+   "t": "Superfast News LIVE: bari khabren phataphat andaj men | Sheikh Hasina | UP Elections | Rah",
+   "since": "2026-12-29T01:30:27Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -30,37 +30,37 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "0M3TzFY3DUk",
-   "t": "Today Big Breaking News LIVE: abhi ki 100 bari khabren LIVE | Rahul Gandhi | Sheikh Hasina",
-   "since": "2026-12-29T01:34:09Z",
+   "id": "aWbMKuWJtaw",
+   "t": "Aaj Ki Taaza Khabar LIVE:Rahul Gandhi| Parliament| Sheikh Hasina|US Attacks Cuba| PM Modi|",
+   "since": "2026-12-29T00:25:51Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "wki8oHdWCvI",
-   "t": "Aaj Ki Badi Khabar: Rahul Gandhi | UP Election | Akhilesh | PM Modi | Cuba Attack | Sheikh",
-   "since": "2026-12-28T23:52:13Z",
+   "id": "Ujt_5xp803I",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | 100 News | 29 December",
+   "since": "2026-12-29T01:16:40Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "cI6xU6FapZE",
-   "t": "Suprabhatam LIVE : sthanumalyan svami mandir ka aitihasik mahatv | Yog 360 | Indian Herita",
-   "since": "2026-12-29T01:29:14Z",
+   "id": "Jc7sq1KaFeY",
+   "t": "Naya Savera LIVE : aadivasi muddon par charcha | DD News",
+   "since": "2026-12-29T02:30:22Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
    "id": "mw471QZr3F0",
-   "t": "NDTV LIVE: US Cuba Strike | Sheikh Hasina | Trump | PM Modi | UP Elections | J&K Avalanche",
+   "t": "NDTV LIVE: US Strikes Cuba | Sheikh Hasina's Return Row | Trump | PM Modi | UP Polls | Rah",
    "since": "2026-12-29T01:48:37Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "7wkFaOMFLpY",
-   "t": "India Today LIVE: Sheikh Hasina Bangladesh Return Row | US Military Action In Cuba | Donal",
-   "since": "2026-12-29T01:24:56Z",
+   "id": "GXhB3A75w0s",
+   "t": "LIVE: Sheikh Hasina's Return Bid Sparks Border Showdown | Bangladesh Crisis | Awami League",
+   "since": "2026-12-29T02:23:52Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -88,17 +88,10 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "O38xuukpgkw",
-   "t": "America Attack Cuba LIVE : eeran amerika yuddh ka bara apdet ! | US Iran War | Trump | Moj",
-   "since": "2026-12-29T01:13:36Z",
+   "id": "vrx3ghLvRMs",
+   "t": "Sheikh Hasina Bangladesh Return LIVE : shekh hasina ki bangladesh vapsi par bara apdet !| ",
+   "since": "2026-12-29T02:11:49Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "JvK4gfEDfjU",
-   "t": "Guru Gobind Singh Jayanti: panjab pahunchkar CM samrat ne diya prakash parv ka nyota! LIVE",
-   "since": "2026-12-29T01:26:46Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   }
  ],
@@ -111,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "oniOguDtDlU",
-   "t": "Anti-Trump Protests LIVE: Thousands March in Havana, Condemn US Military Strikes",
-   "since": "2026-12-28T20:12:56Z",
+   "id": "MKwvGNZt6Q4",
+   "t": "LIVE: Houthis Kill Top Yemen Commander in Taiz! Saudi-Yemen War Takes Deadly Turn | Red Se",
+   "since": "2026-12-29T02:14:01Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -125,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "KZuljZ_t1ic",
-   "t": "'They Will Be Free': Trump Sends Huge Warning In His Address After US Precision Attacks On",
-   "since": "2026-12-29T01:06:03Z",
+   "id": "KpQpeE5dzII",
+   "t": "LIVE | Al Green Questions Trump's Cuba Strikes, Warns Against Misuse Of Presidential Power",
+   "since": "2026-12-29T02:32:48Z",
    "src": "Mint",
    "lang": "en"
   },
