@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "J8hXvZbdoTQ",
-   "t": "Bharat Ki Baat Batata Hoon With Syed Suhail LIVE: 'barph' ne 28 ko mar dala! Kashmir | CM ",
-   "since": "2026-12-30T15:15:35Z",
+   "id": "Io75Sy7QlSU",
+   "t": "Congress-SP Seat Sharing LIVE: kangres ne ‘thukraya’sapa ka ophar? bharkerahul...sabhi hai",
+   "since": "2026-12-30T16:57:54Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -44,13 +44,6 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "23Ggf3ChyUs",
-   "t": "LIVE Do Took: kharge ka bayan, hindutv par ghamasan | Mallikarjun Kharge | Congress | Asho",
-   "since": "2026-12-30T16:32:26Z",
-   "src": "DD News",
-   "lang": "hi"
-  },
-  {
    "id": "6tqdeAUzpXE",
    "t": "SP-Congress Alliance LIVE: Akhilesh Offers 45 Seats, Congress Upset Over Weak Seats | UP P",
    "since": "2026-12-30T12:14:53Z",
@@ -72,25 +65,25 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "hAMU1oZqT04",
-   "t": "US News LIVE | 'Somali scammers who looted billions…': Trump moves to ban US remittances t",
-   "since": "2026-12-30T16:28:58Z",
+   "id": "m0vobU7lE_o",
+   "t": "US NEWS LIVE: Trump Stuns Everyone With Urgent 24-Hour Announcement | Donald Trump Speech ",
+   "since": "2026-12-30T15:08:00Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "YeJOoVEVEj4",
-   "t": "LIVE: TRUMP ISOLATED AT UN! Allies Join China & Russia | Condemns US Attack On Cuba | Glob",
-   "since": "2026-12-30T15:47:46Z",
+   "id": "-7jrJpDlegM",
+   "t": "US Cuba Live: Trump's Fiery Message To Cuba | 'US Will Never Apologise For Strikes' | N18G",
+   "since": "2026-12-30T15:04:09Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "1fCWdHWt46Q",
-   "t": "Today Top News LIVE : aaj ki bari khabren | UP Election | Sheikh Hasina | US Strikes Cuba ",
-   "since": "2026-12-30T16:37:36Z",
+   "id": "plUI7UdIPJU",
+   "t": "Weather News LIVE Updates : mausam ko lekar aaya bara apdet! | IMD Weather | Cold Wave | R",
+   "since": "2026-12-30T15:46:57Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -125,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "RA2bY-1P6iE",
-   "t": "Israel Parliament LIVE: Opposition Leader Benjamin Netanyahu Addresses Knesset | Gadi Eise",
-   "since": "2026-12-30T16:01:22Z",
+   "id": "WZlovXicCb4",
+   "t": "LIVE: Russian KH-101 Missile Enters Finland! Putin Blames Technical Failure, NATO On Alert",
+   "since": "2026-12-30T04:17:27Z",
    "src": "Mint",
    "lang": "en"
   },
