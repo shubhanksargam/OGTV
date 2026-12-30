@@ -1,16 +1,16 @@
 {
  "news": [
   {
-   "id": "BFmg7uIW3_g",
-   "t": "Bangladesh News LIVE : Sheikh Hasina ko lekar baukhlaee bangladesh sarkar, samarthakon ke ",
-   "since": "2026-12-30T10:46:40Z",
+   "id": "lIjygYP7Hg8",
+   "t": "Dangal With Sahil Joshi LIVE : gari bula rahi hai.. siti baja rahi hai! | UP Election | Ra",
+   "since": "2026-12-30T11:31:27Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "h6z5ce1Zre8",
-   "t": "Congress-SP Seat Sharing Meeting Exclusive LIVE: kangres ko 100 siten? | Akhilesh Yadav | ",
-   "since": "2026-12-30T06:41:53Z",
+   "id": "uaPq7yaxAVo",
+   "t": "Chitra Tripathi LIVE: gathbandhan banaenge..tarikh nahin bataenge? | Akhilesh Yadav | Rahu",
+   "since": "2026-12-30T11:21:11Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -29,23 +29,30 @@
    "lang": "hi"
   },
   {
-   "id": "PBuscl6NBHE",
-   "t": "Sheikh Hasina Petrapole Border LIVE: bharat ke ekshan se PAK -bangladesh men harkanp! |Tar",
-   "since": "2026-12-30T05:30:54Z",
+   "id": "m6OVwP3KYQU",
+   "t": "SBI Bank Cyber Attack Big News LIVE : saibar ataik, bure phanse SBI ke karoron grahak? mac",
+   "since": "2026-12-30T11:41:34Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "tF-g6fqJeyA",
-   "t": "Sheikh Hasina Big Breaking News LIVE: bangladesh men bharka grihyuddh? | Bangladesh News |",
-   "since": "2026-12-30T08:54:26Z",
+   "id": "mDQImfyU8zk",
+   "t": "Goonj With Shivani Pandey Live: Akhilesh Priyanka Meeting | Rahul Gandhi | SP Congress All",
+   "since": "2026-12-30T11:10:41Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "oK2Hke2nfIY",
-   "t": "NDTV LIVE: USA Strikes Cuba | SP-Congress Alliance | Avalanche In Kashmir | Sheikh Hasina ",
-   "since": "2026-12-30T01:35:52Z",
+   "id": "js00Fo8gW98",
+   "t": "LIVE 5 Ki Panchayat: sapa- kangres men DEAL ya NO DEAL | Rahul Gandhi | Akhilesh Yadav | U",
+   "since": "2026-12-30T11:28:56Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "NV2MPs1DnLM",
+   "t": "UN Security Council Meeting LIVE | US Strikes On Cuba | Cuba Crisis Latest News | Trump | ",
+   "since": "2026-12-30T11:31:46Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -71,19 +78,26 @@
    "lang": "en"
   },
   {
-   "id": "B-CRiVvSwuE",
-   "t": "'CUBA WILL NEVER SURRENDER!' Diaz-Canel Defies Trump As US Threatens More Strikes | N18G",
-   "since": "2026-12-30T10:18:42Z",
+   "id": "0nap5N_UmeE",
+   "t": "LUTNICK UNDER FIRE! Senators Grill Trump Ally Over China's Access To US AI Chips | N18G",
+   "since": "2026-12-30T10:29:08Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "z7RSoyb7Ejc",
-   "t": "Bangladesh Political Crisis Live Updates: bangladesh men hoga bara ulatpher? | Sheikh Hasi",
-   "since": "2026-12-30T10:45:17Z",
+   "id": "zwa1VdroDrU",
+   "t": "Sheikh Hasina Bangladesh Return LIVE : shekh hasina ki bangladesh vapsi par bara apdet !| ",
+   "since": "2026-12-30T11:24:25Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "Gnf34XuDE_s",
+   "t": "Ranchi Congress Protest: aarakshan par baval,... ranchi men kangres ka pradarshan",
+   "since": "2026-12-30T11:29:47Z",
+   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
