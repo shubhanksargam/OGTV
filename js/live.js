@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "RbhqbYdECpc",
-   "t": "Congress Rejected SP's Seat Sharing offer LIVE: kangres ne thukraya sapa ka ophar | Akhile",
-   "since": "2026-12-30T14:36:58Z",
+   "id": "LJGPt_mciPQ",
+   "t": "SP Offer these Seats to Congress Breaking News LIVE: aa gaee puri list | Akhilesh | UP Ele",
+   "since": "2026-12-30T15:42:44Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "vOiDnOCwV4c",
-   "t": "SBI Bank Cyber Attack LIVE: SBI ke karoron grahkon ke lie buri khabar! LIVE | Bank Hacking",
-   "since": "2026-12-30T13:16:17Z",
+   "id": "Ir4btF0iGM0",
+   "t": "DNA LIVE : 2027 aate-aate Google bhi 'haik' ho gaya..aandhr ke CM..5000 mandir kyon banva ",
+   "since": "2026-12-30T15:21:20Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "9HLam-QEf4k",
-   "t": "Himanta Vs Congress: Chutia Insult Storm | India Matters LIVE",
-   "since": "2026-12-30T15:26:37Z",
+   "id": "6tqdeAUzpXE",
+   "t": "SP-Congress Alliance LIVE: Akhilesh Offers 45 Seats, Congress Upset Over Weak Seats | UP P",
+   "since": "2026-12-30T12:14:53Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -65,32 +65,32 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "q9i8wiwMTyg",
-   "t": "US Strikes Cuba LIVE: Trump Warns of More Strikes After Major Havana Attack | WION",
-   "since": "2026-12-30T02:12:16Z",
+   "id": "p7xaH8bm0-Q",
+   "t": "Saudi Under Attack LIVE: Houthis Threaten Saudi Arabia's Energy Lifeline With Fresh Strike",
+   "since": "2026-12-30T04:43:05Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "m0vobU7lE_o",
-   "t": "US NEWS LIVE: Trump Stuns Everyone With Urgent 24-Hour Announcement | Donald Trump Speech ",
-   "since": "2026-12-30T15:08:00Z",
+   "id": "hAMU1oZqT04",
+   "t": "US News LIVE | 'Somali scammers who looted billions…': Trump moves to ban US remittances t",
+   "since": "2026-12-30T16:28:58Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "-7jrJpDlegM",
-   "t": "US Cuba Live: Trump's Fiery Message To Cuba | 'US Will Never Apologise For Strikes' | N18G",
-   "since": "2026-12-30T15:04:09Z",
+   "id": "YeJOoVEVEj4",
+   "t": "LIVE: TRUMP ISOLATED AT UN! Allies Join China & Russia | Condemns US Attack On Cuba | Glob",
+   "since": "2026-12-30T15:47:46Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "plUI7UdIPJU",
-   "t": "Weather News LIVE Updates : mausam ko lekar aaya bara apdet! | IMD Weather | Cold Wave | R",
-   "since": "2026-12-30T15:46:57Z",
+   "id": "1fCWdHWt46Q",
+   "t": "Today Top News LIVE : aaj ki bari khabren | UP Election | Sheikh Hasina | US Strikes Cuba ",
+   "since": "2026-12-30T16:37:36Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "q9i8wiwMTyg",
-   "t": "US Strikes Cuba LIVE: Trump Warns of More Strikes After Major Havana Attack | WION",
-   "since": "2026-12-30T02:12:16Z",
+   "id": "p7xaH8bm0-Q",
+   "t": "Saudi Under Attack LIVE: Houthis Threaten Saudi Arabia's Energy Lifeline With Fresh Strike",
+   "since": "2026-12-30T04:43:05Z",
    "src": "WION",
    "lang": "en"
   },
