@@ -16,37 +16,37 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "7LvNbQ5iP2I",
-   "t": "Shekh hasina par tha bara khatra? LIVE | Sheikh Hasina Bangladesh News | Tarique Rahman | ",
-   "since": "2026-12-30T06:05:12Z",
+   "id": "IkTiw3hUgQc",
+   "t": "Bangladesh men bharat ke khilaph bhayankar baval! LIVE | Sheikh Hasina Bangladesh News | T",
+   "since": "2026-12-30T07:01:45Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "aMq_MgNurrM",
-   "t": "Parliament Winter Session Lok Sabha LIVE: sansad se sidha vipaksh ka hangama | PM Modi | R",
-   "since": "2026-12-30T05:32:09Z",
+   "id": "ljAoVWRE_k8",
+   "t": "Congress-SP Breaking News LIVE: kangres-sapa gathbandhan par bari khabar | Akhilesh Yadav ",
+   "since": "2026-12-30T04:43:30Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "L3wgkP8uPFE",
-   "t": "Aaj Ki Taaza Khabar LIVE : Parliament| PM Modi| Rahul | UP Election| Kashmir Snowfall| She",
-   "since": "2026-12-30T00:37:50Z",
+   "id": "PBuscl6NBHE",
+   "t": "Sheikh Hasina Petrapole Border LIVE: bharat ke ekshan se PAK -bangladesh men harkanp! |Tar",
+   "since": "2026-12-30T05:30:54Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "doPJlNNbL-8",
-   "t": "Heavy Snowfall In Kashmir LIVE : kashmir men bhari barphabari, kaee gariyan phansi, 27 ki ",
-   "since": "2026-12-30T06:09:30Z",
+   "id": "2GzFiSGtA6E",
+   "t": "LIVE : Bangladesh men bharka grihyuddh? | Sheikh Hasina | PM Tarique Rahman| Pakistan | To",
+   "since": "2026-12-30T06:43:43Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "09TeR25szfs",
-   "t": "Lok Sabha LIVE: Parliament Winter Session 2026 | PM Modi | Amit Shah | Rahul Gandhi",
-   "since": "2026-12-30T05:29:36Z",
+   "id": "ehlLMHwk-5w",
+   "t": "Rajya Sabha LIVE: Parliament Winter Session 2026 | Piyush Goyal | PM Modi | Rahul Gandhi",
+   "since": "2026-12-30T05:29:32Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -88,25 +88,25 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "mGE0wfgyeKo",
-   "t": "🔴Bihar Jharkhand News LIVE : Sheikh Hasina | Rahul Gandhi | PM Modi | Kashmir Snowfall | ",
-   "since": "2026-12-30T01:40:32Z",
+   "id": "4BFpIi_Q4DE",
+   "t": "Sheikh Hasina Bangladesh Return LIVE : bharat-bangladesh sima par phir se suraksha kyon hu",
+   "since": "2026-12-30T06:17:04Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "81QaGN3xxgI",
-   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 30 December | Break",
-   "since": "2026-12-30T05:05:05Z",
+   "id": "_ReTh0M02Uo",
+   "t": "Breaking News Live: CM Samrat ki kaibinet baithak se pahle Vaishali men goliyon ki gunj | ",
+   "since": "2026-12-30T05:32:20Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "uCJotXUyp5I",
-   "t": "The Palki Sharma Show LIVE: Why Did Trump Attack Cuba? | Cyberattacks Sweep Asia | Travel ",
-   "since": "2026-12-30T03:58:14Z",
+   "id": "VAhYiTkcTa4",
+   "t": "LIVE: India-Bangladesh Ties Face Fresh Test Over Hasina | IGR",
+   "since": "2026-12-29T13:20:24Z",
    "src": "IGR",
    "lang": "en"
   },
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "8zUB2znCc7M",
-   "t": "LIVE: Lok Sabha Takes Up Tribal Rights Debate Amid Government-Opposition Exchanges | Winte",
-   "since": "2026-12-30T05:31:45Z",
+   "id": "my9JyUauB2Y",
+   "t": "LIVE: China Holds Regular Foreign Ministry Briefing as Spokesperson Addresses Media | Beij",
+   "since": "2026-12-30T06:56:05Z",
    "src": "Mint",
    "lang": "en"
   },
