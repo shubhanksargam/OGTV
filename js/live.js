@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "9gYFYzWJEqw",
-   "t": "Akhilesh Yadav-Priyanka Gandhi Meeting: sapa-kangres ke bich sit sheyring par akhilesh-pri",
-   "since": "2026-12-30T05:48:47Z",
+   "id": "DVlKoI2TqU8",
+   "t": "AAJTAK 2 LIVE | Parliament Winter Session 2026 | lokasbha men aaj kya kuchh huaa? | AT2 LI",
+   "since": "2026-12-30T09:31:45Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "_V311xDEN9k",
-   "t": "Shekh hasina ko phir marne ki sajish? LIVE aa gaee bari khabar LIVE | Sheikh Hasina | Bang",
-   "since": "2026-12-30T08:20:19Z",
+   "id": "VjKTxvfhRH4",
+   "t": "Bangladesh men halat hue bekabu? samne aaee khauphnak tasviren! | Sheikh Hasina | Banglade",
+   "since": "2026-12-30T09:14:44Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,23 +30,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "VcQ7p_Ik8CI",
-   "t": "Jammu Kashmir Weather News LIVE: 25 mauten! barphabari ke pichhe tabahi ka manjar?| Heavy ",
-   "since": "2026-12-30T08:16:06Z",
+   "id": "ZNYfLqxArd0",
+   "t": "Today Big Breaking News LIVE : abhi ki bari khabren LIVE | Parliament| PM Modi| Rahul| UP ",
+   "since": "2026-12-30T08:33:42Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "tF-g6fqJeyA",
-   "t": "Sheikh Hasina Big Breaking News LIVE: bangladesh men bharka grihyuddh? | Bangladesh News |",
-   "since": "2026-12-30T08:54:26Z",
+   "id": "2GzFiSGtA6E",
+   "t": "LIVE : Bangladesh men bharka grihyuddh? | Sheikh Hasina | PM Tarique Rahman| Pakistan | To",
+   "since": "2026-12-30T06:43:43Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "LpLOPiu_rM0",
-   "t": "LIVE NextGen Bharat : gita ke gyan se AI Innovation tak, naee pirhi ki anokhi pahal | Atma",
-   "since": "2026-12-30T08:58:34Z",
+   "id": "FLJNjg_HcTI",
+   "t": "Iss Waqt LIVE: sigral ke intzar men gathbandhan ki gari | SP-Congress sit bantvare par Sus",
+   "since": "2026-12-30T09:28:05Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -79,18 +79,18 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "CHdEsWPF328",
-   "t": "US-Cuba Crisis Live: Diaz-Canel Warns Trump, Rules Out Surrender | US-Cuba Crisis | N18G",
-   "since": "2026-12-30T08:07:35Z",
+   "id": "q1onZXs8Tdo",
+   "t": "'CUBA WILL BE FREE!' Trump Escalates War of Words After Havana Strikes | Iran Angle Emerge",
+   "since": "2026-12-30T09:46:02Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "H7zgAev6Oo0",
-   "t": "Sheikh Hasina Bangladesh Return LIVE : shekh hasina ki bangladesh vapsi par bara apdet !| ",
-   "since": "2026-12-30T08:40:25Z",
+   "id": "ZI2n8BApGyA",
+   "t": "Aaj Ki Taaja Khabar LIVE: aaj ki bari khabren| Sheikh Hasina | Rahul Gandhi | PM Modi |Kas",
+   "since": "2026-12-30T08:28:30Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "gZrldez9PDw",
-   "t": "LIVE: 'UN IS NOT AMERICA'S PLAYTHING!' Jeffrey Sachs Brutally Calls Out Trump At UN Over C",
-   "since": "2026-12-30T06:35:10Z",
+   "id": "tPYOiMDVRKo",
+   "t": "CM Dhami Launches Baini-Bhuli Scheme In Rudraprayag, Transfers First Instalment To Benefic",
+   "since": "2026-12-30T07:47:29Z",
    "src": "Mint",
    "lang": "en"
   },
