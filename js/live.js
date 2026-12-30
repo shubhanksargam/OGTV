@@ -2,16 +2,16 @@
 const LIVE = {
  "news": [
   {
-   "id": "9gYFYzWJEqw",
-   "t": "Akhilesh Yadav-Priyanka Gandhi Meeting: sapa-kangres ke bich sit sheyring par akhilesh-pri",
-   "since": "2026-12-30T05:48:47Z",
+   "id": "CXEv-Epfpzs",
+   "t": "Heavy Snowfall In Mountains LIVE Updates: paharon par barphabari ka kahar, musibat men pha",
+   "since": "2026-12-30T07:48:26Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "pcj5euMvTC0",
-   "t": "UP Seat Sharing LIVE: 'aakhiri miting' laee rang! akhilesh-rahul ka bara ailan | Congress ",
-   "since": "2026-12-30T05:38:46Z",
+   "id": "h6z5ce1Zre8",
+   "t": "Congress-SP Seat Sharing Meeting Exclusive LIVE: kangres ko 100 siten? | Akhilesh Yadav | ",
+   "since": "2026-12-30T06:41:53Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -23,9 +23,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ljAoVWRE_k8",
-   "t": "Congress-SP Breaking News LIVE: kangres-sapa gathbandhan par bari khabar | Akhilesh Yadav ",
-   "since": "2026-12-30T04:43:30Z",
+   "id": "ujeuYFn38Oc",
+   "t": "Kahani Kursi Ki Live: yupi ki satta 'destineshan', aane vala hai gathbandhan ka 'steshan'?",
+   "since": "2026-12-30T07:30:29Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ehlLMHwk-5w",
-   "t": "Rajya Sabha LIVE: Parliament Winter Session 2026 | Piyush Goyal | PM Modi | Rahul Gandhi",
-   "since": "2026-12-30T05:29:32Z",
+   "id": "qm1VgZ9ErGg",
+   "t": "Mid Day Prime LIVE : sapa-kangres men sit par klesh akhilesh khamosh | DD News",
+   "since": "2026-12-30T07:28:48Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -79,18 +79,18 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "gnzE-G7c7O0",
-   "t": "LIVE: ‘Reckless Military Adventurism’! Democrats Blast Trump Over Cuba Strikes, Demand Ans",
-   "since": "2026-12-29T14:45:19Z",
+   "id": "QL3EeuxAuaI",
+   "t": "Senate Hearing LIVE: Lutnick Grilled For Hours Over Nvidia China Chip Scandal | N18G",
+   "since": "2026-12-30T06:49:51Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "4BFpIi_Q4DE",
-   "t": "Sheikh Hasina Bangladesh Return LIVE : bharat-bangladesh sima par phir se suraksha kyon hu",
-   "since": "2026-12-30T06:17:04Z",
+   "id": "s0IbjZASVeI",
+   "t": "Bihar Sharabbandi Update LIVE : bihar men nae sal se sharabbandi hogi khatm ? | Bihar liqu",
+   "since": "2026-12-30T02:33:31Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "my9JyUauB2Y",
-   "t": "LIVE: China Holds Regular Foreign Ministry Briefing as Spokesperson Addresses Media | Beij",
-   "since": "2026-12-30T06:56:05Z",
+   "id": "tPYOiMDVRKo",
+   "t": "CM Dhami Launches Baini-Bhuli Scheme In Rudraprayag, Transfers First Instalment To Benefic",
+   "since": "2026-12-30T07:47:29Z",
    "src": "Mint",
    "lang": "en"
   },
