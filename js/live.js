@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "aPM424XdJQ4",
-   "t": "Live: Mohammed Shami Exclusive wIth Rajdeep Sardesai After Joining RLD Before UP Elections",
-   "since": "2026-12-30T16:13:24Z",
+   "id": "3x6w5ljVadw",
+   "t": "Democratic Newsroom Live: India Today's Rajdeep, Preeti, Gaurav & Others Decode India's 20",
+   "since": "2026-12-30T17:58:53Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -104,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "frzqgUQ_JRA",
-   "t": "LIVE: 'West's Monopoly Over': Russia Unveils Passenger New Passenger Jet to Replace Airbus",
-   "since": "2026-12-30T15:27:52Z",
+   "id": "5T_SmE3Orfo",
+   "t": "LIVE: Putin Deals Major Blow to Trump Over Cuba as Russian Envoy Condemns US Strikes on Ha",
+   "since": "2026-12-30T22:00:21Z",
    "src": "Firstpost",
    "lang": "en"
   },
