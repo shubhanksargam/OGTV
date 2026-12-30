@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "MdUWk6xb3Vo",
-   "t": "Congress-SP Seat Sharing Breaking News LIVE: nahin man rahi kangres | Akhilesh Priyanka | ",
-   "since": "2026-12-30T17:26:04Z",
+   "id": "LJGPt_mciPQ",
+   "t": "SP Offer these Seats to Congress Breaking News LIVE: aa gaee puri list | Akhilesh | UP Ele",
+   "since": "2026-12-30T15:42:44Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "3x6w5ljVadw",
-   "t": "Democratic Newsroom Live: India Today's Rajdeep, Preeti, Gaurav & Others Decode India's 20",
-   "since": "2026-12-30T17:58:53Z",
+   "id": "aPM424XdJQ4",
+   "t": "Live: Mohammed Shami Exclusive wIth Rajdeep Sardesai After Joining RLD Before UP Elections",
+   "since": "2026-12-30T16:13:24Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,18 +72,18 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "-7jrJpDlegM",
-   "t": "US Cuba Live: Trump's Fiery Message To Cuba | 'US Will Never Apologise For Strikes' | N18G",
-   "since": "2026-12-30T15:04:09Z",
+   "id": "nUXoCPt8yCc",
+   "t": "LIVE | Lutnick Under Fire: Senators Grill Trump Ally Over China's Access To US AI Chips | ",
+   "since": "2026-12-30T18:20:29Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "lUCjVHtUoSI",
-   "t": "CM Kamal Yojana Update LIVE : CM kamal yojna par yogi ne phir kiya bara ailan ! | CM Yogi ",
-   "since": "2026-12-30T15:26:10Z",
+   "id": "y1K_AsDGiOs",
+   "t": "Aaj Ki Taaja Khabar LIVE: aaj ki bari khabren| Sheikh Hasina | Rahul Gandhi | PM Modi |Kas",
+   "since": "2026-12-30T18:06:42Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
