@@ -3,15 +3,15 @@ const LIVE = {
  "news": [
   {
    "id": "KnFm9KOCa0Q",
-   "t": "Aaj Tak LIVE TV: Akhilesh Yadav | Bangladesh | PM Modi | Winter Session | CM Yogi | Azam K",
+   "t": "Aaj Tak LIVE TV: Winter Session | PM Modi | SP-Congress | Election 2027 | Weather | US-Cub",
    "since": "2026-12-30T01:06:20Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "LAqD6xyab74",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | Hindi News | 30 Decemb",
-   "since": "2026-12-29T22:35:47Z",
+   "id": "7DJwgALemrw",
+   "t": "Sheikh Hasina Big Breaking News LIVE: bharat ki entri, ‘khauph men dangaee’! | Bangladesh ",
+   "since": "2026-12-30T02:20:24Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -44,6 +44,13 @@ const LIVE = {
    "lang": "hi"
   },
   {
+   "id": "JxmPINqyFe0",
+   "t": "Naya SaveraLIVE: rajyasbha se GI sanshodhan vidheyak 2026 parit | paranprik utpadon ko mil",
+   "since": "2026-12-30T02:29:13Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
    "id": "oK2Hke2nfIY",
    "t": "NDTV LIVE: USA Strikes Cuba | SP-Congress Alliance | Avalanche In Kashmir | Sheikh Hasina ",
    "since": "2026-12-30T01:35:52Z",
@@ -58,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "xQUEGFbhvHk",
-   "t": "LIVE: World Powers Urge US Not to Strike Cuba Again | India Rejects Bangladesh Charges Ove",
-   "since": "2026-12-30T01:59:36Z",
+   "id": "wkyzArJD6fQ",
+   "t": "Russia-Ukraine War LIVE: Zelensky Warns of 70 Russian Missiles as Kyiv Braces for Attack |",
+   "since": "2026-12-30T01:31:59Z",
    "src": "WION",
    "lang": "en"
   },
@@ -81,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "V9AuJiNZeA4",
-   "t": "CM Kamal Yojana Update LIVE : CM kamal yojna men ab ho raha ye badlav!| CM Yogi | UP Elect",
-   "since": "2026-12-30T01:49:07Z",
+   "id": "mGE0wfgyeKo",
+   "t": "🔴Bihar Jharkhand News LIVE : Sheikh Hasina | Rahul Gandhi | PM Modi | Kashmir Snowfall | ",
+   "since": "2026-12-30T01:40:32Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
@@ -104,16 +111,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "xQUEGFbhvHk",
-   "t": "LIVE: World Powers Urge US Not to Strike Cuba Again | India Rejects Bangladesh Charges Ove",
-   "since": "2026-12-30T01:59:36Z",
+   "id": "wkyzArJD6fQ",
+   "t": "Russia-Ukraine War LIVE: Zelensky Warns of 70 Russian Missiles as Kyiv Braces for Attack |",
+   "since": "2026-12-30T01:31:59Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "OvwbfrtMMeQ",
-   "t": "LIVE: Jeffrey Sachs Challenges Trump At UN! 'He Is Not Backed By His Own Country'",
-   "since": "2026-12-30T02:08:03Z",
+   "id": "zCunQUxdCV0",
+   "t": "LIVE: 'HELL ON EARTH' FOR US TROOPS? Cuba's Díaz-Canel Warns Trump Against Invasion",
+   "since": "2026-12-30T02:34:25Z",
    "src": "Mint",
    "lang": "en"
   },
