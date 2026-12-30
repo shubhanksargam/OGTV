@@ -2,30 +2,30 @@
 const LIVE = {
  "news": [
   {
-   "id": "KnFm9KOCa0Q",
-   "t": "Aaj Tak LIVE TV: Winter Session | PM Modi | SP-Congress | Election 2027 | Weather | US-Cub",
-   "since": "2026-12-30T01:06:20Z",
+   "id": "pVJmHLc_jOA",
+   "t": "Superfast News LIVE: bari khabren phataphat andaj men | UP Elections | Rahul Gandhi | PM M",
+   "since": "2026-12-30T01:32:53Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "LveGCRlVZpQ",
-   "t": "Winter Red Alert LIVE | Weather News | IMD | 100 khabren suparphast | Headlines Today | Hi",
-   "since": "2026-12-30T03:06:37Z",
+   "id": "f-3GZL9o-7M",
+   "t": "Akhilesh Yadav LIVE on UP Seat Sharing: kangres ki 4 sharten! | Rahul Gandhi | Priyanka Ga",
+   "since": "2026-12-30T04:50:19Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "Q0LlYAhdqME",
-   "t": "Shekh hasina par tha bara khatra? LIVE | Sheikh Hasina Bangladesh News | Tarique Rahman | ",
-   "since": "2026-12-30T02:29:31Z",
+   "id": "KhNCGXY8ovM",
+   "t": "Bharat ke ekshan se dhaka men khalabli! LIVE | Sheikh Hasina Return | Bangladesh Border | ",
+   "since": "2026-12-30T04:12:21Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "xOoMcFphm9g",
-   "t": "Aaj Ki Badi Khabar Live : Parliament Session | Jammu Kashmir Avalanche | PM Modi Cabinet M",
-   "since": "2026-12-30T00:54:15Z",
+   "id": "ljAoVWRE_k8",
+   "t": "Congress-SP Breaking News LIVE: kangres-sapa gathbandhan par bari khabar | Akhilesh Yadav ",
+   "since": "2026-12-30T04:43:30Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -41,6 +41,13 @@ const LIVE = {
    "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | Hindi News | 30 Decemb",
    "since": "2026-12-30T01:38:50Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "XKKjIhbPk4I",
+   "t": "News PunchLIVE: 'bulet' pruph hogi relve mila grin sigral' | Railways sanshodhan ko Lok Sa",
+   "since": "2026-12-30T05:00:28Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -86,20 +93,27 @@ const LIVE = {
    "since": "2026-12-30T01:40:32Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
+  },
+  {
+   "id": "81QaGN3xxgI",
+   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 30 December | Break",
+   "since": "2026-12-30T05:05:05Z",
+   "src": "ABP Bihar",
+   "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "4RI5qRadWBo",
-   "t": "LIVE | Cuba Refuses to Surrender, Will Trump Attack Again? | The Palki Sharma Show | IGR",
-   "since": "2026-12-29T15:28:35Z",
+   "id": "uCJotXUyp5I",
+   "t": "The Palki Sharma Show LIVE: Why Did Trump Attack Cuba? | Cyberattacks Sweep Asia | Travel ",
+   "since": "2026-12-30T03:58:14Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "Hxpeqzhbw_0",
-   "t": "LIVE: Putin Deals Major Blow to Trump Over Cuba as Russian Envoy Condemns US Strikes on Ha",
-   "since": "2026-12-30T00:03:55Z",
+   "id": "C7nLhUmsY-s",
+   "t": "LIVE | Ballistic Missile Slams Saudi Energy Site! Yemen's Houthis Warn Riyadh: Red Sea Por",
+   "since": "2026-12-30T03:38:52Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -111,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "zCunQUxdCV0",
-   "t": "LIVE: 'HELL ON EARTH' FOR US TROOPS? Cuba's Díaz-Canel Warns Trump Against Invasion",
-   "since": "2026-12-30T02:34:25Z",
+   "id": "WZlovXicCb4",
+   "t": "LIVE: Russian KH-101 Missile Enters Finland! Putin Blames Technical Failure, NATO On Alert",
+   "since": "2026-12-30T04:17:27Z",
    "src": "Mint",
    "lang": "en"
   },
