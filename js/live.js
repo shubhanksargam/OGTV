@@ -2,51 +2,51 @@
 const LIVE = {
  "news": [
   {
-   "id": "t1dloHthFw0",
-   "t": "Hallabol with Anjana Om Kashyap LIVE : shami banenge NDA ka M- phaiktar ?| Shami | UP Elec",
-   "since": "2026-12-30T12:19:10Z",
+   "id": "dKldZX8b3Mg",
+   "t": "AAJTAK 2 LIVE | SEAT SHARING par CONGRESS-SP men phansa pench? AKHILESH - PRIYANKA ki kya ",
+   "since": "2026-12-30T12:57:53Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "dNG5TzBlqg0",
-   "t": "Big Breaking on SP Congress Alliance LIVE: Seat Sharing aa gaee bari khabar! | Akhilesh Pr",
-   "since": "2026-12-30T12:08:29Z",
+   "id": "Fbh-jYRft_M",
+   "t": "Sandeep Chaudhary LIVE: priyanka ki ummid kayam..Akhilesh Yadav hue 'mulayam'? | Rahul | S",
+   "since": "2026-12-30T13:28:52Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "G89pEX9YohM",
-   "t": "Bangladesh men bharka grihyuddh? LIVE | Sheikh Hasina | Bangladesh Protest | India | Tariq",
-   "since": "2026-12-30T12:26:38Z",
+   "id": "--e4Qv3Ugek",
+   "t": "Congress-SP Seat Sharing LIVE : sit sheyring par kangres ko bara jhatka! rahul gandhi nara",
+   "since": "2026-12-30T13:25:15Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "ljAoVWRE_k8",
-   "t": "Congress-SP Breaking News LIVE: kangres-sapa gathbandhan par bari khabar | Akhilesh Yadav ",
-   "since": "2026-12-30T04:43:30Z",
+   "id": "tAIUUjwAqcw",
+   "t": "Coffee Par Kurukshetra LIVE | Peenaz Tyagi: UP ke muslim votar ka mud kya? | Muslims In UP",
+   "since": "2026-12-30T12:55:18Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "m6OVwP3KYQU",
-   "t": "SBI Bank Cyber Attack Big News LIVE : saibar ataik, bure phanse SBI ke karoron grahak? mac",
-   "since": "2026-12-30T11:41:34Z",
+   "id": "9orOOiH99nw",
+   "t": "Heavy Snowfall In Kashmir LIVE : kashmir men bhayankar barphabari.. maut ke aankron ne des",
+   "since": "2026-12-30T11:11:06Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "uaTkyzze5BA",
-   "t": "Bhaiyaji Kahin with Prateek Trivedi Live: Akhilesh Priyanka Gandhi Meeting | Rahul | UPEle",
-   "since": "2026-12-30T12:19:43Z",
+   "id": "2Vf2RnR6hec",
+   "t": "Aar Paar With Rubika Liyaquat LIVE | PM Modi | GEN-Z | BJP | UP Election | Rahul Gandhi | ",
+   "since": "2026-12-30T13:23:27Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "E55zX-yiWw4",
-   "t": "LIVE Charcha Me: svachchh khel, svasth pratispardha...Anti-Doping Bill 2026 | Winter Sessi",
-   "since": "2026-12-30T12:29:18Z",
+   "id": "8vcMo8DhhMU",
+   "t": "LIVE Creator's Corner: sima par bharat ki hunkar, sela tanal se badli tasvir | Sela Tunnel",
+   "since": "2026-12-30T13:31:46Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "adAXgbPpE9o",
-   "t": "TRUMP VS Elon Musk LIVE | Trump’s Shocking Decision on Elon Musk Leaves Cabinet Stunned | ",
-   "since": "2026-12-30T11:29:57Z",
+   "id": "RDfHHZ_KPNY",
+   "t": "Donald Trump LIVE: 'Lockdown Now' | Immediate Order Sends Shockwaves Across Nation | US Ne",
+   "since": "2026-12-30T13:02:36Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "FJpCSbbDpqg",
-   "t": "Bangladesh Political Crisis Live Updates: bangladesh men hoga bara ulatpher? | Sheikh Hasi",
-   "since": "2026-12-30T12:35:06Z",
+   "id": "p7I9ShbTbPQ",
+   "t": "Weather News LIVE Updates : mausam ko lekar aaya bara apdet! | IMD Weather | Cold Wave | R",
+   "since": "2026-12-30T13:13:28Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
