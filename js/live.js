@@ -88,9 +88,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "81QaGN3xxgI",
-   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 30 December | Break",
-   "since": "2026-12-30T05:05:05Z",
+   "id": "_ReTh0M02Uo",
+   "t": "Breaking News Live: CM Samrat ki kaibinet baithak se pahle Vaishali men goliyon ki gunj | ",
+   "since": "2026-12-30T05:32:20Z",
    "src": "ABP Bihar",
    "lang": "hi"
   },
