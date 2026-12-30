@@ -1,30 +1,30 @@
 {
  "news": [
   {
-   "id": "pVJmHLc_jOA",
-   "t": "Superfast News LIVE: bari khabren phataphat andaj men | UP Elections | Rahul Gandhi | PM M",
-   "since": "2026-12-30T01:32:53Z",
+   "id": "9gYFYzWJEqw",
+   "t": "Akhilesh Yadav-Priyanka Gandhi Meeting: sapa-kangres ke bich sit sheyring par akhilesh-pri",
+   "since": "2026-12-30T05:48:47Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "f-3GZL9o-7M",
-   "t": "Akhilesh Yadav LIVE on UP Seat Sharing: kangres ki 4 sharten! | Rahul Gandhi | Priyanka Ga",
-   "since": "2026-12-30T04:50:19Z",
+   "id": "pcj5euMvTC0",
+   "t": "UP Seat Sharing LIVE: 'aakhiri miting' laee rang! akhilesh-rahul ka bara ailan | Congress ",
+   "since": "2026-12-30T05:38:46Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "KhNCGXY8ovM",
-   "t": "Bharat ke ekshan se dhaka men khalabli! LIVE | Sheikh Hasina Return | Bangladesh Border | ",
-   "since": "2026-12-30T04:12:21Z",
+   "id": "2HA0AY8klG4",
+   "t": "Sheikh Hasina Bangladesh News LIVE : shekh hasina ke vapas lautte hi bangladesh ka badla m",
+   "since": "2026-12-30T05:57:31Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "ljAoVWRE_k8",
-   "t": "Congress-SP Breaking News LIVE: kangres-sapa gathbandhan par bari khabar | Akhilesh Yadav ",
-   "since": "2026-12-30T04:43:30Z",
+   "id": "aMq_MgNurrM",
+   "t": "Parliament Winter Session Lok Sabha LIVE: sansad se sidha vipaksh ka hangama | PM Modi | R",
+   "since": "2026-12-30T05:32:09Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -36,16 +36,16 @@
    "lang": "hi"
   },
   {
-   "id": "dh-C-iak5Fo",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | Hindi News | 30 Decemb",
-   "since": "2026-12-30T01:38:50Z",
+   "id": "FC3338QjPw4",
+   "t": "Heavy Snowfall In Kashmir Live : Kashmir men barph ka aisa kahar, raste band, sena ka Resc",
+   "since": "2026-12-30T05:42:23Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "XKKjIhbPk4I",
-   "t": "News PunchLIVE: 'bulet' pruph hogi relve mila grin sigral' | Railways sanshodhan ko Lok Sa",
-   "since": "2026-12-30T05:00:28Z",
+   "id": "09TeR25szfs",
+   "t": "Lok Sabha LIVE: Parliament Winter Session 2026 | PM Modi | Amit Shah | Rahul Gandhi",
+   "since": "2026-12-30T05:29:36Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -64,9 +64,9 @@
    "lang": "en"
   },
   {
-   "id": "q9i8wiwMTyg",
-   "t": "US Strikes Cuba LIVE: Trump Warns of More Strikes After Major Havana Attack | WION",
-   "since": "2026-12-30T02:12:16Z",
+   "id": "p7xaH8bm0-Q",
+   "t": "Saudi Under Attack LIVE: Houthis Threaten Saudi Arabia's Energy Lifeline With Fresh Strike",
+   "since": "2026-12-30T04:43:05Z",
    "src": "WION",
    "lang": "en"
   },
@@ -87,16 +87,23 @@
  ],
  "bihar": [
   {
-   "id": "mGE0wfgyeKo",
-   "t": "🔴Bihar Jharkhand News LIVE : Sheikh Hasina | Rahul Gandhi | PM Modi | Kashmir Snowfall | ",
-   "since": "2026-12-30T01:40:32Z",
+   "id": "7ktYm7vSFuo",
+   "t": "Sheikh Hasina Bangladesh Return LIVE : shekh hasina ki bangladesh vapsi par bara apdet !| ",
+   "since": "2026-12-30T05:40:19Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "81QaGN3xxgI",
-   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 30 December | Break",
-   "since": "2026-12-30T05:05:05Z",
+   "id": "lRb4r2H_s88",
+   "t": "Samrat Cabinet Meeting: is bar samrat kaibinet ki baithak kyon hai khas ? LIVE",
+   "since": "2026-12-30T06:07:55Z",
+   "src": "Zee Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "_ReTh0M02Uo",
+   "t": "Breaking News Live: CM Samrat ki kaibinet baithak se pahle Vaishali men goliyon ki gunj | ",
+   "since": "2026-12-30T05:32:20Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -117,16 +124,16 @@
    "lang": "en"
   },
   {
-   "id": "q9i8wiwMTyg",
-   "t": "US Strikes Cuba LIVE: Trump Warns of More Strikes After Major Havana Attack | WION",
-   "since": "2026-12-30T02:12:16Z",
+   "id": "p7xaH8bm0-Q",
+   "t": "Saudi Under Attack LIVE: Houthis Threaten Saudi Arabia's Energy Lifeline With Fresh Strike",
+   "since": "2026-12-30T04:43:05Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "WZlovXicCb4",
-   "t": "LIVE: Russian KH-101 Missile Enters Finland! Putin Blames Technical Failure, NATO On Alert",
-   "since": "2026-12-30T04:17:27Z",
+   "id": "8zUB2znCc7M",
+   "t": "LIVE: Lok Sabha Takes Up Tribal Rights Debate Amid Government-Opposition Exchanges | Winte",
+   "since": "2026-12-30T05:31:45Z",
    "src": "Mint",
    "lang": "en"
   },
