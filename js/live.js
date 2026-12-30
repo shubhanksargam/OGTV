@@ -2,23 +2,23 @@
 const LIVE = {
  "news": [
   {
-   "id": "lIjygYP7Hg8",
-   "t": "Dangal With Sahil Joshi LIVE : gari bula rahi hai.. siti baja rahi hai! | UP Election | Ra",
-   "since": "2026-12-30T11:31:27Z",
+   "id": "t1dloHthFw0",
+   "t": "Hallabol with Anjana Om Kashyap LIVE : shami banenge NDA ka M- phaiktar ?| Shami | UP Elec",
+   "since": "2026-12-30T12:19:10Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "uaPq7yaxAVo",
-   "t": "Chitra Tripathi LIVE: gathbandhan banaenge..tarikh nahin bataenge? | Akhilesh Yadav | Rahu",
-   "since": "2026-12-30T11:21:11Z",
+   "id": "dNG5TzBlqg0",
+   "t": "Big Breaking on SP Congress Alliance LIVE: Seat Sharing aa gaee bari khabar! | Akhilesh Pr",
+   "since": "2026-12-30T12:08:29Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "UH8OePXp5Yk",
-   "t": "Bangladesh men bharat ke khilaph bhayankar baval! LIVE | Sheikh Hasina Bangladesh News | T",
-   "since": "2026-12-30T09:52:36Z",
+   "id": "G89pEX9YohM",
+   "t": "Bangladesh men bharka grihyuddh? LIVE | Sheikh Hasina | Bangladesh Protest | India | Tariq",
+   "since": "2026-12-30T12:26:38Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -37,23 +37,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "mDQImfyU8zk",
-   "t": "Goonj With Shivani Pandey Live: Akhilesh Priyanka Meeting | Rahul Gandhi | SP Congress All",
-   "since": "2026-12-30T11:10:41Z",
+   "id": "uaTkyzze5BA",
+   "t": "Bhaiyaji Kahin with Prateek Trivedi Live: Akhilesh Priyanka Gandhi Meeting | Rahul | UPEle",
+   "since": "2026-12-30T12:19:43Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "js00Fo8gW98",
-   "t": "LIVE 5 Ki Panchayat: sapa- kangres men DEAL ya NO DEAL | Rahul Gandhi | Akhilesh Yadav | U",
-   "since": "2026-12-30T11:28:56Z",
+   "id": "E55zX-yiWw4",
+   "t": "LIVE Charcha Me: svachchh khel, svasth pratispardha...Anti-Doping Bill 2026 | Winter Sessi",
+   "since": "2026-12-30T12:29:18Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "NV2MPs1DnLM",
-   "t": "UN Security Council Meeting LIVE | US Strikes On Cuba | Cuba Crisis Latest News | Trump | ",
-   "since": "2026-12-30T11:31:46Z",
+   "id": "6tqdeAUzpXE",
+   "t": "SP-Congress Alliance LIVE: Akhilesh Offers 45 Seats, Congress Upset Over Weak Seats | UP P",
+   "since": "2026-12-30T12:14:53Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -72,33 +72,26 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "XUx-93dKGh4",
-   "t": "US NEWS LIVE: Rubio Drops a Bombshell on Trump’s Next Move! Major White House Revelation |",
-   "since": "2026-12-30T01:31:29Z",
+   "id": "adAXgbPpE9o",
+   "t": "TRUMP VS Elon Musk LIVE | Trump’s Shocking Decision on Elon Musk Leaves Cabinet Stunned | ",
+   "since": "2026-12-30T11:29:57Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "0nap5N_UmeE",
-   "t": "LUTNICK UNDER FIRE! Senators Grill Trump Ally Over China's Access To US AI Chips | N18G",
-   "since": "2026-12-30T10:29:08Z",
+   "id": "VB3GsyoAhqc",
+   "t": "LIVE: TRUMP ISOLATED AT UN! Allies Join China & Russia | Condemns US Attack On Cuba | Glob",
+   "since": "2026-12-30T12:38:11Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "zwa1VdroDrU",
-   "t": "Sheikh Hasina Bangladesh Return LIVE : shekh hasina ki bangladesh vapsi par bara apdet !| ",
-   "since": "2026-12-30T11:24:25Z",
+   "id": "FJpCSbbDpqg",
+   "t": "Bangladesh Political Crisis Live Updates: bangladesh men hoga bara ulatpher? | Sheikh Hasi",
+   "since": "2026-12-30T12:35:06Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "Gnf34XuDE_s",
-   "t": "Ranchi Congress Protest: aarakshan par baval,... ranchi men kangres ka pradarshan",
-   "since": "2026-12-30T11:29:47Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -106,13 +99,6 @@ const LIVE = {
    "t": "Breaking News Live: CM Samrat ki kaibinet baithak se pahle Vaishali men goliyon ki gunj | ",
    "since": "2026-12-30T05:32:20Z",
    "src": "ABP Bihar",
-   "lang": "hi"
-  },
-  {
-   "id": "uZiUtOou4to",
-   "t": "Samrat kaibinet ki baithak khatm, 64 ejendon par lagi muhar | vaishali, rajgir men 5 sitar",
-   "since": "2026-12-30T10:19:25Z",
-   "src": "Kashish News",
    "lang": "hi"
   }
  ],
@@ -125,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "C7nLhUmsY-s",
-   "t": "LIVE | Ballistic Missile Slams Saudi Energy Site! Yemen's Houthis Warn Riyadh: Red Sea Por",
-   "since": "2026-12-30T03:38:52Z",
+   "id": "iTYvI88w7_g",
+   "t": "Tanker Hit at Saudi Oil Refinery as MBS Faces Fresh Security Concerns | Firstpost Live",
+   "since": "2026-12-30T09:29:44Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -139,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "tPYOiMDVRKo",
-   "t": "CM Dhami Launches Baini-Bhuli Scheme In Rudraprayag, Transfers First Instalment To Benefic",
-   "since": "2026-12-30T07:47:29Z",
+   "id": "tKUn4QGMvfE",
+   "t": "Jeffrey Sachs's 9-Vote UN Playbook To Halt Trump's Cuba Strikes | UNSC News | US Cuba Stri",
+   "since": "2026-12-30T12:33:44Z",
    "src": "Mint",
    "lang": "en"
   },
