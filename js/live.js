@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "LAqD6xyab74",
-   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | Hindi News | 30 Decemb",
-   "since": "2026-12-29T22:35:47Z",
+   "id": "q_Qf-eDc8MQ",
+   "t": "Congress-SP Clash on Seat Sharing LIVE: rahul ko chubh gaee akhilesh ki PM vali bat? | Pri",
+   "since": "2026-12-29T23:48:26Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -65,25 +65,25 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "iJFSe2SEwPY",
-   "t": "BREAKING LIVE: US Military Launches a Precision Strike Against Cuba: President Trump Annou",
-   "since": "2026-12-29T18:01:26Z",
+   "id": "b459R_V-VH8",
+   "t": "US News Live LIVE: Trump's Massive Iran Decision Revealed? World on Edge as Tensions Explo",
+   "since": "2026-12-30T00:02:45Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "KR9Bm1EX6XE",
-   "t": "SENATOR GOES AFTER LUTNICK LIVE: Nvidia Chip Smuggling Questions, Blame Game & Bipartisan ",
-   "since": "2026-12-29T19:23:34Z",
+   "id": "PqDLTb_7pkQ",
+   "t": "US-CUBA CRISIS LIVE: Trump Gathers Latin American Leaders | Shield of the Americas Summit ",
+   "since": "2026-12-30T00:15:26Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "UFTFK35XkPg",
-   "t": "Bihar Sharabbandi Update LIVE : bihar men nae sal se sharabbandi hogi khatm ? | Bihar liqu",
-   "since": "2026-12-29T14:18:04Z",
+   "id": "wE0oUXq0hN8",
+   "t": "LIVE : Sheikh Hasina ke is phaisle se kanpi tarik sarkar? | arique Rahman | Bangladesh Pol",
+   "since": "2026-12-29T16:11:26Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   }
@@ -97,9 +97,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Bp-ux1NVtuo",
-   "t": "LIVE: Can Cuba Win Trump's War? Tanks, Troops & Missiles: Inside Havana’s Military Arsenal",
-   "since": "2026-12-29T15:27:56Z",
+   "id": "Hxpeqzhbw_0",
+   "t": "LIVE: Putin Deals Major Blow to Trump Over Cuba as Russian Envoy Condemns US Strikes on Ha",
+   "since": "2026-12-30T00:03:55Z",
    "src": "Firstpost",
    "lang": "en"
   },
