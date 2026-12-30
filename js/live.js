@@ -23,9 +23,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "kT3PZsYEvu0",
-   "t": "Aaj Ka Rashifal, 30 Dec. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
-   "since": "2026-12-30T01:53:14Z",
+   "id": "xOoMcFphm9g",
+   "t": "Aaj Ki Badi Khabar Live : Parliament Session | Jammu Kashmir Avalanche | PM Modi Cabinet M",
+   "since": "2026-12-30T00:54:15Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -44,13 +44,6 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "JxmPINqyFe0",
-   "t": "Naya SaveraLIVE: rajyasbha se GI sanshodhan vidheyak 2026 parit | paranprik utpadon ko mil",
-   "since": "2026-12-30T02:29:13Z",
-   "src": "DD News",
-   "lang": "hi"
-  },
-  {
    "id": "oK2Hke2nfIY",
    "t": "NDTV LIVE: USA Strikes Cuba | SP-Congress Alliance | Avalanche In Kashmir | Sheikh Hasina ",
    "since": "2026-12-30T01:35:52Z",
@@ -65,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "wkyzArJD6fQ",
-   "t": "Russia-Ukraine War LIVE: Zelensky Warns of 70 Russian Missiles as Kyiv Braces for Attack |",
-   "since": "2026-12-30T01:31:59Z",
+   "id": "q9i8wiwMTyg",
+   "t": "US Strikes Cuba LIVE: Trump Warns of More Strikes After Major Havana Attack | WION",
+   "since": "2026-12-30T02:12:16Z",
    "src": "WION",
    "lang": "en"
   },
@@ -97,9 +90,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "N17HozgjEIw",
-   "t": "Cuba Refuses To Back Down: Is Trump Preparing Another Attack? | IGR",
-   "since": "2026-12-29T11:27:29Z",
+   "id": "4RI5qRadWBo",
+   "t": "LIVE | Cuba Refuses to Surrender, Will Trump Attack Again? | The Palki Sharma Show | IGR",
+   "since": "2026-12-29T15:28:35Z",
    "src": "IGR",
    "lang": "en"
   },
@@ -111,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "wkyzArJD6fQ",
-   "t": "Russia-Ukraine War LIVE: Zelensky Warns of 70 Russian Missiles as Kyiv Braces for Attack |",
-   "since": "2026-12-30T01:31:59Z",
+   "id": "q9i8wiwMTyg",
+   "t": "US Strikes Cuba LIVE: Trump Warns of More Strikes After Major Havana Attack | WION",
+   "since": "2026-12-30T02:12:16Z",
    "src": "WION",
    "lang": "en"
   },
