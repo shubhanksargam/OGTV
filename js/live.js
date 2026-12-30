@@ -2,16 +2,16 @@
 const LIVE = {
  "news": [
   {
-   "id": "CIgTjfNvNkA",
-   "t": "Black & White with Anajan Om Kashyap LIVE : Sheikh Hasina | Bangladesh | Donald Trump Cuba",
-   "since": "2026-12-29T15:23:24Z",
+   "id": "KnFm9KOCa0Q",
+   "t": "Aaj Tak LIVE TV: Akhilesh Yadav | Bangladesh | PM Modi | Winter Session | CM Yogi | Azam K",
+   "since": "2026-12-30T01:06:20Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "q_Qf-eDc8MQ",
-   "t": "Congress-SP Clash on Seat Sharing LIVE: rahul ko chubh gaee akhilesh ki PM vali bat? | Pri",
-   "since": "2026-12-29T23:48:26Z",
+   "id": "LAqD6xyab74",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki taja 100 bari khabren | Headlines | Hindi News | 30 Decemb",
+   "since": "2026-12-29T22:35:47Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -23,9 +23,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "9oLEa8_WszQ",
-   "t": "Aaj Ki Baat LIVE | Rajat Sharma :aarakshan par kya bole yogi ? | CM Yogi On Reservation | ",
-   "since": "2026-12-29T15:00:11Z",
+   "id": "xOoMcFphm9g",
+   "t": "Aaj Ki Badi Khabar Live : Parliament Session | Jammu Kashmir Avalanche | PM Modi Cabinet M",
+   "since": "2026-12-30T00:54:15Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -37,9 +37,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "xfjOXIcnESg",
-   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode 193 | PM Modi | Rah",
-   "since": "2026-12-29T15:16:00Z",
+   "id": "K8LswRkdfko",
+   "t": "Aaj Ki Taja Khabar LIVE: Parliament Winter Session | Rahul Gandhi | Akhilesh Yadav | Sheik",
+   "since": "2026-12-29T23:31:17Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -79,15 +79,7 @@ const LIVE = {
    "lang": "en"
   }
  ],
- "bihar": [
-  {
-   "id": "wE0oUXq0hN8",
-   "t": "LIVE : Sheikh Hasina ke is phaisle se kanpi tarik sarkar? | arique Rahman | Bangladesh Pol",
-   "since": "2026-12-29T16:11:26Z",
-   "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  }
- ],
+ "bihar": [],
  "newsroom": [
   {
    "id": "N17HozgjEIw",

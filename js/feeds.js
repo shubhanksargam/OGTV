@@ -9730,6 +9730,10 @@ const FEED = [
 {"id":"3Rxg2SUBHNo","t":"Hidden Impact of Wars on Climate","cat":"news","lang":"en","tag":"fpshows","min":7,"src":"The Honest Truth","pub":"2026-05-16"},
 {"id":"7t_gMGavVX8","t":"Reality of Zombie Debt in America","cat":"news","lang":"en","tag":"fpshows","min":9,"src":"The Honest Truth","pub":"2026-05-09"},
 {"id":"dvc2ijx30EE","t":"China’s Secret Weapon against the World","cat":"news","lang":"en","tag":"fpshows","min":9,"src":"The Honest Truth","pub":"2026-05-02"},
+{"id":"E2vBX_qWt_M","t":"'Let Us Not Allow...': UN Chief Guterres Sends Blunt Message to Trump Over 'Illegal' Cu…","cat":"news","lang":"en","min":13,"src":"Firstpost","pub":"2026-12-30"},
+{"id":"HWL4meGRxVE","t":"‘Attack on Cuba Is a Project...’: Jeffrey Lists 5 Points to Shame Trump Over Strikes in…","cat":"news","lang":"en","min":16,"src":"Firstpost","pub":"2026-12-30"},
+{"id":"axPMxYESIck","t":"Trump's Cuba Strikes Explained: Is Washington After Regime Change And Resources?","cat":"news","lang":"en","min":12,"src":"Firstpost","pub":"2026-12-30"},
+{"id":"MfpvJuMtKdc","t":"Trump Steps On Political Landmine? 'Dems Target War Powers, Impeachment...'","cat":"news","lang":"en","min":13,"src":"Firstpost","pub":"2026-12-29"},
 {"id":"61o_nynwYV0","t":"RAW FOOTAGE: Argentina Joins Europe in Protests Against Trump Over US Military Strikes…","cat":"news","lang":"en","min":15,"src":"Firstpost","pub":"2026-12-29"},
 {"id":"8x-FYspnNug","t":"‘We Will Respond...’: Cuban President Shames Trump in Front of Thousands, Refuses to Ba…","cat":"news","lang":"en","min":22,"src":"Firstpost","pub":"2026-12-29"},
 {"id":"Z6rjuMoqPdM","t":"'You Can't Shut This Down!': Schiff Corners Kash Patel Over FBI Agents Who Probed Trump","cat":"news","lang":"en","min":15,"src":"Firstpost","pub":"2026-12-29"},
@@ -9751,10 +9755,6 @@ const FEED = [
 {"id":"Gi-WpIvakhY","t":"America vs Cuba Military Power: 1.3 Million vs 50,000 Soldiers","cat":"news","lang":"en","min":9,"src":"Firstpost","pub":"2026-12-29"},
 {"id":"kHUlkA3w2Kg","t":"Xi's China Tightens Export Curbs, Threatening India's Smartphone Boom?","cat":"news","lang":"en","min":6,"src":"Firstpost","pub":"2026-12-29"},
 {"id":"3oOZMHiEMlM","t":"Sheinbaum Condemns Trump's Cuba Strikes; Is Mexico Next?","cat":"news","lang":"en","min":9,"src":"Firstpost","pub":"2026-12-29"},
-{"id":"-1SQc_zqacs","t":"Exclusive: Cuba's Ambassador in New Delhi Thanks India For its Support After US Strikes","cat":"news","lang":"en","min":6,"src":"Firstpost","pub":"2026-12-29"},
-{"id":"pHrEIG6Jt0w","t":"'You're Next After Jackie...': Asian Man Targeted In Racist Attack On US Train","cat":"news","lang":"en","min":6,"src":"Firstpost","pub":"2026-12-29"},
-{"id":"VJmtxDn6_6E","t":"Putin Apologises to Finland After Russian Missile Explodes In NATO Territory","cat":"news","lang":"en","min":6,"src":"Firstpost","pub":"2026-12-29"},
-{"id":"LGZKHOjNRX0","t":"'Enough Indians': Indian-American Leader Seeks H-1B Freeze Despite Using Same Visa|Firs…","cat":"news","lang":"en","min":6,"src":"Firstpost","pub":"2026-12-29"},
 {"id":"Ot9s1hOkXIM","t":"Alleged Plot to Assassinate Sheikh Hasina Busted","cat":"news","lang":"en","min":5,"src":"WION","pub":"2026-12-29"},
 {"id":"AYjQbTlGS3E","t":"Waltz: Won't Let Cuba Become Houthis","cat":"news","lang":"en","min":3,"src":"WION","pub":"2026-12-29"},
 {"id":"pUeiigx3mV8","t":"'Girl Dinner' Trend Goes From TikTok to Cafes","cat":"news","lang":"en","min":3,"src":"WION","pub":"2026-12-29"},
@@ -10288,8 +10288,6 @@ const FEED = [
 {"id":"hlDiS1CGmBI","t":"Why is Pakistan PM Shehbaz Sharif visiting Russia?","cat":"news","lang":"en","tag":"igr","min":5,"src":"India Global Review","pub":"2026-11-30"},
 {"id":"Bu-000DgANI","t":"Pakistan Deploys Soldiers to Saudi Arabia Under Mecca Pact","cat":"news","lang":"en","tag":"igr","min":9,"src":"India Global Review","pub":"2026-11-30"},
 {"id":"fmDiihVgaj8","t":"India’s Economy Beats Expectations with 7.9% Growth","cat":"news","lang":"en","tag":"igr","min":4,"src":"India Global Review","pub":"2026-11-30"},
-{"id":"G4J4qfKe240","t":"Netanyahu and Eisenkot to Share PM's Chair to End Israel’s Deadlock?","cat":"news","lang":"en","tag":"igr","min":6,"src":"India Global Review","pub":"2026-11-29"},
-{"id":"PkMK0I9JA2o","t":"Could AI Break The Encryption That Protects Our Digital World?","cat":"news","lang":"en","tag":"igr","min":5,"src":"India Global Review","pub":"2026-11-29"},
 {"id":"qlbBloHk5nw","t":"LIVE | Cuba's Foreign Minister Speaks After US Strikes on Havana | IGR","cat":"news","lang":"en","tag":"igr","min":16,"src":"IGR: Daily News Feed","pub":"2026-12-28"},
 {"id":"jKOa-wkCb5g","t":"LIVE | Sheikh Hasina's First Public Address at Border | What She Said About Bangladesh","cat":"news","lang":"en","tag":"igr","min":16,"src":"IGR: Daily News Feed","pub":"2026-12-28"},
 {"id":"JGfghoReVsk","t":"Palki Sharma’s favourite books of 2026: What’s on her reading list?","cat":"news","lang":"en","tag":"igr","min":6,"src":"IGR: Daily News Feed","pub":"2026-12-25"},
@@ -11013,6 +11011,7 @@ const FEED = [
 {"id":"efmR4iPwYnE","t":"Sham 7 baje pradeshik samachar 28 disanbar 2026 dekhie jharkhand ki bari khabren ek najar men. dd new…","cat":"magadh","lang":"hi","tag":"bulletin","min":27,"src":"Jharkhand DD News","pub":"2026-12-28"},
 {"id":"CzUKXqlMTjc","t":"Char baje aprahn pradeshik samachar 28 disanbar 2026","cat":"magadh","lang":"hi","tag":"bulletin","min":27,"src":"Jharkhand DD News","pub":"2026-12-28"},
 {"id":"BfBhFNClVd0","t":"Dophar 1 baje pradeshik samachar 28 disanbar 2026 dekhie jharkhand ki bari khabren ek najar men. DD J…","cat":"magadh","lang":"hi","tag":"bulletin","min":28,"src":"Jharkhand DD News","pub":"2026-12-28"},
+{"id":"szMinGFju8A","t":"Top News: phataphat andaj men aaj ki bari khabren| Parliament Session","cat":"magadh","lang":"hi","tag":"roundup","min":18,"src":"News18 Bihar Jharkhand","pub":"2026-12-30"},
 {"id":"Ax0JvBMHud0","t":"Jharkhand News : jharkhand ki bari khabren| Jharkhand Assembly","cat":"magadh","lang":"hi","tag":"roundup","min":22,"src":"News18 Bihar Jharkhand","pub":"2026-12-29"},
 {"id":"ZV4rbaHL70c","t":"Aaj Ki Taaja Khabar: aaj ki bari khabren| Parliament Winter Session · 29 Dec 2026","cat":"magadh","lang":"hi","tag":"roundup","min":19,"src":"News18 Bihar Jharkhand","pub":"2026-12-29"},
 {"id":"rt8XzQ5VO0E","t":"Aaj Ki Taaja Khabar: aaj ki bari khabren| Parliament Winter Session · 29 Dec 2026","cat":"magadh","lang":"hi","tag":"roundup","min":20,"src":"News18 Bihar Jharkhand","pub":"2026-12-29"},
@@ -11088,7 +11087,6 @@ const FEED = [
 {"id":"P-4m47pp_Y4","t":"Jharkhand Final Voter List 2026: kiska nam shamil, kiska nam kata?","cat":"magadh","lang":"hi","tag":"updates","min":10,"src":"Zee Bihar Jharkhand","pub":"2026-12-29"},
 {"id":"hH2cgW-Uw8g","t":"Congress vs RJD: kangres ne tejasvi yadav ko kaha 'gaddar'! lalu parivar se kyon barhi tak…","cat":"magadh","lang":"hi","tag":"updates","min":5,"src":"Zee Bihar Jharkhand","pub":"2026-12-29"},
 {"id":"18549n0D51I","t":"Chirag Paswan on Lalu Yadav: lalu ke haus arest par chirag ka kangres ko javab !","cat":"magadh","lang":"hi","tag":"updates","min":4,"src":"Zee Bihar Jharkhand","pub":"2026-12-29"},
-{"id":"Su7tc-BpxPM","t":"Jharkhand By Election 2027: giridih-chaeebasa men pharavri men hoga upchunav?","cat":"magadh","lang":"hi","tag":"updates","min":4,"src":"Zee Bihar Jharkhand","pub":"2026-12-29"},
 {"id":"ubS2qr_eY68","t":"Patna Murder: pati ko ghar se nikala...aankhon ke samne goda... Abhishek hatyakand ki kahani|…","cat":"magadh","lang":"hi","tag":"updates","min":13,"src":"Bihar Tak","pub":"2026-12-29"},
 {"id":"sA53TTcNDGY","t":"Darbhanga men TV dekhte samay lagi aag, pura parivar khatm, janie aap kaise bachen?| Bihar Tak","cat":"magadh","lang":"hi","tag":"updates","min":4,"src":"Bihar Tak","pub":"2026-12-29"},
 {"id":"gdaaw6aG2XU","t":"Vaishali Cabinet Meeting: tin hatyaen, SSP saspend...ab puri sarkar se honge saval!| Biha…","cat":"magadh","lang":"hi","tag":"updates","min":8,"src":"Bihar Tak","pub":"2026-12-29"},
@@ -21013,4 +21011,4 @@ const FEED = [
 {"id":"_7BoOozJ0a4","t":"Anupama - Hindi Full Movies - Dharmendra - Sharmila Tagore - Superhit Bollywood Movies","cat":"masters","lang":"hi","min":140,"src":"Hindi art and parallel films","pub":"2014-09-01"}
 ];
 (have => CATALOG.push(...FEED.filter(f => !have.has(f.id + "|" + f.cat))))(new Set(CATALOG.map(c => c.id + "|" + c.cat)));
-const REFUSED = "0DeqQiiKrTs 1jD-ndDnHaU 28T0ttLz98s 2pLrp2kKRKc 97KhLpCgcUM A4JpsSKg7FI AJT9MN8hv-s CY6LX36aQbc CtMO-YJjbOU DXLDnLe4w7o FPmYT3Ze8v0 HsmC3Eyc7RM LVpmB8-qjqA LaRgYHDIjxU LknwnmRRegM O3a35L3wnB0 Q4ryZfcMg3A QnRihvLHNUY TCgu9wubWyM UiLy42q_-8w WEZO07MzD_I XAYeI1IITyc dlCbecm89xE drC4vpQF4rM emiOo6bKqSo hBUfkEGo-CQ hCOgtsuZYbI hfAwT2ZqrE0 i0MlQng-x9M kRrmwytLA7w l61RMuMxBiA lwcflUPYrGQ nSfXH0SQ3Xs rl0jMc5dnFo rvlb37DoZoU sIMmuO2zBE8 tqnSS0Ozbe0 ubxHMQum8Co xYov4xy-eG4 zFouZsJh9zs";
+const REFUSED = "0DeqQiiKrTs 1jD-ndDnHaU 28T0ttLz98s 2pLrp2kKRKc 97KhLpCgcUM A4JpsSKg7FI AJT9MN8hv-s CY6LX36aQbc CtMO-YJjbOU DXLDnLe4w7o FPmYT3Ze8v0 HsmC3Eyc7RM LVpmB8-qjqA LaRgYHDIjxU LknwnmRRegM O3a35L3wnB0 Q4ryZfcMg3A QnRihvLHNUY TCgu9wubWyM UiLy42q_-8w WEZO07MzD_I XAYeI1IITyc dlCbecm89xE drC4vpQF4rM emiOo6bKqSo hBUfkEGo-CQ hCOgtsuZYbI hfAwT2ZqrE0 i0MlQng-x9M kRrmwytLA7w l61RMuMxBiA lwcflUPYrGQ nSfXH0SQ3Xs rvlb37DoZoU sIMmuO2zBE8 tqnSS0Ozbe0 ubxHMQum8Co xYov4xy-eG4 zFouZsJh9zs";
