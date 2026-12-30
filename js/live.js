@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "Ir4btF0iGM0",
-   "t": "DNA LIVE : 2027 aate-aate Google bhi 'haik' ho gaya..aandhr ke CM..5000 mandir kyon banva ",
-   "since": "2026-12-30T15:21:20Z",
+   "id": "vOiDnOCwV4c",
+   "t": "SBI Bank Cyber Attack LIVE: SBI ke karoron grahkon ke lie buri khabar! LIVE | Bank Hacking",
+   "since": "2026-12-30T13:16:17Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "5RrefUH1Z1c",
-   "t": "DECODE Live: Sudhir Chaudhary | Sam Altman Doomsday Bunker House | New Coronavirus | US At",
-   "since": "2026-12-30T15:27:45Z",
+   "id": "23Ggf3ChyUs",
+   "t": "LIVE Do Took: kharge ka bayan, hindutv par ghamasan | Mallikarjun Kharge | Congress | Asho",
+   "since": "2026-12-30T16:32:26Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -58,16 +58,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "boaYqEYVxKE",
-   "t": "Live: Congress-SP Seat-Sharing Talks Continue, All Well Between Alliance Partners Ahead Of",
-   "since": "2026-12-30T15:06:38Z",
+   "id": "aPM424XdJQ4",
+   "t": "Live: Mohammed Shami Exclusive wIth Rajdeep Sardesai After Joining RLD Before UP Elections",
+   "since": "2026-12-30T16:13:24Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "7zD8cRdhZzg",
-   "t": "LIVE| Bibi's Last Ploy: Israel Warned Trump of Iranian Drones in Cuba Before Havana Attack",
-   "since": "2026-12-30T15:28:46Z",
+   "id": "q9i8wiwMTyg",
+   "t": "US Strikes Cuba LIVE: Trump Warns of More Strikes After Major Havana Attack | WION",
+   "since": "2026-12-30T02:12:16Z",
    "src": "WION",
    "lang": "en"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "p7I9ShbTbPQ",
+   "id": "plUI7UdIPJU",
    "t": "Weather News LIVE Updates : mausam ko lekar aaya bara apdet! | IMD Weather | Cold Wave | R",
-   "since": "2026-12-30T13:13:28Z",
+   "since": "2026-12-30T15:46:57Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -111,23 +111,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Q7ZXGx3sIe8",
-   "t": "LIVE: Trump Wants Regime Change in Cuba. Who Holds the Power? | Vantage on Firstpost",
-   "since": "2026-12-30T15:27:53Z",
+   "id": "frzqgUQ_JRA",
+   "t": "LIVE: 'West's Monopoly Over': Russia Unveils Passenger New Passenger Jet to Replace Airbus",
+   "since": "2026-12-30T15:27:52Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "7zD8cRdhZzg",
-   "t": "LIVE| Bibi's Last Ploy: Israel Warned Trump of Iranian Drones in Cuba Before Havana Attack",
-   "since": "2026-12-30T15:28:46Z",
+   "id": "q9i8wiwMTyg",
+   "t": "US Strikes Cuba LIVE: Trump Warns of More Strikes After Major Havana Attack | WION",
+   "since": "2026-12-30T02:12:16Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "GTMbDzFVFs8",
-   "t": "Lindsay Clancy Court Hearing Underway In Plymouth, Massachusetts | LIVE",
-   "since": "2026-12-30T14:32:37Z",
+   "id": "RA2bY-1P6iE",
+   "t": "Israel Parliament LIVE: Opposition Leader Benjamin Netanyahu Addresses Knesset | Gadi Eise",
+   "since": "2026-12-30T16:01:22Z",
    "src": "Mint",
    "lang": "en"
   },
