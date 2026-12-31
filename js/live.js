@@ -2,37 +2,37 @@
 const LIVE = {
  "news": [
   {
-   "id": "_newyxt1ob4",
-   "t": "AAJTAK 2 LIVE | Weather Update | IMD ka tagra alart jari, ab kya hoga? | AT2 LIVE",
-   "since": "2026-12-31T12:52:26Z",
+   "id": "0iZ5ZWK2OQk",
+   "t": "Gurez Avalanche Live: kashmir ke gurej men bhishan himaskhalan se tabahi, PM Modi ne jatay",
+   "since": "2026-12-31T09:55:47Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "fEVMCBtt_lQ",
-   "t": "Congress Rejected SP's Seat Sharing offer LIVE: kangres ne thukraya ophar! | Akhilesh | Pr",
-   "since": "2026-12-31T14:24:41Z",
+   "id": "tzKHCO5OkHc",
+   "t": "SP Offer 44 Seat to Congress Breaking News LIVE: aa gaee puri list | Akhilesh | UP Electio",
+   "since": "2026-12-31T14:34:34Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "w5XX8uPTFf8",
-   "t": "Gathbandhan par rahul ne uthaya bara kadam, hil gae akhilesh?LIVE | Congress-SP Seat Shari",
-   "since": "2026-12-31T14:19:53Z",
+   "id": "C-Hj4qCVt-4",
+   "t": "Congress-SP Seat Sharing LIVE: rahul ko bara jhatka? kangres ko 45 siten? priyanka naraj! ",
+   "since": "2026-12-31T14:54:17Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "sBR1_5PsknE",
-   "t": "Bhavishyavani For 2027 With Acharya Indu Prakash Live : bhavishyavani 2027, aachary indu p",
-   "since": "2026-12-31T12:29:41Z",
+   "id": "Za06prUDL9o",
+   "t": "Aaj Ki Baat LIVE : sal ke aakhiri din gurej men mahatbahi ! | Gurez Avalanche | Kashmir | ",
+   "since": "2026-12-31T14:59:47Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "mGWdGLfYp9o",
-   "t": "Rashifal 2027 LIVE: nae sal par in rashiyon ki badalne vali hai kismat abhi dekhen 2027 ki",
-   "since": "2026-12-31T14:05:47Z",
+   "id": "tH1_M-iOs4Q",
+   "t": "Jammu Kashmir Weather News LIVE: kashmir men barphi ka kahar 65 se jyada logon ki jan jane",
+   "since": "2026-12-31T13:02:45Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -65,16 +65,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "El4ICWdCvqM",
-   "t": "Saudi Under Attack LIVE: Tanker Hit at Aramco Refinery as Houthis Claim Four Massive Strik",
-   "since": "2026-12-31T01:25:11Z",
+   "id": "ncmitIW-vrw",
+   "t": "LIVE: Trump's Cuba Revelations | India's Delimitation Panel | The Muizzu Puzzle | WION LIV",
+   "since": "2026-12-31T14:29:28Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "UVjTtkJCk3s",
-   "t": "Sydney New Year 2027 LIVE: Harbour Celebrations & Countdown | Australia New Year's Eve",
-   "since": "2026-12-31T13:05:22Z",
+   "id": "EP3kZ5BetYk",
+   "t": "US News LIVE: Trump's LOCKDOWN BOMBSHELL! America on Edge as Middle East Crisis Explodes",
+   "since": "2026-12-31T13:59:59Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -118,23 +118,23 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "hSGC2TQI7Hc",
-   "t": "LIVE: Cuba Refuses To Bow Down To Trump, President Miguel Sends Strong Message After US St",
-   "since": "2026-12-31T14:04:52Z",
+   "id": "CXzdl4i4_T0",
+   "t": "NEW YEAR 2027 LIVE: World's Biggest Fireworks & Celebrations | Global Countdown | NYC | SY",
+   "since": "2026-12-31T13:03:19Z",
    "src": "Firstpost",
    "lang": "en"
   },
   {
-   "id": "El4ICWdCvqM",
-   "t": "Saudi Under Attack LIVE: Tanker Hit at Aramco Refinery as Houthis Claim Four Massive Strik",
-   "since": "2026-12-31T01:25:11Z",
+   "id": "ncmitIW-vrw",
+   "t": "LIVE: Trump's Cuba Revelations | India's Delimitation Panel | The Muizzu Puzzle | WION LIV",
+   "since": "2026-12-31T14:29:28Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "Lo-wPj8Jy_Y",
-   "t": "Sydney Harbour New Year's Eve: Fireworks Fill The Sky As Australia Welcomes The Year 2027 ",
-   "since": "2026-12-31T12:56:20Z",
+   "id": "0mU2IZmSxno",
+   "t": "WATCH: New Year Celebrations In Auckland, New Zealand | LIVE",
+   "since": "2026-12-31T10:46:07Z",
    "src": "Mint",
    "lang": "en"
   },
