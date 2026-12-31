@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "O3OlOCXKyac",
-   "t": "Chitra Tripathi LIVE: gathbandhan ke raste..'44 kante'! | Akhilesh Yadav | Rahul Gandhi | ",
-   "since": "2026-12-31T11:22:14Z",
+   "id": "bJFbfl7jbzk",
+   "t": "Jammu Kashmir Avalanche News LIVE: 60 maut ki khabren | Heavy Snowfall | Gurez | Rescue Op",
+   "since": "2026-12-31T11:55:47Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -23,51 +23,51 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "YqLdnLgdTNA",
-   "t": "UP Ka Muqabla LIVE : akhilesh 44 par atke, rahul chalenge akele? | SP-Congress Seat Sharin",
-   "since": "2026-12-31T11:29:04Z",
+   "id": "-JZ9v5Z01tU",
+   "t": "Jammu Kashmir Avalanche Accident LIVE: jammu-kashmir men bare hadse se dahla desh | Breaki",
+   "since": "2026-12-31T09:38:54Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "3HGkAFT6D7E",
-   "t": "ICICI Down LIVE: nae sal ke shuruaat se pahle ICICI baink grahkon ko laga bara jhatka LIVE",
-   "since": "2026-12-31T09:17:52Z",
+   "id": "BjlcCn6Ac3g",
+   "t": "Kashmir Weather News LIVE: kashmir men phir shuru huaa khatarnak barphabari maut ke aankro",
+   "since": "2026-12-31T12:08:31Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "JQ3qXrf_aG0",
-   "t": "Goonj With Arpita Aarya Live: CM Yogi | Akhilesh Priyanka Meeting | Rahul Gandhi | UP Elec",
-   "since": "2026-12-31T11:21:09Z",
+   "id": "byGTPSAy8H8",
+   "t": "Bhaiyaji Kahin with Prateek Trivedi Live: Akhilesh Priyanka Meeting | Rahul Gandhi | UP El",
+   "since": "2026-12-31T12:10:52Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "X1ckdyorVU4",
-   "t": "5 Ki Panchayat LIVE: 44 ka chakkar gathbandhan men takkar! | Rahul Gandhi | Akhilesh Yadav",
-   "since": "2026-12-31T11:29:19Z",
+   "id": "5ce1ZQ-gMsE",
+   "t": "Charcha Me LIVE | parisiman aayog: svatantr aur vaidhanik nikay | Delimitation Commission ",
+   "since": "2026-12-31T12:30:40Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "5eEmSmQunFY",
-   "t": "NDTV LIVE: Trump-Putin Call | Punjab Firing | Delimitation Commission | UP Polls | Ecuador",
-   "since": "2026-12-31T01:24:58Z",
+   "id": "SipE4Gplbjk",
+   "t": "Gurez Avalanche | Gurez | Gurez Valley | Avalanche News Today | Jammu And Kashmir Avalanch",
+   "since": "2026-12-31T10:58:50Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "HO6r7eaU36Y",
-   "t": "LIVE: Amit Shah's Sindh Speech Triggers Pakistan Outrage | Bilawal Bhutto's BIG Claim | In",
-   "since": "2026-12-31T07:10:07Z",
+   "id": "7rwHFADmDbU",
+   "t": "India Today LIVE: Donald Trump | Sheikh Hasina Bangladesh Return Row | US Military Action ",
+   "since": "2026-12-31T01:32:57Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "JKWFdWOyXGc",
-   "t": "Russia-Ukraine War LIVE: Putin Pounds Kyiv With Missiles, Drones Before New Year Truce | W",
-   "since": "2026-12-31T07:34:24Z",
+   "id": "El4ICWdCvqM",
+   "t": "Saudi Under Attack LIVE: Tanker Hit at Aramco Refinery as Houthis Claim Four Massive Strik",
+   "since": "2026-12-31T01:25:11Z",
    "src": "WION",
    "lang": "en"
   },
@@ -88,17 +88,10 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "b-08DDMhXZI",
-   "t": "CM Kamal Yojana Latest Updates 2026 : kamal yojna par naya apdet! CM Yogi | UP Elections 2",
-   "since": "2026-12-31T11:23:40Z",
+   "id": "5cq2EDK-CTM",
+   "t": "Weather News LIVE Updates : mausam ko lekar aaya bara apdet! | IMD Weather | Cold Wave | R",
+   "since": "2026-12-31T10:33:17Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "07ykDIL_NBQ",
-   "t": "Bihar Women Reservation | mahila aarakshan men bara badlav | Samrat Chaudhary | Tejashwi Y",
-   "since": "2026-12-31T11:29:06Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -111,9 +104,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "DoOMlDo0KlY",
-   "t": "New Year Celebration 2027: Auckland Lights Up as New Zealand Welcomes 2027 | New Year 2027",
-   "since": "2026-12-31T10:37:27Z",
+   "id": "FiQG_E8DD0g",
+   "t": "New Year Celebration 2027 LIVE: Sydney Welcomes 2027 With Spectacular New Year Fireworks |",
+   "since": "2026-12-31T12:35:01Z",
    "src": "IGR",
    "lang": "en"
   },
@@ -125,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "JKWFdWOyXGc",
-   "t": "Russia-Ukraine War LIVE: Putin Pounds Kyiv With Missiles, Drones Before New Year Truce | W",
-   "since": "2026-12-31T07:34:24Z",
+   "id": "El4ICWdCvqM",
+   "t": "Saudi Under Attack LIVE: Tanker Hit at Aramco Refinery as Houthis Claim Four Massive Strik",
+   "since": "2026-12-31T01:25:11Z",
    "src": "WION",
    "lang": "en"
   },
