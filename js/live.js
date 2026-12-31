@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "35nQYQfViIQ",
-   "t": "Congress Big Announcement on Seat Sharing LIVE: kangres ne kiya bara ailan! | Akhilesh | U",
-   "since": "2026-12-31T05:54:40Z",
+   "id": "o-Ct4AiVSsE",
+   "t": "UP Seat Sharing LIVE: thukraya Akhilesh Yadav ka 44 siton ka ophar? | Congress | SP | Brea",
+   "since": "2026-12-31T05:21:10Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "3PtGCebAsLg",
-   "t": "Aaj Ki Taaza Khabar LIVE : Kashmir Snowfall | Bangladesh | Weather Update | SP Congress Al",
-   "since": "2026-12-31T00:36:26Z",
+   "id": "Cc6wFtlM2PY",
+   "t": "Kashmir men bhayankar barphabari ,nae maut ke aankron ne pure desh ko hila diya?LIVE | Kas",
+   "since": "2026-12-31T06:33:27Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -37,16 +37,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "uS1tiqlCqFc",
-   "t": "LIVE : subah-subah Bangladesh men bharka grihyuddh? | Sheikh Hasina | PM Tarique Rahman| P",
-   "since": "2026-12-31T01:38:01Z",
+   "id": "Zadm-Klaz6g",
+   "t": "LIVE : Akhilesh Yadav ka 44 sit ka ophar, Congress men shor, gathbandhan men barha takrav ",
+   "since": "2026-12-31T06:27:17Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "dKnacwSamb8",
-   "t": "11 Baje LIVE : najuk mor par SP-Congress gathbandhan | Akhilesh ke ophar se kangres naraj?",
-   "since": "2026-12-31T05:27:33Z",
+   "id": "62lHpjwI6l0",
+   "t": "LIVE: Raksha Mantri Rajnath Singh Graces Event on Uplifting 50 Crore People Out of Poverty",
+   "since": "2026-12-31T05:36:34Z",
    "src": "DD News",
    "lang": "hi"
   },
