@@ -2,30 +2,30 @@
 const LIVE = {
  "news": [
   {
-   "id": "cc4JduR7kY4",
-   "t": "Black & White with Anjana Om Kashyap LIVE : Gurez Avalanche | PM Modi | UP Election2027 | ",
-   "since": "2026-12-31T15:27:44Z",
+   "id": "LBvj1pdRmZU",
+   "t": "Happy New Year 2027: deshbhar men nae sal ki dhum, 2026 ko alvida, 2027 ka svagat | Aaj Ta",
+   "since": "2026-12-31T17:42:36Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "fEVMCBtt_lQ",
-   "t": "Congress Rejected SP's Seat Sharing offer LIVE: kangres ne thukraya ophar! | Akhilesh | Pr",
-   "since": "2026-12-31T14:24:41Z",
+   "id": "ThXOVRirfSo",
+   "t": "Janhit with Chitra Tripath LIVE: barph men daphan ganv | J&K Gurez Avalanche | Bandipora |",
+   "since": "2026-12-31T15:26:01Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "DK85YzedHg4",
-   "t": "Duniya bhar men nae sal ka jashn shuru LIVE | New Year 2027 LIVE | India | Sydney | New Ze",
-   "since": "2026-12-31T15:59:30Z",
+   "id": "372yuV9gfVo",
+   "t": "Delhi-Mumbai men nae sal ka jashn LIVE | Happy New Year 2027| India Gets Ready to Ring in ",
+   "since": "2026-12-31T18:14:41Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "Za06prUDL9o",
-   "t": "Aaj Ki Baat LIVE : sal ke aakhiri din gurej men mahatbahi ! | Gurez Avalanche | Kashmir | ",
-   "since": "2026-12-31T14:59:47Z",
+   "id": "nzvVKZoBcVc",
+   "t": "New Year 2027 Celebrations LIVE : nae sal ka aagaj jashn shuru, deshbhar men dhum | Live N",
+   "since": "2026-12-31T17:34:49Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "nKtCCtZ2N80",
-   "t": "Bharat @2026 LIVE : rajniti 2026 ke bare siyasi ghatnakram | Mahila Aarakshan se PM Modi k",
-   "since": "2026-12-31T16:31:59Z",
+   "id": "H9jG9L1N200",
+   "t": "LIVE: alvida 2026 & svagat 2027 | nae sal ki naee ummiden | Happy New Year 2027 | DD News",
+   "since": "2026-12-31T17:59:17Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -104,9 +104,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "rFNMFwJzG0k",
-   "t": "The Palki Sharma Show | December 31, 2026 | IGR | India Global Review",
-   "since": "2026-12-31T15:29:17Z",
+   "id": "4Hyk8g3f8SU",
+   "t": "New Year Celebration 2027 LIVE: Fireworks Light Up Skies Around the World | New Year 2027 ",
+   "since": "2026-12-31T13:00:26Z",
    "src": "IGR",
    "lang": "en"
   },
