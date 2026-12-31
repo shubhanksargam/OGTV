@@ -2,45 +2,52 @@
 const LIVE = {
  "news": [
   {
-   "id": "d0mAV5vbxIQ",
-   "t": "Gurez Avalanche Live Updates: kashmir ke gurej men bhishan himaskhalan se tabahi, 28 logo ",
-   "since": "2026-12-31T09:11:26Z",
+   "id": "MB5IrPcJakI",
+   "t": "Avalanche In Jammu Kashmir LIVE Updates: jammu-kashmir men barphabari ke bad evlanch ka ka",
+   "since": "2026-12-31T08:33:58Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "0SeM5zpeJmE",
-   "t": "Congress Reject SP's Seat Sharing offer LIVE: kangres ne thukraya sapa ka ophar | Akhilesh",
-   "since": "2026-12-31T08:05:25Z",
+   "id": "O3OlOCXKyac",
+   "t": "Chitra Tripathi LIVE: gathbandhan ke raste..'44 kante'! | Akhilesh Yadav | Rahul Gandhi | ",
+   "since": "2026-12-31T11:22:14Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "jfjF2w3sRRc",
-   "t": "Congress-SP Seat Sharing LIVE: rahul ko bara jhatka? kangres ko 45 siten? priyanka naraj! ",
-   "since": "2026-12-31T10:45:21Z",
+   "id": "WS1-GrBA3nY",
+   "t": "Ab shekh hasina ke bete ne kar diya hosh ura dene vala ailan! LIVE | Sheikh Hasina Banglad",
+   "since": "2026-12-31T11:28:29Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "pq5zU-ZhTPQ",
-   "t": "Kahani Kursi Ki Live: akhilesh ki trik, rahul ko kabul 'beijjati'? SP-Congress Seat Sharin",
-   "since": "2026-12-31T07:29:20Z",
+   "id": "YqLdnLgdTNA",
+   "t": "UP Ka Muqabla LIVE : akhilesh 44 par atke, rahul chalenge akele? | SP-Congress Seat Sharin",
+   "since": "2026-12-31T11:29:04Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "Fr0Zoi9zWrE",
-   "t": "Jammu Kashmir Weather News LIVE: kashmir men shuru huaa maut ka tandav 26 logon ki maut 60",
-   "since": "2026-12-31T10:41:43Z",
+   "id": "3HGkAFT6D7E",
+   "t": "ICICI Down LIVE: nae sal ke shuruaat se pahle ICICI baink grahkon ko laga bara jhatka LIVE",
+   "since": "2026-12-31T09:17:52Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "4NHk1HxOjYw",
-   "t": "CM Yogi LIVE | Sitapur | CM Kamal Yojana | 50 Lakh Women | Rajnath Singh | UP Election 202",
-   "since": "2026-12-31T10:48:13Z",
+   "id": "JQ3qXrf_aG0",
+   "t": "Goonj With Arpita Aarya Live: CM Yogi | Akhilesh Priyanka Meeting | Rahul Gandhi | UP Elec",
+   "since": "2026-12-31T11:21:09Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "X1ckdyorVU4",
+   "t": "5 Ki Panchayat LIVE: 44 ka chakkar gathbandhan men takkar! | Rahul Gandhi | Akhilesh Yadav",
+   "since": "2026-12-31T11:29:19Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -72,19 +79,26 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "y2Ys2Mi6eeQ",
-   "t": "LIVE: Trump's NEW Iran Strikes Plan | Trump Calls Emergency Iran Meeting | US-Iran War Esc",
-   "since": "2026-12-31T00:36:03Z",
+   "id": "0Vf-I9I2VKA",
+   "t": "Australia Rings in 2027 LIVE: Sydney Harbour Set for Massive New Year's Eve Fireworks | N1",
+   "since": "2026-12-31T10:53:23Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "5cq2EDK-CTM",
-   "t": "Weather News LIVE Updates : mausam ko lekar aaya bara apdet! | IMD Weather | Cold Wave | R",
-   "since": "2026-12-31T10:33:17Z",
+   "id": "b-08DDMhXZI",
+   "t": "CM Kamal Yojana Latest Updates 2026 : kamal yojna par naya apdet! CM Yogi | UP Elections 2",
+   "since": "2026-12-31T11:23:40Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "07ykDIL_NBQ",
+   "t": "Bihar Women Reservation | mahila aarakshan men bara badlav | Samrat Chaudhary | Tejashwi Y",
+   "since": "2026-12-31T11:29:06Z",
+   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -118,9 +132,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "0mU2IZmSxno",
-   "t": "WATCH: New Year Celebrations In Auckland, New Zealand | LIVE",
-   "since": "2026-12-31T10:46:07Z",
+   "id": "WZlovXicCb4",
+   "t": "LIVE: Russian KH-101 Missile Enters Finland! Putin Blames Technical Failure, NATO On Alert",
+   "since": "2026-12-30T04:17:27Z",
    "src": "Mint",
    "lang": "en"
   },
