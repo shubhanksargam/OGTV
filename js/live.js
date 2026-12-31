@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "Jh84gn4alwg",
-   "t": "Jammu Kashmir Avalanche Breaking LIVE: 60 maut ki khabren | Heavy Snowfall | Breaking | AB",
-   "since": "2026-12-31T09:27:35Z",
+   "id": "0SeM5zpeJmE",
+   "t": "Congress Reject SP's Seat Sharing offer LIVE: kangres ne thukraya sapa ka ophar | Akhilesh",
+   "since": "2026-12-31T08:05:25Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "ieH-XmOYVkY",
-   "t": "28 ki maut..hila desh! kashmir se hosh urane vali khabar?LIVE | Kashmir Snowfall | Jammu |",
-   "since": "2026-12-31T09:29:53Z",
+   "id": "JOf7uoByQro",
+   "t": "Bangladesh men bharka grihyuddh? LIVE | Sheikh Hasina | Bangladesh Protest | India | Tariq",
+   "since": "2026-12-31T09:25:28Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -37,17 +37,10 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "aMX9AIqopPY",
-   "t": "Major Avalanche Hits Gurez Village LIVE : kashmir men tham nahin raha barphile tuphan ka k",
-   "since": "2026-12-31T09:15:36Z",
+   "id": "FdY9it-Eepw",
+   "t": "Command Centre With Major Gaurav Arya LIVE : Pakistan | Tarique Rahman | Bangladesh Crisis",
+   "since": "2026-12-31T10:10:45Z",
    "src": "News18 India",
-   "lang": "hi"
-  },
-  {
-   "id": "47JSMIP7KIg",
-   "t": "Iss Waqt LIVE : gathbandhan ka khali linphapha | SP ka 44 siton ka ophar | Rahul Gandhi | ",
-   "since": "2026-12-31T09:29:02Z",
-   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -58,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "AFpxQvwdYGU",
-   "t": "LIVE: 60 Feared Dead In Gurez Avalanche | Jammu and Kashmir Hit By Major Disaster | Breaki",
-   "since": "2026-12-31T08:23:19Z",
+   "id": "HO6r7eaU36Y",
+   "t": "LIVE: Amit Shah's Sindh Speech Triggers Pakistan Outrage | Bilawal Bhutto's BIG Claim | In",
+   "since": "2026-12-31T07:10:07Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "pi7ZaawQyiM",
-   "t": "LIVE: Trump To America, 'Lockdown Now' – Immediate Order Sends Shockwaves Across Nation | ",
-   "since": "2026-12-31T06:57:19Z",
+   "id": "ufp11c3d6fo",
+   "t": "US News LIVE: Marco Rubio Warns Cuba, US Will Not Tolerate Threats Near American Shores",
+   "since": "2026-12-31T09:13:41Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "fNHe-3k3U5A",
-   "t": "🔴Bihar Jharkhand News LIVE : UP Election 2027 | New Year 2026 | Sheikh Hasina | Rahul Gan",
-   "since": "2026-12-31T01:51:32Z",
+   "id": "5cq2EDK-CTM",
+   "t": "Weather News LIVE Updates : mausam ko lekar aaya bara apdet! | IMD Weather | Cold Wave | R",
+   "since": "2026-12-31T10:33:17Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -118,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "El4ICWdCvqM",
-   "t": "Saudi Under Attack LIVE: Tanker Hit at Aramco Refinery as Houthis Claim Four Massive Strik",
-   "since": "2026-12-31T01:25:11Z",
+   "id": "JKWFdWOyXGc",
+   "t": "Russia-Ukraine War LIVE: Putin Pounds Kyiv With Missiles, Drones Before New Year Truce | W",
+   "since": "2026-12-31T07:34:24Z",
    "src": "WION",
    "lang": "en"
   },
