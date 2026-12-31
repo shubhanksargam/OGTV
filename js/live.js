@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "yr8IirBTWbU",
-   "t": "SP-Congress Alliance Updates: Akhilesh Yadav ke siton ke ophar se bharke kangres neta | Ra",
-   "since": "2026-12-31T05:07:46Z",
+   "id": "y5muNVsw6ec",
+   "t": "Rahul Gandhi Meeting LIVE Updates: sapa ke ophar par kal dilli men kangres ki bari baithak",
+   "since": "2026-12-31T07:42:00Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,37 +16,37 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "Cc6wFtlM2PY",
-   "t": "Kashmir men bhayankar barphabari ,nae maut ke aankron ne pure desh ko hila diya?LIVE | Kas",
-   "since": "2026-12-31T06:33:27Z",
+   "id": "LJkaBMcIVno",
+   "t": "Nae sal par pahar jane valon!sarkar ka bara ailan! LIVE | Kashmir Snowfall | NDTV",
+   "since": "2026-12-31T07:24:41Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "5xX1Sq2zkWU",
-   "t": "Congress-SP Seat Sharing LIVE: yupi men sapa-kangres sit sheyring par bari khabar | Akhile",
-   "since": "2026-12-31T05:39:52Z",
+   "id": "pq5zU-ZhTPQ",
+   "t": "Kahani Kursi Ki Live: akhilesh ki trik, rahul ko kabul 'beijjati'? SP-Congress Seat Sharin",
+   "since": "2026-12-31T07:29:20Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "LpCzc_IfhbI",
-   "t": "Jammu Kashmir Weather News LIVE: 23 mauten! barphabari ke pichhe tabahi ka manjar?| Heavy ",
-   "since": "2026-12-31T01:24:36Z",
+   "id": "YENlkKNTOhU",
+   "t": "Pakistan LIVE Breaking: lo pakistan ke lie aa gaee buri khabar! | Balochistan | Munir | | ",
+   "since": "2026-12-31T07:21:39Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "Zadm-Klaz6g",
-   "t": "LIVE : Akhilesh Yadav ka 44 sit ka ophar, Congress men shor, gathbandhan men barha takrav ",
-   "since": "2026-12-31T06:27:17Z",
+   "id": "3jDWM3j-mG8",
+   "t": "Sau Baat Ki Ek Baat Live: Trending News | PM Modi | Sheikh Hasina | Bangladesh | CubaStrik",
+   "since": "2026-12-31T07:24:01Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "62lHpjwI6l0",
-   "t": "LIVE: Raksha Mantri Rajnath Singh Graces Event on Uplifting 50 Crore People Out of Poverty",
-   "since": "2026-12-31T05:36:34Z",
+   "id": "CSwXXltkV7Y",
+   "t": "Mid Day Prime LIVE : UP men bijepi ki 'jan aashirvad yatra' | DD News",
+   "since": "2026-12-31T07:30:23Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "7rwHFADmDbU",
-   "t": "India Today LIVE: Donald Trump | Sheikh Hasina Bangladesh Return Row | US Military Action ",
-   "since": "2026-12-31T01:32:57Z",
+   "id": "HO6r7eaU36Y",
+   "t": "LIVE: Amit Shah's Sindh Speech Triggers Pakistan Outrage | Bilawal Bhutto's BIG Claim | In",
+   "since": "2026-12-31T07:10:07Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "Jg6GSLBi8t4",
-   "t": "BREAKING LIVE: US Military Launches a Precision Strike Against Cuba: President Trump Annou",
-   "since": "2026-12-31T02:17:03Z",
+   "id": "pi7ZaawQyiM",
+   "t": "LIVE: Trump To America, 'Lockdown Now' – Immediate Order Sends Shockwaves Across Nation | ",
+   "since": "2026-12-31T06:57:19Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -111,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "BU02QGIxAK4",
-   "t": "LIVE: 'We Will Never Surrender': Cuba's President Sends Defiant Message To Trump | Firstpo",
-   "since": "2026-12-31T04:29:42Z",
+   "id": "Sglgn-m2k0I",
+   "t": "China's War Plans? US Sounds Alarm; Putin's Jets Challenge Boeing's Empire |BIG HEADLINES ",
+   "since": "2026-12-31T06:45:39Z",
    "src": "Firstpost",
    "lang": "en"
   },
