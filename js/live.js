@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "3PtGCebAsLg",
-   "t": "Aaj Ki Taaza Khabar LIVE : Kashmir Snowfall | Bangladesh | Weather Update | SP Congress Al",
-   "since": "2026-12-31T00:36:26Z",
+   "id": "BCKkzYKLIOY",
+   "t": "Kashmir men bhayankar barphabari ,nae maut ke aankron ne pure desh ko hila diya?LIVE | Kas",
+   "since": "2026-12-31T02:26:37Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "LpCzc_IfhbI",
-   "t": "Jammu Kashmir Weather News LIVE: 23 mauten! barphabari ke pichhe tabahi ka manjar?| Heavy ",
-   "since": "2026-12-31T01:24:36Z",
+   "id": "xEgbSuoHy9w",
+   "t": "Aaj Ki Taaza Khabar LIVE : PM Modi | Rahul Gandhi | UP Election 2027 | CM Yogi | Parliamen",
+   "since": "2026-12-31T00:29:02Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,6 +44,13 @@ const LIVE = {
    "lang": "hi"
   },
   {
+   "id": "jJv0yIPYEXc",
+   "t": "Naya Savera LIVE : kendr sarkar ne parisiman aayog ka kiya gathan | DD News",
+   "since": "2026-12-31T02:29:25Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
    "id": "5eEmSmQunFY",
    "t": "NDTV LIVE: Trump-Putin Call | Punjab Firing | Delimitation Commission | UP Polls | Ecuador",
    "since": "2026-12-31T01:24:58Z",
@@ -51,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "muor7IQLBF4",
-   "t": "LIVE: Mohammed Shami BREAKS Silence On Joining RLD, SP Allegations & Cricket Future | Rajd",
-   "since": "2026-12-31T01:51:47Z",
+   "id": "7rwHFADmDbU",
+   "t": "India Today LIVE: Donald Trump | Sheikh Hasina Bangladesh Return Row | US Military Action ",
+   "since": "2026-12-31T01:32:57Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -65,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "bzpd2NBUEyE",
+   "id": "Jg6GSLBi8t4",
    "t": "BREAKING LIVE: US Military Launches a Precision Strike Against Cuba: President Trump Annou",
-   "since": "2026-12-31T01:14:11Z",
+   "since": "2026-12-31T02:17:03Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -97,16 +104,16 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "VoqDKHRb0sg",
-   "t": "The Palki Sharma Show | December 30, 2026 | IGR | India Global Review",
-   "since": "2026-12-30T15:29:30Z",
+   "id": "zP_J1VVhZsk",
+   "t": "Trump Cuba News LIVE: Trump Vows to ‘Free Cuba’ as He Defends US Strikes at Latin American",
+   "since": "2026-12-30T13:22:58Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "bcadYaWEL_4",
-   "t": "LIVE : Saudi Oil Exports in Danger! Houthis Strike Aramco Pipeline, Red Sea Ports Under Th",
-   "since": "2026-12-31T01:46:06Z",
+   "id": "2CBYfuaUgvg",
+   "t": "LIVE | US Nor'easter Wreaks Havoc! 500,000+ Without Power, California Braces For Monster S",
+   "since": "2026-12-31T02:35:05Z",
    "src": "Firstpost",
    "lang": "en"
   },
