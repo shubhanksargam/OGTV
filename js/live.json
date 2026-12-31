@@ -1,9 +1,9 @@
 {
  "news": [
   {
-   "id": "ju0WoyyvlB8",
-   "t": "Black & White with Anjana Om Kashyap LIVE : Bangladesh | Sheikh Hasina | UP Election2027 |",
-   "since": "2026-12-30T15:19:14Z",
+   "id": "pg5fqO1mK_A",
+   "t": "Aaj Tak LIVE TV: Jammu- Kashmir Snow fall | UP Election 2027 | Samajwadi Party | Congress ",
+   "since": "2026-12-31T01:00:20Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -22,16 +22,16 @@
    "lang": "hi"
   },
   {
-   "id": "BUJg0vwwhxQ",
-   "t": "Aaj Ki Baat LIVE : kya dhami bhi lae yogi jaisi yojna ? | Uttarakhand Baini Bhuli Scheme |",
-   "since": "2026-12-30T14:59:02Z",
+   "id": "8uyeWwHj0v4",
+   "t": "Aaj Ki Badi Khabar Live: SP-Congress Seat Sharing | Jammu Kashmir Avalanche | CM Yogi | Pr",
+   "since": "2026-12-31T00:57:42Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "LTdaW4mwI0w",
-   "t": "SBI Bank Cyber Attack Big News LIVE : SBI baink par saibar ataik...karoron grahkon machi k",
-   "since": "2026-12-30T18:17:26Z",
+   "id": "xEgbSuoHy9w",
+   "t": "Aaj Ki Taaza Khabar LIVE : PM Modi | Rahul Gandhi | UP Election 2027 | CM Yogi | Parliamen",
+   "since": "2026-12-31T00:29:02Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -40,6 +40,13 @@
    "t": "Aaj Ki Taja Khabar LIVE: Trending News | PM Modi | Sheikh Hasina | Bangladesh | CubaStrike",
    "since": "2026-12-30T23:29:39Z",
    "src": "News18 India",
+   "lang": "hi"
+  },
+  {
+   "id": "gkDM5JgaS-M",
+   "t": "LIVE: Sringaar Aarti of Prabhu Shri Ram Lalla from Ram Janmabhoomi, Ayodhya | 31st Decembe",
+   "since": "2026-12-31T00:59:50Z",
+   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -64,25 +71,25 @@
    "lang": "en"
   },
   {
-   "id": "m0vobU7lE_o",
-   "t": "US NEWS LIVE: Trump Stuns Everyone With Urgent 24-Hour Announcement | Donald Trump Speech ",
-   "since": "2026-12-30T15:08:00Z",
+   "id": "bzpd2NBUEyE",
+   "t": "BREAKING LIVE: US Military Launches a Precision Strike Against Cuba: President Trump Annou",
+   "since": "2026-12-31T01:14:11Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "-7jrJpDlegM",
-   "t": "US Cuba Live: Trump's Fiery Message To Cuba | 'US Will Never Apologise For Strikes' | N18G",
-   "since": "2026-12-30T15:04:09Z",
+   "id": "y2Ys2Mi6eeQ",
+   "t": "LIVE: Trump's NEW Iran Strikes Plan | Trump Calls Emergency Iran Meeting | US-Iran War Esc",
+   "since": "2026-12-31T00:36:03Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "y1K_AsDGiOs",
-   "t": "Aaj Ki Taaja Khabar LIVE: aaj ki bari khabren| Sheikh Hasina | Rahul Gandhi | PM Modi |Kas",
-   "since": "2026-12-30T18:06:42Z",
+   "id": "TnQPSHaADWY",
+   "t": "Bihar Sharabbandi Update LIVE : bihar men nae sal se sharabbandi hogi khatm ? | Bihar liqu",
+   "since": "2026-12-30T15:03:03Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
