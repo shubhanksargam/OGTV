@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "H1L5Co-oaps",
-   "t": "Congress-SP Seat Sharing LIVE: kangres ne ‘thukraya’ sapa ka ophar? bharkerahul...sabhi ha",
-   "since": "2027-01-01T12:01:48Z",
+   "id": "XjC9G7CbdLE",
+   "t": "Sandeep Chaudhary LIVE: yupi chunav kahan khara..kaun sa mudda sabse bara? | UP Election 2",
+   "since": "2027-01-01T13:28:21Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "AA6q25Br3YM",
-   "t": "Gathbandhan par rahul ne uthaya bara kadam, hil gae akhilesh?LIVE | Congress-SP Seat Shari",
-   "since": "2027-01-01T12:47:36Z",
+   "id": "rm-7MczyPtY",
+   "t": "Sapa ki list dekh rahul ko aaya gussa?akhilesh ne kiya khel! | Congress-SP Seat Sharing Ne",
+   "since": "2027-01-01T13:33:08Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -44,16 +44,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "nKEu46o0PT4",
-   "t": "LIVE Khabar Duniya Ki: Trump ne China-Canada se liya har ka badla | Iran | Cuba | Munir | ",
-   "since": "2027-01-01T12:58:42Z",
+   "id": "gOQWZJsKWHM",
+   "t": "LIVE Poora Sach: baital oph 2027 | UP Election | CM Yogi | Akhilesh Yadav | Rahul Gandhi |",
+   "since": "2027-01-01T13:58:46Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "L8Jr16smcds",
-   "t": "London New Year Parade 2027 LIVE: 8,500 Performers, Marching Bands & Giant Balloons | UK",
-   "since": "2027-01-01T13:04:28Z",
+   "id": "aB3hoHa69wE",
+   "t": "LIVE: New Year’s Day 2027 parade in London | London New Year Parade 2027 LIVE: UK NY 2027 ",
+   "since": "2027-01-01T13:04:55Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -79,9 +79,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "mSww0vXkOXA",
-   "t": "LIVE:MILLIONS IN TIMES SQUARE! THE WORLD WATCHES NEW YORK NEW YEAR 2027 |Ball Drop & Firew",
-   "since": "2027-01-01T11:19:21Z",
+   "id": "wzwiCLqU8Fc",
+   "t": "LIVE: London Rings In 2027 With Grand New Year's Day Parade Featuring 8,500 Performers | N",
+   "since": "2027-01-01T13:12:22Z",
    "src": "CNN-News18",
    "lang": "en"
   }
@@ -95,18 +95,18 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "v2bN-tkJgN8",
-   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 1 January 2027 | Ne",
-   "since": "2027-01-01T04:45:10Z",
+   "id": "o0Ek8s1IKJw",
+   "t": "Jammu Kashmir Heavy Snowfall LIVE: jammu kashmir men barphabari ka 'pralaykal' | ABP Bihar",
+   "since": "2027-01-01T05:31:40Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "canaCRCbK1g",
-   "t": "The Palki Sharma Show LIVE: Will Trump Attack Iran Again? | 8 Big Trends for 2027 | New Ye",
-   "since": "2027-01-01T04:01:47Z",
+   "id": "WLb-hlrwJBY",
+   "t": "LIVE: Kashmir Avalanche Buries Entire Village, Over 60 Dead and Dozens Missing | IGR",
+   "since": "2027-01-01T13:53:34Z",
    "src": "IGR",
    "lang": "en"
   },
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "pb1cnIMg_fM",
-   "t": "WATCH LIVE | Sea Of Revellers Fills Copacabana Beach For Spectacular New Year Celebrations",
-   "since": "2027-01-01T06:27:39Z",
+   "id": "S7foumzjppU",
+   "t": "LIVE | Pope Leo XIV Sends Huge Message To The World; Celebrates Mass On World Day At Vatic",
+   "since": "2027-01-01T11:00:46Z",
    "src": "Mint",
    "lang": "en"
   },
