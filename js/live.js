@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "NbK0TpA1vjg",
-   "t": "Mohammed Shami News LIVE: Shami's Estranged Wife Hasin Jahan Accuases Him Of Fraud | UP Po",
-   "since": "2027-01-01T15:29:45Z",
+   "id": "P1dxlRVHgC4",
+   "t": "Rajdeep Sardesai Show Live: Will Politics Remain Modi-Centric? Gen-Z | INDIA bloc | Rahul ",
+   "since": "2027-01-01T15:46:09Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -65,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "RXBYsmwyrH8",
-   "t": "LIVE: Trump To America, 'Lockdown Now' – Immediate Order Sends Shockwaves Across Nation | ",
-   "since": "2027-01-01T17:44:45Z",
+   "id": "tbyPnm_qrIg",
+   "t": "Trump Speech LIVE: Trump Issues Major Warning To Cuba | US-Cuba War Latest Updates | US Ne",
+   "since": "2027-01-01T18:12:33Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -81,9 +81,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "kKOHSy7CcGk",
-   "t": "Sheikh Hasina Bangladesh Return LIVE : shekh hasina ki bangladesh vapsi par bara apdet !| ",
-   "since": "2027-01-01T17:59:46Z",
+   "id": "yznkaKrdQVA",
+   "t": "America Attack Cuba LIVE : eeran amerika yuddh ka bara apdet ! | US Iran War | Trump | Moj",
+   "since": "2027-01-01T17:51:10Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -97,9 +97,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "6rTvzuRLm_I",
-   "t": "BRICS by BRICS with Palki Sharma LIVE: How a New World Order Is Taking Shape | India Globa",
-   "since": "2027-01-01T16:36:55Z",
+   "id": "u9btXklFcGg",
+   "t": "The Palki Sharma Show | January 1, 2027 | IGR | India Global Review",
+   "since": "2027-01-01T15:29:10Z",
    "src": "IGR",
    "lang": "en"
   },
