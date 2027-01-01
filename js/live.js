@@ -30,9 +30,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "V1A87Q76LzY",
-   "t": "DNA LIVE: nae sal par sailri aaee..lekin khate se gayab huee | soshal midiya par pholoar v",
-   "since": "2027-01-01T15:28:24Z",
+   "id": "TTpi3OReFp0",
+   "t": "Big Breaking News: RBI ka bara ailan badal jaenge 10, 20 aur 100 rupye ke nae not",
+   "since": "2027-01-01T17:27:42Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -104,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "im0zbyAQXb4",
-   "t": "LIVE: ‘No Endgame, No Exit?’ US Senate Rips Into Rubio Calls Him Trump's Servant Over Iran",
-   "since": "2027-01-01T15:59:45Z",
+   "id": "uBVavfKFZWo",
+   "t": "‘Senate Can Vote To Convict..’: Trump To Face Impeachment Soon? Dem's Big Call Ahead Of Ne",
+   "since": "2027-01-01T21:30:34Z",
    "src": "Firstpost",
    "lang": "en"
   },
