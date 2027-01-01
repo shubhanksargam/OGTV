@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "hvPUEjl9o5E",
-   "t": "Cyber Attack Breaking News LIVE:1 janavri ko baink grahkon ko jhatka! khate men ZERO baile",
-   "since": "2027-01-01T16:20:47Z",
+   "id": "XjC9G7CbdLE",
+   "t": "Sandeep Chaudhary LIVE: yupi chunav kahan khara..kaun sa mudda sabse bara? | UP Election 2",
+   "since": "2027-01-01T13:28:21Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "YY0_ZsTiDgA",
-   "t": "India Today LIVE: New Year 2027 | J&K Avalanche | Himanta's Aurangzeb Remark | NCERT Contr",
-   "since": "2027-01-01T02:20:22Z",
+   "id": "P1dxlRVHgC4",
+   "t": "Rajdeep Sardesai Show Live: Will Politics Remain Modi-Centric? Gen-Z | INDIA bloc | Rahul ",
+   "since": "2027-01-01T15:46:09Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "pb1cnIMg_fM",
-   "t": "WATCH LIVE | Sea Of Revellers Fills Copacabana Beach For Spectacular New Year Celebrations",
-   "since": "2027-01-01T06:27:39Z",
+   "id": "ie_g3JnCGXE",
+   "t": "LIVE | Trump's Shocking 2027 Message Shakes The World, Sends Loud Message To Iran After...",
+   "since": "2027-01-01T05:32:08Z",
    "src": "Mint",
    "lang": "en"
   },
