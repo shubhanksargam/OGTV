@@ -1,23 +1,23 @@
 {
  "news": [
   {
-   "id": "FA8vRFg53mM",
-   "t": "LIVE: gurej men kudrat ka kahar, reskyu opreshan jari | Gurez Avalanche | Kashmir Breaking",
-   "since": "2027-01-01T10:41:48Z",
+   "id": "qEuHihHKez8",
+   "t": "Dangal With Sahil Joshi LIVE: UP men vot chori par siyasi sangram | CM Yogi | Akhilesh Yad",
+   "since": "2027-01-01T11:23:45Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
   {
-   "id": "jgN6fy7BeAA",
-   "t": "Breaking News LIVE: nae sal par saibar ataik? | Bank of Maharashtra | Cyber Attack Attempt",
-   "since": "2027-01-01T07:08:40Z",
+   "id": "sejpOuB0reo",
+   "t": "Cyber Attack Breaking News LIVE:1 janavri ko baink grahkon ko jhatka! khate men ZERO baile",
+   "since": "2027-01-01T11:48:23Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "AzYTKZr-v2c",
-   "t": "Congress-SP Seat Sharing LIVE: rahul ko bara jhatka? kangres ko 45 siten? priyanka naraj! ",
-   "since": "2027-01-01T10:39:14Z",
+   "id": "J0CrniBazjw",
+   "t": "Gathbandhan par rahul ko jhatka, akhilesh ne kiya khel ? LIVE | Congress-SP Seat Sharing N",
+   "since": "2027-01-01T11:42:36Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -29,23 +29,30 @@
    "lang": "hi"
   },
   {
-   "id": "qNTJ0Buh-L8",
-   "t": "Jammu Kashmir Weather News LIVE: kashmir men barphi ka kahar 65 se jyada logon ki jan jane",
-   "since": "2027-01-01T10:34:12Z",
+   "id": "PmZSW8OpYus",
+   "t": "Jammu Kashmir Weather News LIVE: 65 mauten! barphabari ke pichhe tabahi ka manjar?| |Gurez",
+   "since": "2027-01-01T11:47:14Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "v8hktk3zwI0",
-   "t": "DON OF WAR Live News : 7 jangi kirdar...kya shuru hoga nyu varld ordar ka mahayuddh? | Tru",
-   "since": "2027-01-01T10:22:14Z",
+   "id": "vWzHdZWjB7o",
+   "t": "Goonj With Arpita Aarya Live: Shehzad Poonawalla | Tehseen Poonawalla | UP Election 2027 |",
+   "since": "2027-01-01T11:14:33Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "Q5um5JhnkuU",
-   "t": "Kashmir Avalanche LIVE News | LIVE: Gurez Villagers' Warning Video | Avalanche Warning A M",
-   "since": "2027-01-01T10:01:27Z",
+   "id": "CNgXnUKy6o8",
+   "t": "LIVE 5 Ki Panchayat: akhilesh par chalega, yogi ka buldojar ! | Akhilesh Yadav | Yogi Adit",
+   "since": "2027-01-01T11:28:50Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "rNbr3eDSZ8o",
+   "t": "New Year 2027 LIVE: New York's Times Square BALL DROP LIVE | Midnight Countdown & Firework",
+   "since": "2027-01-01T11:47:56Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -64,9 +71,9 @@
    "lang": "en"
   },
   {
-   "id": "pRM2-EZnDKs",
-   "t": "US Strikes Cuba LIVE: Trump Announces Precision Military Operation | Breaking News",
-   "since": "2027-01-01T10:09:02Z",
+   "id": "FkkM1mDwMmI",
+   "t": "US News LIVE: Breaking News President Trump Declares Emergency Lockdown | Trump LIVE",
+   "since": "2027-01-01T10:46:11Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -80,9 +87,9 @@
  ],
  "bihar": [
   {
-   "id": "gaE0v6Gvy3s",
-   "t": "America Attack Cuba LIVE : eeran amerika yuddh ka bara apdet ! | US Iran War | Trump | Moj",
-   "since": "2027-01-01T08:21:44Z",
+   "id": "qb4gT0X1L4M",
+   "t": "Sheikh Hasina Bangladesh Return LIVE : shekh hasina ki bangladesh vapsi par bara apdet !| ",
+   "since": "2027-01-01T11:25:31Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -96,16 +103,16 @@
  ],
  "newsroom": [
   {
-   "id": "Z0es_T9jsjU",
-   "t": "New Year 2027 LIVE: New Year Celebrations and Fireworks as Countries Around the World Welc",
-   "since": "2026-12-31T10:37:18Z",
+   "id": "uCkqBbDJycQ",
+   "t": "MEA Briefing LIVE: India Hits Back at Pakistan Over Sheikh Hasina Row | IGR",
+   "since": "2027-01-01T11:37:11Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "wu5brfGXEi8",
-   "t": "LIVE: MEA's Big Briefing On Bangladesh, Sheikh Hasina & US-Cuba Tensions",
-   "since": "2027-01-01T10:53:26Z",
+   "id": "OP9yAITXrio",
+   "t": "US NEWS LIVE: Will Trump Be Impeached Over Cuba? Al Green Announces Move Against President",
+   "since": "2027-01-01T12:01:18Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -117,9 +124,9 @@
    "lang": "en"
   },
   {
-   "id": "S7foumzjppU",
-   "t": "LIVE | Pope Leo XIV Sends Huge Message To The World; Celebrates Mass On World Day At Vatic",
-   "since": "2027-01-01T11:00:46Z",
+   "id": "Xh-4aWvWHXI",
+   "t": "Hong Kong Lights & Fireworks LIVE: Central To Tsim Sha Tsui Welcome 2027 | Victoria Harbou",
+   "since": "2026-12-31T17:10:31Z",
    "src": "Mint",
    "lang": "en"
   },
