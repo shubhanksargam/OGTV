@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "8skuGlQjqXQ",
-   "t": "Aaj Ki Taja Khabar LIVE | Hindi News | Headlines Today | 1 January News | Top News | Break",
-   "since": "2027-01-01T02:41:21Z",
+   "id": "AuttNx_2MjE",
+   "t": "Kashmir Avalanche Breaking LIVE: laga 'lashon ka pahar'..? | Jammu Kashmir Snowfall Video ",
+   "since": "2027-01-01T05:11:37Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -30,24 +30,17 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "Lxjtnc4_71w",
-   "t": "Today Big Breaking News LIVE:abhi ki 100 sabse bari khabren LIVE |PM Modi |Rahul | UP Elec",
-   "since": "2027-01-01T01:37:21Z",
+   "id": "-OMPmNk0T0w",
+   "t": "Aaj Ki Taja Khabar LIVE: 100 khabren | Top Headlines | 1 January Breaking | UP Election |A",
+   "since": "2027-01-01T05:09:31Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "ZetO63Cr2hk",
-   "t": "Today's Morning Headlines: Happy New Year 2027 | UP Chunav 2027 | Akhilesh Yadav | Weather",
-   "since": "2027-01-01T00:48:13Z",
+   "id": "QQgv28_Fzs0",
+   "t": "Massive Avalanche Gurez Kashmir LIVE : kashmir men barphabari ka kahar, 31 ki maut, Rescue",
+   "since": "2027-01-01T05:06:01Z",
    "src": "News18 India",
-   "lang": "hi"
-  },
-  {
-   "id": "gQ9g3pxyp4U",
-   "t": "News@10 : DD News",
-   "since": "2027-01-01T04:28:56Z",
-   "src": "DD News",
    "lang": "hi"
   },
   {
@@ -58,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "vH26hS3sr7o",
-   "t": "India Today LIVE: New Year 2027 | Gurez Avalanche | Himanta's Aurangzeb Remark | NCERT Con",
-   "since": "2027-01-01T01:56:22Z",
+   "id": "YY0_ZsTiDgA",
+   "t": "India Today LIVE: New Year 2027 | J&K Avalanche | Himanta's Aurangzeb Remark | NCERT Contr",
+   "since": "2027-01-01T02:20:22Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,9 +65,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "rsS_nd32s3E",
-   "t": "Donald Trump LIVE: 'Lockdown Now' | Immediate Order Sends Shockwaves Across Nation | US Ne",
-   "since": "2027-01-01T01:20:17Z",
+   "id": "gNl2WHg3h1c",
+   "t": "LIVE: New York Welcomes 2027! Times Square Ball Drop & Massive Midnight Countdown",
+   "since": "2027-01-01T04:32:31Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,23 +81,16 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "PCePGHESaMQ",
-   "t": "Bangladesh Political Crisis Live : bangladesh men hoga bara ulatpher? | Sheikh Hasina | Ta",
-   "since": "2027-01-01T04:24:02Z",
+   "id": "ry_ADQmSKpo",
+   "t": "Sheikh Hasina Bangladesh Return LIVE : shekh hasina ki bangladesh vapsi par bara apdet !| ",
+   "since": "2027-01-01T05:16:27Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "TDZuSKPt0nY",
-   "t": "Happy New Year 2027: nae sal ka shandar svagat LIVE | Khabar Bihar",
-   "since": "2027-01-01T04:27:40Z",
-   "src": "Zee Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "B9rOwHBZqWM",
-   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 31 December | Break",
-   "since": "2026-12-31T04:51:16Z",
+   "id": "v2bN-tkJgN8",
+   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 1 January 2027 | Ne",
+   "since": "2027-01-01T04:45:10Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -118,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "IWRmO4GAnHU",
-   "t": "New Year LIVE: From Dubai to London, Cities Across the World Welcomes 2027 in Style",
-   "since": "2026-12-31T20:00:17Z",
+   "id": "VmLQ2HRbfVQ",
+   "t": "New York LIVE: Times Square Erupts in Cheers as the Iconic Ball Drops to Welcome 2027",
+   "since": "2027-01-01T04:46:33Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -132,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "9Gg0gxrBUsk",
-   "t": "LIVE: 65 Dead In J&K Avalanche! Entire Gurez Village Buried Under Snow, Rescue Efforts Int",
-   "since": "2027-01-01T03:07:11Z",
+   "id": "6aV9EBuKsjg",
+   "t": "New Year 2027 LIVE: Thousands Gather In Times Square As New York Celebrates The Arrival Of",
+   "since": "2027-01-01T04:50:54Z",
    "src": "Mint",
    "lang": "en"
   },
