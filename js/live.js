@@ -9,9 +9,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "-K9ojX1G0LA",
-   "t": "Congress Breaking News LIVE: kangres karegi naya gathbandhan? chaunke akhilesh!| Owaisi-Ch",
-   "since": "2027-01-01T17:19:47Z",
+   "id": "XjC9G7CbdLE",
+   "t": "Sandeep Chaudhary LIVE: yupi chunav kahan khara..kaun sa mudda sabse bara? | UP Election 2",
+   "since": "2027-01-01T13:28:21Z",
    "src": "ABP News",
    "lang": "hi"
   },
@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "YY0_ZsTiDgA",
-   "t": "India Today LIVE: New Year 2027 | J&K Avalanche | Himanta's Aurangzeb Remark | NCERT Contr",
-   "since": "2027-01-01T02:20:22Z",
+   "id": "P1dxlRVHgC4",
+   "t": "Rajdeep Sardesai Show Live: Will Politics Remain Modi-Centric? Gen-Z | INDIA bloc | Rahul ",
+   "since": "2027-01-01T15:46:09Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -81,16 +81,16 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "ANEeTxQQhfs",
-   "t": "Sheikh Hasina Bangladesh Return LIVE: bangladesh men shekh hasina phir palatne jarhi baji?",
-   "since": "2027-01-01T15:56:05Z",
+   "id": "kKOHSy7CcGk",
+   "t": "Sheikh Hasina Bangladesh Return LIVE : shekh hasina ki bangladesh vapsi par bara apdet !| ",
+   "since": "2027-01-01T17:59:46Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "o0Ek8s1IKJw",
-   "t": "Jammu Kashmir Heavy Snowfall LIVE: jammu kashmir men barphabari ka 'pralaykal' | ABP Bihar",
-   "since": "2027-01-01T05:31:40Z",
+   "id": "v2bN-tkJgN8",
+   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 1 January 2027 | Ne",
+   "since": "2027-01-01T04:45:10Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -104,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "im0zbyAQXb4",
-   "t": "LIVE: ‘No Endgame, No Exit?’ US Senate Rips Into Rubio Calls Him Trump's Servant Over Iran",
-   "since": "2027-01-01T15:59:45Z",
+   "id": "WxByfKGK_3o",
+   "t": "LIVE: US Cuba Tensions: Havana Signals Talks Despite Trump's Military Attack",
+   "since": "2027-01-01T12:54:29Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "cS65G3mKY2I",
-   "t": "LIVE | 'Daring New Year Tradition': Italians Jump Into Freezing Tiber River In Rome; Welco",
-   "since": "2027-01-01T11:23:20Z",
+   "id": "ie_g3JnCGXE",
+   "t": "LIVE | Trump's Shocking 2027 Message Shakes The World, Sends Loud Message To Iran After...",
+   "since": "2027-01-01T05:32:08Z",
    "src": "Mint",
    "lang": "en"
   },
