@@ -44,16 +44,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "KVCFV8Y7pMg",
-   "t": "Avalanche News Live | MLA Of Avalanche-Hit Gurez In J&K Breaks Down, Makes An Appeal",
-   "since": "2027-01-01T17:32:31Z",
+   "id": "Jq4K2oGQ9wU",
+   "t": "Live: UP Election 2027 | Rajnath Singh Backs Yogi's Bulldozer Model | Akhilesh Vs Yogi Adi",
+   "since": "2027-01-01T11:51:54Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "P1dxlRVHgC4",
-   "t": "Rajdeep Sardesai Show Live: Will Politics Remain Modi-Centric? Gen-Z | INDIA bloc | Rahul ",
-   "since": "2027-01-01T15:46:09Z",
+   "id": "NbK0TpA1vjg",
+   "t": "Mohammed Shami News LIVE: Shami's Estranged Wife Hasin Jahan Accuases Him Of Fraud | UP Po",
+   "since": "2027-01-01T15:29:45Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -88,18 +88,18 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "o0Ek8s1IKJw",
-   "t": "Jammu Kashmir Heavy Snowfall LIVE: jammu kashmir men barphabari ka 'pralaykal' | ABP Bihar",
-   "since": "2027-01-01T05:31:40Z",
+   "id": "v2bN-tkJgN8",
+   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 1 January 2027 | Ne",
+   "since": "2027-01-01T04:45:10Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
  ],
  "newsroom": [
   {
-   "id": "u9btXklFcGg",
-   "t": "The Palki Sharma Show | January 1, 2027 | IGR | India Global Review",
-   "since": "2027-01-01T15:29:10Z",
+   "id": "6rTvzuRLm_I",
+   "t": "BRICS by BRICS with Palki Sharma LIVE: How a New World Order Is Taking Shape | India Globa",
+   "since": "2027-01-01T16:36:55Z",
    "src": "IGR",
    "lang": "en"
   },
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ie_g3JnCGXE",
-   "t": "LIVE | Trump's Shocking 2027 Message Shakes The World, Sends Loud Message To Iran After...",
-   "since": "2027-01-01T05:32:08Z",
+   "id": "cS65G3mKY2I",
+   "t": "LIVE | 'Daring New Year Tradition': Italians Jump Into Freezing Tiber River In Rome; Welco",
+   "since": "2027-01-01T11:23:20Z",
    "src": "Mint",
    "lang": "en"
   },
