@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "jD8LkYauYKw",
-   "t": "Halla Bol With Anjana Om Kashyap LIVE: 2027 Assembly Elections men kise napha, kise nuksan",
-   "since": "2027-01-01T12:23:55Z",
+   "id": "w6Vo7_83_IQ",
+   "t": "NOTE: ₹100, ₹20 aur ₹10 ke noton men bare badlav! | RBI New Notes | Currency Update |",
+   "since": "2027-01-01T14:50:44Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "rm-7MczyPtY",
-   "t": "Sapa ki list dekh rahul ko aaya gussa?akhilesh ne kiya khel! | Congress-SP Seat Sharing Ne",
-   "since": "2027-01-01T13:33:08Z",
+   "id": "3lTlWXlTEOk",
+   "t": "Congress-SP Seat Sharing LIVE: rahul ko bara jhatka? kangres ko 45 siten? priyanka naraj! ",
+   "since": "2027-01-01T13:58:18Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -37,23 +37,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "vWzHdZWjB7o",
-   "t": "Goonj With Arpita Aarya Live: Shehzad Poonawalla | Tehseen Poonawalla | UP Election 2027 |",
-   "since": "2027-01-01T11:14:33Z",
+   "id": "TTX5OcTf_Uo",
+   "t": "Sau Baat Ki Ek Baat LIVE: Happy New Year 2027 | PM Modi | Top News | Trending News | Break",
+   "since": "2027-01-01T14:11:30Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "gOQWZJsKWHM",
-   "t": "LIVE Poora Sach: baital oph 2027 | UP Election | CM Yogi | Akhilesh Yadav | Rahul Gandhi |",
-   "since": "2027-01-01T13:58:46Z",
+   "id": "cTch5BuOh3I",
+   "t": "LIVE News Night: gurej par musibat bhari, bachav abhiyan jari | Gurez Avalanche | New Year",
+   "since": "2027-01-01T14:28:33Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "aB3hoHa69wE",
-   "t": "LIVE: New Year’s Day 2027 parade in London | London New Year Parade 2027 LIVE: UK NY 2027 ",
-   "since": "2027-01-01T13:04:55Z",
+   "id": "npEvP7sCFR8",
+   "t": "India-Bangladesh Reset in 2027? Dhaka Calls Sheikh Hasina 'Irrelevant' | Tarique Rahman",
+   "since": "2027-01-01T14:43:46Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -72,25 +72,25 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "FkkM1mDwMmI",
-   "t": "US News LIVE: Breaking News President Trump Declares Emergency Lockdown | Trump LIVE",
-   "since": "2027-01-01T10:46:11Z",
+   "id": "hLNcmHmrZps",
+   "t": "Rome New Year's Day Parade 2027 LIVE: US Marching Bands & Cheerleaders Take Over Italy!",
+   "since": "2027-01-01T14:39:21Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "wzwiCLqU8Fc",
-   "t": "LIVE: London Rings In 2027 With Grand New Year's Day Parade Featuring 8,500 Performers | N",
-   "since": "2027-01-01T13:12:22Z",
+   "id": "GkhxbRQ3Ho0",
+   "t": "LIVE | Rome's Grand New Year's Day Parade 2027: US Marching Bands, Cheerleaders & Italian ",
+   "since": "2027-01-01T14:47:52Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "hNtmc_63V-I",
-   "t": "Aaj Ki Taaja Khabar LIVE : aaj ki bari khabren| New Year 2026 | Gurez Avalanche | CM Samra",
-   "since": "2027-01-01T12:18:19Z",
+   "id": "OEWMd8-qQm0",
+   "t": "Weather Update LIVE : nae sal par paregi karake ki thand!| Gurez Avalanche | IMD Weather A",
+   "since": "2027-01-01T14:23:57Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -104,9 +104,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "WLb-hlrwJBY",
-   "t": "LIVE: Kashmir Avalanche Buries Entire Village, Over 60 Dead and Dozens Missing | IGR",
-   "since": "2027-01-01T13:53:34Z",
+   "id": "1whPZW8r4r8",
+   "t": "London New Year Parade 2027: London Welcomes 2027 With Spectacular New Year’s Day Parade |",
+   "since": "2027-01-01T13:04:22Z",
    "src": "IGR",
    "lang": "en"
   },
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "S7foumzjppU",
-   "t": "LIVE | Pope Leo XIV Sends Huge Message To The World; Celebrates Mass On World Day At Vatic",
-   "since": "2027-01-01T11:00:46Z",
+   "id": "cS65G3mKY2I",
+   "t": "LIVE | 'Daring New Year Tradition': Italians Jump Into Freezing Tiber River In Rome; Welco",
+   "since": "2027-01-01T11:23:20Z",
    "src": "Mint",
    "lang": "en"
   },
