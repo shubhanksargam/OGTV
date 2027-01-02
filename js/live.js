@@ -9,44 +9,44 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "p7ifdYegmFQ",
-   "t": "America-Israel Iran War LIVE: eeran ka badla ! | Trump | Gadi Eisenkot | Air Strike | Miss",
-   "since": "2027-01-02T03:36:05Z",
+   "id": "zxJPdZu6Hkw",
+   "t": "Congress on UP Seat Sharing LIVE: kangres neta ke bayan se macha harkanp | Rahul Gandhi |A",
+   "since": "2027-01-02T04:41:15Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "Y9Vhk6e9npI",
-   "t": "America-Israel Iran War LIVE : yuddh ke maidan se aaee bahut bari khabar LIVE | Trump | Ga",
-   "since": "2027-01-02T02:36:45Z",
+   "id": "nHzYMbl4xtM",
+   "t": "America-Israel Iran War LIVE : US-ijrayal ne Mojtaba Khamenei ko banaya nishana | Trump | ",
+   "since": "2027-01-02T04:46:09Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "ppVs8z-VEvU",
-   "t": "Aaj Ki Badi Khabar Live: Bangladesh Violence | Sheikh Hasina |Gurez Avalanche | PM Modi |U",
-   "since": "2027-01-02T01:01:55Z",
+   "id": "aJpjgY__BQE",
+   "t": "Dumdar 10 LIVE: eeran par 'madar oph ol bam', galph men WAR ritarns! | Iran Vs US Israel W",
+   "since": "2027-01-02T04:42:11Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "EHJTj_Y4p5g",
-   "t": "U.S. and Israel Attack Iran LIVE: mujtaba khameneee dher... Trump | IRGC | Gadi Eisenkot |",
-   "since": "2027-01-02T03:29:53Z",
+   "id": "zLVCSbFVbYk",
+   "t": "Mojtaba Khameni Death LIVE: mara gaya khameneee ka beta mujtaba? dekhen LIVE | America | T",
+   "since": "2027-01-02T04:38:59Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "fzZrH6zp_IM",
-   "t": "Aaj Ki Badi Khabar: PM Modi | Rahul Gandhi | Priyanka | Bangladesh | Avalanche Jammu and K",
-   "since": "2027-01-02T00:00:05Z",
+   "id": "0ZiyVkfPg0A",
+   "t": "Iran-America War Update: nae sal ke pahli rat amerika ka eeran par bahut bara hamla | IRGC",
+   "since": "2027-01-02T04:52:09Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "BHoq1bRRnHI",
-   "t": "US-Israel-Iran War LIVE Updates: nae sal par eeran par amerika-ijrayal ka bara hamla | US-",
-   "since": "2027-01-02T02:11:36Z",
+   "id": "eWUaDQ4fdpc",
+   "t": "News Punch LIVE : Iran par bara ataik Khamenei-IRGC chiph par saspens ! | khari men barha ",
+   "since": "2027-01-02T04:58:57Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -58,16 +58,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "lqBmzWIYSLU",
-   "t": "US-Iran Conflict LIVE: US Drops 21,700-pound 'Mother Of All Bombs' On Iran | US Vs Iran Wa",
-   "since": "2027-01-02T03:45:59Z",
+   "id": "bKCl_7Ogg7s",
+   "t": "US, Israel Vs Iran War LIVE: Iran Strikes Back After US-Israel Attacks | Middle East Crisi",
+   "since": "2027-01-02T01:41:29Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "ejQlnD3krsg",
-   "t": "US Iran War Live: US And Israel Launch Joint Operation , MASSIVE Explosions Shake Tehran |",
-   "since": "2027-01-02T01:05:03Z",
+   "id": "M6ejXF0aVDA",
+   "t": "US-Iran War LIVE: US Drops MOTHER OF ALL BOMBS ON IRAN, West Asia War Enters Dangerous Pha",
+   "since": "2027-01-02T04:19:55Z",
    "src": "WION",
    "lang": "en"
   },
@@ -88,16 +88,16 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "rIg4OXBwJpQ",
-   "t": "Bangladesh Crisis LIVE: bangladesh men Sheikh Hasina ke nae ailan se utha siyasi tuphan!| ",
-   "since": "2027-01-02T03:52:38Z",
+   "id": "ao28PC0TnYQ",
+   "t": "Sheikh Hasina Bangladesh Return LIVE : bangladesh men phir takhtaplat ? shekh hasina ne pa",
+   "since": "2027-01-02T04:39:42Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "v2bN-tkJgN8",
-   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 1 January 2027 | Ne",
-   "since": "2027-01-01T04:45:10Z",
+   "id": "nyE5MfyxW2U",
+   "t": "Bihar News Live: aaj ki taja 100 bari khabren | US- Iran War Update | 100 News | 2 January",
+   "since": "2027-01-02T05:01:18Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -118,16 +118,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ejQlnD3krsg",
-   "t": "US Iran War Live: US And Israel Launch Joint Operation , MASSIVE Explosions Shake Tehran |",
-   "since": "2027-01-02T01:05:03Z",
+   "id": "M6ejXF0aVDA",
+   "t": "US-Iran War LIVE: US Drops MOTHER OF ALL BOMBS ON IRAN, West Asia War Enters Dangerous Pha",
+   "since": "2027-01-02T04:19:55Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "rECXTzUHeyE",
-   "t": "LIVE: US Drops 'Mother Of All Bombs' On Iran! World's Largest Non-Nuclear Bomb Used In Fre",
-   "since": "2027-01-02T03:02:24Z",
+   "id": "TXHl-Y-dhxk",
+   "t": "US-Iran War LIVE: IRAN WAR LATEST! Mojtaba Khamenei, US Strikes And Iran's Retaliatory Att",
+   "since": "2027-01-02T05:16:00Z",
    "src": "Mint",
    "lang": "en"
   },
