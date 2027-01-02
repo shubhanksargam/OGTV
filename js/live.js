@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "5mq99Cxp5rw",
-   "t": "Sandeep Chaudhary LIVE: naya sal, tranp-eeran men phir baval! | Trump | US Israel Iran War",
-   "since": "2027-01-02T13:27:50Z",
+   "id": "oT8k-oGVZv0",
+   "t": "Big Update on Mojtaba Khameni Death News LIVE: jinda mile khameneee? | America | Trump | I",
+   "since": "2027-01-02T12:50:38Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "AUo6yTnq7C8",
-   "t": "Mojatba khamneee abhi jinda hain? eeran se aaee hesh urane vali khabar! LIVE | Trump | Ira",
-   "since": "2027-01-02T14:35:59Z",
+   "id": "gMOOk9Vlr8Y",
+   "t": "Bharat Ki Baat Batata Hoon With Syed Suhail LIVE : Trump ne Iran par dage 500 bam | Mojata",
+   "since": "2027-01-02T15:15:35Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,23 +30,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "v60zS_4xjk0",
-   "t": "Trump Press Conference LIVE: ameriki rashtrapti ki pres konphrens LIVE | US Israel Attack ",
-   "since": "2027-01-02T14:26:53Z",
+   "id": "d1fxWd1frw8",
+   "t": "Mojtaba Khamenei Death Big News LIVE: mara gaya mojatba khameneee? | America | Trump | Isr",
+   "since": "2027-01-02T14:43:23Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "nsiInF9B0f0",
-   "t": "Iran Live: eeran men har taraph lashen hi lashen | US Israel attack on Iran | War News | H",
-   "since": "2027-01-02T14:37:49Z",
+   "id": "fg2N9UCSR14",
+   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode 197 | Modi | US Isr",
+   "since": "2027-01-02T15:20:21Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "hGll3v0pMAE",
-   "t": "LIVE News Night: naya sal aaya, pa.eshiya men tenshan laya | US-Iran | Rozgar Mela | Gurez",
-   "since": "2027-01-02T14:29:29Z",
+   "id": "q32nuGxx21Q",
+   "t": "DECODE Live: Sudhir Chaudhary | Ashwini Vaishnaw Interview | India Cyber Security | Digita",
+   "since": "2027-01-02T15:28:29Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "H5UJSLOhpgg",
-   "t": "Donald Trump LIVE: Key Press Conference On Iran War | US-Iran Conflict | Middle East Crisi",
-   "since": "2027-01-02T14:28:09Z",
+   "id": "_VCTIcnAO40",
+   "t": "US, Israel Vs Iran War LIVE: Iranian Missile Debris Hits Dubai Building, Indian National K",
+   "since": "2027-01-02T05:24:44Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "_lrpbzzqgh4",
-   "t": "BREAKING NEWS LIVE: Huge Explosion Reported In Dubai | Massive Fire Sparks Emergency Respo",
-   "since": "2027-01-02T12:13:27Z",
+   "id": "9QBoASfQnto",
+   "t": "Dubai LIVE: Explosions Rock Dubai, Indian National Killed | US Iran War Latest Updates LIV",
+   "since": "2027-01-02T14:53:15Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,17 +88,10 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "NuKtTI4iy0g",
-   "t": "Weather Update Today : barphabari, barish aur kohre ne machaya bhayankar tandav! | IMD Wea",
-   "since": "2027-01-02T13:20:42Z",
+   "id": "uk38lQg--Bw",
+   "t": "America Iran War Update LIVE : US-izrail ka eeran par bhishan hamla ! | Trump | Israel | M",
+   "since": "2027-01-02T14:38:10Z",
    "src": "News18 Bihar Jharkhand",
-   "lang": "hi"
-  },
-  {
-   "id": "pUs7BDKA-Bc",
-   "t": "Tejashwi Yadav on Bihar Government: bihar men vot bikta hai ? | LIVE | Baat Bebaak | Samra",
-   "since": "2027-01-02T14:27:41Z",
-   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -118,9 +111,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "oodur0jKIZU",
-   "t": "US-Israel Strikes on Iran LIVE: Sirens Wail Across Tel Aviv Over Missile Threat | BREAKING",
-   "since": "2027-01-01T23:30:30Z",
+   "id": "0RWml81E4EA",
+   "t": "LIVE | Iran's Mojtaba Khamenei Alive or Dead? Tehran Strikes Back as US-Israel Kill Leader",
+   "since": "2027-01-02T15:27:13Z",
    "src": "Firstpost",
    "lang": "en"
   },
