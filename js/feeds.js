@@ -9932,6 +9932,7 @@ const FEED = [
 {"id":"teWGspXpkEE","t":"Credibility test ahead for new Delimitation Commission","cat":"news","lang":"en","min":4,"src":"The Hindu","pub":"2027-01-01"},
 {"id":"Xc4xSzwo-4M","t":"New RBI rules from Jan 1, 2027: Cyber Fraud Relief, Loan Recovery Changes Explained","cat":"news","lang":"en","min":4,"src":"The Hindu","pub":"2027-01-01"},
 {"id":"oWhWud_AKfk","t":"Kashmir avalanche: 31 dead, 25 missing and fresh alerts in 12 districts","cat":"news","lang":"en","min":5,"src":"The Hindu","pub":"2027-01-01"},
+{"id":"pLkzB3EuO4g","t":"US Attacks Iran: All Your Questions Answered","cat":"news","lang":"en","tag":"igr","min":21,"src":"India Global Review","pub":"2027-01-02"},
 {"id":"cLmG9UPAGqM","t":"Is Iran Ready for a Prolonged War with the US & Israel?","cat":"news","lang":"en","tag":"igr","min":25,"src":"India Global Review","pub":"2027-01-02"},
 {"id":"6oIis_t21SE","t":"How the Iran War Could Hit India: Oil, 10 Million Indians and Strategic Stakes","cat":"news","lang":"en","tag":"igr","min":6,"src":"India Global Review","pub":"2027-01-02"},
 {"id":"AE87sggeu2k","t":"Iran Vows to Hit America's Economy: Can Trump Win This War?","cat":"news","lang":"en","tag":"igr","min":35,"src":"India Global Review","pub":"2027-01-02"},
