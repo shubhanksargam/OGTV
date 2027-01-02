@@ -2,9 +2,9 @@
 const LIVE = {
  "news": [
   {
-   "id": "qp6KGH_plIo",
-   "t": "Black & White with Anjana Om Kashyap LIVE : PM Narendra Modi | Election 2027 | New Year | ",
-   "since": "2027-01-01T15:23:06Z",
+   "id": "R2OKiFkp5BE",
+   "t": "Aaj Tak LIVE TV: US-Israel strikes on Iran | Gurez Avalanche | Jammu-Kashmir | Akhilesh Ya",
+   "since": "2027-01-02T01:16:36Z",
    "src": "Aaj Tak",
    "lang": "hi"
   },
@@ -16,16 +16,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "NZCLD4tUghk",
-   "t": "Aaj Ki Taaza Khabar LIVE : Gurez Avalanche Death | CM Kamal Yojna | New Year | Yogi | Paki",
-   "since": "2027-01-01T23:37:08Z",
+   "id": "VDikyaqxv50",
+   "t": "America-Israel Attack On Iran Live : eeran ke 20 shahron par tabartor hamle | IDF | Trump ",
+   "since": "2027-01-02T00:56:52Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "NwUwrkKaeMI",
-   "t": "Aaj Ki Baat LIVE : gurej men ek aur evlanch, kitni tabahi huee? | Gurez New Avalanche | CM",
-   "since": "2027-01-01T14:59:52Z",
+   "id": "ppVs8z-VEvU",
+   "t": "Aaj Ki Badi Khabar Live: Bangladesh Violence | Sheikh Hasina |Gurez Avalanche | PM Modi |U",
+   "since": "2027-01-02T01:01:55Z",
    "src": "India TV",
    "lang": "hi"
   },
@@ -51,9 +51,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "0WZmSwUN35c",
-   "t": "Live: World Braces For the 2027 Cyber Storm | Inside Cyberattack Playbook | AI Banking | B",
-   "since": "2027-01-01T18:03:32Z",
+   "id": "2ushhSWthGc",
+   "t": "LIVE: US, Israel Launch Massive Airstrikes On Iran | Trump Issues BIG Warning | US Vs Iran",
+   "since": "2027-01-02T01:26:37Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -65,25 +65,25 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "tbyPnm_qrIg",
-   "t": "Trump Speech LIVE: Trump Issues Major Warning To Cuba | US-Cuba War Latest Updates | US Ne",
-   "since": "2027-01-01T18:12:33Z",
+   "id": "lwudK6mpun4",
+   "t": "Trump LIVE: Oval Office Emergency Address & New Year Bombshell | White House Update",
+   "since": "2027-01-02T01:18:45Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "XQjyX79Tftg",
-   "t": "LIVE: 6. MIDDLE EAST ON EDGE! | Iran-Israel Showdown |Sirens, Missile Alerts | N18G",
-   "since": "2027-01-02T00:16:27Z",
+   "id": "2Zp0HLSUeqQ",
+   "t": "LIVE: AMERICA STRIKES IRAN AGAIN! What Happens Next in the Middle East? | Tehran Fires Bac",
+   "since": "2027-01-02T00:33:34Z",
    "src": "CNN-News18",
    "lang": "en"
   }
  ],
  "bihar": [
   {
-   "id": "yznkaKrdQVA",
-   "t": "America Attack Cuba LIVE : eeran amerika yuddh ka bara apdet ! | US Iran War | Trump | Moj",
-   "since": "2027-01-01T17:51:10Z",
+   "id": "JEEQqmIf5Mg",
+   "t": "Sheikh Hasina Bangladesh Return LIVE: bangladesh men shekh hasina phir palatne jarhi baji?",
+   "since": "2027-01-02T01:13:57Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -104,9 +104,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "oodur0jKIZU",
-   "t": "US-Israel Strikes on Iran LIVE: Sirens Wail Across Tel Aviv Over Missile Threat | BREAKING",
-   "since": "2027-01-01T23:30:30Z",
+   "id": "36xrv_tFwvE",
+   "t": "BREAKING: Israel Attempts to Assassinate Iran's Supreme Leader Mojtaba Khamenei, Tehran Re",
+   "since": "2027-01-01T23:58:33Z",
    "src": "Firstpost",
    "lang": "en"
   },
@@ -118,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "ie_g3JnCGXE",
-   "t": "LIVE | Trump's Shocking 2027 Message Shakes The World, Sends Loud Message To Iran After...",
-   "since": "2027-01-01T05:32:08Z",
+   "id": "DE213E4GPCE",
+   "t": "LIVE: US-Israel Launch Massive Attack On Iran! Tehran Rocked By Explosions As Trump Confir",
+   "since": "2027-01-02T01:12:14Z",
    "src": "Mint",
    "lang": "en"
   },
