@@ -9,16 +9,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "XswfHO0H3QM",
-   "t": "Dubai Missile Attack News : dhamake ke bad dubaee ke taja halat | US-Israel Iran War | Tru",
-   "since": "2027-01-02T05:28:43Z",
+   "id": "8QuAr6jD4Rw",
+   "t": "Big Breaking on US-Israel Iran War LIVE: eeran men phailne lagi redieshan? gharon men chhi",
+   "since": "2027-01-02T07:25:07Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "xwdXrgFtTkc",
-   "t": "America-Israel Iran War LIVE : ‘phadar oph ol’ se eeran ka bara hamla! | Trump | Gadi Eise",
-   "since": "2027-01-02T07:25:24Z",
+   "id": "0bpI-4-lg5E",
+   "t": "America-Israel Iran War LIVE : chauka dubaee, taja halat LIVE | Trump | Gadi Eisenkot",
+   "since": "2027-01-02T08:36:23Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -44,9 +44,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "FyPr1M18cwg",
-   "t": "LIVE: MEA Special Briefing on Pravasi Bharatiya Diwas",
-   "since": "2027-01-02T07:29:47Z",
+   "id": "BHoq1bRRnHI",
+   "t": "US-Israel-Iran War LIVE Updates: nae sal par eeran par amerika-ijrayal ka bara hamla | US-",
+   "since": "2027-01-02T02:11:36Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "0BRJWXTRQs8",
-   "t": "America Iran War Update LIVE : US-izrail ka eeran par bhishan hamla ! | Trump | Israel | M",
-   "since": "2027-01-02T07:38:02Z",
+   "id": "dFgDjC8iPlE",
+   "t": "Sheikh Hasina Bangladesh Return LIVE : shekh hasina ki bangladesh vapsi par bara apdet !| ",
+   "since": "2027-01-02T08:35:49Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -104,9 +104,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "IPeameDAJ84",
-   "t": "US Iran War LIVE: Iran Vows 'Crushing' Response to US-Israeli Strikes | IGR",
-   "since": "2027-01-02T07:31:25Z",
+   "id": "98UfakeiKVg",
+   "t": "LIVE | US and Israel Launch Fresh Strikes on Iran as Tehran Hits Back | IGR",
+   "since": "2027-01-02T08:41:41Z",
    "src": "IGR",
    "lang": "en"
   },
