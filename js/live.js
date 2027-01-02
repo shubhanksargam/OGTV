@@ -9,6 +9,13 @@ const LIVE = {
    "lang": "hi"
   },
   {
+   "id": "_kAH5xLmSKc",
+   "t": "Aaj Ki Taja Khabar LIVE: 100 khabren | Headlines | Hindi News | 2 January | Breaking | UP ",
+   "since": "2027-01-01T23:46:54Z",
+   "src": "ABP News",
+   "lang": "hi"
+  },
+  {
    "id": "NZCLD4tUghk",
    "t": "Aaj Ki Taaza Khabar LIVE : Gurez Avalanche Death | CM Kamal Yojna | New Year | Yogi | Paki",
    "since": "2027-01-01T23:37:08Z",
@@ -23,16 +30,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "TTpi3OReFp0",
-   "t": "Big Breaking News: RBI ka bara ailan badal jaenge 10, 20 aur 100 rupye ke nae not",
-   "since": "2027-01-01T17:27:42Z",
+   "id": "T0YUhw3knvc",
+   "t": "Aaj Ki Taaza Khabar LIVE: PM Modi | Rahul Gandhi | UP Election 2027 | RBI New Note | Gurez",
+   "since": "2027-01-02T00:29:18Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "jvdOeQ6SR28",
-   "t": "Live: Desh Ki Pathshala With Sushant Sinha | desh ki pathshala Episode 196 | PM Modi | New",
-   "since": "2027-01-01T15:11:27Z",
+   "id": "qiv6S-AumHc",
+   "t": "Aaj Ki Taja Khabar LIVE: aaj ki 100 bari khabren | 2 January 2027 | Top Headlines | Hindi ",
+   "since": "2027-01-01T23:30:49Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -58,16 +65,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "RXBYsmwyrH8",
-   "t": "LIVE: Trump To America, 'Lockdown Now' – Immediate Order Sends Shockwaves Across Nation | ",
-   "since": "2027-01-01T17:44:45Z",
+   "id": "tbyPnm_qrIg",
+   "t": "Trump Speech LIVE: Trump Issues Major Warning To Cuba | US-Cuba War Latest Updates | US Ne",
+   "since": "2027-01-01T18:12:33Z",
    "src": "Times Now",
    "lang": "en"
   },
   {
-   "id": "gD_9wTsUEFY",
-   "t": "LIVE | Epstein Files Battle: Trump vs Congress As Fight Over Unreleased Records Intensifie",
-   "since": "2027-01-01T15:56:09Z",
+   "id": "XQjyX79Tftg",
+   "t": "LIVE: 6. MIDDLE EAST ON EDGE! | Iran-Israel Showdown |Sirens, Missile Alerts | N18G",
+   "since": "2027-01-02T00:16:27Z",
    "src": "CNN-News18",
    "lang": "en"
   }
