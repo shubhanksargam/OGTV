@@ -9,30 +9,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "cNkYiy4Jg0g",
-   "t": "America Attacks Mojtaba Khamenei LIVE: B-1 bombar ne uraya khameneee ka bankar... | Donald",
-   "since": "2027-01-02T04:49:09Z",
+   "id": "XswfHO0H3QM",
+   "t": "Dubai Missile Attack News : dhamake ke bad dubaee ke taja halat | US-Israel Iran War | Tru",
+   "since": "2027-01-02T05:28:43Z",
    "src": "ABP News",
    "lang": "hi"
   },
   {
-   "id": "bLUhEki-WME",
-   "t": "Iran-US War Update: eeran yuddh par PM Modi ka bayan LIVE | Trump | Israel Attack | Gadi E",
-   "since": "2027-01-02T06:58:27Z",
+   "id": "xwdXrgFtTkc",
+   "t": "America-Israel Iran War LIVE : ‘phadar oph ol’ se eeran ka bara hamla! | Trump | Gadi Eise",
+   "since": "2027-01-02T07:25:24Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "DlgODNYF684",
-   "t": "Rojgaar Mela LIVE: rojgar mela se piem modi ka sanbodhan |PM Modi Latest News |Breaking Ne",
-   "since": "2027-01-02T06:40:05Z",
+   "id": "hiitJGAB1Xk",
+   "t": "Kahani Kursi Ki LIVE: eeran par tranp ka sabse bara bam, mojtaba jinda ya bankar men daphn",
+   "since": "2027-01-02T07:28:52Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "zLVCSbFVbYk",
-   "t": "Mojtaba Khameni Death LIVE: mara gaya khameneee ka beta mujtaba? dekhen LIVE | America | T",
-   "since": "2027-01-02T04:38:59Z",
+   "id": "3O2Bh5S5fUA",
+   "t": "Khamenei Death LIVE Update: tabah huaa khameneee ka bankar, vidiyo hosh ura degi | Breakin",
+   "since": "2027-01-02T06:31:30Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,16 +44,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "AUnNqLqIvmI",
-   "t": "LIVE: Union Home Minister Amit Shah Releases ‘Sardar Teja Singh Samundri: Jivan Aur Virasa",
-   "since": "2027-01-02T07:05:51Z",
+   "id": "FyPr1M18cwg",
+   "t": "LIVE: MEA Special Briefing on Pravasi Bharatiya Diwas",
+   "since": "2027-01-02T07:29:47Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "PFUo01b8URc",
-   "t": "NDTV LIVE: US Iran War | US Israel Strike Iran | Trump | Eisenkot | Khamenei | Gurez Avala",
-   "since": "2027-01-02T01:29:41Z",
+   "id": "gEiSjSoi6Ko",
+   "t": "US Iran War LIVE | Iran Launches Strikes On UAE | Indian Killed In Dubai In Iranian Missil",
+   "since": "2027-01-02T05:59:32Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "1EQ3arRjV3E",
-   "t": "IRAN-US War LIVE: US Biggest Strike On Iran | Huge Explosion Caught on Camera! | Iran In s",
-   "since": "2027-01-02T07:02:00Z",
+   "id": "FOURC93aD-A",
+   "t": "Donald Trump LIVE: 'Lockdown Now' | Immediate Order Sends Shockwaves Across Nation | US Ne",
+   "since": "2027-01-02T03:04:11Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "hoyNHSgjYTY",
-   "t": "Sheikh Hasina Bangladesh Return LIVE : shekh hasina ki bangladesh vapsi par bara apdet !| ",
-   "since": "2027-01-02T06:08:27Z",
+   "id": "0BRJWXTRQs8",
+   "t": "America Iran War Update LIVE : US-izrail ka eeran par bhishan hamla ! | Trump | Israel | M",
+   "since": "2027-01-02T07:38:02Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -104,9 +104,9 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "4xgLtOYNAXA",
-   "t": "US Iran War LIVE: Israel on Alert After Iran Launches, Warns Lebanon's Fighters | IGR",
-   "since": "2027-01-02T06:32:41Z",
+   "id": "IPeameDAJ84",
+   "t": "US Iran War LIVE: Iran Vows 'Crushing' Response to US-Israeli Strikes | IGR",
+   "since": "2027-01-02T07:31:25Z",
    "src": "IGR",
    "lang": "en"
   },
@@ -125,9 +125,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "TXHl-Y-dhxk",
-   "t": "US-Iran War LIVE: IRAN WAR LATEST! Mojtaba Khamenei, US Strikes And Iran's Retaliatory Att",
-   "since": "2027-01-02T05:16:00Z",
+   "id": "7BNgpjqYzzE",
+   "t": "LIVE: DUBAI, ABU DHABI ON HIGH ALERT! Explosions Heard As UAE Detects Missile Threats",
+   "since": "2027-01-02T07:19:35Z",
    "src": "Mint",
    "lang": "en"
   },
