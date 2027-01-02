@@ -16,23 +16,23 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "VDikyaqxv50",
-   "t": "America-Israel Attack On Iran Live : eeran ke 20 shahron par tabartor hamle | IDF | Trump ",
-   "since": "2027-01-02T00:56:52Z",
+   "id": "NZCLD4tUghk",
+   "t": "Aaj Ki Taaza Khabar LIVE : Gurez Avalanche Death | CM Kamal Yojna | New Year | Yogi | Paki",
+   "since": "2027-01-01T23:37:08Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "ppVs8z-VEvU",
-   "t": "Aaj Ki Badi Khabar Live: Bangladesh Violence | Sheikh Hasina |Gurez Avalanche | PM Modi |U",
-   "since": "2027-01-02T01:01:55Z",
+   "id": "itb1LHbUCoM",
+   "t": "Aaj Ka Rashifal, 02 Jan. 2027 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu ",
+   "since": "2027-01-02T01:51:40Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "T0YUhw3knvc",
-   "t": "Aaj Ki Taaza Khabar LIVE: PM Modi | Rahul Gandhi | UP Election 2027 | RBI New Note | Gurez",
-   "since": "2027-01-02T00:29:18Z",
+   "id": "xDPo6BkAprY",
+   "t": "Jammu Kashmir Weather News LIVE: 31 mauten! barphabari ke pichhe tabahi ka manjar?| |Gurez",
+   "since": "2027-01-02T01:58:34Z",
    "src": "Zee News",
    "lang": "hi"
   },
@@ -44,23 +44,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "Jq4K2oGQ9wU",
-   "t": "Live: UP Election 2027 | Rajnath Singh Backs Yogi's Bulldozer Model | Akhilesh Vs Yogi Adi",
-   "since": "2027-01-01T11:51:54Z",
+   "id": "BHoq1bRRnHI",
+   "t": "US-Israel-Iran War LIVE Updates: eeran par amerika-ijrayal ka ataik | Donald Trump | US- I",
+   "since": "2027-01-02T02:11:36Z",
+   "src": "DD News",
+   "lang": "hi"
+  },
+  {
+   "id": "PFUo01b8URc",
+   "t": "NDTV LIVE: US Iran War | US Israel Strike Iran | Trump | Eisenkot | Khamenei | Gurez Avala",
+   "since": "2027-01-02T01:29:41Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
   {
-   "id": "2ushhSWthGc",
-   "t": "LIVE: US, Israel Launch Massive Airstrikes On Iran | Trump Issues BIG Warning | US Vs Iran",
-   "since": "2027-01-02T01:26:37Z",
+   "id": "bKCl_7Ogg7s",
+   "t": "US, Israel Vs Iran War LIVE: Iran Strikes Back After US-Israel Attacks | Middle East Crisi",
+   "since": "2027-01-02T01:41:29Z",
    "src": "India Today",
    "lang": "en"
   },
   {
-   "id": "El4ICWdCvqM",
-   "t": "Saudi Under Attack LIVE: Tanker Hit at Aramco Refinery as Houthis Claim Four Massive Strik",
-   "since": "2026-12-31T01:25:11Z",
+   "id": "ejQlnD3krsg",
+   "t": "US Iran War Live: US And Israel Launch Joint Operation , MASSIVE Explosions Shake Tehran |",
+   "since": "2027-01-02T01:05:03Z",
    "src": "WION",
    "lang": "en"
   },
@@ -81,16 +88,16 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "JEEQqmIf5Mg",
-   "t": "Sheikh Hasina Bangladesh Return LIVE: bangladesh men shekh hasina phir palatne jarhi baji?",
-   "since": "2027-01-02T01:13:57Z",
+   "id": "yXamvkPXzs0",
+   "t": "Today Top News LIVE : aaj ki bari khabren| Gurez Avalanche Update| Delimitation Commission",
+   "since": "2027-01-02T01:26:41Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
   {
-   "id": "o0Ek8s1IKJw",
-   "t": "Jammu Kashmir Heavy Snowfall LIVE: jammu kashmir men barphabari ka 'pralaykal' | ABP Bihar",
-   "since": "2027-01-01T05:31:40Z",
+   "id": "v2bN-tkJgN8",
+   "t": "Bihar News Live: aaj ki taja 100 bari khabren | Headlines | 100 News | 1 January 2027 | Ne",
+   "since": "2027-01-01T04:45:10Z",
    "src": "ABP Bihar",
    "lang": "hi"
   }
@@ -111,16 +118,16 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "El4ICWdCvqM",
-   "t": "Saudi Under Attack LIVE: Tanker Hit at Aramco Refinery as Houthis Claim Four Massive Strik",
-   "since": "2026-12-31T01:25:11Z",
+   "id": "ejQlnD3krsg",
+   "t": "US Iran War Live: US And Israel Launch Joint Operation , MASSIVE Explosions Shake Tehran |",
+   "since": "2027-01-02T01:05:03Z",
    "src": "WION",
    "lang": "en"
   },
   {
-   "id": "DE213E4GPCE",
-   "t": "LIVE: US-Israel Launch Massive Attack On Iran! Tehran Rocked By Explosions As Trump Confir",
-   "since": "2027-01-02T01:12:14Z",
+   "id": "p4-evhyED0M",
+   "t": "Mojtaba Khamenei Targeted In US-Israel Strikes! Assassination Attempt On Iran's Supreme Le",
+   "since": "2027-01-02T02:16:55Z",
    "src": "Mint",
    "lang": "en"
   },
