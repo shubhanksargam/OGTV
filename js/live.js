@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "qcv6C3Y4pKI",
-   "t": "Ameriki dutavas ko eeran ne dahlaya, laga lashon ka dher! LIVE | Trump | Iran Attack | Ame",
-   "since": "2027-01-02T10:31:58Z",
+   "id": "dgCex7YGckU",
+   "t": "Eeran-amerika men bhayankar yuddh shuruLIVE | US Israel Attacks Iran | Trump | Mojtaba Kha",
+   "since": "2027-01-02T12:20:47Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,30 +30,30 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "ajIRq-cj2LI",
-   "t": "Iran Attacks American Embassy LIVE: eeran ne dahlaya ameriki dutavas, bichhi lashen LIVE |",
-   "since": "2027-01-02T09:52:56Z",
+   "id": "fynxNdbIpKI",
+   "t": "Iran Attacks on Israel LIVE: tranp ko tagra jhatka,sikret misail se eeran ne kar diya maha",
+   "since": "2027-01-02T11:55:46Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "EHeA2fxUods",
-   "t": "US Israel Strikes on Iran Live Update: aaj rat kuchh bahut bara hone vala hai? | Trump | N",
-   "since": "2027-01-02T10:55:20Z",
+   "id": "Rf9zRyHz0NY",
+   "t": "Bhaiyaji Kahin with Prateek Trivedi Live: New Year 2027 | CM Yogi | Akhilesh Yadav | UP El",
+   "since": "2027-01-02T12:06:37Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "XNn_3LfFpko",
-   "t": "LIVE Rashtra Manch: yupi men gathbandhan... kahin ganth, kahin bandhan! SP-Congress | BJP ",
-   "since": "2027-01-02T11:30:09Z",
+   "id": "ZnuR_sz7514",
+   "t": "LIVE Charcha Me: 21van rojgar mela: yuva shakti ko avsar, desh ko naee oorja | PM Modi | R",
+   "since": "2027-01-02T12:30:19Z",
    "src": "DD News",
    "lang": "hi"
   },
   {
-   "id": "Xb7OcoKmtbM",
-   "t": "US-Iran War LIVE | Iran Strikes Tel Aviv LIVE | Iran Launches Missiles, Drones On Israel |",
-   "since": "2027-01-02T11:03:45Z",
+   "id": "5UAJdenvgXw",
+   "t": "LIVE: Israel's Claim On Mojtaba Khamenei | Trump On Iran Strikes | Mother Of All Bombs | U",
+   "since": "2027-01-02T12:21:45Z",
    "src": "NDTV 24x7",
    "lang": "en"
   },
@@ -72,9 +72,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "e0U2UPkbYtc",
-   "t": "Breaking News LIVE: US Will Strike Iran ‘Tonight', US Military On Stand By | Trump | World",
-   "since": "2027-01-02T10:43:51Z",
+   "id": "_lrpbzzqgh4",
+   "t": "BREAKING NEWS LIVE: Huge Explosion Reported In Dubai | Massive Fire Sparks Emergency Respo",
+   "since": "2027-01-02T12:13:27Z",
    "src": "Times Now",
    "lang": "en"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "qzyAElQ2GOc",
-   "t": "Weather Update LIVE : nae sal men karake ki thand aur barish par IMD ka bhari alart!| Gure",
-   "since": "2027-01-02T10:40:23Z",
+   "id": "Dy0ovYi8R9Q",
+   "t": "Bangladesh Crisis LIVE: bangladesh men Sheikh Hasina ke nae ailan se utha siyasi tuphan!| ",
+   "since": "2027-01-02T12:06:15Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
@@ -111,16 +111,16 @@ const LIVE = {
  ],
  "newsroom": [
   {
-   "id": "MOiTdCnZhyI",
-   "t": "LIVE | Can the Iran War Disrupt India's Oil Supply and Put Indians at Risk? | US-Israel vs",
-   "since": "2027-01-02T10:43:09Z",
+   "id": "vAEe3U1wULI",
+   "t": "LIVE | Trump Drops Mother of All Bombs: Will Iran Surrender? | The Palki Sharma Show | IGR",
+   "since": "2027-01-02T12:45:56Z",
    "src": "IGR",
    "lang": "en"
   },
   {
-   "id": "EaqucCSyzEQ",
-   "t": "IRAN WAR LIVE: Tehran Rains Rockets On Israel, UAE, Jordan In Revenge; 'US Minions...'; Du",
-   "since": "2027-01-02T07:01:00Z",
+   "id": "UdAHNKF7_dI",
+   "t": "IRAN WAR LIVE: US Drops 'Mother of All Bombs' on Iran! Mojtaba Khamenei Targeted in Fresh ",
+   "since": "2027-01-02T03:30:18Z",
    "src": "Firstpost",
    "lang": "en"
   },
