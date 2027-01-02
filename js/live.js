@@ -16,9 +16,9 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "0bpI-4-lg5E",
-   "t": "America-Israel Iran War LIVE : chauka dubaee, taja halat LIVE | Trump | Gadi Eisenkot",
-   "since": "2027-01-02T08:36:23Z",
+   "id": "3bIk6zOBYe4",
+   "t": "US Iran War LIVE: Mojtaba Khamenei par ijrayli sena ka chaunkane vala bayan!IRGC| IDF Isra",
+   "since": "2027-01-02T09:50:53Z",
    "src": "NDTV India",
    "lang": "hi"
   },
@@ -30,16 +30,16 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "3O2Bh5S5fUA",
-   "t": "Khamenei Death LIVE Update: tabah huaa khameneee ka bankar, vidiyo hosh ura degi | Breakin",
-   "since": "2027-01-02T06:31:30Z",
+   "id": "ajIRq-cj2LI",
+   "t": "Iran Attacks American Embassy LIVE: eeran ne dahlaya ameriki dutavas, bichhi lashen LIVE |",
+   "since": "2027-01-02T09:52:56Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "SJ4N9XP2Czw",
-   "t": "Iran Attack on Dubai Live: khudpar hamle ke bad eeran ka javabi hamla | US Israel attack o",
-   "since": "2027-01-02T06:54:27Z",
+   "id": "2k6sC5oF3Z4",
+   "t": "PM Modi Chairs CCS Meet On Iran War LIVE: eeran yuddh par PM modi ka bara ekshan! haeeleva",
+   "since": "2027-01-02T09:26:51Z",
    "src": "News18 India",
    "lang": "hi"
   },
@@ -88,9 +88,9 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "dFgDjC8iPlE",
-   "t": "Sheikh Hasina Bangladesh Return LIVE : shekh hasina ki bangladesh vapsi par bara apdet !| ",
-   "since": "2027-01-02T08:35:49Z",
+   "id": "0BRJWXTRQs8",
+   "t": "America Iran War Update LIVE : US-izrail ka eeran par bhishan hamla ! | Trump | Israel | M",
+   "since": "2027-01-02T07:38:02Z",
    "src": "News18 Bihar Jharkhand",
    "lang": "hi"
   },
