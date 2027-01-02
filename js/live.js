@@ -16,37 +16,37 @@ const LIVE = {
    "lang": "hi"
   },
   {
-   "id": "HDwKUMydPEU",
-   "t": "Tuta supar pavar ka ghamand! LIVE | Iran-America War Updates | IRGC | Israel | Eisenkot | ",
-   "since": "2027-01-02T13:22:55Z",
+   "id": "AUo6yTnq7C8",
+   "t": "Mojatba khamneee abhi jinda hain? eeran se aaee hesh urane vali khabar! LIVE | Trump | Ira",
+   "since": "2027-01-02T14:35:59Z",
    "src": "NDTV India",
    "lang": "hi"
   },
   {
-   "id": "AN6v41MbKlE",
-   "t": "Big Breaking on US-Israel Iran War LIVE: bhayankar yuddh shuru! Iran par 'Mother of All Bo",
-   "since": "2027-01-02T10:10:18Z",
+   "id": "O7U_BeIhRk0",
+   "t": "Donald Trump LIVE: Iran par hamle ke bad pahli bar LIVE aae Donald Trump | US Iran War",
+   "since": "2027-01-02T14:30:44Z",
    "src": "India TV",
    "lang": "hi"
   },
   {
-   "id": "G1EPWV1hB3o",
-   "t": "Iran Attacks on Israel LIVE: tel aviv men eerani misailon se dahshat, bankron men chhipe l",
-   "since": "2027-01-02T11:35:06Z",
+   "id": "v60zS_4xjk0",
+   "t": "Trump Press Conference LIVE: ameriki rashtrapti ki pres konphrens LIVE | US Israel Attack ",
+   "since": "2027-01-02T14:26:53Z",
    "src": "Zee News",
    "lang": "hi"
   },
   {
-   "id": "X0aqbRjmTXs",
-   "t": "US-Israel Attack on Iran: mojatba khameneee jinda hai? | Mojtaba Khamenei still alive? | B",
-   "since": "2027-01-02T13:23:26Z",
+   "id": "nsiInF9B0f0",
+   "t": "Iran Live: eeran men har taraph lashen hi lashen | US Israel attack on Iran | War News | H",
+   "since": "2027-01-02T14:37:49Z",
    "src": "News18 India",
    "lang": "hi"
   },
   {
-   "id": "BHoq1bRRnHI",
-   "t": "US-Israel-Iran War LIVE Updates: nae sal par eeran par amerika-ijrayal ka bara hamla | US-",
-   "since": "2027-01-02T02:11:36Z",
+   "id": "hGll3v0pMAE",
+   "t": "LIVE News Night: naya sal aaya, pa.eshiya men tenshan laya | US-Iran | Rozgar Mela | Gurez",
+   "since": "2027-01-02T14:29:29Z",
    "src": "DD News",
    "lang": "hi"
   },
@@ -58,9 +58,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "WFvduzM2XxQ",
-   "t": "US-IRAN LIVE: Tehran Seeks Emergency UNSC Meeting Over US-Israel Strikes | Iran War| Middl",
-   "since": "2027-01-02T11:07:06Z",
+   "id": "H5UJSLOhpgg",
+   "t": "Donald Trump LIVE: Key Press Conference On Iran War | US-Iran Conflict | Middle East Crisi",
+   "since": "2027-01-02T14:28:09Z",
    "src": "India Today",
    "lang": "en"
   },
@@ -88,10 +88,17 @@ const LIVE = {
  ],
  "bihar": [
   {
-   "id": "P7l-C6pUhsY",
-   "t": "Bangladesh Political Crisis : nae sal men Sheikh Hasina ki bangladesh men entri ? | Tariqu",
-   "since": "2027-01-02T12:36:07Z",
+   "id": "NuKtTI4iy0g",
+   "t": "Weather Update Today : barphabari, barish aur kohre ne machaya bhayankar tandav! | IMD Wea",
+   "since": "2027-01-02T13:20:42Z",
    "src": "News18 Bihar Jharkhand",
+   "lang": "hi"
+  },
+  {
+   "id": "pUs7BDKA-Bc",
+   "t": "Tejashwi Yadav on Bihar Government: bihar men vot bikta hai ? | LIVE | Baat Bebaak | Samra",
+   "since": "2027-01-02T14:27:41Z",
+   "src": "Zee Bihar Jharkhand",
    "lang": "hi"
   },
   {
@@ -111,9 +118,9 @@ const LIVE = {
    "lang": "en"
   },
   {
-   "id": "UdAHNKF7_dI",
-   "t": "IRAN WAR LIVE: US Drops 'Mother of All Bombs' on Iran! Mojtaba Khamenei Targeted in Fresh ",
-   "since": "2027-01-02T03:30:18Z",
+   "id": "oodur0jKIZU",
+   "t": "US-Israel Strikes on Iran LIVE: Sirens Wail Across Tel Aviv Over Missile Threat | BREAKING",
+   "since": "2027-01-01T23:30:30Z",
    "src": "Firstpost",
    "lang": "en"
   },
