@@ -134,7 +134,7 @@ OGTV's own logo is an amber rounded screen with a red dot at its top right, foll
 ### Knowledge
 
 - [6 · Gyaan](https://ogtv.co.in/gyaan/): Gyaan on OGTV: history, space & explainers: Tarikh, HISTORY TV18, ISRO, Timeline, free and always on. Videos from Tarikh, Mohak Mangal and Epimetheus.
-- [7 · Discover](https://ogtv.co.in/discover/): Discover on OGTV: science, free and always on. Videos from Animal Planet India, Binocs Ki Duniya, Science ABC and Infinity Stream.
+- [7 · Discover](https://ogtv.co.in/discover/): Discover on OGTV: science, free and always on. Videos from Binocs Ki Duniya, Science ABC, Animal Planet India and Infinity Stream.
 - [8 · Curious](https://ogtv.co.in/curious/): Curious on OGTV: science & maths explainers, free and always on. Videos from Numberphile, minutephysics, CGP Grey and Steve Mould.
 - [9 · India in Data](https://ogtv.co.in/india-in-data/): India in Data on OGTV: maps, data, infrastructure & explainers: Khan Sir, Life on Wheels, Think School, free and always on. Videos from Khan Sir.
 - [10 · Classroom](https://ogtv.co.in/classroom/): Classroom on OGTV: data & AI engineering, UPSC & lectures, free and always on. Videos from MIT OpenCourseWare, NPTEL IIT Kharagpur, NPTEL and Stanford Online.
@@ -157,7 +157,7 @@ OGTV's own logo is an amber rounded screen with a red dot at its top right, foll
 - [21 · Sehat](https://ogtv.co.in/sehat/): Sehat on OGTV: sports fitness, army & Soviet-style training, yoga & FitTuber, free and always on. Videos from Fit Tuber and Fit Tuber Hindi.
 - [22 · Rasoi](https://ogtv.co.in/rasoi/): Rasoi on OGTV: cooking, free and always on. Videos from Kabita's Kitchen, Nisha Madhulika, Masala Kitchen and Hebbars Kitchen Hindi.
 - [23 · Safar](https://ogtv.co.in/safar/): Safar on OGTV: travel, India & the world, free and always on. Videos from Beautiful Destinations, Nomad Shubham, Visa2explore and Travelling Mantra.
-- [24 · Bachche](https://ogtv.co.in/bachche/): Bachche on OGTV: kids, free and always on. Videos from Animal Planet India, Binocs Ki Duniya, Science ABC and Infinity Stream.
+- [24 · Bachche](https://ogtv.co.in/bachche/): Bachche on OGTV: kids, free and always on. Videos from Binocs Ki Duniya, Science ABC, Animal Planet India and Infinity Stream.
 
 ### Entertainment
 
